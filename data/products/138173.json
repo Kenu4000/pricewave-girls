@@ -1,0 +1,131 @@
+{
+  "product": {
+    "id": 138173,
+    "title": "デーモンバスターズ -えっちなえっちなデーモン退治-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145044610",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145044610.jpg",
+    "manufacturer": "MOONSTONE Cherry",
+    "releaseDate": "2014-10-31",
+    "listPrice": 9680,
+    "modelNumber": "MSTN-030",
+    "category": "アダルト Windows Windows 8/8.1",
+    "details": {
+      "管理番号": "中古 ：145044610001",
+      "メーカー": "MOONSTONE Cherry",
+      "発売日": "2014/10/31",
+      "定価": "9,680円",
+      "型番": "MSTN-030",
+      "原画": "伊東ライフ",
+      "シナリオ": "和泉万夜\n篁葉月\n水瀬拓未",
+      "声優": "御苑生メイ\n早瀬ゃょぃ\n柚原みう\n中家志穂",
+      "カテゴリ": "アダルト Windows Windows 8/8.1",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": 1650,
+    "latestRegularSalePrice": 1650,
+    "latestBuyPrice": 800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-11-28T14:42:00.047Z"
+  },
+  "histories": [
+    {
+      "id": 138187,
+      "productId": 138173,
+      "salePrice": 1650,
+      "regularSalePrice": 1650,
+      "buyPrice": 800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-11-28T14:42:00.047Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 444558,
+      "productId": 138173,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1650,
+      "checkedAt": "2026-11-28T14:42:00.000Z"
+    },
+    {
+      "id": 444557,
+      "productId": 138173,
+      "sourceType": "other_shop",
+      "storeName": "PCゲームショップ フォーエバー",
+      "condition": "中古/外箱日焼け（大）・外箱難有",
+      "price": 1880,
+      "checkedAt": "2026-11-28T14:42:00.000Z"
+    },
+    {
+      "id": 444556,
+      "productId": 138173,
+      "sourceType": "other_shop",
+      "storeName": "毘沙門店",
+      "condition": "中古 非常に良い",
+      "price": 1600,
+      "checkedAt": "2026-11-28T14:42:00.000Z"
+    },
+    {
+      "id": 444555,
+      "productId": 138173,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋 桑名店",
+      "condition": "中古",
+      "price": 980,
+      "checkedAt": "2026-11-28T14:42:00.000Z"
+    },
+    {
+      "id": 444554,
+      "productId": 138173,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋名古屋大須本館",
+      "condition": "中古",
+      "price": 950,
+      "checkedAt": "2026-11-28T14:42:00.000Z"
+    }
+  ],
+  "otherShopSnapshot": {
+    "productCode": "145044610",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145044610",
+    "capturedAt": "2026-11-28T14:42:00.047Z",
+    "items": [
+      {
+        "storeName": "駿河屋名古屋大須本館",
+        "condition": "中古",
+        "price": 950
+      },
+      {
+        "storeName": "駿河屋 桑名店",
+        "condition": "中古",
+        "price": 980
+      },
+      {
+        "storeName": "毘沙門店",
+        "condition": "中古 非常に良い",
+        "price": 1600
+      },
+      {
+        "storeName": "PCゲームショップ フォーエバー",
+        "condition": "中古/外箱日焼け（大）・外箱難有",
+        "price": 1880
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1650
+      }
+    ],
+    "path": "data/other-shops/145044610.json"
+  }
+}

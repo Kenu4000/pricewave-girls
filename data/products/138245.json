@@ -1,0 +1,131 @@
+{
+  "product": {
+    "id": 138245,
+    "title": "キスと魔王と紅茶 ～Kiss×Lord×Darjeeling～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145021656",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145021656.jpg",
+    "manufacturer": "ま～まれぇど",
+    "releaseDate": "2009-10-30",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "category": "アダルト Windows Windows Vista",
+    "details": {
+      "管理番号": "中古 ：145021656001",
+      "メーカー": "ま～まれぇど",
+      "発売日": "2009/10/30",
+      "定価": "9,680円",
+      "原画": "KENGOU\nみけおう\nちこたむ\nさそりがため\n高苗京鈴",
+      "シナリオ": "サイトウケンジ",
+      "アーティスト": "真理絵",
+      "声優": "奥田香織\n木村あやか\n斉藤愛子\n佐本二厘\n遠野そよぎ\n守田羽糸\n十利須我里\nヘルシー太郎\n北都南\n水野しん",
+      "カテゴリ": "アダルト Windows Windows Vista",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": 1150,
+    "latestRegularSalePrice": 1150,
+    "latestBuyPrice": 300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-11-28T14:42:27.442Z"
+  },
+  "histories": [
+    {
+      "id": 138259,
+      "productId": 138245,
+      "salePrice": 1150,
+      "regularSalePrice": 1150,
+      "buyPrice": 300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-11-28T14:42:27.442Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 444678,
+      "productId": 138245,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1150,
+      "checkedAt": "2026-11-28T14:42:27.000Z"
+    },
+    {
+      "id": 444677,
+      "productId": 138245,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋 本店 ゲーム館",
+      "condition": "中古",
+      "price": 1512,
+      "checkedAt": "2026-11-28T14:42:27.000Z"
+    },
+    {
+      "id": 444676,
+      "productId": 138245,
+      "sourceType": "other_shop",
+      "storeName": "ブックマーケットうねめ通り店 Supported by 駿河屋・買取センター",
+      "condition": "中古",
+      "price": 1211,
+      "checkedAt": "2026-11-28T14:42:27.000Z"
+    },
+    {
+      "id": 444675,
+      "productId": 138245,
+      "sourceType": "other_shop",
+      "storeName": "ブックマーケット福島北店 Supported by 駿河屋",
+      "condition": "中古",
+      "price": 1111,
+      "checkedAt": "2026-11-28T14:42:27.000Z"
+    },
+    {
+      "id": 444674,
+      "productId": 138245,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋柏青葉台店",
+      "condition": "中古",
+      "price": 680,
+      "checkedAt": "2026-11-28T14:42:27.000Z"
+    }
+  ],
+  "otherShopSnapshot": {
+    "productCode": "145021656",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145021656",
+    "capturedAt": "2026-11-28T14:42:27.442Z",
+    "items": [
+      {
+        "storeName": "駿河屋柏青葉台店",
+        "condition": "中古",
+        "price": 680
+      },
+      {
+        "storeName": "ブックマーケット福島北店 Supported by 駿河屋",
+        "condition": "中古",
+        "price": 1111
+      },
+      {
+        "storeName": "ブックマーケットうねめ通り店 Supported by 駿河屋・買取センター",
+        "condition": "中古",
+        "price": 1211
+      },
+      {
+        "storeName": "駿河屋 本店 ゲーム館",
+        "condition": "中古",
+        "price": 1512
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1150
+      }
+    ],
+    "path": "data/other-shops/145021656.json"
+  }
+}

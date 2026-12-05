@@ -1,0 +1,142 @@
+{
+  "product": {
+    "id": 111514,
+    "title": "詩篇69 ～深淵のメサイア～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145016599",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145016599.jpg",
+    "manufacturer": "げーせん18",
+    "releaseDate": "2007-09-28",
+    "listPrice": 9680,
+    "modelNumber": "UNA-0120",
+    "category": "アダルト Windows Windows Vista",
+    "details": {
+      "管理番号": "中古 ：145016599001",
+      "メーカー": "げーせん18",
+      "発売日": "2007/09/28",
+      "定価": "9,680円",
+      "型番": "UNA-0120",
+      "原画": "ちんじゃおろおす\n鷺宮光流\nうめきち",
+      "シナリオ": "姫ノ木あく\n秋史恭\n浅生詠\n和泉万夜",
+      "声優": "竹田彬夫\n風音\n桜川未央\n東かりん\nかわしまりの\n成瀬未亜\n歌織\n滝沢アツヤ\n小次狼\n中家志穂\n深井晴花",
+      "カテゴリ": "アダルト Windows Windows Vista",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": 2050,
+    "latestRegularSalePrice": 2050,
+    "latestBuyPrice": 1200,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-11-29T16:02:51.813Z"
+  },
+  "histories": [
+    {
+      "id": 111528,
+      "productId": 111514,
+      "salePrice": 5000,
+      "regularSalePrice": 5000,
+      "buyPrice": 1000,
+      "stockStatus": "in_stock",
+      "condition": "PCゲーム（ゲームディスクのみ）",
+      "conditionRank": "B",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-10-15T02:27:19.253Z"
+    },
+    {
+      "id": 112483,
+      "productId": 111514,
+      "salePrice": 5000,
+      "regularSalePrice": 5000,
+      "buyPrice": 1000,
+      "stockStatus": "in_stock",
+      "condition": "PCゲーム（ゲームディスクのみ）",
+      "conditionRank": "B",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-10-15T16:07:23.724Z"
+    },
+    {
+      "id": 124586,
+      "productId": 111514,
+      "salePrice": 5000,
+      "regularSalePrice": 5000,
+      "buyPrice": 1000,
+      "stockStatus": "in_stock",
+      "condition": "PCゲーム（ゲームディスクのみ）",
+      "conditionRank": "B",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-11-04T16:02:31.305Z"
+    },
+    {
+      "id": 139590,
+      "productId": 111514,
+      "salePrice": 2050,
+      "regularSalePrice": 2050,
+      "buyPrice": 1200,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-11-29T16:02:51.813Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 449152,
+      "productId": 111514,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2050,
+      "checkedAt": "2026-11-29T16:02:52.000Z"
+    },
+    {
+      "id": 449151,
+      "productId": 111514,
+      "sourceType": "other_shop",
+      "storeName": "ブックメイト★いつでも送料無料・全て研磨済",
+      "condition": "中古PCゲーム（ゲームディスクのみ）",
+      "price": 5000,
+      "checkedAt": "2026-11-29T16:02:52.000Z"
+    },
+    {
+      "id": 449150,
+      "productId": 111514,
+      "sourceType": "other_shop",
+      "storeName": "ブックメイト★いつでも送料無料・全て研磨済",
+      "condition": "中古",
+      "price": 2050,
+      "checkedAt": "2026-11-29T16:02:52.000Z"
+    }
+  ],
+  "otherShopSnapshot": {
+    "productCode": "145016599",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145016599",
+    "capturedAt": "2026-11-29T16:02:51.813Z",
+    "items": [
+      {
+        "storeName": "ブックメイト★いつでも送料無料・全て研磨済",
+        "condition": "中古",
+        "price": 2050
+      },
+      {
+        "storeName": "ブックメイト★いつでも送料無料・全て研磨済",
+        "condition": "中古PCゲーム（ゲームディスクのみ）",
+        "price": 5000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2050
+      }
+    ],
+    "path": "data/other-shops/145016599.json"
+  }
+}

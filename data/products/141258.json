@@ -1,0 +1,145 @@
+{
+  "product": {
+    "id": 141258,
+    "title": "アウトベジタブルズ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145041998",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145041998.jpg",
+    "manufacturer": "ソフトハウスキャラ",
+    "releaseDate": "2014-06-27",
+    "listPrice": 9680,
+    "modelNumber": "CHARA-140627",
+    "category": "アダルト Windows Windows 8/8.1",
+    "details": {
+      "管理番号": "中古 ：145041998001",
+      "メーカー": "ソフトハウスキャラ",
+      "発売日": "2014/06/27",
+      "定価": "9,680円",
+      "型番": "CHARA-140627",
+      "原画": "佐々木珠流",
+      "シナリオ": "内藤騎之介",
+      "声優": "新堂真弓\n篠原ゆみ\n星咲イリア\n藤邑鈴香\n桃也みなみ\n大波こなみ\n青山ゆかり",
+      "カテゴリ": "アダルト Windows Windows 8/8.1",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": 7,
+    "latestSalePrice": 1680,
+    "latestRegularSalePrice": 1680,
+    "latestBuyPrice": 900,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-02T11:36:15.710Z"
+  },
+  "histories": [
+    {
+      "id": 141272,
+      "productId": 141258,
+      "salePrice": 1680,
+      "regularSalePrice": 1680,
+      "buyPrice": 900,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-02T11:36:15.710Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 453841,
+      "productId": 141258,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1680,
+      "checkedAt": "2026-12-02T11:36:16.000Z"
+    },
+    {
+      "id": 453840,
+      "productId": 141258,
+      "sourceType": "other_shop",
+      "storeName": "ブックマーケット高岡店",
+      "condition": "中古",
+      "price": 700,
+      "checkedAt": "2026-12-02T11:36:16.000Z"
+    },
+    {
+      "id": 453839,
+      "productId": 141258,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋藤枝店",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-02T11:36:16.000Z"
+    },
+    {
+      "id": 453838,
+      "productId": 141258,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋 津白塚店",
+      "condition": "中古",
+      "price": 980,
+      "checkedAt": "2026-12-02T11:36:16.000Z"
+    },
+    {
+      "id": 453837,
+      "productId": 141258,
+      "sourceType": "other_shop",
+      "storeName": "バンダレコード福島西道路店 supported by 駿河屋",
+      "condition": "中古",
+      "price": 740,
+      "checkedAt": "2026-12-02T11:36:16.000Z"
+    },
+    {
+      "id": 453836,
+      "productId": 141258,
+      "sourceType": "other_shop",
+      "storeName": "ブックマーケット高岡店",
+      "condition": "中古通常（店舗併売品のため品切れの場合あり）",
+      "price": 700,
+      "checkedAt": "2026-12-02T11:36:16.000Z"
+    }
+  ],
+  "otherShopSnapshot": {
+    "productCode": "145041998",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145041998",
+    "capturedAt": "2026-12-02T11:36:15.710Z",
+    "items": [
+      {
+        "storeName": "ブックマーケット高岡店",
+        "condition": "中古通常（店舗併売品のため品切れの場合あり）",
+        "price": 700
+      },
+      {
+        "storeName": "バンダレコード福島西道路店 supported by 駿河屋",
+        "condition": "中古",
+        "price": 740
+      },
+      {
+        "storeName": "駿河屋 津白塚店",
+        "condition": "中古",
+        "price": 980
+      },
+      {
+        "storeName": "駿河屋藤枝店",
+        "condition": "中古",
+        "price": 1011
+      },
+      {
+        "storeName": "ブックマーケット高岡店",
+        "condition": "中古",
+        "price": 700
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1680
+      }
+    ],
+    "path": "data/other-shops/145041998.json"
+  }
+}

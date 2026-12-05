@@ -1,0 +1,117 @@
+{
+  "product": {
+    "id": 144179,
+    "title": "カメラをとめないで！ ～若妻の隠された欲望～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145067460",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145067460.jpg",
+    "manufacturer": "アパタイト",
+    "releaseDate": "2019-12-20",
+    "listPrice": 2200,
+    "modelNumber": "APT-149",
+    "category": "アダルト Windows Windows 10",
+    "details": {
+      "管理番号": "中古 ：145067460001",
+      "メーカー": "アパタイト",
+      "発売日": "2019/12/20",
+      "定価": "2,200円",
+      "型番": "APT-149",
+      "原画": "佐藤匠",
+      "シナリオ": "百草円夏",
+      "声優": "夏川菜々美\n椎名旭",
+      "カテゴリ": "アダルト Windows Windows 10",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1950,
+    "latestRegularSalePrice": 1950,
+    "latestBuyPrice": 800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-05T13:00:29.299Z"
+  },
+  "histories": [
+    {
+      "id": 144193,
+      "productId": 144179,
+      "salePrice": 1950,
+      "regularSalePrice": 1950,
+      "buyPrice": 800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-05T13:00:29.299Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 463354,
+      "productId": 144179,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1950,
+      "checkedAt": "2026-12-05T13:00:29.000Z"
+    },
+    {
+      "id": 463353,
+      "productId": 144179,
+      "sourceType": "other_shop",
+      "storeName": "本の森垂水店",
+      "condition": "中古",
+      "price": 835,
+      "checkedAt": "2026-12-05T13:00:29.000Z"
+    },
+    {
+      "id": 463352,
+      "productId": 144179,
+      "sourceType": "other_shop",
+      "storeName": "PCゲームショップ フォーエバー",
+      "condition": "中古/サンプル品・外箱日焼け有",
+      "price": 980,
+      "checkedAt": "2026-12-05T13:00:29.000Z"
+    },
+    {
+      "id": 463351,
+      "productId": 144179,
+      "sourceType": "other_shop",
+      "storeName": "本の森垂水店",
+      "condition": "中古（7日以内に発送可）（併売品等理由で品切れの場合あり）",
+      "price": 835,
+      "checkedAt": "2026-12-05T13:00:29.000Z"
+    }
+  ],
+  "otherShopSnapshot": {
+    "productCode": "145067460",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145067460",
+    "capturedAt": "2026-12-05T13:00:29.299Z",
+    "items": [
+      {
+        "storeName": "本の森垂水店",
+        "condition": "中古（7日以内に発送可）（併売品等理由で品切れの場合あり）",
+        "price": 835
+      },
+      {
+        "storeName": "PCゲームショップ フォーエバー",
+        "condition": "中古/サンプル品・外箱日焼け有",
+        "price": 980
+      },
+      {
+        "storeName": "本の森垂水店",
+        "condition": "中古",
+        "price": 835
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1950
+      }
+    ],
+    "path": "data/other-shops/145067460.json"
+  }
+}

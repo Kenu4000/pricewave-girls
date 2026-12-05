@@ -1,0 +1,131 @@
+{
+  "product": {
+    "id": 141240,
+    "title": "兄嫁に種付け孕ませ -義姉はオレの子種を拒めない-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145073087",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145073087.jpg",
+    "manufacturer": "アパタイト",
+    "releaseDate": "2021-10-29",
+    "listPrice": 2200,
+    "modelNumber": "APT-194",
+    "category": "アダルト Windows Windows 10",
+    "details": {
+      "管理番号": "中古 ：145073087001",
+      "メーカー": "アパタイト",
+      "発売日": "2021/10/29",
+      "定価": "2,200円",
+      "型番": "APT-194",
+      "原画": "川合正起",
+      "シナリオ": "橘トラ",
+      "声優": "四ノ宮ひな",
+      "カテゴリ": "アダルト Windows Windows 10",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1050,
+    "latestRegularSalePrice": 1050,
+    "latestBuyPrice": 300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-02T11:36:08.251Z"
+  },
+  "histories": [
+    {
+      "id": 141254,
+      "productId": 141240,
+      "salePrice": 1050,
+      "regularSalePrice": 1050,
+      "buyPrice": 300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-02T11:36:08.251Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 453814,
+      "productId": 141240,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1050,
+      "checkedAt": "2026-12-02T11:36:08.000Z"
+    },
+    {
+      "id": 453813,
+      "productId": 141240,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋甲府店",
+      "condition": "中古",
+      "price": 1480,
+      "checkedAt": "2026-12-02T11:36:08.000Z"
+    },
+    {
+      "id": 453812,
+      "productId": 141240,
+      "sourceType": "other_shop",
+      "storeName": "PCゲームショップ フォーエバー",
+      "condition": "中古",
+      "price": 880,
+      "checkedAt": "2026-12-02T11:36:08.000Z"
+    },
+    {
+      "id": 453811,
+      "productId": 141240,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋 本店 ゲーム館",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-02T11:36:08.000Z"
+    },
+    {
+      "id": 453810,
+      "productId": 141240,
+      "sourceType": "other_shop",
+      "storeName": "PCゲームショップ フォーエバー",
+      "condition": "中古/サンプル品又は18禁シール無し",
+      "price": 880,
+      "checkedAt": "2026-12-02T11:36:08.000Z"
+    }
+  ],
+  "otherShopSnapshot": {
+    "productCode": "145073087",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145073087",
+    "capturedAt": "2026-12-02T11:36:08.251Z",
+    "items": [
+      {
+        "storeName": "PCゲームショップ フォーエバー",
+        "condition": "中古/サンプル品又は18禁シール無し",
+        "price": 880
+      },
+      {
+        "storeName": "駿河屋 本店 ゲーム館",
+        "condition": "中古",
+        "price": 1011
+      },
+      {
+        "storeName": "PCゲームショップ フォーエバー",
+        "condition": "中古",
+        "price": 880
+      },
+      {
+        "storeName": "駿河屋甲府店",
+        "condition": "中古",
+        "price": 1480
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1050
+      }
+    ],
+    "path": "data/other-shops/145073087.json"
+  }
+}

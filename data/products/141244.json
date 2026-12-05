@@ -1,0 +1,103 @@
+{
+  "product": {
+    "id": 141244,
+    "title": "若返り母 -口うるさいおばさんが美少女になるなんて反則でしょっ!?-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145078033",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145078033.jpg",
+    "manufacturer": "アパタイト",
+    "releaseDate": "2023-06-30",
+    "listPrice": 2200,
+    "modelNumber": "APT-235",
+    "category": "アダルト Windows Windows 11",
+    "details": {
+      "管理番号": "中古 ：145078033001",
+      "メーカー": "アパタイト",
+      "発売日": "2023/06/30",
+      "定価": "2,200円",
+      "型番": "APT-235",
+      "原画": "一河のあ",
+      "シナリオ": "橘トラ",
+      "声優": "雨森りこ",
+      "カテゴリ": "アダルト Windows Windows 11",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1150,
+    "latestRegularSalePrice": 1150,
+    "latestBuyPrice": 350,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-02T11:36:08.517Z"
+  },
+  "histories": [
+    {
+      "id": 141258,
+      "productId": 141244,
+      "salePrice": 1150,
+      "regularSalePrice": 1150,
+      "buyPrice": 350,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-02T11:36:08.517Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 453828,
+      "productId": 141244,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1150,
+      "checkedAt": "2026-12-02T11:36:08.000Z"
+    },
+    {
+      "id": 453827,
+      "productId": 141244,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋 本店 ゲーム館",
+      "condition": "中古",
+      "price": 1512,
+      "checkedAt": "2026-12-02T11:36:08.000Z"
+    },
+    {
+      "id": 453826,
+      "productId": 141244,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋藤枝店",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-02T11:36:08.000Z"
+    }
+  ],
+  "otherShopSnapshot": {
+    "productCode": "145078033",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145078033",
+    "capturedAt": "2026-12-02T11:36:08.517Z",
+    "items": [
+      {
+        "storeName": "駿河屋藤枝店",
+        "condition": "中古",
+        "price": 1011
+      },
+      {
+        "storeName": "駿河屋 本店 ゲーム館",
+        "condition": "中古",
+        "price": 1512
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1150
+      }
+    ],
+    "path": "data/other-shops/145078033.json"
+  }
+}

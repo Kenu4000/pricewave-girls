@@ -1,0 +1,128 @@
+{
+  "product": {
+    "id": 127153,
+    "title": "みずカノ! -水着の彼女とHしよっ-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145036705",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145036705.jpg",
+    "manufacturer": "Etoiles(エトワルズ)",
+    "releaseDate": "2013-07-26",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "category": "アダルト Windows Windows 7",
+    "details": {
+      "管理番号": "145036705",
+      "メーカー": "Etoiles(エトワルズ)",
+      "発売日": "2013/07/26",
+      "定価": "9,680円",
+      "原画": "ヤナギユウ\n雨音響",
+      "シナリオ": "廣瀬一貴\n保桜",
+      "声優": "早瀬ゃょぃ\n遠野そよぎ\n桐谷華\n秋野花",
+      "カテゴリ": "アダルト Windows Windows 7",
+      "__pricewaveCondition": "PCゲーム（ゲームディスクのみ）",
+      "__pricewaveConditionRank": "B",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": 1280,
+    "latestRegularSalePrice": 1280,
+    "latestBuyPrice": 1000,
+    "stockStatus": "in_stock",
+    "condition": "PCゲーム（ゲームディスクのみ）",
+    "conditionRank": "B",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-02T11:18:15.969Z"
+  },
+  "histories": [
+    {
+      "id": 127167,
+      "productId": 127153,
+      "salePrice": 1480,
+      "regularSalePrice": 1480,
+      "buyPrice": 800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-11-07T16:03:50.848Z"
+    },
+    {
+      "id": 140416,
+      "productId": 127153,
+      "salePrice": 1280,
+      "regularSalePrice": 1280,
+      "buyPrice": 1000,
+      "stockStatus": "in_stock",
+      "condition": "PCゲーム（ゲームディスクのみ）",
+      "conditionRank": "B",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-02T11:18:15.969Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 408462,
+      "productId": 127153,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1480,
+      "checkedAt": "2026-11-07T16:03:51.000Z"
+    },
+    {
+      "id": 408461,
+      "productId": 127153,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 900,
+      "checkedAt": "2026-11-07T16:03:51.000Z"
+    },
+    {
+      "id": 408460,
+      "productId": 127153,
+      "sourceType": "other_shop",
+      "storeName": "ブックメイト★いつでも送料無料・全て研磨済",
+      "condition": "中古",
+      "price": 900,
+      "checkedAt": "2026-11-07T16:03:51.000Z"
+    },
+    {
+      "id": 408459,
+      "productId": 127153,
+      "sourceType": "other_shop",
+      "storeName": "ブックメイト★いつでも送料無料・全て研磨済",
+      "condition": "中古PCゲーム（ゲームディスクのみ）",
+      "price": 1280,
+      "checkedAt": "2026-11-07T16:03:51.000Z"
+    },
+    {
+      "id": 408458,
+      "productId": 127153,
+      "sourceType": "other_shop",
+      "storeName": "ブックメイト★いつでも送料無料・全て研磨済",
+      "condition": "中古ランクB",
+      "price": 900,
+      "checkedAt": "2026-11-07T16:03:51.000Z"
+    },
+    {
+      "id": 408457,
+      "productId": 127153,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ランクB",
+      "price": 900,
+      "checkedAt": "2026-11-07T16:03:51.000Z"
+    }
+  ],
+  "otherShopSnapshot": {
+    "productCode": "145036705",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145036705",
+    "capturedAt": "2026-12-02T11:18:15.969Z",
+    "items": [],
+    "path": "data/other-shops/145036705.json"
+  }
+}

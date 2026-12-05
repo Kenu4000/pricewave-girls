@@ -1,0 +1,149 @@
+{
+  "product": {
+    "id": 107527,
+    "title": "ニュートンと林檎の樹 メディオ!限定デジタルコンテンツ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145058177",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145058177.jpg",
+    "manufacturer": "Laplacian",
+    "releaseDate": "2017-05-26",
+    "listPrice": null,
+    "modelNumber": null,
+    "category": "アダルト Windows Windows 10",
+    "details": {
+      "管理番号": "中古 ：145058177001",
+      "メーカー": "Laplacian",
+      "発売日": "2017/05/26",
+      "カテゴリ": "アダルト Windows Windows 10",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": 7850,
+    "latestRegularSalePrice": 7850,
+    "latestBuyPrice": 4100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-11-28T14:29:16.097Z"
+  },
+  "histories": [
+    {
+      "id": 107541,
+      "productId": 107527,
+      "salePrice": 7412,
+      "regularSalePrice": 7412,
+      "buyPrice": 3800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-10-09T13:01:30.661Z"
+    },
+    {
+      "id": 108544,
+      "productId": 107527,
+      "salePrice": 7412,
+      "regularSalePrice": 7412,
+      "buyPrice": 3800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-10-09T16:07:39.722Z"
+    },
+    {
+      "id": 109498,
+      "productId": 107527,
+      "salePrice": 7412,
+      "regularSalePrice": 7412,
+      "buyPrice": 3800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-10-12T13:42:21.872Z"
+    },
+    {
+      "id": 110454,
+      "productId": 107527,
+      "salePrice": 7412,
+      "regularSalePrice": 7412,
+      "buyPrice": 3800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-10-12T16:07:07.220Z"
+    },
+    {
+      "id": 123437,
+      "productId": 107527,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 3800,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-11-04T05:00:46.926Z"
+    },
+    {
+      "id": 137433,
+      "productId": 107527,
+      "salePrice": 7850,
+      "regularSalePrice": 7850,
+      "buyPrice": 4100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-11-28T14:29:16.097Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 441575,
+      "productId": 107527,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 7850,
+      "checkedAt": "2026-11-28T14:29:16.000Z"
+    },
+    {
+      "id": 441574,
+      "productId": 107527,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋 利府店",
+      "condition": "中古",
+      "price": 7700,
+      "checkedAt": "2026-11-28T14:29:16.000Z"
+    }
+  ],
+  "otherShopSnapshot": {
+    "productCode": "145058177",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145058177",
+    "capturedAt": "2026-11-28T14:29:16.097Z",
+    "items": [
+      {
+        "storeName": "駿河屋 利府店",
+        "condition": "中古",
+        "price": 7700
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 7850
+      }
+    ],
+    "path": "data/other-shops/145058177.json"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "product": {
+    "id": 141261,
+    "title": "ぜったいマジイキ!? イチャずらハプニング! -変形!変態!?手に入れた能力でエロメロパワーを収集せよ!-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145032413",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145032413.jpg",
+    "manufacturer": "TinkerBell",
+    "releaseDate": "2012-07-20",
+    "listPrice": 9680,
+    "modelNumber": "TB-052",
+    "category": "アダルト Windows Windows 7",
+    "details": {
+      "管理番号": "中古 ：145032413001",
+      "メーカー": "TinkerBell",
+      "発売日": "2012/07/20",
+      "定価": "9,680円",
+      "型番": "TB-052",
+      "原画": "あおじる",
+      "シナリオ": "小峰久生",
+      "声優": "南沙耶\n御苑生メイ\n橘まお\n唯香\n鈴原千明\nヒマリ",
+      "カテゴリ": "アダルト Windows Windows 7",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": 2550,
+    "latestRegularSalePrice": 2550,
+    "latestBuyPrice": 1400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-02T11:36:18.109Z"
+  },
+  "histories": [
+    {
+      "id": 141275,
+      "productId": 141261,
+      "salePrice": 2550,
+      "regularSalePrice": 2550,
+      "buyPrice": 1400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-02T11:36:18.109Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 453853,
+      "productId": 141261,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2550,
+      "checkedAt": "2026-12-02T11:36:18.000Z"
+    },
+    {
+      "id": 453852,
+      "productId": 141261,
+      "sourceType": "other_shop",
+      "storeName": "夢創庫 岸和田店",
+      "condition": "新品未開封品/店舗併売",
+      "price": 5000,
+      "checkedAt": "2026-12-02T11:36:18.000Z"
+    },
+    {
+      "id": 453851,
+      "productId": 141261,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋ＭＥＧＡドン・キホーテ ラパーク宇都宮店",
+      "condition": "中古",
+      "price": 2411,
+      "checkedAt": "2026-12-02T11:36:18.000Z"
+    }
+  ],
+  "otherShopSnapshot": {
+    "productCode": "145032413",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145032413",
+    "capturedAt": "2026-12-02T11:36:18.109Z",
+    "items": [
+      {
+        "storeName": "駿河屋ＭＥＧＡドン・キホーテ ラパーク宇都宮店",
+        "condition": "中古",
+        "price": 2411
+      },
+      {
+        "storeName": "夢創庫 岸和田店",
+        "condition": "新品未開封品/店舗併売",
+        "price": 5000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2550
+      }
+    ],
+    "path": "data/other-shops/145032413.json"
+  }
+}

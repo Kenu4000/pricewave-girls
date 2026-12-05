@@ -1,0 +1,144 @@
+{
+  "product": {
+    "id": 138192,
+    "title": "ずっとすきして たくさんすきして",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145036691",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145036691.jpg",
+    "manufacturer": "onomatope*",
+    "releaseDate": "2013-06-28",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "category": "アダルト Windows Windows 8/8.1",
+    "details": {
+      "管理番号": "中古 ：145036691001",
+      "メーカー": "onomatope*",
+      "発売日": "2013/06/28",
+      "定価": "9,680円",
+      "声優": "きのみ聖\n夏野こおり\n桜川未央\n新堂真弓\n雪村とあ",
+      "原画": "開栓注意\nしらたま",
+      "シナリオ": "皆川一馬\n紫苑憧朋香",
+      "カテゴリ": "アダルト Windows Windows 8/8.1",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": 2750,
+    "latestRegularSalePrice": 2750,
+    "latestBuyPrice": 1700,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-11-28T14:42:07.108Z"
+  },
+  "histories": [
+    {
+      "id": 138206,
+      "productId": 138192,
+      "salePrice": 2750,
+      "regularSalePrice": 2750,
+      "buyPrice": 1700,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-11-28T14:42:07.108Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 444598,
+      "productId": 138192,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2750,
+      "checkedAt": "2026-11-28T14:42:07.000Z"
+    },
+    {
+      "id": 444597,
+      "productId": 138192,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋日本橋オタロード店乙女館＆アウトレット館＆メンズ館",
+      "condition": "中古",
+      "price": 1280,
+      "checkedAt": "2026-11-28T14:42:07.000Z"
+    },
+    {
+      "id": 444596,
+      "productId": 138192,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋秋葉原本館",
+      "condition": "中古",
+      "price": 2400,
+      "checkedAt": "2026-11-28T14:42:07.000Z"
+    },
+    {
+      "id": 444595,
+      "productId": 138192,
+      "sourceType": "other_shop",
+      "storeName": "ブックメイト★いつでも送料無料・全て研磨済",
+      "condition": "中古ゲームディスク・説明書のみ",
+      "price": 2222,
+      "checkedAt": "2026-11-28T14:42:07.000Z"
+    },
+    {
+      "id": 444594,
+      "productId": 138192,
+      "sourceType": "other_shop",
+      "storeName": "りあらいず",
+      "condition": "中古箱・ジャケット・ケース不備（中）",
+      "price": 1599,
+      "checkedAt": "2026-11-28T14:42:07.000Z"
+    },
+    {
+      "id": 444593,
+      "productId": 138192,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋日本橋オタロード店乙女館＆アウトレット館＆メンズ館",
+      "condition": "中古【箱不備（小）（汚れ等イタミ有り）】",
+      "price": 1280,
+      "checkedAt": "2026-11-28T14:42:07.000Z"
+    }
+  ],
+  "otherShopSnapshot": {
+    "productCode": "145036691",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145036691",
+    "capturedAt": "2026-11-28T14:42:07.108Z",
+    "items": [
+      {
+        "storeName": "駿河屋日本橋オタロード店乙女館＆アウトレット館＆メンズ館",
+        "condition": "中古【箱不備（小）（汚れ等イタミ有り）】",
+        "price": 1280
+      },
+      {
+        "storeName": "りあらいず",
+        "condition": "中古箱・ジャケット・ケース不備（中）",
+        "price": 1599
+      },
+      {
+        "storeName": "ブックメイト★いつでも送料無料・全て研磨済",
+        "condition": "中古ゲームディスク・説明書のみ",
+        "price": 2222
+      },
+      {
+        "storeName": "駿河屋秋葉原本館",
+        "condition": "中古",
+        "price": 2400
+      },
+      {
+        "storeName": "駿河屋日本橋オタロード店乙女館＆アウトレット館＆メンズ館",
+        "condition": "中古",
+        "price": 1280
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2750
+      }
+    ],
+    "path": "data/other-shops/145036691.json"
+  }
+}
