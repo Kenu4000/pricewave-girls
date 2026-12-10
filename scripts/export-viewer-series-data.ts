@@ -4,6 +4,7 @@ import path from "node:path";
 import {
   buildSeriesProductGroups,
   findProductSeries,
+  isNormalPriceHistory,
   SERIES_CATALOG,
 } from "@/lib/series-catalog";
 
@@ -35,6 +36,8 @@ async function main() {
         select: {
           checkedAt: true,
           salePrice: true,
+          conditionRank: true,
+          condition: true,
         },
       },
     },
@@ -44,13 +47,16 @@ async function main() {
   const exportedSeriesIds = new Set<string>();
 
   for (const series of SERIES_CATALOG) {
-    const groups = buildSeriesProductGroups(series, products);
+    const groups = buildSeriesProductGroups(series, products.map(product => ({
+      ...product,
+      hasNormalPriceHistory: product.histories.some(history => isNormalPriceHistory(history) && history.salePrice !== null),
+    })));
     const lines = groups.flatMap((group) => {
       const productId = group.productIds[0];
       const product = productById.get(productId);
       if (!product) return [];
 
-      const histories = product.histories.map((history) => ({
+      const histories = product.histories.filter(isNormalPriceHistory).map((history) => ({
         checkedAt: history.checkedAt.toISOString(),
         salePrice: history.salePrice,
       }));
@@ -74,6 +80,7 @@ async function main() {
           id: series.id,
           name: series.name,
           definedTitleCount: series.titles.length,
+          normalHistoryOnly: true,
           lines,
         },
         null,
@@ -100,6 +107,7 @@ async function main() {
     JSON.stringify(
       {
         generatedAt: new Date(),
+        normalHistoryOnly: true,
         products: productIndex,
       },
       null,

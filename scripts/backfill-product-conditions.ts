@@ -100,13 +100,7 @@ async function main() {
             detailsJson,
           },
         }),
-        prisma.priceHistory.updateMany({
-          where: { productId: product.id },
-          data: {
-            condition: parsed.condition,
-            conditionRank: "B",
-          },
-        }),
+        // 商品名の現在の状態から、取得時点が異なる過去履歴を一括変更しない。
       ]),
     );
   }

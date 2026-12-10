@@ -13,7 +13,7 @@ import {
 } from "@/lib/product-filter-options";
 import { selectDisplayedPriceHistories } from "@/lib/price-history-display";
 import { prisma } from "@/lib/prisma";
-import { buildSeriesProductGroups, findProductSeries } from "@/lib/series-catalog";
+import { buildSeriesProductGroups, findProductSeries, findSeriesCanonicalTitle } from "@/lib/series-catalog";
 import { isInternalProductDetailLabel } from "@/lib/time-sale";
 import layoutStyles from "./ProductDetailLayout.module.css";
 
@@ -196,11 +196,17 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
         conditionRank: true,
       },
     });
-    const seriesGroups = buildSeriesProductGroups(productSeries, productCandidates);
-    const seriesProductIds = seriesGroups.flatMap((group) => group.productIds);
+    const matchingProducts = productCandidates.filter(candidate =>
+      findSeriesCanonicalTitle(candidate.title, productSeries) !== null,
+    );
+    const seriesProductIds = matchingProducts.map(candidate => candidate.id);
     const seriesHistories = seriesProductIds.length > 0
       ? await prisma.priceHistory.findMany({
-          where: { productId: { in: seriesProductIds } },
+          where: {
+            productId: { in: seriesProductIds },
+            conditionRank: "A",
+            condition: null,
+          },
           orderBy: [{ checkedAt: "asc" }, { id: "asc" }],
           select: {
             productId: true,
@@ -223,6 +229,12 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
       });
       historiesByProduct.set(history.productId, bucket);
     }
+    const seriesGroups = buildSeriesProductGroups(productSeries, matchingProducts.map(candidate => ({
+      ...candidate,
+      hasNormalPriceHistory: (historiesByProduct.get(candidate.id) ?? []).some(
+        history => history.salePrice !== null || history.buyPrice !== null,
+      ),
+    })));
     seriesPriceLines = seriesGroups
       .map((group) => {
         const representativeProductId = group.productIds.find((seriesProductId) =>

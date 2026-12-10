@@ -19,6 +19,7 @@ export type SeriesProductCandidate = {
   title: string;
   condition?: string | null;
   conditionRank?: string | null;
+  hasNormalPriceHistory?: boolean;
 };
 
 export type SeriesProductGroup = {
@@ -108,9 +109,14 @@ export function findSeriesCanonicalTitle(
   return match?.title ?? null;
 }
 
+export function isNormalPriceHistory(history: { conditionRank?: string | null; condition?: string | null }): boolean {
+  return history.conditionRank !== "B" && !history.condition;
+}
+
 function isNormalConditionProduct(product: SeriesProductCandidate): boolean {
-  if (product.conditionRank === "B" || product.condition) return false;
-  return splitProductTitleCondition(product.title).conditionRank !== "B";
+  if (splitProductTitleCondition(product.title).conditionRank === "B") return false;
+  if (product.hasNormalPriceHistory !== undefined) return product.hasNormalPriceHistory;
+  return product.conditionRank !== "B" && !product.condition;
 }
 
 export function buildSeriesProductGroups(
@@ -139,8 +145,8 @@ export function buildSeriesProductGroups(
         return titleCompare || left.id - right.id;
       });
 
-    // ランクB・欠品等の状態違いは、通常品がDBに存在しない場合でもシリーズ商品として代用しない。
-    // 同じシリーズ作品の通常版・廉価版・対応OS版など、状態Aのeditionだけを1商品=1グループで保持する。
+    // 状態違いだけの履歴は代用しない。過去の通常品履歴が存在すれば現在の状態によらず保持する。
+    // 同じシリーズ作品のeditionは引き続き1商品=1グループとする。
     return normal.map((product) => ({
       title: displayProductTitle(product.title),
       productIds: [product.id],

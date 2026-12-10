@@ -142,14 +142,37 @@ function bindChartTooltips() {
   });
   function moveTip(e,dot){const rect=dot.getBoundingClientRect();const viewportHalf=innerHeight/2;const above=rect.top>viewportHalf;tip.style.left=`${Math.min(innerWidth-190,Math.max(8,e.clientX+10))}px`;tip.style.top=`${Math.max(8,e.clientY+(above?-38:16))}px`;}
 }
+let relatedPriceHistoryIndexPromise;
+async function loadRelatedPriceHistories(detail) {
+  if (!relatedPriceHistoryIndexPromise) {
+    relatedPriceHistoryIndexPromise = fetch('./data/related-price-histories.json', {cache:'no-store'})
+      .then(response => response.ok ? response.json() : {})
+      .catch(() => ({}));
+  }
+  const index = await relatedPriceHistoryIndexPromise;
+  const product = detail.product;
+  const relatedIds = (index[String(product.id)] || []).filter(id => id !== product.id);
+  const related = await Promise.all(relatedIds.map(async id => {
+    try {
+      const response = await fetch(`./data/products/${id}.json`, {cache:'no-store'});
+      if (!response.ok) return [];
+      const candidate = await response.json();
+      return candidate.product?.title === product.title ? (candidate.histories || []) : [];
+    } catch { return []; }
+  }));
+  return [...detail.histories, ...related.flat()].sort((a,b) =>
+    new Date(a.checkedAt) - new Date(b.checkedAt) || a.productId-b.productId || a.id-b.id);
+}
 async function renderProduct(id) {
   app.innerHTML='<div class="panel loading">商品データを読み込んでいます…</div>';
   try {
     const detail=await fetch(`./data/products/${id}.json`,{cache:'no-store'}).then((r)=>{if(!r.ok)throw new Error();return r.json();}); const p=detail.product;addViewed(p.id);
-    const rows=filterHistoryRows(detail.histories);
+    const histories=await loadRelatedPriceHistories(detail);
+    if (location.hash !== `#/products/${id}`) return;
+    const rows=filterHistoryRows(histories);
     const details=Object.entries(p.details||{}).filter(([k])=>!k.startsWith('__pricewave_'));
     app.innerHTML=`<a class="button" href="#/products">← 商品一覧</a><section class="panel block"><div class="detail-head"><div class="detail-image">${p.imageUrl?`<img src="${esc(p.imageUrl)}" alt="${esc(p.title)}">`:'<span class="muted">No Image</span>'}</div><div><h1 class="detail-title">${esc(p.title)}</h1><div class="detail-prices"><span class="badge">販売 ${yen(p.latestSalePrice)}</span><span class="badge">買取 ${yen(p.latestBuyPrice)}</span>${p.isTimeSale&&p.latestRegularSalePrice!=null?`<span class="badge">通常 ${yen(p.latestRegularSalePrice)}</span>`:''}</div><dl class="facts">${p.manufacturer?`<div><dt>ブランド</dt><dd>${esc(p.manufacturer)}</dd></div>`:''}${p.releaseDate?`<div><dt>発売日</dt><dd>${esc(p.releaseDate)}</dd></div>`:''}${p.listPrice!=null?`<div><dt>定価</dt><dd>${yen(p.listPrice)}</dd></div>`:''}<div><dt>最終取得</dt><dd>${esc(dateTime(p.updatedAt))}</dd></div></dl><div class="detail-actions"><a class="button" href="${esc(p.surugayaUrl)}" target="_blank" rel="noreferrer">駿河屋で開く</a></div></div></div></section>
-    <section class="panel block"><div class="section-title"><h2>価格推移</h2><span class="muted">全${detail.histories.length}取得点</span></div>${renderChart(detail.histories)}</section>
+    <section class="panel block"><div class="section-title"><h2>価格推移</h2><span class="muted">全${histories.length}取得点</span></div>${renderChart(histories)}</section>
     <section class="panel block"><div class="section-title"><h2>価格履歴</h2><span class="muted">直近10件＋過去の異なる価格</span></div><div class="table-wrap"><table class="data-table"><thead><tr><th>取得日時</th><th>販売</th><th>通常価格</th><th>買取</th><th>状態</th></tr></thead><tbody>${rows.map((h)=>`<tr><td>${esc(dateTime(h.checkedAt))}</td><td>${yen(h.salePrice)}</td><td>${h.regularSalePrice==null?'—':yen(h.regularSalePrice)}</td><td>${yen(h.buyPrice)}</td><td>${h.isTimeSale?'タイムセール':h.conditionRank==='B'?`ランクB${h.condition?`（${esc(h.condition)}）`:''}`:'通常'}</td></tr>`).join('')}</tbody></table></div></section>
     ${detail.junkHistories.length?`<section class="panel block"><div class="section-title"><h2>ジャンク・他ショップ履歴</h2><span class="muted">${detail.junkHistories.length}件</span></div><div class="table-wrap"><table class="data-table"><thead><tr><th>取得日時</th><th>店舗</th><th>状態</th><th>価格</th></tr></thead><tbody>${detail.junkHistories.map((h)=>`<tr><td>${esc(dateTime(h.checkedAt))}</td><td>${esc(h.storeName||'駿河屋')}</td><td>${esc(h.condition)}</td><td>${yen(h.price)}</td></tr>`).join('')}</tbody></table></div></section>`:''}
     ${details.length?`<section class="panel block"><h2>駿河屋の商品詳細情報</h2><dl class="details-list">${details.map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></section>`:''}`;

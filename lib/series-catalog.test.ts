@@ -127,3 +127,13 @@ test("同じシリーズ作品のedition違いは別々の価格線として保�
     ],
   );
 });
+
+test("現在ランクBでも通常品価格の取得履歴があるeditionはシリーズ線に残す", () => {
+  const series = findProductSeries("戦国ランス")!;
+  const groups = buildSeriesProductGroups(series, [
+    { id: 1, title: "戦国ランス", conditionRank: "B", condition: "箱不備", hasNormalPriceHistory: true },
+    { id: 2, title: "戦国ランス", conditionRank: "B", condition: "箱不備", hasNormalPriceHistory: false },
+    { id: 3, title: "戦国ランス（説明書なし）", conditionRank: "B", hasNormalPriceHistory: true },
+  ]);
+  assert.deepEqual(groups.map(group => group.productIds), [[1]]);
+});
