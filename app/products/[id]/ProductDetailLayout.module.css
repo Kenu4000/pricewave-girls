@@ -14,3 +14,24 @@
     grid-column: auto;
   }
 }
+
+.historyToggle {
+  cursor: pointer;
+  gap: 8px;
+  list-style: none;
+}
+.historyToggle::-webkit-details-marker {
+  display: none;
+}
+.historyOpen,
+.historyDetails[open] .historyClosed,
+.historyDetails[open] + .historyPreview {
+  display: none;
+}
+.historyDetails[open] .historyOpen {
+  display: inline;
+}
+.historyToggle:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}

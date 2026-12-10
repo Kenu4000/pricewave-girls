@@ -64,3 +64,15 @@ test("古い履歴で在庫だけ変わっても価格履歴表には追加し�
     [1,2,3,4,5,6,7,8,9,10],
   );
 });
+
+test("ローカル価格履歴は最新5件のプレビューを展開すると従来の履歴表へ切り替わる", async () => {
+  const { readFile } = await import("node:fs/promises");
+  const page = await readFile(new URL("../app/products/[id]/page.tsx", import.meta.url), "utf8");
+  const css = await readFile(new URL("../app/products/[id]/ProductDetailLayout.module.css", import.meta.url), "utf8");
+  assert.match(page, /displayedHistories\.length > 5/u);
+  assert.match(page, /<details className=\{layoutStyles\.historyDetails\}/u);
+  assert.match(page, /renderHistoryTable\(displayedHistories\)/u);
+  assert.match(page, /renderHistoryTable\(displayedHistories\.slice\(0, 5\)\)/u);
+  assert.match(css, /\.historyDetails\[open\] \+ \.historyPreview\s*\{\s*display: none/u);
+  assert.match(page, /<PriceChart histories=\{histories\} \/>/u);
+});
