@@ -53,14 +53,18 @@ export function aggregatePriceChartData(
     });
   }
 
-  const buckets = new Map<string, (typeof valid)[number]>();
+  const buckets = new Map<string, AggregatedPriceChartPoint>();
   for (const history of valid) {
-    buckets.set(bucketKey(history.date, mode), history);
+    const key = bucketKey(history.date, mode);
+    const point = toChartPoint(history, key, bucketLabel(history.date, mode));
+    const previous = buckets.get(key);
+    // Retain the latest observation of each condition within the period.
+    if (point.conditionRank === "B") point.salePrice = previous?.salePrice ?? null;
+    else point.rankBPrice = previous?.rankBPrice ?? null;
+    buckets.set(key, point);
   }
 
-  return [...buckets.entries()].map(([key, history]) =>
-    toChartPoint(history, key, bucketLabel(history.date, mode)),
-  );
+  return [...buckets.values()];
 }
 
 function toChartPoint(

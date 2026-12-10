@@ -49,3 +49,14 @@ test("価格履歴APIは同一タイトル商品を含めてグラフ履歴を�
   assert.match(source, /conditionRank/u);
   assert.match(source, /isTimeSale/u);
 });
+
+test("現在の状態を過去の通常品履歴へ補完しない", async () => {
+  for (const path of ["app/products/[id]/page.tsx", "app/api/surugaya-history/[productCode]/route.ts"]) {
+    const file = await text(path);
+    // Exclude unrelated junk-history rendering from the price-history mapping check.
+    const source = path.endsWith("page.tsx") ? file.split("const junkHistoryItems =")[0] : file;
+    assert.doesNotMatch(source, /condition(?:Rank)?: history\.condition(?:Rank)?\s*\?\?/u);
+    assert.equal([...source.matchAll(/condition: history\.condition,/gu)].length, 2);
+    assert.equal([...source.matchAll(/conditionRank: history\.conditionRank,/gu)].length, 2);
+  }
+});

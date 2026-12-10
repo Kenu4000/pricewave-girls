@@ -108,12 +108,15 @@ function viewerAggregatePriceChartData(histories, mode) {
 
   const buckets = new Map();
   for (const history of valid) {
-    buckets.set(viewerChartBucketKey(history.date, mode), history);
+    const key = viewerChartBucketKey(history.date, mode);
+    const point = viewerChartPoint(history, key, viewerChartBucketLabel(history.date, mode));
+    const previous = buckets.get(key);
+    if (history.conditionRank === 'B' || history.condition) point.salePrice = previous?.salePrice ?? null;
+    else point.rankBPrice = previous?.rankBPrice ?? null;
+    buckets.set(key, point);
   }
 
-  return [...buckets.entries()].map(([key, history]) =>
-    viewerChartPoint(history, key, viewerChartBucketLabel(history.date, mode)),
-  );
+  return [...buckets.values()];
 }
 
 function viewerChartYen(value) {
@@ -140,8 +143,8 @@ function viewerChartNote(mode) {
   if (mode === 'day') {
     return '全期間を取得時刻ごとに表示。黄色は通常価格から一時的に分岐したタイムセール価格';
   }
-  if (mode === 'week') return '全期間を週ごとの最終価格で表示';
-  return '全期間を月ごとの最終価格で表示';
+  if (mode === 'week') return '全期間を週ごとの最終価格で表示（通常品・ランクBは別々に集計）';
+  return '全期間を月ごとの最終価格で表示（通常品・ランクBは別々に集計）';
 }
 
 function viewerChartControls() {
