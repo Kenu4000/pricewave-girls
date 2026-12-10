@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { prepareRelatedProducts,buildRelatedProductShards } from "./related-products-core.mjs";
+import { prepareRelatedProducts,buildRelatedProductShards,buildRelatedCardShards } from "./related-products-core.mjs";
 const catalog=[{id:"s",name:"シリーズ",titles:["作品A","作品B"]}];
 const aliases=[["Key","Key","キー"]] as const;
 const base={manufacturer:"Key",releaseDate:"2000-01-01",conditionRank:"A",stockStatus:"in_stock"};
@@ -21,10 +21,15 @@ test("別版・シリーズ・スタッフ関連を分け、自己・状態重�
  assert.ok(result.related[0].reasons.some(r=>r.includes("作家A")));
  const shards=buildRelatedProductShards(rows,catalog,aliases);
  assert.deepEqual(shards[1].entries["1"],result);
- assert.equal(shards[1].cards["4"].title,"別作品");
+ assert.equal(buildRelatedCardShards(rows)[4]["4"][0],"別作品");
 });
 test("同一スタッフが繰り返し記載されても加点は重複しない",()=>{
  const rows=[{id:1,title:"A",details:{原画:"人A、人A"}},{id:2,title:"B",details:{原画:"人A"}},{id:3,title:"C",details:{原画:"人A、人A"}}];
  const result=prepareRelatedProducts(rows,[],[]).recommend(1).related;
  assert.equal(result[0].score,result[1].score);
+});
+
+test("実商品に見られる読み仮名と装飾付き版表記を同一作品として分類する",()=>{
+ const rows=[{id:1,title:"AIR(エアー)初回限定CD付",manufacturer:"Key"},{id:2,title:"AIR ～Standard Edition～",manufacturer:"Key"}];
+ assert.deepEqual(prepareRelatedProducts(rows,[],[]).recommend(1).versions.map(x=>x.id),[2]);
 });

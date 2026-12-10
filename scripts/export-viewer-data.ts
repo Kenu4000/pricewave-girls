@@ -1,5 +1,5 @@
 import { PrismaClient } from "@prisma/client";
-import { exportRelatedProductShards } from "@/lib/related-products";
+import { exportRelatedProductShards, buildRelatedCardShards } from "@/lib/related-products";
 import { cp, mkdir, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import {
@@ -192,6 +192,10 @@ async function main() {
   await mkdir(path.join(OUTPUT_DIR,"data","related-products"),{recursive:true});
   for (const [index,shard] of relatedShards.entries()) {
     await writeCompactJson(`related-products/${index}.json`,shard);
+  }
+
+  for (const [index,shard] of buildRelatedCardShards(products).entries()) {
+    await writeCompactJson(`related-products/cards-${index}.json`,shard);
   }
 
   const generatedAt = new Date();

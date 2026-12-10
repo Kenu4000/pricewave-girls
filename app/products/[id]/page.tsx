@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { RelatedProducts } from "@/components/RelatedProducts";
-import { buildRelatedProducts } from "@/lib/related-products";
+import { getRelatedProductGroups } from "@/lib/related-products-server";
 import { notFound } from "next/navigation";
 import { JunkHistorySections } from "@/components/JunkHistorySections";
 import { PriceChart } from "@/components/PriceChart";
@@ -288,11 +288,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
       );
   }
 
-  const recommendationProducts = await prisma.product.findMany({
-    select: { id:true, title:true, manufacturer:true, releaseDate:true, detailsJson:true,
-      condition:true, conditionRank:true, stockStatus:true },
-  });
-  const relatedGroups = buildRelatedProducts(recommendationProducts).recommend(product.id);
+  const relatedGroups = await getRelatedProductGroups(product.id);
   const relatedIds = [...relatedGroups.versions,...relatedGroups.series,...relatedGroups.related].map(item=>item.id);
   const relatedCards = [];
   // SQLite parameter limits apply even to unusually large edition groups.
