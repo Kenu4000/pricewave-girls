@@ -247,3 +247,21 @@ test("駿河屋の商品詳細情報を取得する", () => {
   assert.equal(product.details["シナリオ"], "Tactics");
   assert.equal(product.details["対応OS"], "Windows 10/11");
 });
+
+test("主商品が品切れのとき状態違いと埋め込み店舗価格を主売価に混入しない", () => {
+  const product = parseProductHtml(`<html><body><h1>テスト</h1>
+    <p>申し訳ございません。品切れ中です。</p>
+    <h2>その他の状態を選ぶ</h2><div>中古 ランクB 3,000円 (税込)</div>
+    <textarea id="pricewave-other-shops-data">中古 4,000円 (税込) カートに入れる</textarea>
+    </body></html>`);
+  assert.equal(product.salePrice, null);
+  assert.equal(product.stockStatus, "out_of_stock");
+});
+test("埋め込み店舗価格だけがあっても主商品在庫にはしない", () => {
+  const product = parseProductHtml(`<html><body><h1>テスト</h1>
+    <p>申し訳ございません。品切れ中です。</p>
+    <textarea id="pricewave-other-shops-data">中古 4,000円 (税込) カートに入れる</textarea>
+    </body></html>`);
+  assert.equal(product.salePrice, null);
+  assert.equal(product.stockStatus, "out_of_stock");
+});
