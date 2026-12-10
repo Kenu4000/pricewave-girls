@@ -148,8 +148,8 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
     regularSalePrice: history.regularSalePrice,
     buyPrice: history.buyPrice,
     stockStatus: history.stockStatus,
-    condition: history.condition ?? product.condition,
-    conditionRank: history.conditionRank ?? product.conditionRank,
+    condition: history.condition,
+    conditionRank: history.conditionRank,
     isTimeSale: history.isTimeSale,
   }));
   const relatedHistories = relatedProducts.flatMap((relatedProduct) =>
@@ -161,8 +161,8 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
       regularSalePrice: history.regularSalePrice,
       buyPrice: history.buyPrice,
       stockStatus: history.stockStatus,
-      condition: history.condition ?? relatedProduct.condition,
-      conditionRank: history.conditionRank ?? relatedProduct.conditionRank,
+      condition: history.condition,
+      conditionRank: history.conditionRank,
       isTimeSale: history.isTimeSale,
     })),
   );

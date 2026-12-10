@@ -130,3 +130,30 @@ test("月表示は各月の最新値を残す", () => {
 
   assert.deepEqual(data.map((entry) => entry.salePrice), [1200, 1400]);
 });
+
+test("通常品とランクBは週・月表示でも各条件の最新観測を保持する", () => {
+  const histories: PriceChartHistory[] = [
+    { ...point("2026-08-03T08:00:00.000Z", 5000), conditionRank: "A", condition: null },
+    { ...point("2026-08-04T08:00:00.000Z", 4800), conditionRank: "A", condition: null },
+    { ...point("2026-08-05T08:00:00.000Z", 3500), conditionRank: "B", condition: "箱不備" },
+  ];
+  const daily = aggregatePriceChartData(histories, "day");
+  assert.deepEqual(daily.map(p => p.salePrice), [5000, 4800, null]);
+  assert.deepEqual(daily.map(p => p.rankBPrice), [null, null, 3500]);
+  for (const mode of ["week", "month"] as const) {
+    const [last] = aggregatePriceChartData(histories, mode);
+    assert.equal(last.salePrice, 4800);
+    assert.equal(last.rankBPrice, 3500);
+    assert.equal(last.buyPrice, 1750);
+    const [normalLast] = aggregatePriceChartData([...histories, {
+      ...point("2026-08-06T08:00:00.000Z", 4600), conditionRank: "A", condition: null,
+    }], mode);
+    assert.equal(normalLast.salePrice, 4600);
+    assert.equal(normalLast.rankBPrice, 3500);
+    const [unavailable] = aggregatePriceChartData([...histories, {
+      ...histories[0], checkedAt: "2026-08-06T08:00:00.000Z", salePrice: null,
+    }], mode);
+    assert.equal(unavailable.salePrice, null);
+    assert.equal(unavailable.rankBPrice, 3500);
+  }
+});

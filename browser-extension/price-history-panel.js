@@ -87,8 +87,15 @@
     }
 
     const buckets = new Map();
-    for (const history of valid) buckets.set(bucketKey(history.date, chartMode), history);
-    return [...buckets.entries()].map(([key, history]) => pointFromHistory(history, key, bucketLabel(history.date, chartMode)));
+    for (const history of valid) {
+      const key = bucketKey(history.date, chartMode);
+      const point = pointFromHistory(history, key, bucketLabel(history.date, chartMode));
+      const previous = buckets.get(key);
+      if (history.conditionRank === "B" || history.condition) point.salePrice = previous?.salePrice ?? null;
+      else point.rankBPrice = previous?.rankBPrice ?? null;
+      buckets.set(key, point);
+    }
+    return [...buckets.values()];
   }
 
   function yen(value) { return value == null ? "-" : `${Number(value).toLocaleString("ja-JP")}円`; }

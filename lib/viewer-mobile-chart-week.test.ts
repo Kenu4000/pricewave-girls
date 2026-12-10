@@ -32,7 +32,7 @@ test("日モードは全取得点を保持し同日複数点だけ時刻付き�
 });
 
 test("週・月モードは各バケットの最終取得値を使う", () => {
-  assert.match(script, /buckets\.set\(viewerChartBucketKey\(history\.date, mode\), history\)/u);
+  assert.match(script, /buckets\.set\(key, point\)/u);
   assert.match(script, /viewerChartStartOfWeek/u);
   assert.match(script, /viewerChartBucketLabel/u);
 });
@@ -108,4 +108,29 @@ test("モバイルは横スクロールせず縦スクロールを維持する",
 
 test("ViewerグラフJavaScriptを構文解析できる", () => {
   assert.doesNotThrow(() => new Function(script));
+});
+
+test("Viewerと拡張の週・月グラフは通常品とランクBの最終価格を別々に残す", () => {
+  const extension = readFileSync(new URL("../browser-extension/price-history-panel.js", import.meta.url), "utf8");
+  const viewerAggregate = new Function(script.slice(0, script.indexOf("function viewerChartYen")) + "\nreturn viewerAggregatePriceChartData;")();
+  // The extension uses an IIFE, so explicitly return the inner aggregate function.
+  const panelAggregate = new Function("return " + extension.slice(0, extension.indexOf("  function yen(")) + "\nreturn aggregate;\n})();")();
+  const histories = [
+    { checkedAt: "2026-08-03T08:00:00Z", salePrice: 5000, buyPrice: 2500, conditionRank: "A", condition: null },
+    { checkedAt: "2026-08-04T08:00:00Z", salePrice: 4800, buyPrice: 2400, conditionRank: "A", condition: null },
+    { checkedAt: "2026-08-05T08:00:00Z", salePrice: 3500, buyPrice: 1750, conditionRank: "B", condition: "箱不備" },
+  ];
+  for (const aggregate of [viewerAggregate, panelAggregate]) {
+    for (const mode of ["week", "month"]) {
+      const [last] = aggregate(histories, mode);
+      assert.equal(last.salePrice, 4800);
+      assert.equal(last.rankBPrice, 3500);
+      assert.equal(last.buyPrice, 1750);
+      const [normalLast] = aggregate([...histories, { ...histories[0], checkedAt: "2026-08-06T08:00:00Z", salePrice: 4600 }], mode);
+      assert.equal(normalLast.salePrice, 4600);
+      assert.equal(normalLast.rankBPrice, 3500);
+    }
+    const daily = aggregate(histories, "day");
+    assert.deepEqual(daily.map((p: { salePrice: number | null }) => p.salePrice), [5000, 4800, null]);
+  }
 });
