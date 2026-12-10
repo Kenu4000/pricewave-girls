@@ -14,7 +14,11 @@ test("Viewer価格履歴は初期状態で格納する", async () => {
   assert.match(js, /heading\?\.textContent\?\.trim\(\) !== '価格履歴'/u);
   assert.match(js, /document\.createElement\('details'\)/u);
   assert.match(js, /document\.createElement\('summary'\)/u);
-  assert.match(js, /section\.replaceChildren\(details\)/u);
+  assert.match(js, /section\.replaceChildren\(details, preview\)/u);
+  assert.match(js, /rows\.length <= 5/u);
+  assert.match(js, /table\.cloneNode\(true\)/u);
+  assert.match(js, /if \(index >= 5\) row\.remove\(\)/u);
+  assert.match(css, /\.viewer-price-history-details\[open\] \+ \.viewer-price-history-preview\s*\{\s*display: none/u);
   assert.match(js, /runtime\.register\('product-detail-enhancements'/u);
   assert.doesNotMatch(js, /new MutationObserver/u);
   assert.doesNotMatch(js, /details\.open\s*=\s*true/u);
@@ -60,7 +64,7 @@ test("Viewer商品詳細改善スクリプトをindexから読み込む", async 
   assert.match(html, /enhancement-runtime\.js\?v=202609041230/u);
   assert.match(html, /crawl-interval-display\.js\?v=202609041230/u);
   assert.match(html, /detail-filter-links\.js\?v=202608191453/u);
-  assert.match(html, /product-detail-enhancements\.js\?v=202609041230/u);
-  assert.match(html, /product-detail-enhancements\.css\?v=202608191453/u);
+  assert.match(html, /product-detail-enhancements\.js\?v=20261210-preview5/u);
+  assert.match(html, /product-detail-enhancements\.css\?v=20261210-preview5/u);
   assert.match(html, /mobile-detail-compact\.css\?v=202608191514/u);
 });

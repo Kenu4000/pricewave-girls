@@ -173,6 +173,32 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
       left.id - right.id,
   );
   const displayedHistories = selectDisplayedPriceHistories([...histories].reverse());
+  const renderHistoryTable = (rows: typeof displayedHistories) => (
+        <div className="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>確認日時</th><th>販売価格</th><th>通常価格</th><th>価格状態</th>
+                <th>商品状態</th><th>買取価格</th><th>在庫</th>
+              </tr>
+            </thead>
+            <tbody>
+              {rows.map((history) => (
+                <tr key={`${history.productId}:${history.id}`}>
+                  <td>{new Date(history.checkedAt).toLocaleString("ja-JP")}</td>
+                  <td>{formatPrice(history.salePrice)}</td>
+                  <td>{formatPrice(history.regularSalePrice)}</td>
+                  <td>{history.isTimeSale ? "タイムセール" : "通常"}</td>
+                  <td>{formatCondition(history.condition, history.conditionRank)}</td>
+                  <td>{formatPrice(history.buyPrice)}</td>
+                  <td>{formatStockStatus(history.stockStatus)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+  );
+
   const junkHistoryItems = product.junkHistories.map((history) => ({
     id: history.id,
     sourceType: history.sourceType,
@@ -344,37 +370,31 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
       />
 
       <section className="card history-panel">
-        <div className="history-summary">
-          <h2>価格履歴</h2>
-          <span className="muted">
-            {displayedHistories.length < histories.length
-              ? `${displayedHistories.length.toLocaleString("ja-JP")}件表示 / ${histories.length.toLocaleString("ja-JP")}件保存（直近10件＋過去の価格変化）`
-              : `${histories.length.toLocaleString("ja-JP")}件`}
-          </span>
-        </div>
-        <div className="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>確認日時</th><th>販売価格</th><th>通常価格</th><th>価格状態</th>
-                <th>商品状態</th><th>買取価格</th><th>在庫</th>
-              </tr>
-            </thead>
-            <tbody>
-              {displayedHistories.map((history) => (
-                <tr key={`${history.productId}:${history.id}`}>
-                  <td>{new Date(history.checkedAt).toLocaleString("ja-JP")}</td>
-                  <td>{formatPrice(history.salePrice)}</td>
-                  <td>{formatPrice(history.regularSalePrice)}</td>
-                  <td>{history.isTimeSale ? "タイムセール" : "通常"}</td>
-                  <td>{formatCondition(history.condition, history.conditionRank)}</td>
-                  <td>{formatPrice(history.buyPrice)}</td>
-                  <td>{formatStockStatus(history.stockStatus)}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
+        {displayedHistories.length > 5 ? (
+          <>
+            <details className={layoutStyles.historyDetails}>
+              <summary className={`history-summary ${layoutStyles.historyToggle}`}>
+                <h2>価格履歴</h2>
+                <span className="muted">
+                  <span className={layoutStyles.historyClosed}>最新5件 / {displayedHistories.length.toLocaleString("ja-JP")}件表示対象 · 展開 ▾</span>
+                  <span className={layoutStyles.historyOpen}>直近10件＋過去の価格変化 · 格納 ▴</span>
+                </span>
+              </summary>
+              {renderHistoryTable(displayedHistories)}
+            </details>
+            <div className={layoutStyles.historyPreview}>
+              {renderHistoryTable(displayedHistories.slice(0, 5))}
+            </div>
+          </>
+        ) : (
+          <>
+            <div className="history-summary">
+              <h2>価格履歴</h2>
+              <span className="muted">{displayedHistories.length.toLocaleString("ja-JP")}件</span>
+            </div>
+            {renderHistoryTable(displayedHistories)}
+          </>
+        )}
       </section>
     </section>
   );
