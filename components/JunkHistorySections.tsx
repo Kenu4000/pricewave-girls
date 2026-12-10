@@ -6,6 +6,7 @@ import {
   countJunkHistoryItems,
   filterJunkHistoryGroupsByCondition,
   listJunkHistoryConditions,
+  takeJunkHistoryItems,
   type JunkHistoryViewGroup,
   type JunkHistoryViewItem,
 } from "@/lib/junk-history-view";
@@ -78,6 +79,7 @@ export function JunkHistorySections({
         <HistorySection
           emptyMessage="重複を除いた過去データはありません。"
           groups={sections.past}
+          key={surugayaUrl}
           title="過去データ"
         />
       </div>
@@ -169,6 +171,7 @@ function HistorySection({
   emptyMessage: string;
 }) {
   const [conditionFilter, setConditionFilter] = useState("");
+  const [expanded, setExpanded] = useState(false);
   const conditionOptions = useMemo(() => listJunkHistoryConditions(groups), [groups]);
   const filteredGroups = useMemo(
     () => filterJunkHistoryGroupsByCondition(groups, conditionFilter),
@@ -176,16 +179,31 @@ function HistorySection({
   );
   const totalCount = countJunkHistoryItems(groups);
   const filteredCount = countJunkHistoryItems(filteredGroups);
+  const visibleGroups = expanded ? filteredGroups : takeJunkHistoryItems(filteredGroups, 5);
+  const visibleCount = countJunkHistoryItems(visibleGroups);
 
   return (
     <section>
       <div className={styles.sectionHeader}>
         <div className={styles.sectionTitle}>
-          <h3>{title}</h3>
+          <h3>
+            {filteredCount > 5 ? (
+              <button
+                aria-expanded={expanded}
+                aria-controls="past-junk-history"
+                className={styles.historyToggle}
+                onClick={() => setExpanded((value) => !value)}
+                type="button"
+              >
+                {title} <span>{expanded ? "格納 ▴" : "展開 ▾"}</span>
+              </button>
+            ) : title}
+          </h3>
           <span className="muted">
-            {conditionFilter
-              ? `${filteredCount.toLocaleString("ja-JP")} / ${totalCount.toLocaleString("ja-JP")}件`
-              : `${totalCount.toLocaleString("ja-JP")}件`}
+            {visibleCount < filteredCount
+              ? `最新${visibleCount}件 / ${filteredCount.toLocaleString("ja-JP")}件`
+              : `${filteredCount.toLocaleString("ja-JP")}件`}
+            {conditionFilter ? `（全${totalCount.toLocaleString("ja-JP")}件）` : ""}
           </span>
         </div>
 
@@ -208,7 +226,7 @@ function HistorySection({
       </div>
 
       {filteredCount > 0 ? (
-        <div className="table-wrap">
+        <div className="table-wrap" id="past-junk-history">
           <table>
             <thead>
               <tr>
@@ -220,7 +238,7 @@ function HistorySection({
               </tr>
             </thead>
             <tbody>
-              {filteredGroups.flatMap((group) =>
+              {visibleGroups.flatMap((group) =>
                 group.items.map((item, index) => {
                   const isFirstInCapture = index === 0;
                   const isLastInCapture = index === group.items.length - 1;

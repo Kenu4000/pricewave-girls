@@ -232,6 +232,19 @@ function viewerCurrentOfferList(items, otherShopUrl) {
   </div>`;
 }
 
+function viewerPastHistoryTable(rows) {
+  return `<div class="table-wrap"><table class="data-table"><thead><tr><th>取得日時</th><th>店舗</th><th>状態</th><th>価格</th></tr></thead><tbody>${rows.map((history) => `<tr><td>${esc(dateTime(history.checkedAt))}</td><td>${esc(history.storeName || '駿河屋')}</td><td>${esc(history.condition)}</td><td>${yen(history.price)}</td></tr>`).join('')}</tbody></table></div>`;
+}
+
+function viewerPastHistorySection(rows) {
+  const count = rows.length;
+  const label = `${count.toLocaleString('ja-JP')}件保存`;
+  const heading = `<div class="other-shop-past-head"><h3>過去データ</h3><span class="muted">${label}</span></div>`;
+  if (!count) return heading + '<p class="muted">重複を除いた過去データはありません。</p>';
+  if (count <= 5) return heading + viewerPastHistoryTable(rows);
+  return `<details class="other-shop-past-details"><summary class="other-shop-past-head other-shop-past-toggle"><h3>過去データ</h3><span class="muted"><span class="other-shop-past-closed">最新5件 / ${label} · 展開 ▾</span><span class="other-shop-past-open">${label} · 格納 ▴</span></span></summary>${viewerPastHistoryTable(rows)}</details><div class="other-shop-past-preview">${viewerPastHistoryTable(rows.slice(0, 5))}</div>`;
+}
+
 async function viewerOtherShopSection(detail) {
   const product = detail.product || {};
   const otherShopUrl = viewerOtherShopUrl(product.surugayaUrl);
@@ -246,9 +259,7 @@ async function viewerOtherShopSection(detail) {
   const capturedAt = snapshot?.capturedAt || snapshot?.desktopCapturedAt || sections.currentCheckedAt;
   const status = capturedAt ? `取得 ${esc(dateTime(capturedAt))}` : '保存データなし';
   const live = `<div class="other-shop-live-head"><div><h3>販売中</h3><span class="muted">${status}</span></div>${externalLink}</div>${viewerCurrentOfferList(currentOffers, otherShopUrl)}`;
-  const pastTable = sections.past.length
-    ? `<div class="other-shop-past-head"><h3>過去データ</h3><span class="muted">${sections.past.length.toLocaleString('ja-JP')}件保存</span></div><div class="table-wrap"><table class="data-table"><thead><tr><th>取得日時</th><th>店舗</th><th>状態</th><th>価格</th></tr></thead><tbody>${sections.past.map((history) => `<tr><td>${esc(dateTime(history.checkedAt))}</td><td>${esc(history.storeName || '駿河屋')}</td><td>${esc(history.condition)}</td><td>${yen(history.price)}</td></tr>`).join('')}</tbody></table></div>`
-    : '<div class="other-shop-past-head"><h3>過去データ</h3><span class="muted">0件</span></div><p class="muted">重複を除いた過去データはありません。</p>';
+  const pastTable = viewerPastHistorySection(sections.past);
 
   return `<section class="panel block other-shop-live-section"><div class="section-title"><h2>ジャンク・他ショップ履歴</h2><span class="muted">同じ取得データを画面幅に合わせて表示</span></div>${live}<div class="other-shop-past">${pastTable}</div></section>`;
 }

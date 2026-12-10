@@ -5,6 +5,7 @@ import {
   countJunkHistoryItems,
   filterJunkHistoryGroupsByCondition,
   listJunkHistoryConditions,
+  takeJunkHistoryItems,
   type JunkHistoryViewItem,
 } from "./junk-history-view";
 
@@ -129,4 +130,18 @@ test("選択した状態だけを残し、空になった取得グループを�
     filtered.flatMap((group) => group.items.map((entry) => entry.id)),
     [3, 1],
   );
+});
+
+test("過去データは取得グループをまたいで最新5行に制限し元履歴を保持する", () => {
+  const input = Array.from({ length: 9 }, (_, index) => item(index + 1,
+    index < 6 ? "2026-12-09T01:00:00.000Z" : "2026-12-08T01:00:00.000Z",
+    { price: 2000 + index }));
+  const groups = buildJunkHistoryViewSections(input, null).past;
+  const preview = takeJunkHistoryItems(groups, 5);
+  assert.deepEqual(preview.flatMap(group => group.items.map(entry => entry.id)), [6, 5, 4, 3, 2]);
+  assert.equal(countJunkHistoryItems(groups), 9);
+  const across = takeJunkHistoryItems(groups, 7);
+  assert.deepEqual(across.map(group => group.items.length), [6, 1]);
+  assert.equal(countJunkHistoryItems(takeJunkHistoryItems(groups, 0)), 0);
+  assert.equal(countJunkHistoryItems(takeJunkHistoryItems(groups, 20)), 9);
 });

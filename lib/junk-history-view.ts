@@ -45,6 +45,20 @@ export function countJunkHistoryItems(groups: JunkHistoryViewGroup[]): number {
   return groups.reduce((total, group) => total + group.items.length, 0);
 }
 
+/** Keep the newest rows, not entire capture groups; do not mutate the full history. */
+export function takeJunkHistoryItems(groups: JunkHistoryViewGroup[], limit: number): JunkHistoryViewGroup[] {
+  let remaining = Math.max(0, limit);
+  const visible: JunkHistoryViewGroup[] = [];
+  for (const group of groups) {
+    if (remaining === 0) break;
+    const items = group.items.slice(0, remaining);
+    if (items.length === 0) continue;
+    visible.push({ ...group, items });
+    remaining -= items.length;
+  }
+  return visible;
+}
+
 export function listJunkHistoryConditions(groups: JunkHistoryViewGroup[]): string[] {
   const conditions = new Map<string, string>();
 

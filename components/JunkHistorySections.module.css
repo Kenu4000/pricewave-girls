@@ -265,3 +265,21 @@
     max-width: 13rem;
   }
 }
+
+.historyToggle {
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  min-height: 0;
+  padding: 0;
+  gap: 8px;
+}
+.historyToggle span {
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 500;
+}
+.historyToggle:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
