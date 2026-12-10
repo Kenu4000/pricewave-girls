@@ -80,7 +80,7 @@ export function normalizePrice(text: string): number | null {
 
 export function detectStockStatus(html: string): StockStatus {
   const $ = cheerio.load(html);
-  const text = normalizeText($("body").text());
+  const text = primarySaleText($);
   const salePrice = extractSalePrice($);
 
   if (salePrice !== null && /カートに入れる|購入する/.test(text)) {
@@ -279,8 +279,14 @@ function extractTitle($: cheerio.CheerioAPI): string | null {
   return null;
 }
 
+function primarySaleText($: cheerio.CheerioAPI): string {
+  const body = $("body").clone();
+  body.find("#" + OTHER_SHOPS_DATA_ID).remove();
+  return normalizeText(body.text()).split("その他の状態を選ぶ", 1)[0] ?? "";
+}
+
 function extractSalePrice($: cheerio.CheerioAPI): number | null {
-  const text = normalizeText($("body").text());
+  const text = primarySaleText($);
   const saleBlocks = text.matchAll(/(?:中古|新品|予約)(.{0,160}?)(?:\(税込\)|（税込）)/g);
 
   for (const match of saleBlocks) {

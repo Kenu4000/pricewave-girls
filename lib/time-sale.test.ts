@@ -204,3 +204,18 @@ test("保存用マーカーを商品詳細へ追加し元データは変更し�
   assert.equal(original.details[TIME_SALE_DETAIL_KEY], undefined);
   assert.equal(marked.details.メーカー, "テスト");
 });
+
+test("先頭の通常売価を後続のランクB表記で上書きしない", () => {
+  const html = `<html><body><h1>テスト商品</h1>
+    <div>中古 6,000円 (税込)</div><div>中古 ランクB 5,000円 (税込)</div>
+    </body></html>`;
+  assert.deepEqual(detectPrimaryProductCondition(html), { condition: null, conditionRank: "A" });
+});
+test("埋め込み店舗一覧の状態とタイムセールを主商品に混入しない", () => {
+  const html = `<html><body><h1>テスト商品</h1>
+    <p>申し訳ございません。品切れ中です。</p>
+    <textarea id="pricewave-other-shops-data">中古 ランクB ※タイムセール 3,000円 (税込)</textarea>
+    </body></html>`;
+  assert.deepEqual(detectPrimaryProductCondition(html), { condition: null, conditionRank: "A" });
+  assert.equal(detectPrimaryTimeSale(html), false);
+});

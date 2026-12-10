@@ -51,7 +51,8 @@ export function detectPrimaryProductCondition(html: string): {
 
   for (const block of section.blocks) {
     const priceIndex = block.search(/[¥￥]?\s*[0-9０-９][0-9０-９,，]*\s*円/u);
-    const beforePrice = normalizeText(priceIndex >= 0 ? block.slice(0, priceIndex) : block)
+    if (priceIndex < 0) continue;
+    const beforePrice = normalizeText(block.slice(0, priceIndex))
       .replace(TIME_SALE_PATTERN, "")
       .trim();
 
@@ -61,6 +62,8 @@ export function detectPrimaryProductCondition(html: string): {
     if (beforePrice && isProductConditionText(beforePrice)) {
       return { condition: beforePrice, conditionRank: "B" };
     }
+    // The first priced primary sale is the one used by extractSalePrice.
+    return { condition: null, conditionRank: "A" };
   }
 
   return { condition: null, conditionRank: "A" };
@@ -166,7 +169,9 @@ type PrimarySaleSection = {
 };
 
 function primarySaleSection(html: string): PrimarySaleSection {
-  const primaryHtml = html.split("その他の状態を選ぶ", 1)[0] ?? html;
+  const document = cheerio.load(html);
+  document("#pricewave-other-shops-data").remove();
+  const primaryHtml = document.html().split("その他の状態を選ぶ", 1)[0] ?? html;
   const $ = cheerio.load(primaryHtml);
   const body = $("body");
   const text = normalizeText(body.text());

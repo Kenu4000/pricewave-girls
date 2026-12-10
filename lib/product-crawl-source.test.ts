@@ -1,8 +1,11 @@
 import assert from "node:assert/strict";
 import test from "node:test";
+import { readFile } from "node:fs/promises";
 import {
   PRODUCT_CRAWL_SOURCE_DETAIL_KEY,
+  applyCanonicalCrawlFallback,
   applySelectedCrawlSourceOffer,
+  productCrawlUrl,
   normalizeSurugayaCrawlSourceUrl,
   resolveProductCrawlSourceUrl,
 } from "./product-crawl-source";
@@ -10,7 +13,8 @@ import {
   PRODUCT_CONDITION_DETAIL_KEY,
   PRODUCT_CONDITION_RANK_DETAIL_KEY,
 } from "./product-title-condition";
-import type { FetchedProduct } from "./surugaya";
+import { parseProductHtml, type FetchedProduct } from "./surugaya";
+import { productConditionStateFromFetched, withProductStateStorageMarkers } from "./time-sale";
 
 function fetchedProduct(): FetchedProduct {
   return {
@@ -112,4 +116,52 @@ test("巡回元URLマーカーは商品詳細表示用の情報と分離でき�
   const product = fetchedProduct();
   product.details[PRODUCT_CRAWL_SOURCE_DETAIL_KEY] = sourceUrl;
   assert.equal(product.details[PRODUCT_CRAWL_SOURCE_DETAIL_KEY], sourceUrl);
+});
+
+const canonicalUrl = "https://www.suruga-ya.jp/product/detail/145045023";
+const savedOffer = canonicalUrl + "?tenpo_cd=400464&branch_number=1000";
+
+test("過去にランクB個体を選択しても次回巡回はクエリなしの商品ページを開く", () => {
+  const details = JSON.stringify({ [PRODUCT_CRAWL_SOURCE_DETAIL_KEY]: savedOffer });
+  assert.equal(productCrawlUrl(canonicalUrl, details), canonicalUrl);
+  assert.equal(productCrawlUrl(savedOffer, details), canonicalUrl);
+});
+
+test("通常品再入荷時は以前のランクB個体がまだ販売中でも通常品を保存する", () => {
+  const html = `<html><body><h1>テスト商品</h1><div>中古 25,000円 (税込)</div>
+    <button>カートに入れる</button>
+    <textarea id="pricewave-other-shops-data">${otherShopsHtml}</textarea></body></html>`;
+  const parsed = withProductStateStorageMarkers(html, parseProductHtml(html));
+  const result = applyCanonicalCrawlFallback(parsed, savedOffer, html);
+  assert.equal(result.salePrice, 25000);
+  assert.equal(result.stockStatus, "in_stock");
+  assert.deepEqual(productConditionStateFromFetched(result), { condition: null, conditionRank: "A" });
+  assert.equal(result.details[PRODUCT_CRAWL_SOURCE_DETAIL_KEY], undefined);
+});
+
+test("主商品が品切れなら現在も確認できる以前の個体だけを代替として使用する", () => {
+  const result = applyCanonicalCrawlFallback(fetchedProduct(), savedOffer, productHtml);
+  assert.equal(result.salePrice, 22540);
+  assert.equal(result.details[PRODUCT_CONDITION_RANK_DETAIL_KEY], "B");
+  assert.equal(result.details[PRODUCT_CRAWL_SOURCE_DETAIL_KEY], savedOffer);
+  const absent = applyCanonicalCrawlFallback(fetchedProduct(), savedOffer, "<html><body>品切れ</body></html>");
+  assert.equal(absent.salePrice, null);
+  assert.equal(absent.stockStatus, "out_of_stock");
+});
+
+test("状態リンクがランクB単独でも通常扱いにしない", () => {
+  const html = productHtml.replace("中古BOOK欠品", "ランクB");
+  const result = applyCanonicalCrawlFallback(fetchedProduct(), savedOffer, html);
+  assert.equal(result.salePrice, 22540);
+  assert.equal(result.details[PRODUCT_CONDITION_DETAIL_KEY], "ランクB");
+  assert.equal(result.details[PRODUCT_CONDITION_RANK_DETAIL_KEY], "B");
+});
+
+test("店舗指定なしの取込は旧個体の強制適用ではなく正規ページ優先を使用する", async () => {
+  const source = await readFile(new URL("../app/api/import/route.ts", import.meta.url), "utf8");
+  assert.match(source, /const requestedSourceUrl = hasSurugayaCrawlSourceSelector\(sourceUrl\)\s*\? sourceUrl\s*: null;/u);
+  assert.match(source, /applyCanonicalCrawlFallback\(withState, existingSourceUrl, html\)/u);
+  const list = await readFile(new URL("../app/api/products/route.ts", import.meta.url), "utf8");
+  const single = await readFile(new URL("../app/api/products/[id]/crawl-source/route.ts", import.meta.url), "utf8");
+  for (const route of [list, single]) assert.match(route, /productCrawlUrl\(product\.surugayaUrl, product\.detailsJson\)/u);
 });

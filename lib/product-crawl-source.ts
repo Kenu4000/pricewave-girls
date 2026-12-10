@@ -49,9 +49,10 @@ export function crawlSourceUrlFromDetailsJson(
 
 export function productCrawlUrl(
   surugayaUrl: string,
-  detailsJson: string | null | undefined,
+  _detailsJson: string | null | undefined,
 ): string {
-  return crawlSourceUrlFromDetailsJson(detailsJson) ?? surugayaUrl;
+  // Previously selected marketplace offers are fallbacks, not navigation targets.
+  return normalizeSurugayaUrl(surugayaUrl);
 }
 
 export function resolveProductCrawlSourceUrl(
@@ -75,7 +76,11 @@ export function withProductCrawlSource(
   fetched: FetchedProduct,
   sourceUrl: string | null,
 ): FetchedProduct {
-  if (!sourceUrl || !hasSurugayaCrawlSourceSelector(sourceUrl)) return fetched;
+  if (!sourceUrl || !hasSurugayaCrawlSourceSelector(sourceUrl)) {
+    const details = { ...fetched.details };
+    delete details[PRODUCT_CRAWL_SOURCE_DETAIL_KEY];
+    return { ...fetched, details };
+  }
 
   return {
     ...fetched,
@@ -116,6 +121,28 @@ export function applySelectedCrawlSourceOffer(
     stockStatus: "in_stock",
     details,
   };
+}
+
+/**
+ * Canonical-page imports prefer the current primary offer. A saved individual
+ * offer may be used only when the primary sale is unavailable and the offer
+ * is actually present in the newly captured marketplace list.
+ */
+export function applyCanonicalCrawlFallback(
+  fetched: FetchedProduct,
+  previousSourceUrl: string | null,
+  productHtml: string,
+): FetchedProduct {
+  if (fetched.salePrice !== null && fetched.stockStatus === "in_stock") {
+    return withProductCrawlSource(fetched, null);
+  }
+  if (!previousSourceUrl) return withProductCrawlSource(fetched, null);
+
+  const resolved = resolveProductCrawlSourceUrl(previousSourceUrl, productHtml);
+  const fallback = applySelectedCrawlSourceOffer(fetched, resolved, productHtml);
+  // Retain the selector as a fallback candidate, not the next crawl URL.
+  // Missing offers never reuse a past price.
+  return withProductCrawlSource(fallback, resolved);
 }
 
 type SelectedOffer = {
@@ -180,15 +207,17 @@ function selectedOffer(otherShopsHtml: string, source: URL): SelectedOffer | nul
     .find((value): value is number => value !== null);
   if (price === undefined) return null;
 
-  if (!/(?:^|\s)(?:中古|新品|予約)/u.test(matchedConditionText)) {
+  if (!/(?:^|\s)(?:中古|新品|予約|ランク\s*[BＢ])/iu.test(matchedConditionText)) {
     const cells = row
       .children("th, td")
       .toArray()
       .map((cell) => normalizeConditionSource($(cell).text()));
-    matchedConditionText = cells.find((cell) => /(?:^|\s)(?:中古|新品|予約)/u.test(cell)) ?? "";
+    matchedConditionText = cells.find((cell) => /(?:^|\s)(?:中古|新品|予約|ランク\s*[BＢ])/iu.test(cell)) ?? matchedConditionText;
   }
 
-  const condition = extractConditionName(matchedConditionText);
+  const explicitRankB = /ランク\s*[BＢ]/iu.test(matchedConditionText);
+  const condition = extractConditionName(matchedConditionText) || (explicitRankB ? "ランクB" : "");
+  if (!condition && !/^(?:中古|新品|予約)(?:\s*販売)?$/u.test(matchedConditionText)) return null;
   return {
     price,
     condition: condition || "通常",

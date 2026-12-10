@@ -3,6 +3,7 @@ import { replaceAlternateConditionItems } from "@/lib/alternate-condition-items"
 import { replaceEmbeddedOtherShopItems } from "@/lib/other-shop-items";
 import { syncOtherShopSnapshotFromProductHtml } from "@/lib/other-shop-html-snapshot";
 import {
+  applyCanonicalCrawlFallback,
   applySelectedCrawlSourceOffer,
   crawlSourceUrlFromDetailsJson,
   hasSurugayaCrawlSourceSelector,
@@ -63,7 +64,7 @@ export async function POST(request: Request) {
     const existingSourceUrl = crawlSourceUrlFromDetailsJson(existing?.detailsJson);
     const requestedSourceUrl = hasSurugayaCrawlSourceSelector(sourceUrl)
       ? sourceUrl
-      : existingSourceUrl;
+      : null;
     const resolvedSourceUrl = requestedSourceUrl
       ? resolveProductCrawlSourceUrl(requestedSourceUrl, html)
       : null;
@@ -107,8 +108,13 @@ export async function POST(request: Request) {
     const withSafeOtherShops = replaceEmbeddedOtherShopItems(html, withSafeConditions);
     const withPeople = preserveIndividualDetailPeople(html, withSafeOtherShops);
     const withState = withProductStateStorageMarkers(html, withPeople);
-    const withSelectedOffer = applySelectedCrawlSourceOffer(withState, resolvedSourceUrl, html);
-    const withSource = withProductCrawlSource(withSelectedOffer, resolvedSourceUrl);
+    // A plain product URL must not be overridden by a previously selected offer.
+    const withSource = resolvedSourceUrl
+      ? withProductCrawlSource(
+          applySelectedCrawlSourceOffer(withState, resolvedSourceUrl, html),
+          resolvedSourceUrl,
+        )
+      : applyCanonicalCrawlFallback(withState, existingSourceUrl, html);
     const fetched = withProductManufacturerOverride(withSource);
 
     if (sessionId) {
