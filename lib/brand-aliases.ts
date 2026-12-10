@@ -3,7 +3,7 @@ export type BrandIdentity = {
   label: string;
 };
 
-const BRAND_ALIAS_GROUPS = [
+export const BRAND_ALIAS_GROUPS = [
   ["ALICESOFT", "ALICESOFT（アリスソフト）", "ALICESOFT", "AliceSoft", "アリスソフト", "ありすそふと"],
   ["戯画", "戯画（GIGA）", "戯画", "GIGA", "Giga"],
   ["FrontWing", "FrontWing（フロントウィング）", "FrontWing", "フロントウィング", "フロントウイング"],

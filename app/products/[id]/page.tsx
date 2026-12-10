@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { RelatedProducts } from "@/components/RelatedProducts";
+import { getRelatedProductGroups } from "@/lib/related-products-server";
 import { notFound } from "next/navigation";
 import { JunkHistorySections } from "@/components/JunkHistorySections";
 import { PriceChart } from "@/components/PriceChart";
@@ -286,6 +288,17 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
       );
   }
 
+  const relatedGroups = await getRelatedProductGroups(product.id);
+  const relatedIds = [...relatedGroups.versions,...relatedGroups.series,...relatedGroups.related].map(item=>item.id);
+  const relatedCards = [];
+  // SQLite parameter limits apply even to unusually large edition groups.
+  for (let start=0;start<relatedIds.length;start+=400) {
+    relatedCards.push(...await prisma.product.findMany({
+      where:{id:{in:relatedIds.slice(start,start+400)}},
+      select:{id:true,title:true,imageUrl:true,manufacturer:true,latestSalePrice:true,latestBuyPrice:true,stockStatus:true,conditionRank:true},
+    }));
+  }
+
   return (
     <section className="product-detail-page">
       <div className="detail-toolbar">
@@ -396,6 +409,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
           </>
         )}
       </section>
+      <RelatedProducts groups={relatedGroups} products={relatedCards} />
     </section>
   );
 }

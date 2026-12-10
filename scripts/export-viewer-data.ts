@@ -1,4 +1,5 @@
 import { PrismaClient } from "@prisma/client";
+import { exportRelatedProductShards, buildRelatedCardShards } from "@/lib/related-products";
 import { cp, mkdir, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import {
@@ -185,6 +186,17 @@ async function main() {
       .flatMap(ids => ids.map(id => [String(id), ids.filter(other => other !== id)])),
   );
   await writeCompactJson("related-price-histories.json", relatedPriceHistoryIndex);
+
+  // Precompute with the same engine used by local product pages.
+  const relatedShards = exportRelatedProductShards(products);
+  await mkdir(path.join(OUTPUT_DIR,"data","related-products"),{recursive:true});
+  for (const [index,shard] of relatedShards.entries()) {
+    await writeCompactJson(`related-products/${index}.json`,shard);
+  }
+
+  for (const [index,shard] of buildRelatedCardShards(products).entries()) {
+    await writeCompactJson(`related-products/cards-${index}.json`,shard);
+  }
 
   const generatedAt = new Date();
   // app.jsは互換のためindex.jsonを読み続けるが、初回表示に不要な10,000件超の商品一覧は入れない。
