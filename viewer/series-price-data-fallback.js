@@ -85,8 +85,8 @@
     )?.title ?? null;
   }
 
-  function isNormalConditionProduct(product) {
-    return product.conditionRank !== 'B' && !product.condition;
+  function isNormalPriceHistory(history) {
+    return history.conditionRank !== 'B' && !history.condition;
   }
 
   async function loadFallbackState() {
@@ -109,7 +109,7 @@
         };
       }
       return {
-        index: { generatedAt: new Date().toISOString(), products },
+        index: { generatedAt: new Date().toISOString(), normalHistoryOnly: true, products },
         products: index.products || [],
         seriesById,
       };
@@ -134,8 +134,7 @@
 
       const selected = series.titles.flatMap((title) =>
         (grouped.get(title) || [])
-          .filter(isNormalConditionProduct)
-          .slice()
+           .slice()
           .sort((left, right) =>
             displayProductTitle(left.title).localeCompare(displayProductTitle(right.title), 'ja-JP') || left.id - right.id,
           ),
@@ -145,7 +144,7 @@
         if (product.historyCount === 0) return null;
         try {
           const detail = await json(`./data/products/${product.id}.json`);
-          const histories = (detail.histories || []).map((history) => ({
+          const histories = (detail.histories || []).filter(isNormalPriceHistory).map((history) => ({
             checkedAt: history.checkedAt,
             salePrice: history.salePrice,
           }));
@@ -166,6 +165,7 @@
         id: series.id,
         name: series.name,
         definedTitleCount: series.titles.length,
+        normalHistoryOnly: true,
         lines,
       };
     });
@@ -187,7 +187,11 @@
     if (!indexRequest && !seriesMatch) return nativeFetch(input, init);
 
     const original = await nativeFetch(input, init);
-    if (original.ok || original.status !== 404) return original;
+    if (original.ok) {
+      // Older published series JSON excluded currently rank-B products entirely.
+      const data = await original.clone().json().catch(() => null);
+      if (data?.normalHistoryOnly === true) return original;
+    } else if (original.status !== 404) return original;
 
     try {
       if (indexRequest) {

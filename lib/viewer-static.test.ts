@@ -52,3 +52,10 @@ test("公開スクリプトは子プロセス起動自体の失敗も報告す�
   assert.match(publisherSource, /result\.error \|\| result\.status !== 0/u);
   assert.match(publisherSource, /result\.error\.message/u);
 });
+
+test("Viewerは同一タイトルの別IDの履歴をグラフと履歴表へ統合する", () => {
+  assert.match(appSource, /related-price-histories\.json/u);
+  assert.match(appSource, /candidate\.product\?\.title === product\.title/u);
+  assert.match(appSource, /renderChart\(histories\)/u);
+  assert.match(appSource, /filterHistoryRows\(histories\)/u);
+});

@@ -173,6 +173,19 @@ async function main() {
     product: change.product,
   }));
 
+  // 同名の通常品・状態違い商品をローカル版と同じ履歴グラフに統合する。
+  const idsByTitle = new Map<string, number[]>();
+  for (const product of products) {
+    const ids = idsByTitle.get(product.title) ?? [];
+    ids.push(product.id);
+    idsByTitle.set(product.title, ids);
+  }
+  const relatedPriceHistoryIndex = Object.fromEntries(
+    [...idsByTitle.values()].filter(ids => ids.length > 1)
+      .flatMap(ids => ids.map(id => [String(id), ids.filter(other => other !== id)])),
+  );
+  await writeCompactJson("related-price-histories.json", relatedPriceHistoryIndex);
+
   const generatedAt = new Date();
   // app.jsは互換のためindex.jsonを読み続けるが、初回表示に不要な10,000件超の商品一覧は入れない。
   // タイムセール終了カウントダウンに必要な最小商品だけをbootstrapとして残す。
