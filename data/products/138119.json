@@ -1,0 +1,145 @@
+{
+  "product": {
+    "id": 138119,
+    "title": "彼女と俺の恋染同棲",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145061476",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145061476.jpg",
+    "manufacturer": "とこはな",
+    "releaseDate": "2018-05-25",
+    "listPrice": 3300,
+    "modelNumber": "WILL-382",
+    "category": "アダルト Windows Windows 10",
+    "details": {
+      "管理番号": "中古 ：145061476001",
+      "メーカー": "とこはな",
+      "発売日": "2018/05/25",
+      "定価": "3,300円",
+      "型番": "WILL-382",
+      "原画": "キヌガサ雄一",
+      "シナリオ": "たにかわたかみ",
+      "声優": "花澤さくら",
+      "カテゴリ": "アダルト Windows Windows 10",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1050,
+    "latestRegularSalePrice": 1050,
+    "latestBuyPrice": 300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-11-28T14:41:39.030Z"
+  },
+  "histories": [
+    {
+      "id": 138133,
+      "productId": 138119,
+      "salePrice": 1050,
+      "regularSalePrice": 1050,
+      "buyPrice": 300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-11-28T14:41:39.030Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 444461,
+      "productId": 138119,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1050,
+      "checkedAt": "2026-11-28T14:41:39.000Z"
+    },
+    {
+      "id": 444460,
+      "productId": 138119,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋 本店 ゲーム館",
+      "condition": "中古",
+      "price": 1512,
+      "checkedAt": "2026-11-28T14:41:39.000Z"
+    },
+    {
+      "id": 444459,
+      "productId": 138119,
+      "sourceType": "other_shop",
+      "storeName": "ブックマーケット高岡店",
+      "condition": "中古",
+      "price": 700,
+      "checkedAt": "2026-11-28T14:41:39.000Z"
+    },
+    {
+      "id": 444458,
+      "productId": 138119,
+      "sourceType": "other_shop",
+      "storeName": "ブックマーケット打田店",
+      "condition": "中古：状態の良い中古商品です♪【2日以内にスピード発送！】",
+      "price": 990,
+      "checkedAt": "2026-11-28T14:41:39.000Z"
+    },
+    {
+      "id": 444457,
+      "productId": 138119,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋南瀬名店",
+      "condition": "中古",
+      "price": 711,
+      "checkedAt": "2026-11-28T14:41:39.000Z"
+    },
+    {
+      "id": 444456,
+      "productId": 138119,
+      "sourceType": "other_shop",
+      "storeName": "ブックマーケット高岡店",
+      "condition": "中古通常（店舗併売品のため品切れの場合あり）",
+      "price": 700,
+      "checkedAt": "2026-11-28T14:41:39.000Z"
+    }
+  ],
+  "otherShopSnapshot": {
+    "productCode": "145061476",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145061476",
+    "capturedAt": "2026-11-28T14:41:39.030Z",
+    "items": [
+      {
+        "storeName": "ブックマーケット高岡店",
+        "condition": "中古通常（店舗併売品のため品切れの場合あり）",
+        "price": 700
+      },
+      {
+        "storeName": "駿河屋南瀬名店",
+        "condition": "中古",
+        "price": 711
+      },
+      {
+        "storeName": "ブックマーケット打田店",
+        "condition": "中古：状態の良い中古商品です♪【2日以内にスピード発送！】",
+        "price": 990
+      },
+      {
+        "storeName": "ブックマーケット高岡店",
+        "condition": "中古",
+        "price": 700
+      },
+      {
+        "storeName": "駿河屋 本店 ゲーム館",
+        "condition": "中古",
+        "price": 1512
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1050
+      }
+    ],
+    "path": "data/other-shops/145061476.json"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "product": {
+    "id": 138099,
+    "title": "ペトリコール -Petrichor-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145067940",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145067940.jpg",
+    "manufacturer": "MELLOW",
+    "releaseDate": "2020-05-29",
+    "listPrice": 7480,
+    "modelNumber": "MLS-01",
+    "category": "アダルト Windows Windows 10",
+    "details": {
+      "管理番号": "中古 ：145067940001",
+      "メーカー": "MELLOW",
+      "発売日": "2020/05/29",
+      "定価": "7,480円",
+      "型番": "MLS-01",
+      "原画": "あずま蘭",
+      "シナリオ": "夏見晴\n垂花",
+      "声優": "蒼乃むすび\n鈴谷まや",
+      "カテゴリ": "アダルト Windows Windows 10",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": 4150,
+    "latestRegularSalePrice": 4150,
+    "latestBuyPrice": 2600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-11-28T14:41:31.164Z"
+  },
+  "histories": [
+    {
+      "id": 138113,
+      "productId": 138099,
+      "salePrice": 4150,
+      "regularSalePrice": 4150,
+      "buyPrice": 2600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-11-28T14:41:31.164Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 444428,
+      "productId": 138099,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4150,
+      "checkedAt": "2026-11-28T14:41:31.000Z"
+    },
+    {
+      "id": 444427,
+      "productId": 138099,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋 利府店",
+      "condition": "中古",
+      "price": 4000,
+      "checkedAt": "2026-11-28T14:41:31.000Z"
+    },
+    {
+      "id": 444426,
+      "productId": 138099,
+      "sourceType": "other_shop",
+      "storeName": "ブックマーケット高岡店",
+      "condition": "中古通常（店舗併売品のため品切れの場合あり）",
+      "price": 3200,
+      "checkedAt": "2026-11-28T14:41:31.000Z"
+    },
+    {
+      "id": 444425,
+      "productId": 138099,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋名古屋大須本館",
+      "condition": "中古",
+      "price": 2950,
+      "checkedAt": "2026-11-28T14:41:31.000Z"
+    }
+  ],
+  "otherShopSnapshot": {
+    "productCode": "145067940",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145067940",
+    "capturedAt": "2026-11-28T14:41:31.164Z",
+    "items": [
+      {
+        "storeName": "駿河屋名古屋大須本館",
+        "condition": "中古",
+        "price": 2950
+      },
+      {
+        "storeName": "ブックマーケット高岡店",
+        "condition": "中古通常（店舗併売品のため品切れの場合あり）",
+        "price": 3200
+      },
+      {
+        "storeName": "駿河屋 利府店",
+        "condition": "中古",
+        "price": 4000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4150
+      }
+    ],
+    "path": "data/other-shops/145067940.json"
+  }
+}

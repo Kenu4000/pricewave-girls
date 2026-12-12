@@ -1,0 +1,104 @@
+{
+  "product": {
+    "id": 138061,
+    "title": "戦女神VERITA 廉価版",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145085005",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145085005.jpg",
+    "manufacturer": "エウシュリー",
+    "releaseDate": "2026-11-27",
+    "listPrice": 5280,
+    "modelNumber": "EULP-011",
+    "category": "アダルト Windows Windows 11",
+    "details": {
+      "管理番号": "新品 ：145085005000",
+      "メーカー": "エウシュリー",
+      "発売日": "2026/11/27",
+      "定価": "5,280円",
+      "型番": "EULP-011",
+      "原画": "鳩月つみき",
+      "シナリオ": "高杉九郎\n藤原組長\n矢田影見",
+      "主題歌": "織姫よぞら",
+      "声優": "野神奈々\n青山ゆかり\n春日アン\n金松由花\nかわしまりの\n神崎ちひろ\n五行なずな\nダイナマイト?亜美\n民安ともえ\nユリア\n逢川奈々\n岩泉まい\nきさらぎ暁\n黒岩心々\n佐々留美子\n桜川未央\n紫苑みやび\n緒田マリ\n新堂真弓\n大波こなみ\n知七\n富樫ケイ\n萌木唯\n未来羽",
+      "カテゴリ": "アダルト Windows Windows 11",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": 4580,
+    "latestRegularSalePrice": 4580,
+    "latestBuyPrice": 1900,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-11-28T14:41:14.995Z"
+  },
+  "histories": [
+    {
+      "id": 138075,
+      "productId": 138061,
+      "salePrice": 4580,
+      "regularSalePrice": 4580,
+      "buyPrice": 1900,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-11-28T14:41:14.995Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 444357,
+      "productId": 138061,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "新品",
+      "price": 4580,
+      "checkedAt": "2026-11-28T14:41:15.000Z"
+    },
+    {
+      "id": 444356,
+      "productId": 138061,
+      "sourceType": "other_shop",
+      "storeName": "芳賀書店",
+      "condition": "新品DVD",
+      "price": 5280,
+      "checkedAt": "2026-11-28T14:41:15.000Z"
+    },
+    {
+      "id": 444355,
+      "productId": 138061,
+      "sourceType": "other_shop",
+      "storeName": "芳賀書店",
+      "condition": "新品",
+      "price": 4580,
+      "checkedAt": "2026-11-28T14:41:15.000Z"
+    }
+  ],
+  "otherShopSnapshot": {
+    "productCode": "145085005",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145085005",
+    "capturedAt": "2026-11-28T14:41:14.995Z",
+    "items": [
+      {
+        "storeName": "芳賀書店",
+        "condition": "新品",
+        "price": 4580
+      },
+      {
+        "storeName": "芳賀書店",
+        "condition": "新品DVD",
+        "price": 5280
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "新品",
+        "price": 4580
+      }
+    ],
+    "path": "data/other-shops/145085005.json"
+  }
+}

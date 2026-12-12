@@ -1,0 +1,129 @@
+{
+  "product": {
+    "id": 107533,
+    "title": "死に逝く君、館に芽吹く憎悪",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145054656",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145054656.jpg",
+    "manufacturer": "バグシステム",
+    "releaseDate": "2016-07-29",
+    "listPrice": 6380,
+    "modelNumber": "BUGSYSTEM-002",
+    "category": "アダルト Windows Windows 10",
+    "details": {
+      "管理番号": "中古 ：145054656001",
+      "メーカー": "バグシステム",
+      "発売日": "2016/07/29",
+      "定価": "6,380円",
+      "型番": "BUGSYSTEM-002",
+      "原画": "るび様",
+      "シナリオ": "和泉万夜",
+      "声優": "中家志穂\nあかしゆき\n和葉\n綾瀬あかり\n八尋まみ\n奥川久美子\n手塚りょうこ\n藤森ゆき奈",
+      "カテゴリ": "アダルト Windows Windows 10",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": 24500,
+    "latestRegularSalePrice": 24500,
+    "latestBuyPrice": 13000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-11-26T15:38:54.215Z"
+  },
+  "histories": [
+    {
+      "id": 107547,
+      "productId": 107533,
+      "salePrice": 20000,
+      "regularSalePrice": 20000,
+      "buyPrice": 10000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-10-09T13:01:34.403Z"
+    },
+    {
+      "id": 122530,
+      "productId": 107533,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 11000,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-11-03T12:41:33.298Z"
+    },
+    {
+      "id": 136579,
+      "productId": 107533,
+      "salePrice": 24500,
+      "regularSalePrice": 24500,
+      "buyPrice": 13000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-11-26T15:38:54.215Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 438399,
+      "productId": 107533,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 24500,
+      "checkedAt": "2026-11-26T15:38:54.000Z"
+    },
+    {
+      "id": 438398,
+      "productId": 107533,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋ＭＥＧＡドン・キホーテ ラパーク宇都宮店",
+      "condition": "中古",
+      "price": 10211,
+      "checkedAt": "2026-11-26T15:38:54.000Z"
+    },
+    {
+      "id": 438397,
+      "productId": 107533,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋ＭＥＧＡドン・キホーテ ラパーク宇都宮店",
+      "condition": "中古外箱欠品",
+      "price": 10211,
+      "checkedAt": "2026-11-26T15:38:54.000Z"
+    }
+  ],
+  "otherShopSnapshot": {
+    "productCode": "145054656",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145054656",
+    "capturedAt": "2026-11-26T15:38:54.215Z",
+    "items": [
+      {
+        "storeName": "駿河屋ＭＥＧＡドン・キホーテ ラパーク宇都宮店",
+        "condition": "中古外箱欠品",
+        "price": 10211
+      },
+      {
+        "storeName": "駿河屋ＭＥＧＡドン・キホーテ ラパーク宇都宮店",
+        "condition": "中古",
+        "price": 10211
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 24500
+      }
+    ],
+    "path": "data/other-shops/145054656.json"
+  }
+}

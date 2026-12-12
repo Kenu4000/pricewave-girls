@@ -1,0 +1,81 @@
+{
+  "product": {
+    "id": 120097,
+    "title": "ハミダシクリエイティブ(テックジャイアン 2020年11月号付録)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145083225",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145083225.jpg",
+    "manufacturer": "エンターブレイン",
+    "releaseDate": "2020-10-21",
+    "listPrice": null,
+    "modelNumber": "TECH-G202011",
+    "category": "アダルト Windows Windows 7",
+    "details": {
+      "管理番号": "145083225",
+      "メーカー": "エンターブレイン",
+      "発売日": "2020/10/21",
+      "型番": "TECH-G202011",
+      "カテゴリ": "アダルト Windows Windows 7",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": null,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-10T01:31:11.709Z"
+  },
+  "histories": [
+    {
+      "id": 120111,
+      "productId": 120097,
+      "salePrice": 850,
+      "regularSalePrice": 850,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-10-29T05:40:58.739Z"
+    },
+    {
+      "id": 132840,
+      "productId": 120097,
+      "salePrice": 700,
+      "regularSalePrice": 700,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-11-16T16:04:01.028Z"
+    },
+    {
+      "id": 146294,
+      "productId": 120097,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": null,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-10T01:31:11.709Z"
+    }
+  ],
+  "junkHistories": [],
+  "otherShopSnapshot": {
+    "productCode": "145083225",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145083225",
+    "capturedAt": "2026-12-10T01:31:11.709Z",
+    "items": [],
+    "path": "data/other-shops/145083225.json"
+  }
+}

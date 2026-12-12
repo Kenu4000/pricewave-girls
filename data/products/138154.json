@@ -1,0 +1,58 @@
+{
+  "product": {
+    "id": 138154,
+    "title": "触区外伝トータルパック",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145051906",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145051906.jpg",
+    "manufacturer": "Lusterise",
+    "releaseDate": "2015-10-30",
+    "listPrice": 2310,
+    "modelNumber": "LUS011",
+    "category": "アダルト Windows Windows 8/8.1",
+    "details": {
+      "管理番号": "145051906",
+      "メーカー": "Lusterise",
+      "発売日": "2015/10/30",
+      "定価": "2,310円",
+      "型番": "LUS011",
+      "原画": "雪村一",
+      "シナリオ": "小熊猫八\n上田ながの",
+      "カテゴリ": "アダルト Windows Windows 8/8.1",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": 3080,
+    "latestRegularSalePrice": 3080,
+    "latestBuyPrice": 1800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-11-28T14:41:52.828Z"
+  },
+  "histories": [
+    {
+      "id": 138168,
+      "productId": 138154,
+      "salePrice": 3080,
+      "regularSalePrice": 3080,
+      "buyPrice": 1800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-11-28T14:41:52.828Z"
+    }
+  ],
+  "junkHistories": [],
+  "otherShopSnapshot": {
+    "productCode": "145051906",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145051906",
+    "capturedAt": "2026-11-28T14:41:52.828Z",
+    "items": [],
+    "path": "data/other-shops/145051906.json"
+  }
+}

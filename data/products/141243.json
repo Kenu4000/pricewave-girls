@@ -1,0 +1,117 @@
+{
+  "product": {
+    "id": 141243,
+    "title": "俺の妹は今日からドS -お、お兄ちゃんなんか、あたしのペットにしてやるんだからっ-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145064398",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145064398.jpg",
+    "manufacturer": "アパタイト",
+    "releaseDate": "2019-02-28",
+    "listPrice": 2200,
+    "modelNumber": "APT-129",
+    "category": "アダルト Windows Windows 10",
+    "details": {
+      "管理番号": "中古 ：145064398001",
+      "メーカー": "アパタイト",
+      "発売日": "2019/02/28",
+      "定価": "2,200円",
+      "型番": "APT-129",
+      "原画": "urute",
+      "シナリオ": "黒瀧糸由",
+      "声優": "四ノ宮ひな",
+      "カテゴリ": "アダルト Windows Windows 10",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1280,
+    "latestRegularSalePrice": 1280,
+    "latestBuyPrice": 700,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-02T11:36:08.488Z"
+  },
+  "histories": [
+    {
+      "id": 141257,
+      "productId": 141243,
+      "salePrice": 1280,
+      "regularSalePrice": 1280,
+      "buyPrice": 700,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-02T11:36:08.488Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 453825,
+      "productId": 141243,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1280,
+      "checkedAt": "2026-12-02T11:36:08.000Z"
+    },
+    {
+      "id": 453824,
+      "productId": 141243,
+      "sourceType": "other_shop",
+      "storeName": "ブックメイト★いつでも送料無料・全て研磨済",
+      "condition": "中古PCゲーム（トールケース）",
+      "price": 1500,
+      "checkedAt": "2026-12-02T11:36:08.000Z"
+    },
+    {
+      "id": 453823,
+      "productId": 141243,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋神戸三宮２号店",
+      "condition": "中古",
+      "price": 950,
+      "checkedAt": "2026-12-02T11:36:08.000Z"
+    },
+    {
+      "id": 453822,
+      "productId": 141243,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋神戸三宮２号店",
+      "condition": "中古汚れ等イタミ有り（併売品等理由で品切れの場合あり）",
+      "price": 950,
+      "checkedAt": "2026-12-02T11:36:08.000Z"
+    }
+  ],
+  "otherShopSnapshot": {
+    "productCode": "145064398",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145064398",
+    "capturedAt": "2026-12-02T11:36:08.488Z",
+    "items": [
+      {
+        "storeName": "駿河屋神戸三宮２号店",
+        "condition": "中古汚れ等イタミ有り（併売品等理由で品切れの場合あり）",
+        "price": 950
+      },
+      {
+        "storeName": "駿河屋神戸三宮２号店",
+        "condition": "中古",
+        "price": 950
+      },
+      {
+        "storeName": "ブックメイト★いつでも送料無料・全て研磨済",
+        "condition": "中古PCゲーム（トールケース）",
+        "price": 1500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1280
+      }
+    ],
+    "path": "data/other-shops/145064398.json"
+  }
+}

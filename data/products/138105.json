@@ -1,0 +1,103 @@
+{
+  "product": {
+    "id": 138105,
+    "title": "大戦御村正 [豪華限定版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145064634",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145064634.jpg",
+    "manufacturer": "げーせん18",
+    "releaseDate": "2019-05-31",
+    "listPrice": 12980,
+    "modelNumber": "UNA-0521",
+    "category": "アダルト Windows Windows 10",
+    "details": {
+      "管理番号": "中古 ：145064634001",
+      "メーカー": "げーせん18",
+      "発売日": "2019/05/31",
+      "定価": "12,980円",
+      "型番": "UNA-0521",
+      "原画": "株式会社アイテム\n悠樹真琴\nFCT\nGrune\nこうきくう\nカグユヅ\nしーあーる(C.R)\nたー\n原田朋子\n箱ノ山かすむ\n白井勝也\nBLASTBEAT\nすろうす\nエル壱\nぷりん\n某人間\nどあのーぶる\n#ペン\nLibre\n和\n緑色の心臓\n広輪\n泡沫\nウシハシル",
+      "声優": "星一人\n青葉りんご\n猪鹿ちよ\n星鹿りえ\n手塚りょうこ\n霧賀みね\n御苑生メイ\n成瀬未亜\n蓬かすみ\n桜川未央\n宮沢ゆあな\nますおかゆうじ\n越雪光\n夏村伊介\n小次狼\n上田朱音\n中家志穂\n東かりん",
+      "シナリオ": "三家原優人",
+      "カテゴリ": "アダルト Windows Windows 10",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": 2850,
+    "latestRegularSalePrice": 2850,
+    "latestBuyPrice": 1400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-11-28T14:41:33.308Z"
+  },
+  "histories": [
+    {
+      "id": 138119,
+      "productId": 138105,
+      "salePrice": 2850,
+      "regularSalePrice": 2850,
+      "buyPrice": 1400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-11-28T14:41:33.308Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 444450,
+      "productId": 138105,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2850,
+      "checkedAt": "2026-11-28T14:41:33.000Z"
+    },
+    {
+      "id": 444449,
+      "productId": 138105,
+      "sourceType": "other_shop",
+      "storeName": "ブックエコ浅川店",
+      "condition": "中古発送遅延中 展示品のため外箱を中心に色あせや痛み有り",
+      "price": 2925,
+      "checkedAt": "2026-11-28T14:41:33.000Z"
+    },
+    {
+      "id": 444448,
+      "productId": 138105,
+      "sourceType": "other_shop",
+      "storeName": "ブックエコ浅川店",
+      "condition": "中古",
+      "price": 2850,
+      "checkedAt": "2026-11-28T14:41:33.000Z"
+    }
+  ],
+  "otherShopSnapshot": {
+    "productCode": "145064634",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145064634",
+    "capturedAt": "2026-11-28T14:41:33.308Z",
+    "items": [
+      {
+        "storeName": "ブックエコ浅川店",
+        "condition": "中古",
+        "price": 2850
+      },
+      {
+        "storeName": "ブックエコ浅川店",
+        "condition": "中古発送遅延中 展示品のため外箱を中心に色あせや痛み有り",
+        "price": 2925
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2850
+      }
+    ],
+    "path": "data/other-shops/145064634.json"
+  }
+}

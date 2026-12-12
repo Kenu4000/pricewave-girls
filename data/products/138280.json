@@ -1,0 +1,131 @@
+{
+  "product": {
+    "id": 138280,
+    "title": "Figurehead [初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145015421",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145015421.jpg",
+    "manufacturer": "STRONGER",
+    "releaseDate": "2007-04-06",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145015421001",
+      "メーカー": "STRONGER",
+      "発売日": "2007/04/06",
+      "定価": "9,680円",
+      "キャラクターデザイン": "高村和宏",
+      "音楽": "葉山宏治",
+      "主題歌/声優": "榊原ゆい",
+      "声優": "どてら4号\n北都南\n深井晴花\n金田まひる\n桜坂かい\nヘルシー太郎\n比留間京之介\n鳩マン軍曹\n青山ゆかり\n本山美奈\n堀川忍\n木村あやか\n岩田由貴\n風音\n海原エレナ\nもぐら\nしゃぶ太郎\n大河内徹\n丈隆志\n山口るな\n一一",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": 950,
+    "latestRegularSalePrice": 950,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-11-28T14:42:40.583Z"
+  },
+  "histories": [
+    {
+      "id": 138294,
+      "productId": 138280,
+      "salePrice": 950,
+      "regularSalePrice": 950,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-11-28T14:42:40.583Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 444719,
+      "productId": 138280,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 950,
+      "checkedAt": "2026-11-28T14:42:41.000Z"
+    },
+    {
+      "id": 444718,
+      "productId": 138280,
+      "sourceType": "other_shop",
+      "storeName": "りあらいず",
+      "condition": "中古",
+      "price": 1999,
+      "checkedAt": "2026-11-28T14:42:41.000Z"
+    },
+    {
+      "id": 444717,
+      "productId": 138280,
+      "sourceType": "other_shop",
+      "storeName": "PCゲームショップ フォーエバー",
+      "condition": "中古/未開封品（状態に難有）",
+      "price": 1680,
+      "checkedAt": "2026-11-28T14:42:41.000Z"
+    },
+    {
+      "id": 444716,
+      "productId": 138280,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋神戸兵庫駅前店",
+      "condition": "中古",
+      "price": 605,
+      "checkedAt": "2026-11-28T14:42:41.000Z"
+    },
+    {
+      "id": 444715,
+      "productId": 138280,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋神戸兵庫駅前店",
+      "condition": "中古箱不備（小）（汚れ等イタミ有り） （品切れの場合あり）",
+      "price": 605,
+      "checkedAt": "2026-11-28T14:42:41.000Z"
+    }
+  ],
+  "otherShopSnapshot": {
+    "productCode": "145015421",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145015421",
+    "capturedAt": "2026-11-28T14:42:40.583Z",
+    "items": [
+      {
+        "storeName": "駿河屋神戸兵庫駅前店",
+        "condition": "中古箱不備（小）（汚れ等イタミ有り） （品切れの場合あり）",
+        "price": 605
+      },
+      {
+        "storeName": "駿河屋神戸兵庫駅前店",
+        "condition": "中古",
+        "price": 605
+      },
+      {
+        "storeName": "PCゲームショップ フォーエバー",
+        "condition": "中古/未開封品（状態に難有）",
+        "price": 1680
+      },
+      {
+        "storeName": "りあらいず",
+        "condition": "中古",
+        "price": 1999
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 950
+      }
+    ],
+    "path": "data/other-shops/145015421.json"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "product": {
+    "id": 138077,
+    "title": "ドカイチャ!! ラブピカルポッピー! [初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145082476",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145082476.jpg",
+    "manufacturer": "SMEE",
+    "releaseDate": "2024-12-20",
+    "listPrice": 7194,
+    "modelNumber": null,
+    "category": "アダルト Windows Windows 11",
+    "details": {
+      "管理番号": "中古 ：145082476001",
+      "メーカー": "SMEE",
+      "発売日": "2024/12/20",
+      "定価": "7,194円",
+      "原画": "はなまる",
+      "SD原画": "飴乃あめ",
+      "シナリオ": "中島大河\nSMEE\n七央結日\n水瀬拓未",
+      "音楽": "SONO MAKERS",
+      "ディレクター": "宅本うと",
+      "プロデューサー": "亜佐美晶",
+      "声優": "蒼乃むすび\n猫田みけ\n森谷こころ\n葉月ひかり\n原ぽぽ子\n月白まひる",
+      "カテゴリ": "アダルト Windows Windows 11",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": 2950,
+    "latestRegularSalePrice": 2950,
+    "latestBuyPrice": 2000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-11-28T14:41:22.280Z"
+  },
+  "histories": [
+    {
+      "id": 138091,
+      "productId": 138077,
+      "salePrice": 2950,
+      "regularSalePrice": 2950,
+      "buyPrice": 2000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-11-28T14:41:22.280Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 444386,
+      "productId": 138077,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2950,
+      "checkedAt": "2026-11-28T14:41:23.000Z"
+    },
+    {
+      "id": 444385,
+      "productId": 138077,
+      "sourceType": "other_shop",
+      "storeName": "ブックメイト★いつでも送料無料・全て研磨済",
+      "condition": "中古PCゲーム（トールケース）",
+      "price": 2980,
+      "checkedAt": "2026-11-28T14:41:23.000Z"
+    },
+    {
+      "id": 444384,
+      "productId": 138077,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋 室蘭弥生店",
+      "condition": "中古",
+      "price": 2180,
+      "checkedAt": "2026-11-28T14:41:23.000Z"
+    }
+  ],
+  "otherShopSnapshot": {
+    "productCode": "145082476",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145082476",
+    "capturedAt": "2026-11-28T14:41:22.280Z",
+    "items": [
+      {
+        "storeName": "駿河屋 室蘭弥生店",
+        "condition": "中古",
+        "price": 2180
+      },
+      {
+        "storeName": "ブックメイト★いつでも送料無料・全て研磨済",
+        "condition": "中古PCゲーム（トールケース）",
+        "price": 2980
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2950
+      }
+    ],
+    "path": "data/other-shops/145082476.json"
+  }
+}

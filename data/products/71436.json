@@ -1,0 +1,153 @@
+{
+  "product": {
+    "id": 71436,
+    "title": "そらふね",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145020634",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145020634.jpg",
+    "manufacturer": "だんでらいおん",
+    "releaseDate": "2009-09-18",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "category": "アダルト Windows Windows Vista",
+    "details": {
+      "管理番号": "145020634",
+      "メーカー": "だんでらいおん",
+      "発売日": "2009/09/18",
+      "定価": "9,680円",
+      "原画": "いせのやじん\n松乃かねる",
+      "シナリオ": "玉沢円",
+      "声優": "宮沢ゆあな\nかわしまりの\n青葉りんご\n大波こなみ\n中瀬ひな\nまきいづみ",
+      "カテゴリ": "アダルト Windows Windows Vista",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": null,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-11-29T16:03:06.697Z"
+  },
+  "histories": [
+    {
+      "id": 71450,
+      "productId": 71436,
+      "salePrice": 1000,
+      "regularSalePrice": 1000,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": "PCゲーム（ゲームディスクのみ）",
+      "conditionRank": "B",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-09-02T21:37:50.391Z"
+    },
+    {
+      "id": 84372,
+      "productId": 71436,
+      "salePrice": 1000,
+      "regularSalePrice": 1000,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": "PCゲーム（ゲームディスクのみ）",
+      "conditionRank": "B",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-09-10T05:15:49.817Z"
+    },
+    {
+      "id": 100814,
+      "productId": 71436,
+      "salePrice": 1000,
+      "regularSalePrice": 1000,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": "PCゲーム（ゲームディスクのみ）",
+      "conditionRank": "B",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-09-29T16:02:55.547Z"
+    },
+    {
+      "id": 112512,
+      "productId": 71436,
+      "salePrice": 1000,
+      "regularSalePrice": 1000,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": "PCゲーム（ゲームディスクのみ）",
+      "conditionRank": "B",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-10-16T12:15:36.218Z"
+    },
+    {
+      "id": 124615,
+      "productId": 71436,
+      "salePrice": 1000,
+      "regularSalePrice": 1000,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": "PCゲーム（ゲームディスクのみ）",
+      "conditionRank": "B",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-11-04T16:02:41.959Z"
+    },
+    {
+      "id": 139622,
+      "productId": 71436,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": null,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-11-29T16:03:06.697Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 449241,
+      "productId": 71436,
+      "sourceType": "other_shop",
+      "storeName": "ブックメイト★いつでも送料無料・全て研磨済",
+      "condition": "中古PCゲーム（ゲームディスクのみ）",
+      "price": 1000,
+      "checkedAt": "2026-11-29T16:03:07.000Z"
+    },
+    {
+      "id": 449240,
+      "productId": 71436,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋千葉中央店",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-11-29T16:03:07.000Z"
+    }
+  ],
+  "otherShopSnapshot": {
+    "productCode": "145020634",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145020634",
+    "capturedAt": "2026-11-29T16:03:06.697Z",
+    "items": [
+      {
+        "storeName": "駿河屋千葉中央店",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "ブックメイト★いつでも送料無料・全て研磨済",
+        "condition": "中古PCゲーム（ゲームディスクのみ）",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145020634.json"
+  }
+}

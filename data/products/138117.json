@@ -1,0 +1,131 @@
+{
+  "product": {
+    "id": 138117,
+    "title": "まおてん [初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145061186",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145061186.jpg",
+    "manufacturer": "CandySoft",
+    "releaseDate": "2018-06-29",
+    "listPrice": 10978,
+    "modelNumber": "INH-386",
+    "category": "アダルト Windows Windows 10",
+    "details": {
+      "管理番号": "中古 ：145061186001",
+      "メーカー": "CandySoft",
+      "発売日": "2018/06/29",
+      "定価": "10,978円",
+      "型番": "INH-386",
+      "原画": "天海雪乃",
+      "シナリオ": "さかき傘",
+      "声優": "夢野ぼたん\n花澤さくら\n桃井いちご\n御苑生メイ\n遥そら\n桜川未央\n広深香菜\n蒼樹勇人",
+      "カテゴリ": "アダルト Windows Windows 10",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": 2150,
+    "latestRegularSalePrice": 2150,
+    "latestBuyPrice": 1000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-11-28T14:41:38.711Z"
+  },
+  "histories": [
+    {
+      "id": 138131,
+      "productId": 138117,
+      "salePrice": 2150,
+      "regularSalePrice": 2150,
+      "buyPrice": 1000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-11-28T14:41:38.711Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 444455,
+      "productId": 138117,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2150,
+      "checkedAt": "2026-11-28T14:41:38.000Z"
+    },
+    {
+      "id": 444454,
+      "productId": 138117,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋ＭＥＧＡドン・キホーテ ラパーク宇都宮店",
+      "condition": "中古",
+      "price": 2211,
+      "checkedAt": "2026-11-28T14:41:38.000Z"
+    },
+    {
+      "id": 444453,
+      "productId": 138117,
+      "sourceType": "other_shop",
+      "storeName": "ブックマーケット福島北店 Supported by 駿河屋",
+      "condition": "中古",
+      "price": 2011,
+      "checkedAt": "2026-11-28T14:41:38.000Z"
+    },
+    {
+      "id": 444452,
+      "productId": 138117,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋秋葉原本館",
+      "condition": "中古",
+      "price": 1600,
+      "checkedAt": "2026-11-28T14:41:38.000Z"
+    },
+    {
+      "id": 444451,
+      "productId": 138117,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋 本店 ゲーム館",
+      "condition": "中古",
+      "price": 1512,
+      "checkedAt": "2026-11-28T14:41:38.000Z"
+    }
+  ],
+  "otherShopSnapshot": {
+    "productCode": "145061186",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145061186",
+    "capturedAt": "2026-11-28T14:41:38.711Z",
+    "items": [
+      {
+        "storeName": "駿河屋 本店 ゲーム館",
+        "condition": "中古",
+        "price": 1512
+      },
+      {
+        "storeName": "駿河屋秋葉原本館",
+        "condition": "中古",
+        "price": 1600
+      },
+      {
+        "storeName": "ブックマーケット福島北店 Supported by 駿河屋",
+        "condition": "中古",
+        "price": 2011
+      },
+      {
+        "storeName": "駿河屋ＭＥＧＡドン・キホーテ ラパーク宇都宮店",
+        "condition": "中古",
+        "price": 2211
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2150
+      }
+    ],
+    "path": "data/other-shops/145061186.json"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "product": {
+    "id": 144198,
+    "title": "魔法少女えれな ー肉姦淫獄の果てにー",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145035416",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145035416.jpg",
+    "manufacturer": "わるきゅ～れ",
+    "releaseDate": "2012-11-30",
+    "listPrice": 2200,
+    "modelNumber": "VAL-014",
+    "category": "アダルト Windows Windows Vista",
+    "details": {
+      "管理番号": "中古 ：145035416001",
+      "メーカー": "わるきゅ～れ",
+      "発売日": "2012/11/30",
+      "定価": "2,200円",
+      "型番": "VAL-014",
+      "原画": "ぽてころ",
+      "シナリオ": "プラネットリング\n和知まどか",
+      "声優": "ダイナマイト亜美\n青葉りんご\nヒマリ",
+      "カテゴリ": "アダルト Windows Windows Vista",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1650,
+    "latestRegularSalePrice": 1650,
+    "latestBuyPrice": 600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-05T13:00:36.886Z"
+  },
+  "histories": [
+    {
+      "id": 144212,
+      "productId": 144198,
+      "salePrice": 1650,
+      "regularSalePrice": 1650,
+      "buyPrice": 600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-05T13:00:36.886Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 463379,
+      "productId": 144198,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1650,
+      "checkedAt": "2026-12-05T13:00:37.000Z"
+    },
+    {
+      "id": 463378,
+      "productId": 144198,
+      "sourceType": "other_shop",
+      "storeName": "リサイクルのプリマベーラ",
+      "condition": "中古通常",
+      "price": 1976,
+      "checkedAt": "2026-12-05T13:00:37.000Z"
+    },
+    {
+      "id": 463377,
+      "productId": 144198,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋南瀬名店",
+      "condition": "中古",
+      "price": 1511,
+      "checkedAt": "2026-12-05T13:00:37.000Z"
+    },
+    {
+      "id": 463376,
+      "productId": 144198,
+      "sourceType": "other_shop",
+      "storeName": "ブックマーケットうねめ通り店 Supported by 駿河屋・買取センター",
+      "condition": "中古",
+      "price": 1511,
+      "checkedAt": "2026-12-05T13:00:37.000Z"
+    }
+  ],
+  "otherShopSnapshot": {
+    "productCode": "145035416",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145035416",
+    "capturedAt": "2026-12-05T13:00:36.886Z",
+    "items": [
+      {
+        "storeName": "ブックマーケットうねめ通り店 Supported by 駿河屋・買取センター",
+        "condition": "中古",
+        "price": 1511
+      },
+      {
+        "storeName": "駿河屋南瀬名店",
+        "condition": "中古",
+        "price": 1511
+      },
+      {
+        "storeName": "リサイクルのプリマベーラ",
+        "condition": "中古通常",
+        "price": 1976
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1650
+      }
+    ],
+    "path": "data/other-shops/145035416.json"
+  }
+}

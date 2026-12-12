@@ -1,0 +1,132 @@
+{
+  "product": {
+    "id": 113511,
+    "title": "秋のうららの ～あかね色商店街～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145015302",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145015302.jpg",
+    "manufacturer": "ブルームハンドル",
+    "releaseDate": "2007-01-26",
+    "listPrice": 9680,
+    "modelNumber": "BH-102",
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145015302001",
+      "メーカー": "ブルームハンドル",
+      "発売日": "2007/01/26",
+      "定価": "9,680円",
+      "型番": "BH-102",
+      "原画": "ぺこ",
+      "シナリオ": "佐野晋一郎",
+      "声優": "木林伊蔵\n春奈有美\n秋月まい\n羽里さつき\n五行なずな\n和泉あやか\n川杉昇\n吉良覇守\n萌里まる子\n金拓\n霧雨一海\n村瀬龍作",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveCondition": "箱・ジャケット・ケース不備（中）",
+      "__pricewaveConditionRank": "B",
+      "__pricewaveTimeSale": "false",
+      "__pricewaveCrawlSourceUrl": "https://www.suruga-ya.jp/product/detail/145015302?branch_number=0003"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": 1400,
+    "latestRegularSalePrice": 1400,
+    "latestBuyPrice": 900,
+    "stockStatus": "in_stock",
+    "condition": "箱・ジャケット・ケース不備（中）",
+    "conditionRank": "B",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-02T11:18:48.615Z"
+  },
+  "histories": [
+    {
+      "id": 113525,
+      "productId": 113511,
+      "salePrice": 1450,
+      "regularSalePrice": 1450,
+      "buyPrice": 800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-10-16T12:29:53.907Z"
+    },
+    {
+      "id": 127321,
+      "productId": 113511,
+      "salePrice": 1250,
+      "regularSalePrice": 1250,
+      "buyPrice": 900,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-11-08T16:00:50.945Z"
+    },
+    {
+      "id": 140510,
+      "productId": 113511,
+      "salePrice": 1400,
+      "regularSalePrice": 1400,
+      "buyPrice": 900,
+      "stockStatus": "in_stock",
+      "condition": "箱・ジャケット・ケース不備（中）",
+      "conditionRank": "B",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-02T11:18:48.615Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 451720,
+      "productId": 113511,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・ジャケット・ケース不備（中）",
+      "price": 1400,
+      "checkedAt": "2026-12-02T11:18:48.000Z"
+    },
+    {
+      "id": 451719,
+      "productId": 113511,
+      "sourceType": "other_shop",
+      "storeName": "バリQ古河ホビー館 Supported by 駿河屋",
+      "condition": "中古箱・ジャケット・ケース不備（中）",
+      "price": 1250,
+      "checkedAt": "2026-12-02T11:18:48.000Z"
+    },
+    {
+      "id": 451718,
+      "productId": 113511,
+      "sourceType": "other_shop",
+      "storeName": "バリQ古河ホビー館 Supported by 駿河屋",
+      "condition": "中古通常",
+      "price": 1250,
+      "checkedAt": "2026-12-02T11:18:48.000Z"
+    }
+  ],
+  "otherShopSnapshot": {
+    "productCode": "145015302",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145015302",
+    "capturedAt": "2026-12-02T11:18:48.615Z",
+    "items": [
+      {
+        "storeName": "バリQ古河ホビー館 Supported by 駿河屋",
+        "condition": "中古通常",
+        "price": 1250
+      },
+      {
+        "storeName": "バリQ古河ホビー館 Supported by 駿河屋",
+        "condition": "中古箱・ジャケット・ケース不備（中）",
+        "price": 1250
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・ジャケット・ケース不備（中）",
+        "price": 1400
+      }
+    ],
+    "path": "data/other-shops/145015302.json"
+  }
+}
