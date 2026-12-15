@@ -51,3 +51,26 @@ test("quiz uses brand or release year as a single hint", () => {
   assert.equal(quiz.isCorrect("作品", {title: "作品 EDITION"}), false);
   assert.equal(quiz.uniquePool([product(1, 1, "グリーングリーン"), product(2, 1, "グリーングリーン OVERDRIVE EDITION")], "easy").length, 1);
 });
+
+test("quiz accepts omitted delimited subtitles but rejects sequel numbers and arbitrary prefixes", () => {
+  assert.equal(quiz.isCorrect("顔のない月", {title: "顔のない月-待宵の双椿- [初回限定版]"}), true);
+  assert.equal(quiz.isCorrect("顔のない月 待宵の双椿", {title: "顔のない月-待宵の双椿- [初回限定版]"}), true);
+  assert.equal(quiz.isCorrect("顔のない月", {title: "顔のない月 ～待宵の双椿～"}), true);
+  assert.equal(quiz.isCorrect("顔のない月", {title: "顔のない月：待宵の双椿"}), true);
+  assert.equal(quiz.isCorrect("顔のない月", {title: "顔のない月 - 待宵の双椿"}), true);
+  assert.equal(quiz.isCorrect("顔のない", {title: "顔のない月-待宵の双椿-"}), false);
+  assert.equal(quiz.isCorrect("顔のない月-別の副題-", {title: "顔のない月-待宵の双椿-"}), false);
+  assert.equal(quiz.isCorrect("作品", {title: "作品2 - 副題 -"}), false);
+  assert.equal(quiz.isCorrect("作品", {title: "作品-2-"}), false);
+  assert.equal(quiz.isCorrect("作品", {title: "作品 - II -"}), false);
+  assert.equal(quiz.isCorrect("作品", {title: "作品：第2章"}), false);
+  assert.equal(quiz.isCorrect("作品", {title: "作品 - Episode 2 -"}), false);
+  assert.equal(quiz.isCorrect("作品", {title: "作品-別作品"}), false);
+  assert.equal(quiz.isCorrect("グリーングリーン", {title: "グリーングリーン OVERDRIVE EDITION"}), true);
+  assert.equal(quiz.isCorrect("グリーングリーン", {title: "グリーングリーン2"}), false);
+  assert.equal(quiz.isCorrect("グリーングリーン", {title: "グリーングリーン 別の物語"}), false);
+  assert.equal(quiz.isCorrect("Fate", {title: "Fate/stay night"}), false);
+  assert.equal(quiz.isCorrect("CLANNAD", {title: "CLANNAD FULL VOICE"}), false);
+  assert.equal(quiz.isCorrect("Kanon", {title: "Windowsソフト Kanon [Limited Edition]"}), true);
+  assert.equal(quiz.isCorrect("作品", {title: "作品 - Little Story -"}), true);
+});
