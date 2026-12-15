@@ -33,7 +33,29 @@ function baseTitle(value){
 }
 function normalize(v){return String(v??'').normalize('NFKC').toLowerCase().replace(/[\u30a1-\u30f6]/gu,c=>String.fromCharCode(c.charCodeAt(0)-0x60)).replace(/[\p{P}\p{S}\s]/gu,'');}
 function key(v){return normalize(baseTitle(v));}
-function isCorrect(input,p){return !!key(input)&&(key(input)===key(p.title)||normalize(input)===normalize(p.title));}
+// A delimited subtitle may be omitted, but never accept arbitrary prefixes.
+function mainTitleKey(value){
+  const title=baseTitle(value);
+  const match=/^(.+?)\s*([-‐‑‒–—―−~〜～:：])\s*(.+?)\s*([-‐‑‒–—―−~〜～])?$/u.exec(title);
+  if(!match)return '';
+  const [,main,separator,subtitle,closing]=match;
+  const dash=/^[-‐‑‒–—―−]$/u, wave=/^[~〜～]$/u;
+  // Dashes and waves must wrap the subtitle or be spaced separators.
+  if(dash.test(separator)||wave.test(separator)){
+    const paired=closing&&(dash.test(separator)?dash.test(closing):wave.test(closing));
+    const spaced=/\s[-‐‑‒–—―−~〜～]\s/u.test(title);
+    if(!paired&&!spaced)return '';
+  }
+  // Numeric/Roman sequel markers cannot be discarded.
+  if(/^(?:[0-9]+|[IVXLCDM]+(?=$|[\s:：\-~〜～]))/iu.test(subtitle))return '';
+  if(/^(?:[一二三四五六七八九十]+(?:章|部|作)|第\s*[0-9一二三四五六七八九十]+|(?:episode|chapter|part|vol(?:ume)?)\s*\.?\s*[0-9IVX])/iu.test(subtitle))return '';
+  const result=normalize(main);
+  return result.length>=2?result:'';
+}
+function isCorrect(input,p){
+  const answer=key(input);
+  return !!answer&&(answer===key(p.title)||normalize(input)===normalize(p.title)||answer===mainTitleKey(p.title));
+}
 function eligible(products,mode){return products.filter(p=>p&&Number.isSafeInteger(p.id)&&PERIODS[mode]?.includes(p.crawlIntervalDays)&&typeof p.imageUrl==='string'&&/^https?:\/\/[^/\s]+/i.test(p.imageUrl)&&key(p.title));}
 function uniquePool(products,mode,random=Math.random){
   const a=eligible(products,mode);for(let i=a.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}
