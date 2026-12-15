@@ -34,3 +34,20 @@ test("quiz uses brand or release year as a single hint", () => {
   assert.equal(quiz.hintFor({releaseDate: "1999/01/01"}), "発売年：1999年");
   assert.equal(quiz.hintFor({}), "ヒント情報なし");
 });
+
+ test("quiz accepts edition names without accepting sequels or arbitrary subtitles", () => {
+  assert.equal(quiz.isCorrect("グリーングリーン", {title: "グリーングリーン OVERDRIVE EDITION"}), true);
+  assert.equal(quiz.isCorrect("グリーングリーン", {title: "グリーングリーン OVERDRIVE EDITION 初回版"}), true);
+  assert.equal(quiz.isCorrect("グリーングリーン OVERDRIVE EDITION", {title: "グリーングリーン"}), true);
+  assert.equal(quiz.isCorrect("グリーングリーン", {title: "グリーングリーン2"}), false);
+  assert.equal(quiz.isCorrect("グリーングリーン", {title: "グリーングリーン2 OVERDRIVE EDITION"}), false);
+  assert.equal(quiz.isCorrect("グリーングリーン", {title: "グリーングリーン 別の物語"}), false);
+  assert.equal(quiz.isCorrect("Kanon", {title: "Windowsソフト Kanon [Limited Edition]"}), true);
+  assert.equal(quiz.isCorrect("CLANNAD", {title: "CLANNAD FULL VOICE"}), false);
+  assert.equal(quiz.isCorrect("Kanon", {title: "Kanon 通常版"}), true);
+  assert.equal(quiz.isCorrect("作品", {title: "作品 [Special Edition]"}), true);
+  assert.equal(quiz.isCorrect("作品", {title: "作品 DELUXE EDITION"}), true);
+  assert.equal(quiz.isCorrect("作品", {title: "作品 [Collector's Edition]"}), true);
+  assert.equal(quiz.isCorrect("作品", {title: "作品 EDITION"}), false);
+  assert.equal(quiz.uniquePool([product(1, 1, "グリーングリーン"), product(2, 1, "グリーングリーン OVERDRIVE EDITION")], "easy").length, 1);
+});
