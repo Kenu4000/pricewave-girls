@@ -27,7 +27,9 @@ function baseTitle(value){
   s=s.replace(/^(?:Windows|Macintosh|Mac(?:\s*OS)?|PC[- ]?98|X68000|FM[- ]?TOWNS|MS[- ]?DOS|DOS|PCゲーム).{0,90}?ソフト[\s　]+/iu,'');
   s=s.replace(/[\s　]*[\[(【「（]?(?:状態[：:]?\s*ランク[ABCS]|ランク[ABCS])[\])】」）]?$/iu,'');
   const edition=/[\s　]*[\[(【「（]?(?:初回限定版|初回生産限定版|初回特典版|初回版|通常版|限定版|特装版|豪華版|廉価版|普及版|再販版|パッケージ版|DVD-ROM版|CD-ROM版|DVD版|CD版)[\])】」）]?$/iu;
-  let before;do{before=s;s=s.replace(edition,'').trim();}while(before!==s);return s;
+  // Strip only explicit edition markers, not arbitrary subtitles or sequel numbers.
+  const englishEdition=/(?:[\s　]+|[\[(【「（]\s*)(?:(?:OVERDRIVE|STANDARD|LIMITED|FIRST(?:\s+PRESS)?|COLLECTOR['’]?S|SPECIAL|DELUXE|PREMIUM|COMPLETE|REMASTERED|ANNIVERSARY|BUDGET|DVD|CD|PACKAGE)\s+EDITION|(?:DVD|CD)(?:-ROM)?\s+VERSION)[\s　]*[\])】」）]?$/iu;
+  let before;do{before=s;s=s.replace(edition,'').replace(englishEdition,'').trim();}while(before!==s);return s;
 }
 function normalize(v){return String(v??'').normalize('NFKC').toLowerCase().replace(/[\u30a1-\u30f6]/gu,c=>String.fromCharCode(c.charCodeAt(0)-0x60)).replace(/[\p{P}\p{S}\s]/gu,'');}
 function key(v){return normalize(baseTitle(v));}
@@ -69,7 +71,7 @@ async function nextQuestion(){
 function reveal(guess,skip=false){
   if(!playing||!current||done)return;done=true;const ok=!skip&&isCorrect(guess,current);answered++;if(ok){correct++;score+=hinted?50:100;}
   controls(false);$('mosaic').hidden=true;$('original').src=loadedImage.src;$('original').hidden=false;
-  $('feedback').className='result '+(ok?'ok':'ng');$('feedback').textContent=(ok?'正解！':skip?'降参':'不正解')+'　正解：'+baseTitle(current.title)+(ok?'（+'+(hinted?50:100)+' pt）':'');
+  $('feedback').className='result '+(ok?'ok':'ng');$('feedback').textContent=(ok?'正解！':skip?'降参':'不正解')+'　正解：'+current.title+(ok?'（+'+(hinted?50:100)+' pt）':'');
   $('detail').href=document.body.dataset.detail+encodeURIComponent(current.id);$('detail').hidden=false;
   $('score').textContent=score+' pt';$('next').textContent=answered>=target||!deck.length?'結果を見る':'次の問題';$('next').hidden=false;
 }
