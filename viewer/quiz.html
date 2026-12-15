@@ -25,6 +25,8 @@ const QUESTION_COUNT=10,MOSAIC_WIDTH=64;
 function baseTitle(value){
   let s=String(value??'').normalize('NFKC').trim();
   s=s.replace(/^(?:Windows|Macintosh|Mac(?:\s*OS)?|PC[- ]?98|X68000|FM[- ]?TOWNS|MS[- ]?DOS|DOS|PCゲーム).{0,90}?ソフト[\s　]+/iu,'');
+  // Numbered reissue labels are catalog metadata, not the game's title.
+  s=s.replace(/^(?:[\[(【]\s*)?(?:liar[\s\-‐‑–—]?soft\s+selection|ライアー(?:ソフト)?[\s・\-]*セレクション)\s*(?:no\.?\s*|vol\.?\s*|#\s*)?\d+\s*(?:[\])】]\s*|[:：]\s*|[\s　]+)(?=\S)/iu,'');
   s=s.replace(/[\s　]*[\[(【「（]?(?:状態[：:]?\s*ランク[ABCS]|ランク[ABCS])[\])】」）]?$/iu,'');
   const edition=/[\s　]*[\[(【「（]?(?:初回限定版|初回生産限定版|初回特典版|初回版|通常版|限定版|特装版|豪華版|廉価版|普及版|再販版|パッケージ版|DVD-ROM版|CD-ROM版|DVD版|CD版)[\])】」）]?$/iu;
   // Strip only explicit edition markers, not arbitrary subtitles or sequel numbers.
