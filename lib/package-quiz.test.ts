@@ -1,0 +1,36 @@
+import { readFileSync } from "node:fs";
+import assert from "node:assert/strict";
+import test from "node:test";
+
+const html = readFileSync(new URL("../viewer/quiz.html", import.meta.url), "utf8");
+const script = html.match(/<script>([\s\S]*?)<\/script>/)?.[1];
+if (!script) throw new Error("Missing quiz script");
+const quiz = new Function(script + "\nreturn { eligible, uniquePool, isCorrect, hintFor, mosaicSize };")();
+const product = (id: number, crawlIntervalDays: number | null, title = "作品" + id, imageUrl = "https://example.com/" + id + ".jpg") => ({ id, crawlIntervalDays, title, imageUrl });
+
+test("quiz difficulty includes only the specified cumulative crawl periods", () => {
+  const rows = [1, 2, 3, 7, 14, 30, null, 0, 4].map((days, i) => product(i + 1, days));
+  for (const [mode, expected] of [["easy", [1, 2, 3]], ["normal", [1, 2, 3, 7]], ["hard", [1, 2, 3, 7, 14]]]) {
+    assert.deepEqual(quiz.eligible(rows, mode).map((p: ReturnType<typeof product>) => p.crawlIntervalDays), expected);
+  }
+  assert.equal(quiz.eligible([product(1, 1, "作品", "")], "easy").length, 0);
+});
+test("quiz deduplicates equivalent titles and identical images", () => {
+  assert.equal(quiz.uniquePool([product(1, 1, "同じ作品 初回版"), product(2, 3, "同じ作品 通常版")], "easy").length, 1);
+  assert.equal(quiz.uniquePool([product(1, 1), product(2, 1, "別作品", "https://example.com/1.jpg")], "easy").length, 1);
+});
+test("quiz accepts normalized exact titles, not partial matches", () => {
+  assert.equal(quiz.isCorrect("Ｋａｎｏｎ", {title: "Windowsソフト Kanon 初回版"}), true);
+  assert.equal(quiz.isCorrect("ひらがな", {title: "ヒラガナ"}), true);
+  assert.equal(quiz.isCorrect("作品", {title: "作品2"}), false);
+  assert.equal(quiz.isCorrect("", {title: "作品2"}), false);
+});
+test("quiz keeps mosaic width 64 and preserves aspect ratio", () => {
+  assert.deepEqual(quiz.mosaicSize(100, 200), {width: 64, height: 128});
+  assert.deepEqual(quiz.mosaicSize(200, 100), {width: 64, height: 32});
+});
+test("quiz uses brand or release year as a single hint", () => {
+  assert.equal(quiz.hintFor({manufacturer: "Key", releaseDate: "1999"}), "ブランド：Key");
+  assert.equal(quiz.hintFor({releaseDate: "1999/01/01"}), "発売年：1999年");
+  assert.equal(quiz.hintFor({}), "ヒント情報なし");
+});
