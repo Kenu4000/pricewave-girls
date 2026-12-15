@@ -74,3 +74,18 @@ test("quiz accepts omitted delimited subtitles but rejects sequel numbers and ar
   assert.equal(quiz.isCorrect("Kanon", {title: "Windowsソフト Kanon [Limited Edition]"}), true);
   assert.equal(quiz.isCorrect("作品", {title: "作品 - Little Story -"}), true);
 });
+
+test("quiz strips known numbered reissue collection prefixes before handling subtitles", () => {
+  assert.equal(quiz.isCorrect("腐り姫", {title: "Liar-soft Selection 01 腐り姫-euthanasia-"}), true);
+  assert.equal(quiz.isCorrect("腐り姫 euthanasia", {title: "Liar-soft Selection 01 腐り姫-euthanasia-"}), true);
+  assert.equal(quiz.isCorrect("腐り姫", {title: "Windowsソフト Liar-soft Selection 01 腐り姫-euthanasia- [初回限定版]"}), true);
+  assert.equal(quiz.isCorrect("腐り姫", {title: "[Liar-soft Selection 01] 腐り姫-euthanasia-"}), true);
+  assert.equal(quiz.isCorrect("腐り姫", {title: "ライアーソフト セレクション 01 腐り姫-euthanasia-"}), true);
+  assert.equal(quiz.isCorrect("腐り姫", {title: "LIAR-SOFT SELECTION No.01: 腐り姫-euthanasia-"}), true);
+  assert.equal(quiz.isCorrect("腐り", {title: "Liar-soft Selection 01 腐り姫-euthanasia-"}), false);
+  assert.equal(quiz.isCorrect("腐り姫", {title: "Liar-soft Selection 01 腐り姫2-euthanasia-"}), false);
+  assert.equal(quiz.isCorrect("Liar-soft", {title: "Liar-soft Selection 01 腐り姫-euthanasia-"}), false);
+  assert.equal(quiz.isCorrect("作品", {title: "Other Selection 01 作品"}), false);
+  assert.equal(quiz.isCorrect("作品", {title: "Liar-soft Selection 01 作品2"}), false);
+  assert.equal(quiz.uniquePool([product(1, 1, "腐り姫-euthanasia-"), product(2, 1, "Liar-soft Selection 01 腐り姫-euthanasia-")], "easy").length, 1);
+});
