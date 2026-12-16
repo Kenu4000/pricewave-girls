@@ -1,0 +1,116 @@
+{
+  "product": {
+    "id": 141241,
+    "title": "コイ×ミツ -八重練紗祈と赤い糸の王子様-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145071306",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145071306.jpg",
+    "manufacturer": "とるてそふと",
+    "releaseDate": "2021-04-30",
+    "listPrice": 3080,
+    "modelNumber": null,
+    "category": "アダルト Windows Windows 10",
+    "details": {
+      "管理番号": "中古 ：145071306001",
+      "メーカー": "とるてそふと",
+      "発売日": "2021/04/30",
+      "定価": "3,080円",
+      "原画": "イチリ",
+      "シナリオ": "丸谷秀人",
+      "声優": "杏花\n夏峰いろは\nあじ秋刀魚",
+      "カテゴリ": "アダルト Windows Windows 10",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": 950,
+    "latestRegularSalePrice": 950,
+    "latestBuyPrice": 450,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-02T11:36:08.229Z"
+  },
+  "histories": [
+    {
+      "id": 141255,
+      "productId": 141241,
+      "salePrice": 950,
+      "regularSalePrice": 950,
+      "buyPrice": 450,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-02T11:36:08.229Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 453818,
+      "productId": 141241,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 950,
+      "checkedAt": "2026-12-02T11:36:08.000Z"
+    },
+    {
+      "id": 453817,
+      "productId": 141241,
+      "sourceType": "other_shop",
+      "storeName": "ブックメイト★いつでも送料無料・全て研磨済",
+      "condition": "中古PCゲーム（トールケース）",
+      "price": 1111,
+      "checkedAt": "2026-12-02T11:36:08.000Z"
+    },
+    {
+      "id": 453816,
+      "productId": 141241,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋 本店 ゲーム館",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-02T11:36:08.000Z"
+    },
+    {
+      "id": 453815,
+      "productId": 141241,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋馬渕店",
+      "condition": "中古",
+      "price": 711,
+      "checkedAt": "2026-12-02T11:36:08.000Z"
+    }
+  ],
+  "otherShopSnapshot": {
+    "productCode": "145071306",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145071306",
+    "capturedAt": "2026-12-02T11:36:08.229Z",
+    "items": [
+      {
+        "storeName": "駿河屋馬渕店",
+        "condition": "中古",
+        "price": 711
+      },
+      {
+        "storeName": "駿河屋 本店 ゲーム館",
+        "condition": "中古",
+        "price": 1011
+      },
+      {
+        "storeName": "ブックメイト★いつでも送料無料・全て研磨済",
+        "condition": "中古PCゲーム（トールケース）",
+        "price": 1111
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 950
+      }
+    ],
+    "path": "data/other-shops/145071306.json"
+  }
+}

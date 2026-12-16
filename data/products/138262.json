@@ -1,0 +1,88 @@
+{
+  "product": {
+    "id": 138262,
+    "title": "ママぷりっ!? ～我が家の同棲通信簿～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145018362",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145018362.jpg",
+    "manufacturer": "ゆ～かりそふと",
+    "releaseDate": "2008-08-29",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "category": "アダルト Windows Windows Vista",
+    "details": {
+      "管理番号": "中古 ：145018362001",
+      "メーカー": "ゆ～かりそふと",
+      "発売日": "2008/08/29",
+      "定価": "9,680円",
+      "原画": "今井ハートブレイク",
+      "シナリオ": "iio",
+      "声優": "湖月紅れ葉\n榎津まお\n中瀬ひな\n桃井いちご",
+      "カテゴリ": "アダルト Windows Windows Vista",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1080,
+    "latestRegularSalePrice": 1080,
+    "latestBuyPrice": 450,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-11-28T14:42:34.270Z"
+  },
+  "histories": [
+    {
+      "id": 138276,
+      "productId": 138262,
+      "salePrice": 1080,
+      "regularSalePrice": 1080,
+      "buyPrice": 450,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-11-28T14:42:34.270Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 444698,
+      "productId": 138262,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1080,
+      "checkedAt": "2026-11-28T14:42:34.000Z"
+    },
+    {
+      "id": 444697,
+      "productId": 138262,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋秋葉原本館",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-11-28T14:42:34.000Z"
+    }
+  ],
+  "otherShopSnapshot": {
+    "productCode": "145018362",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145018362",
+    "capturedAt": "2026-11-28T14:42:34.270Z",
+    "items": [
+      {
+        "storeName": "駿河屋秋葉原本館",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1080
+      }
+    ],
+    "path": "data/other-shops/145018362.json"
+  }
+}

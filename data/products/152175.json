@@ -1,0 +1,88 @@
+{
+  "product": {
+    "id": 152175,
+    "title": "オナフォ ～矯正操作で雌に変えてしまうアプリ～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145043925",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145043925.jpg",
+    "manufacturer": "Devil-seal",
+    "releaseDate": "2014-06-13",
+    "listPrice": 2200,
+    "modelNumber": null,
+    "category": "アダルト Windows Windows 7",
+    "details": {
+      "管理番号": "145043925",
+      "メーカー": "Devil-seal",
+      "発売日": "2014/06/13",
+      "定価": "2,200円",
+      "原画": "空維深夜",
+      "シナリオ": "苦花",
+      "声優": "綾瀬あかり\n野中みかん\n森乃泉美",
+      "カテゴリ": "アダルト Windows Windows 7",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 300,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-16T11:54:21.479Z"
+  },
+  "histories": [
+    {
+      "id": 152189,
+      "productId": 152175,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 300,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-16T11:54:21.479Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 487346,
+      "productId": 152175,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1512,
+      "checkedAt": "2026-12-16T11:54:22.000Z"
+    },
+    {
+      "id": 487345,
+      "productId": 152175,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 833,
+      "checkedAt": "2026-12-16T11:54:22.000Z"
+    }
+  ],
+  "otherShopSnapshot": {
+    "productCode": "145043925",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145043925",
+    "capturedAt": "2026-12-16T11:54:21.479Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 833
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1512
+      }
+    ],
+    "path": "data/other-shops/145043925.json"
+  }
+}

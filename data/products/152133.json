@@ -1,0 +1,89 @@
+{
+  "product": {
+    "id": 152133,
+    "title": "ヌキコレvol.38 GEARS of DRAGOON",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145077043",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145077043.jpg",
+    "manufacturer": "ninetail",
+    "releaseDate": "2023-03-31",
+    "listPrice": 3278,
+    "modelNumber": "NC9-0038",
+    "category": "アダルト Windows Windows 11",
+    "details": {
+      "管理番号": "中古 ：145077043001",
+      "メーカー": "ninetail",
+      "発売日": "2023/03/31",
+      "定価": "3,278円",
+      "型番": "NC9-0038",
+      "原画": "金目鯛ぴんく",
+      "シナリオ": "和人\n内山涼介\n青木きりん\nけ~まる",
+      "声優": "笹崎こじろう\n咲ゆたか\n錫宮那由太\n桃也みなみ\n東かりん\n榊木春乃\n大波こなみ\nくわがたみほ\n芦久比剥巳\n御苑生メイ\nももぞの薫\n森野ハイジ\n渋谷ひめ\n中田樹ユロヒカ\n星一人\n有賀桃\n花南",
+      "カテゴリ": "アダルト Windows Windows 11",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": 2200,
+    "latestRegularSalePrice": 2200,
+    "latestBuyPrice": 1200,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-16T11:54:01.433Z"
+  },
+  "histories": [
+    {
+      "id": 152147,
+      "productId": 152133,
+      "salePrice": 2200,
+      "regularSalePrice": 2200,
+      "buyPrice": 1200,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-16T11:54:01.433Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 487304,
+      "productId": 152133,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2200,
+      "checkedAt": "2026-12-16T11:54:03.000Z"
+    },
+    {
+      "id": 487303,
+      "productId": 152133,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1811,
+      "checkedAt": "2026-12-16T11:54:03.000Z"
+    }
+  ],
+  "otherShopSnapshot": {
+    "productCode": "145077043",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145077043",
+    "capturedAt": "2026-12-16T11:54:01.433Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1811
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2200
+      }
+    ],
+    "path": "data/other-shops/145077043.json"
+  }
+}

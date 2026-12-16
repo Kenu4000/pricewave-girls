@@ -1,0 +1,88 @@
+{
+  "product": {
+    "id": 144212,
+    "title": "ひめ恋☆ふぇち恋ーあの娘の性癖に異常アリ!ー",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145025150",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145025150.jpg",
+    "manufacturer": "スワンアイ＋",
+    "releaseDate": "2010-10-29",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "category": "アダルト Windows Windows 7",
+    "details": {
+      "管理番号": "中古 ：145025150001",
+      "メーカー": "スワンアイ＋",
+      "発売日": "2010/10/29",
+      "定価": "9,680円",
+      "原画": "文月紫",
+      "シナリオ": "月待兎\n南条巴",
+      "声優": "桜瀬なゆ\n箱森ゆめ\n相元ゆうき",
+      "カテゴリ": "アダルト Windows Windows 7",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1550,
+    "latestRegularSalePrice": 1550,
+    "latestBuyPrice": 900,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-05T13:00:43.508Z"
+  },
+  "histories": [
+    {
+      "id": 144226,
+      "productId": 144212,
+      "salePrice": 1550,
+      "regularSalePrice": 1550,
+      "buyPrice": 900,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-05T13:00:43.508Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 463393,
+      "productId": 144212,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1550,
+      "checkedAt": "2026-12-05T13:00:44.000Z"
+    },
+    {
+      "id": 463392,
+      "productId": 144212,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋南瀬名店",
+      "condition": "中古",
+      "price": 1211,
+      "checkedAt": "2026-12-05T13:00:44.000Z"
+    }
+  ],
+  "otherShopSnapshot": {
+    "productCode": "145025150",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145025150",
+    "capturedAt": "2026-12-05T13:00:43.508Z",
+    "items": [
+      {
+        "storeName": "駿河屋南瀬名店",
+        "condition": "中古",
+        "price": 1211
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1550
+      }
+    ],
+    "path": "data/other-shops/145025150.json"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "product": {
+    "id": 144209,
+    "title": "蒼穹のソレイユーFULLMETAL EYESー",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145025159",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145025159.jpg",
+    "manufacturer": "SkyFish",
+    "releaseDate": "2011-02-25",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "category": "アダルト Windows Windows 7",
+    "details": {
+      "管理番号": "中古 ：145025159001",
+      "メーカー": "SkyFish",
+      "発売日": "2011/02/25",
+      "定価": "9,680円",
+      "原画": "蔓木鋼音",
+      "シナリオ": "弘森魚\n素浪人",
+      "アーティスト": "いとうかなこ",
+      "声優": "風見健\n上田朱音\n雪村とあ\n香澄りょう\n鈴音華月\n小次狼\n藤森ゆき奈\n青葉りんご\n秋野花\n高槻つばさ\n真木将人\n滝沢アツヤ",
+      "カテゴリ": "アダルト Windows Windows 7",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": 750,
+    "latestRegularSalePrice": 750,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-05T13:00:43.079Z"
+  },
+  "histories": [
+    {
+      "id": 144223,
+      "productId": 144209,
+      "salePrice": 750,
+      "regularSalePrice": 750,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-05T13:00:43.079Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 463387,
+      "productId": 144209,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 750,
+      "checkedAt": "2026-12-05T13:00:43.000Z"
+    },
+    {
+      "id": 463386,
+      "productId": 144209,
+      "sourceType": "other_shop",
+      "storeName": "夢創庫 岸和田店",
+      "condition": "新品未開封品/店舗併売",
+      "price": 1980,
+      "checkedAt": "2026-12-05T13:00:43.000Z"
+    },
+    {
+      "id": 463385,
+      "productId": 144209,
+      "sourceType": "other_shop",
+      "storeName": "PCゲームショップ フォーエバー",
+      "condition": "中古店舗併売品",
+      "price": 780,
+      "checkedAt": "2026-12-05T13:00:43.000Z"
+    },
+    {
+      "id": 463384,
+      "productId": 144209,
+      "sourceType": "other_shop",
+      "storeName": "チャプタースリー【駿河屋_専用在庫／金曜定休】商品価格が計600円までの送料は250円_",
+      "condition": "中古",
+      "price": 345,
+      "checkedAt": "2026-12-05T13:00:43.000Z"
+    },
+    {
+      "id": 463383,
+      "productId": 144209,
+      "sourceType": "other_shop",
+      "storeName": "チャプタースリー【駿河屋_専用在庫／金曜定休】商品価格が計600円までの送料は250円_",
+      "condition": "中古・ディスクのみ出品(ジャケ＆ケース無し)/小傷有",
+      "price": 345,
+      "checkedAt": "2026-12-05T13:00:43.000Z"
+    }
+  ],
+  "otherShopSnapshot": {
+    "productCode": "145025159",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145025159",
+    "capturedAt": "2026-12-05T13:00:43.079Z",
+    "items": [
+      {
+        "storeName": "チャプタースリー【駿河屋_専用在庫／金曜定休】商品価格が計600円までの送料は250円_",
+        "condition": "中古・ディスクのみ出品(ジャケ＆ケース無し)/小傷有",
+        "price": 345
+      },
+      {
+        "storeName": "チャプタースリー【駿河屋_専用在庫／金曜定休】商品価格が計600円までの送料は250円_",
+        "condition": "中古",
+        "price": 345
+      },
+      {
+        "storeName": "PCゲームショップ フォーエバー",
+        "condition": "中古店舗併売品",
+        "price": 780
+      },
+      {
+        "storeName": "夢創庫 岸和田店",
+        "condition": "新品未開封品/店舗併売",
+        "price": 1980
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 750
+      }
+    ],
+    "path": "data/other-shops/145025159.json"
+  }
+}

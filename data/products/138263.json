@@ -1,0 +1,117 @@
+{
+  "product": {
+    "id": 138263,
+    "title": "私立温泉学園～スク水でお風呂に入っちゃダメですか?～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145018391",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145018391.jpg",
+    "manufacturer": "Nail Sharp",
+    "releaseDate": "2008-08-01",
+    "listPrice": 3122,
+    "modelNumber": "NSH-00001",
+    "category": "アダルト Windows Windows Vista",
+    "details": {
+      "管理番号": "中古 ：145018391001",
+      "メーカー": "Nail Sharp",
+      "発売日": "2008/08/01",
+      "定価": "3,122円",
+      "型番": "NSH-00001",
+      "原画": "小沢ひより\n古川れもん\n水原優",
+      "シナリオ": "DEEZ",
+      "声優": "藤邑鈴香\n逢川奈々\n羽高なる\n渋谷ひめ\n岩泉まい\n小倉結衣\n雪都さお梨",
+      "カテゴリ": "アダルト Windows Windows Vista",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 750,
+    "latestRegularSalePrice": 750,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-11-28T14:42:34.309Z"
+  },
+  "histories": [
+    {
+      "id": 138277,
+      "productId": 138263,
+      "salePrice": 750,
+      "regularSalePrice": 750,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-11-28T14:42:34.309Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 444702,
+      "productId": 138263,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 750,
+      "checkedAt": "2026-11-28T14:42:34.000Z"
+    },
+    {
+      "id": 444701,
+      "productId": 138263,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋 本店 ゲーム館",
+      "condition": "中古",
+      "price": 1512,
+      "checkedAt": "2026-11-28T14:42:34.000Z"
+    },
+    {
+      "id": 444700,
+      "productId": 138263,
+      "sourceType": "other_shop",
+      "storeName": "PCゲームショップ フォーエバー",
+      "condition": "中古",
+      "price": 480,
+      "checkedAt": "2026-11-28T14:42:34.000Z"
+    },
+    {
+      "id": 444699,
+      "productId": 138263,
+      "sourceType": "other_shop",
+      "storeName": "PCゲームショップ フォーエバー",
+      "condition": "中古/通常",
+      "price": 480,
+      "checkedAt": "2026-11-28T14:42:34.000Z"
+    }
+  ],
+  "otherShopSnapshot": {
+    "productCode": "145018391",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145018391",
+    "capturedAt": "2026-11-28T14:42:34.309Z",
+    "items": [
+      {
+        "storeName": "PCゲームショップ フォーエバー",
+        "condition": "中古/通常",
+        "price": 480
+      },
+      {
+        "storeName": "PCゲームショップ フォーエバー",
+        "condition": "中古",
+        "price": 480
+      },
+      {
+        "storeName": "駿河屋 本店 ゲーム館",
+        "condition": "中古",
+        "price": 1512
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 750
+      }
+    ],
+    "path": "data/other-shops/145018391.json"
+  }
+}
