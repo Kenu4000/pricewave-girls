@@ -1,3 +1,5 @@
+import { DownloadEditionLinks } from "@/components/DownloadEditionLinks";
+import { readDownloadEdition } from "@/lib/download-edition-snapshot";
 import Link from "next/link";
 import { RelatedProducts } from "@/components/RelatedProducts";
 import { getRelatedProductGroups } from "@/lib/related-products-server";
@@ -212,6 +214,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
   const latestSnapshotAt = currentHistories.at(-1)?.checkedAt ?? null;
   const productDetails = parseProductDetails(product.detailsJson);
   const otherShopSnapshot = await readOtherShopSnapshotData(product.surugayaUrl);
+  const downloadEdition = await readDownloadEdition(product);
 
   const productSeries = findProductSeries(product.title);
   let seriesPriceLines: SeriesPriceLine[] = [];
@@ -356,6 +359,8 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
           />
         </div>
       </section>
+
+      <DownloadEditionLinks edition={downloadEdition} />
 
       <section className="card detail-section">
         <h2>駿河屋の商品詳細情報</h2>

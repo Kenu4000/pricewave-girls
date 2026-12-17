@@ -131,3 +131,9 @@ npm test
 npm run typecheck
 npm run build
 ```
+
+## DL版販売ページ（批評空間連携）
+
+`npm run download:sync` でErogameScapeの公開SQLフォームからカタログを取得し、ローカルの商品名・ブランド・発売日で照合します。通信はページ単位で間隔を空けます。取得失敗時は既存スナップショットを保持します。`--catalog=ファイル.json` を指定すると外部通信なしで同じ形式のカタログJSONを照合できます。
+
+結果は `.pricewave-snapshots/download-editions.json` に保存され、ローカル版の商品詳細に表示されます。Viewerは `npm run viewer:publish` で反映します。DLsite・DMMのデジタル販売区分と商品IDを使用し、Steam IDが取得できる場合はSteamも対象にします。リンク登録なしとDL版不存在は区別し、現在販売中かどうかは検証しません。異なる発売日や曖昧な候補を無理に対応付けないため、未特定の商品が残る場合があります。同期コマンドは価格巡回とは独立して実行します。
