@@ -1,3 +1,5 @@
+import { readDownloadSnapshot } from "@/lib/download-edition-snapshot";
+import { snapshotEntry } from "@/lib/download-editions.mjs";
 import { PrismaClient } from "@prisma/client";
 import { exportRelatedProductShards, buildRelatedCardShards } from "@/lib/related-products";
 import { cp, mkdir, rm, writeFile } from "node:fs/promises";
@@ -232,6 +234,7 @@ async function main() {
     }),
   ]);
 
+  const downloadSnapshot = await readDownloadSnapshot();
   for (const product of products) {
     const otherShopSnapshot = await readOtherShopSnapshotData(product.surugayaUrl);
     await writeFile(
@@ -263,6 +266,7 @@ async function main() {
           },
           histories: product.histories,
           junkHistories: product.junkHistories,
+          downloadEdition: snapshotEntry(downloadSnapshot, product),
           otherShopSnapshot: otherShopSnapshot
             ? {
                 ...otherShopSnapshot,
