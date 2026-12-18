@@ -67,3 +67,23 @@ test("retailer title reading must be explicitly confirmed by matching source rea
   // An exact catalog title remains authoritative, rather than the phonetic fallback.
   assert.equal(matchEdition(item,buildIndex([source,{...source,id:99999,title:item.title}]),stamp).sourceId,99999);
 });
+
+test("explicitly delimited subtitle omissions use only unique brand and release-date matches",()=>{
+  const source:CatalogRow={id:7535,title:"ぶらばん! ～The bonds of melody～",reading:"ブラバンザボンズオブメロディー",brand:"ゆずソフト",releaseDate:"2006-07-28",model:"PC",dmm:"russ_0072",dmm_genre:"digital",dmm_genre_2:"pcgame"};
+  const item={id:2316,title:"ぶらばん！",manufacturer:"ゆずソフト",releaseDate:"2006-07-28"};
+  const idx=buildIndex([source]);
+  assert.equal(matchEdition(item,idx,stamp).status,"listed");
+  assert.equal(matchEdition(item,idx,stamp).sourceId,7535);
+  assert.deepEqual(matchEdition(item,idx,stamp).links.map(l=>l.store),["FANZA"]);
+  assert.equal(matchEdition({...item,manufacturer:"別ブランド"},idx,stamp).status,"ambiguous");
+  assert.equal(matchEdition({...item,releaseDate:"2006-07-29"},idx,stamp).status,"ambiguous");
+  assert.equal(matchEdition({...item,releaseDate:null},idx,stamp).status,"unmatched");
+  assert.equal(matchEdition(item,buildIndex([source,{...source,id:999,title:"ぶらばん! ～Another melody～"}]),stamp).status,"ambiguous");
+  assert.equal(matchEdition({...item,title:"ぶらばん! ～Another melody～"},idx,stamp).status,"unmatched");
+  assert.equal(matchEdition(item,buildIndex([{...source,title:"ぶらばん! ～ファンディスク～"}]),stamp).status,"unmatched");
+  assert.equal(matchEdition(item,buildIndex([{...source,title:"ぶらばん! ～Episode 2～"}]),stamp).status,"unmatched");
+  assert.equal(matchEdition(item,buildIndex([{...source,title:"ぶらばん! ～2～"}]),stamp).status,"unmatched");
+  assert.equal(matchEdition(item,buildIndex([source,{...source,id:999,title:"ぶらばん!"}]),stamp).sourceId,999);
+  assert.equal(matchEdition(item,buildIndex([{...source,title:"ぶらばん! -The bonds of melody-"}]),stamp).sourceId,7535);
+  assert.equal(matchEdition({...item,title:source.title},buildIndex([{...source,title:"ぶらばん!"}]),stamp).sourceId,7535);
+});
