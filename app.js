@@ -164,11 +164,16 @@ async function loadRelatedPriceHistories(detail) {
     new Date(a.checkedAt) - new Date(b.checkedAt) || a.productId-b.productId || a.id-b.id);
 }
 function renderDownloadEditionLinks(edition) {
-  if(edition?.status!=='listed') return '';
+  if(edition?.status!=='listed'&&edition?.status!=='not_listed') return '';
+  const sourceId=edition.sourceId;
+  const sourceLink=Number.isSafeInteger(sourceId)&&sourceId>0
+    ? '<a class="button" href="https://erogamescape.org/~ap2/ero/toukei_kaiseki/game.php?game='+sourceId+'" target="_blank" rel="noopener noreferrer">批評空間で開く</a>'
+    : '';
+  if(edition.status!=='listed') return sourceLink;
   const links=(Array.isArray(edition?.links)?edition.links:[]).filter(link=>{
     try{const u=new URL(link.url);return u.protocol==='https:'&&['www.dlsite.com','www.dmm.co.jp','store.steampowered.com'].includes(u.hostname)&&['DLsite','FANZA','Steam'].includes(link.store);}catch{return false;}
   }).map(link=>'<a class="button" href="'+esc(link.url)+'" target="_blank" rel="noopener noreferrer" title="批評空間の登録情報（現在の販売状況は未確認）">'+esc(link.store)+'で開く</a>').join('');
-  return links;
+  return sourceLink+links;
 }
 async function renderProduct(id) {
   app.innerHTML='<div class="panel loading">商品データを読み込んでいます…</div>';
