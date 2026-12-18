@@ -1,0 +1,150 @@
+{
+  "product": {
+    "id": 113429,
+    "title": "Digital Cute10周年スペシャルコンプリートパック",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145060501",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145060501.jpg",
+    "manufacturer": "Digital Cute",
+    "releaseDate": "2018-01-26",
+    "listPrice": 21780,
+    "modelNumber": "DCPC-012",
+    "category": "アダルト Windows Windows 10",
+    "details": {
+      "管理番号": "中古 ：145060501001",
+      "メーカー": "Digital Cute",
+      "発売日": "2018/01/26",
+      "定価": "21,780円",
+      "型番": "DCPC-012",
+      "原画": "工口本",
+      "カテゴリ": "アダルト Windows Windows 10",
+      "__pricewaveRegularSalePrice": "46500",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": 44000,
+    "latestRegularSalePrice": 46500,
+    "latestBuyPrice": 23000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-02T11:20:59.610Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-18T16:45:57.900Z"
+  },
+  "histories": [
+    {
+      "id": 113443,
+      "productId": 113429,
+      "salePrice": 51500,
+      "regularSalePrice": 51500,
+      "buyPrice": 25000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-10-16T12:29:20.445Z"
+    },
+    {
+      "id": 114464,
+      "productId": 113429,
+      "salePrice": 51500,
+      "regularSalePrice": 51500,
+      "buyPrice": 25000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-10-16T16:08:17.944Z"
+    },
+    {
+      "id": 127665,
+      "productId": 113429,
+      "salePrice": 51500,
+      "regularSalePrice": 51500,
+      "buyPrice": 25000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-11-08T16:03:07.399Z"
+    },
+    {
+      "id": 140853,
+      "productId": 113429,
+      "salePrice": 46500,
+      "regularSalePrice": 49000,
+      "buyPrice": 23000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-02T11:20:59.517Z"
+    },
+    {
+      "id": 154421,
+      "productId": 113429,
+      "salePrice": 44000,
+      "regularSalePrice": 46500,
+      "buyPrice": 23000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-18T16:45:57.900Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 493205,
+      "productId": 113429,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 49000,
+      "checkedAt": "2026-12-18T16:45:58.000Z"
+    },
+    {
+      "id": 493204,
+      "productId": 113429,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 44000,
+      "checkedAt": "2026-12-18T16:45:58.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Digital Cute10周年スペシャルコンプリートパック",
+    "manufacturer": "Digital Cute",
+    "releaseDate": "2018-01-26",
+    "checkedAt": "2026-12-18T16:38:00.020Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "otherShopSnapshot": {
+    "productCode": "145060501",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145060501",
+    "capturedAt": "2026-12-18T16:45:57.900Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 44000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 49000
+      }
+    ],
+    "path": "data/other-shops/145060501.json"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "product": {
+    "id": 138190,
+    "title": "つよきす3学期 Full Edition[通常版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145049001",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145049001.jpg",
+    "manufacturer": "CandySoft",
+    "releaseDate": "2013-04-26",
+    "listPrice": 9680,
+    "modelNumber": "INH-304",
+    "category": "アダルト Windows Windows 7",
+    "details": {
+      "管理番号": "145049001",
+      "メーカー": "CandySoft",
+      "発売日": "2013/04/26",
+      "定価": "9,680円",
+      "型番": "INH-304",
+      "原画": "田中松太郎\n吉野恵子",
+      "シナリオ": "さかき傘",
+      "声優": "陳幻齋\n手塚まき\n青山ゆかり\n金田まひる\n北都南\n海原エレナ\n草柳順子\n木村あやか\nまきいづみ\n十文字隼人\n間寺司\n比留間京之介\n中本伸輔",
+      "カテゴリ": "アダルト Windows Windows 7",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 2800,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-15T16:00:59.815Z"
+  },
+  "histories": [
+    {
+      "id": 138204,
+      "productId": 138190,
+      "salePrice": 5550,
+      "regularSalePrice": 5550,
+      "buyPrice": 2800,
+      "stockStatus": "in_stock",
+      "condition": "外箱欠品",
+      "conditionRank": "B",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-11-28T14:42:06.878Z"
+    },
+    {
+      "id": 150342,
+      "productId": 138190,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 2800,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-15T16:00:59.815Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "つよきす3学期 Full Edition[通常版]",
+    "manufacturer": "CandySoft",
+    "releaseDate": "2013-04-26",
+    "checkedAt": "2026-12-18T16:38:00.020Z",
+    "sourceId": 18152,
+    "sourceTitle": "つよきす3学期 Full Edition",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ009022.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=digib_0077/"
+      }
+    ],
+    "status": "listed"
+  },
+  "otherShopSnapshot": {
+    "productCode": "145049001",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145049001",
+    "capturedAt": "2026-12-15T16:00:59.815Z",
+    "items": [],
+    "path": "data/other-shops/145049001.json"
+  }
+}

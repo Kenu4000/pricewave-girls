@@ -1,0 +1,150 @@
+{
+  "product": {
+    "id": 113421,
+    "title": "黒獣・改 ～気高き聖女は白濁に染まる～ [普及版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145064346",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145064346.jpg",
+    "manufacturer": "Liquid（リキッド）",
+    "releaseDate": "2018-12-21",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "category": "アダルト Windows Windows 10",
+    "details": {
+      "管理番号": "中古 ：145064346001",
+      "メーカー": "Liquid（リキッド）",
+      "発売日": "2018/12/21",
+      "定価": "9,680円",
+      "原画": "日陰影次",
+      "シナリオ": "屋島狸\n和泉万夜\n浅生詠",
+      "声優": "青葉りんご\n葵時緒\nとりきんぐ\n桃井いちご\n倉田まりや\n御苑生メイ\n羽高なる\n佐倉もも花\n葉村夏緒",
+      "カテゴリ": "アダルト Windows Windows 10",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": 25500,
+    "latestRegularSalePrice": 25500,
+    "latestBuyPrice": 15000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-18T16:45:57.869Z"
+  },
+  "histories": [
+    {
+      "id": 113435,
+      "productId": 113421,
+      "salePrice": 17500,
+      "regularSalePrice": 17500,
+      "buyPrice": 8000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-10-16T12:29:16.792Z"
+    },
+    {
+      "id": 114463,
+      "productId": 113421,
+      "salePrice": 17500,
+      "regularSalePrice": 17500,
+      "buyPrice": 8000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-10-16T16:08:17.933Z"
+    },
+    {
+      "id": 127664,
+      "productId": 113421,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 11000,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-11-08T16:03:06.852Z"
+    },
+    {
+      "id": 140852,
+      "productId": 113421,
+      "salePrice": 17600,
+      "regularSalePrice": 17600,
+      "buyPrice": 14000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-02T11:20:59.370Z"
+    },
+    {
+      "id": 154420,
+      "productId": 113421,
+      "salePrice": 25500,
+      "regularSalePrice": 25500,
+      "buyPrice": 15000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-18T16:45:57.869Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 493203,
+      "productId": 113421,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 25500,
+      "checkedAt": "2026-12-18T16:45:58.000Z"
+    },
+    {
+      "id": 493202,
+      "productId": 113421,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古通常",
+      "price": 17600,
+      "checkedAt": "2026-12-18T16:45:58.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "黒獣・改 ～気高き聖女は白濁に染まる～ [普及版]",
+    "manufacturer": "Liquid（リキッド）",
+    "releaseDate": "2018-12-21",
+    "checkedAt": "2026-12-18T16:38:00.020Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "otherShopSnapshot": {
+    "productCode": "145064346",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145064346",
+    "capturedAt": "2026-12-18T16:45:57.869Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古通常",
+        "price": 17600
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 25500
+      }
+    ],
+    "path": "data/other-shops/145064346.json"
+  }
+}
