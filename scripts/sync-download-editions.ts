@@ -12,7 +12,7 @@ const prisma=new PrismaClient();
 
 function query(after:number) {
   // Optional fields use JSON lookup so old schemas lacking the Steam column still work.
-  return "SELECT json_build_object('id',g.id,'title',g.gamename,'brand',b.brandname,'releaseDate',g.sellday,'model',g.model,'dlsite_domain',g.dlsite_domain,'dlsite_id',g.dlsite_id,'dmm',g.dmm,'dmm_genre',g.dmm_genre,'dmm_genre_2',g.dmm_genre_2,'steam_id',COALESCE(to_jsonb(g)->>'steam_id',to_jsonb(g)->>'steam_appid')) AS pricewave_row FROM gamelist g LEFT JOIN brandlist b ON b.id=g.brandname WHERE g.id > "+after+" ORDER BY g.id LIMIT "+LIMIT;
+  return "SELECT json_build_object('id',g.id,'title',g.gamename,'brand',b.brandname,'brandReading',b.brandfurigana,'releaseDate',g.sellday,'model',g.model,'dlsite_domain',g.dlsite_domain,'dlsite_id',g.dlsite_id,'dmm',g.dmm,'dmm_genre',g.dmm_genre,'dmm_genre_2',g.dmm_genre_2,'steam_id',COALESCE(NULLIF(to_jsonb(g)->>'steam',''),to_jsonb(g)->>'steam_id',to_jsonb(g)->>'steam_appid')) AS pricewave_row FROM gamelist g LEFT JOIN brandlist b ON b.id=g.brandname WHERE g.id > "+after+" ORDER BY g.id LIMIT "+LIMIT;
 }
 function parsePage(html:string):CatalogRow[] {
   const $=load(html);
