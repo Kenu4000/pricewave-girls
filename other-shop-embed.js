@@ -261,7 +261,7 @@ async function viewerOtherShopSection(detail) {
   const live = `<div class="other-shop-live-head"><div><h3>販売中</h3><span class="muted">${status}</span></div>${externalLink}</div>${viewerCurrentOfferList(currentOffers, otherShopUrl)}`;
   const pastTable = viewerPastHistorySection(sections.past);
 
-  return `<section class="panel block other-shop-live-section"><div class="section-title"><h2>ジャンク・他ショップ履歴</h2><span class="muted">同じ取得データを画面幅に合わせて表示</span></div>${live}<div class="other-shop-past">${pastTable}</div></section>`;
+  return `<section class="panel block other-shop-live-section"><div class="section-title"><h2>ジャンク・他ショップ履歴</h2></div>${live}<div class="other-shop-past">${pastTable}</div></section>`;
 }
 
 async function enhanceViewerOtherShopSection(id) {
