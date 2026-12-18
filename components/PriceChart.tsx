@@ -134,13 +134,13 @@ export function PriceChart({ histories }: { histories: PriceChartHistory[] }) {
           </button>
         ))}
       </div>
-      <p className={styles.note}>
-        {mode === "day"
-          ? "全期間を取得時刻ごとに表示。黄色は通常価格から一時的に分岐したタイムセール価格"
-          : mode === "week"
+      {mode !== "day" && (
+        <p className={styles.note}>
+          {mode === "week"
             ? "全期間を週ごとの最終価格で表示（通常品・ランクBは別々に集計）"
             : "全期間を月ごとの最終価格で表示（通常品・ランクBは別々に集計）"}
-      </p>
+        </p>
+      )}
 
       {selectedPoint ? (
         <div aria-live="polite" className={styles.readout}>
