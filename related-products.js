@@ -33,7 +33,7 @@
     const body=sections.map(([label,items])=>{
       const visible=(items||[]).filter(item=>cards[item.id]);
       if (!visible.length) return '';
-      return '<div class="related-group"><h3>'+label+'</h3><div class="related-grid">'+visible.map(item=>{
+      return '<div class="related-group"><h3>'+label+'</h3><div class="related-grid" role="region" aria-label="'+label+'" tabindex="0">'+visible.map(item=>{
         const p=cards[item.id], title=escape(p.title);
         const image=p.imageUrl && /^https?:\/\//i.test(p.imageUrl)?'<img loading="lazy" src="'+escape(p.imageUrl)+'" alt="">':'<span>No Image</span>';
         return '<a class="related-card" href="#/products/'+Number(p.id)+'"><div class="related-image">'+image+'</div><strong>'+title+'</strong><span class="related-meta">'+escape(p.manufacturer||'ブランド未取得')+(p.conditionRank==='B'?' · ランクB':'')+'</span><span class="related-price">販売 '+price(p.latestSalePrice)+' / 買取 '+price(p.latestBuyPrice)+'</span><span class="related-meta">'+(p.stockStatus==='in_stock'?'在庫あり':p.stockStatus==='out_of_stock'?'在庫なし':'在庫不明')+'</span><span class="related-reason">'+escape((item.reasons||[]).join('・'))+'</span></a>';
@@ -44,8 +44,12 @@
   function enhance() {
     const id=Number(location.hash.match(/^#\/products\/(\d+)$/u)?.[1]);
     if (!id || !app.querySelector('.detail-head') || app.querySelector('[data-related-products]')) return;
+    const priceSection=[...app.querySelectorAll('section.panel.block')].find(section=>
+      section.querySelector('.section-title h2')?.textContent?.trim()==='価格推移');
+    if (!priceSection) return;
     const root=document.createElement('section');
-    root.className='panel block related-root';root.dataset.relatedProducts=String(id);root.hidden=true;app.append(root);
+    root.className='panel block related-root';root.dataset.relatedProducts=String(id);root.hidden=true;
+    priceSection.after(root);
     load(id).then(data=>{
       if (!root.isConnected || location.hash!=='#/products/'+id) return;
       const html=render(data,id);
