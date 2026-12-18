@@ -47,3 +47,23 @@ test("brand reading and parenthesized aliases require matching release day",()=>
  assert.equal(matchEdition({...product,manufacturer:"スタジオエー"},buildIndex([changed,{...changed,id:2}]),stamp).status,"ambiguous");
  assert.equal(matchEdition({...product,title:"Example Game 2",manufacturer:"スタジオエー"},idx,stamp).status,"unmatched");
 });
+
+test("retailer title reading must be explicitly confirmed by matching source reading, brand and release date",()=>{
+  const source:CatalogRow={id:16212,title:"DRACU-RIOT!",reading:"ドラクリオット",brand:"ゆずソフト",releaseDate:"2012-03-30",model:"PC",dmm:"russ_0169",dmm_genre:"digital",dmm_genre_2:"pcgame",steam_id:"1340140"};
+  const item={id:31825,title:"DRACU-RIOT!(ドラクリオット)",manufacturer:"ゆずソフト",releaseDate:"2012-03-30"};
+  const idx=buildIndex([source]);
+  const match=matchEdition(item,idx,stamp);
+  assert.equal(match.status,"listed");
+  assert.equal(match.sourceId,16212);
+  assert.deepEqual(match.links.map(l=>l.store),["FANZA","Steam"]);
+  assert.equal(matchEdition({...item,title:"DRACU-RIOT!（どらくりおっと） [初回版]"},idx,stamp).status,"listed");
+  assert.equal(matchEdition({...item,title:"DRACU-RIOT! (リメイク)"},idx,stamp).status,"unmatched");
+  assert.equal(matchEdition({...item,title:"DRACU-RIOT! (完全版)"},idx,stamp).status,"unmatched");
+  assert.equal(matchEdition({...item,manufacturer:"別ブランド"},idx,stamp).status,"ambiguous");
+  assert.equal(matchEdition({...item,releaseDate:"2012-03-31"},idx,stamp).status,"ambiguous");
+  assert.equal(matchEdition({...item,releaseDate:null},idx,stamp).status,"unmatched");
+  assert.equal(matchEdition(item,buildIndex([{...source,reading:null}]),stamp).status,"unmatched");
+  assert.equal(matchEdition(item,buildIndex([source,{...source,id:99999}]),stamp).status,"ambiguous");
+  // An exact catalog title remains authoritative, rather than the phonetic fallback.
+  assert.equal(matchEdition(item,buildIndex([source,{...source,id:99999,title:item.title}]),stamp).sourceId,99999);
+});
