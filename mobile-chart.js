@@ -140,9 +140,7 @@ function viewerChartCompactYen(value) {
 }
 
 function viewerChartNote(mode) {
-  if (mode === 'day') {
-    return '全期間を取得時刻ごとに表示。黄色は通常価格から一時的に分岐したタイムセール価格';
-  }
+  if (mode === 'day') return '';
   if (mode === 'week') return '全期間を週ごとの最終価格で表示（通常品・ランクBは別々に集計）';
   return '全期間を月ごとの最終価格で表示（通常品・ランクBは別々に集計）';
 }
@@ -304,7 +302,8 @@ renderChart = function renderMainBasedViewerChart(histories) {
   }).join('');
 
   const initialPoint = data[data.length - 1];
-  return `<div class="viewer-price-chart">${viewerChartControls()}<p class="viewer-chart-note">${esc(viewerChartNote(viewerChartMode))}</p>${viewerChartLegend()}${viewerChartReadout(initialPoint)}<div class="viewer-chart-wrap"><svg class="viewer-chart" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="価格推移グラフ">${yTicks}${xTicks}${branches}${seriesMarkup}<line class="viewer-chart-crosshair" x1="${x(data.length - 1)}" x2="${x(data.length - 1)}" y1="${TOP}" y2="${plotBottom}"></line></svg><div class="viewer-chart-tooltip" hidden></div></div></div>`;
+  const note = viewerChartNote(viewerChartMode);
+  return `<div class="viewer-price-chart">${viewerChartControls()}${note ? `<p class="viewer-chart-note">${esc(note)}</p>` : ''}${viewerChartLegend()}${viewerChartReadout(initialPoint)}<div class="viewer-chart-wrap"><svg class="viewer-chart" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="価格推移グラフ">${yTicks}${xTicks}${branches}${seriesMarkup}<line class="viewer-chart-crosshair" x1="${x(data.length - 1)}" x2="${x(data.length - 1)}" y1="${TOP}" y2="${plotBottom}"></line></svg><div class="viewer-chart-tooltip" hidden></div></div></div>`;
 };
 
 bindChartTooltips = function bindMainBasedViewerChart() {
