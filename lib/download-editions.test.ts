@@ -87,3 +87,25 @@ test("explicitly delimited subtitle omissions use only unique brand and release-
   assert.equal(matchEdition(item,buildIndex([{...source,title:"ぶらばん! -The bonds of melody-"}]),stamp).sourceId,7535);
   assert.equal(matchEdition({...item,title:source.title},buildIndex([{...source,title:"ぶらばん!"}]),stamp).sourceId,7535);
 });
+
+test("a retailer's full kana title matches a unique explicitly registered English-title reading",()=>{
+ const source:CatalogRow={id:17371,title:"BALDR SKY Zero -バルドスカイゼロ-",reading:"バルドスカイゼロ",brand:"戯画",releaseDate:"2013-09-27",model:"PC",dmm:"587apc10370",dmm_genre:"mono",dmm_genre_2:"pcgame"};
+ const item={id:31158,title:"バルドスカイ ゼロ[初回版]",manufacturer:"戯画",releaseDate:"2013-09-27"};
+ const idx=buildIndex([source]);
+ const match=matchEdition(item,idx,stamp);
+ assert.equal(match.sourceId,17371);
+ assert.equal(match.status,"not_listed");
+ assert.deepEqual(match.links,[]);
+ assert.equal(matchEdition({...item,title:"ばるどすかい ゼロ"},idx,stamp).sourceId,17371);
+ assert.equal(matchEdition({...item,title:"バルドスカイ"},idx,stamp).status,"unmatched");
+ assert.equal(matchEdition({...item,title:"バルドスカイ ゼロ2"},idx,stamp).status,"unmatched");
+ assert.equal(matchEdition({...item,title:"バルドスカイ ゼロ ファンディスク"},idx,stamp).status,"unmatched");
+ assert.equal(matchEdition({...item,releaseDate:"2013-09-28"},idx,stamp).status,"ambiguous");
+ assert.equal(matchEdition({...item,manufacturer:"別ブランド"},idx,stamp).status,"ambiguous");
+ assert.equal(matchEdition({...item,releaseDate:null},idx,stamp).status,"unmatched");
+ assert.equal(matchEdition(item,buildIndex([{...source,reading:null}]),stamp).status,"unmatched");
+ assert.equal(matchEdition(item,buildIndex([{...source,title:"別の漢字作品"}]),stamp).status,"ambiguous");
+ assert.equal(matchEdition(item,buildIndex([source,{...source,id:9999,title:"別の漢字作品"}]),stamp).status,"ambiguous");
+ assert.equal(matchEdition(item,buildIndex([source,{...source,id:9999}]),stamp).status,"ambiguous");
+ assert.equal(matchEdition(item,buildIndex([source,{...source,id:9999,title:"バルドスカイ ゼロ"}]),stamp).sourceId,9999);
+});
