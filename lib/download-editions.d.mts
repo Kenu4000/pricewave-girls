@@ -1,5 +1,5 @@
 export type ProductIdentity={id:number;title:string;manufacturer?:string|null;releaseDate?:string|null};
-export type CatalogRow={id:number;title:string;brand?:string|null;brandReading?:string|null;releaseDate?:string|null;model?:string|null;dlsite_domain?:string|null;dlsite_id?:string|null;dmm?:string|null;dmm_genre?:string|null;dmm_genre_2?:string|null;steam_id?:string|null};
+export type CatalogRow={id:number;title:string;reading?:string|null;brand?:string|null;brandReading?:string|null;releaseDate?:string|null;model?:string|null;dlsite_domain?:string|null;dlsite_id?:string|null;dmm?:string|null;dmm_genre?:string|null;dmm_genre_2?:string|null;steam_id?:string|null};
 export type StoreLink={store:"DLsite"|"FANZA"|"Steam";url:string};
 export type DownloadEdition={title:string;manufacturer:string|null;releaseDate:string|null;checkedAt:string;sourceId:number|null;sourceTitle:string|null;links:StoreLink[];status:"listed"|"not_listed"|"ambiguous"|"unmatched"};
 export type DownloadSnapshot={products:Record<string,DownloadEdition>;checkedAt:string};
