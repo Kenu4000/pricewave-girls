@@ -17,7 +17,7 @@ export function RelatedProducts({groups,products}:{groups:RelatedGroups;products
       const visible = items.filter(item=>byId.has(item.id));
       if (!visible.length) return null;
       return <div key={label} className={styles.group}><h3>{label}</h3>
-        <div className={styles.grid}>{visible.map(item=>{
+        <div className={styles.grid} role="region" aria-label={label} tabIndex={0}>{visible.map(item=>{
           const product=byId.get(item.id)!;
           const title=formatProductDisplayTitle(product.title);
           return <Link className={styles.card} href={`/products/${product.id}`} key={product.id}>

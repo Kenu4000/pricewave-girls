@@ -363,6 +363,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
         </div>
       </section>
 
+      <RelatedProducts groups={relatedGroups} products={relatedCards} />
 
       <section className="card detail-section">
         <h2>駿河屋の商品詳細情報</h2>
@@ -416,7 +417,6 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
           </>
         )}
       </section>
-      <RelatedProducts groups={relatedGroups} products={relatedCards} />
     </section>
   );
 }

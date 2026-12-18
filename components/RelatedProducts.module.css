@@ -1,1 +1,95 @@
-.root{min-width:0}.group{margin-top:16px}.group h3{font-size:1rem;margin:0 0 10px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}.card{display:flex;flex-direction:column;gap:6px;min-width:0;padding:10px;border:1px solid var(--border,#ddd7cf);border-radius:10px;background:#fff;color:inherit;text-decoration:none}.card:hover,.card:focus-visible{border-color:#d9469a;outline:1px solid #d9469a}.image{height:138px;display:flex;align-items:center;justify-content:center;background:#f6f4f0;border-radius:6px;overflow:hidden}.image img{width:100%;height:100%;object-fit:contain}.meta,.reason{font-size:.76rem;color:var(--muted,#6b7280);overflow-wrap:anywhere}.price{font-size:.83rem;font-weight:700}.card strong{font-size:.86rem;overflow-wrap:anywhere}@media(max-width:600px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.image{height:112px}.card{padding:8px}}
+.root {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.group {
+  margin-top: 16px;
+  min-width: 0;
+}
+
+.group h3 {
+  font-size: 1rem;
+  margin: 0 0 10px;
+}
+
+.grid {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  gap: 10px;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x proximity;
+  scroll-padding-inline: 2px;
+  padding: 2px 2px 8px;
+  scrollbar-width: thin;
+  -webkit-overflow-scrolling: touch;
+}
+
+.grid:focus-visible {
+  outline: 2px solid #d9469a;
+  outline-offset: 2px;
+}
+
+.card {
+  flex: 0 0 clamp(140px, 42%, 184px);
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  padding: 10px;
+  border: 1px solid var(--border,#ddd7cf);
+  border-radius: 10px;
+  background: #fff;
+  color: inherit;
+  text-decoration: none;
+}
+
+.card:hover, .card:focus-visible {
+  border-color: #d9469a;
+  outline: 1px solid #d9469a;
+}
+
+.image {
+  height: 138px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f6f4f0;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.meta, .reason {
+  font-size: .76rem;
+  color: var(--muted,#6b7280);
+  overflow-wrap: anywhere;
+}
+
+.price {
+  font-size: .83rem;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.card strong {
+  font-size: .86rem;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+  .grid { gap: 8px; }
+  .image { height: 112px; }
+  .card { padding: 8px; }
+}
