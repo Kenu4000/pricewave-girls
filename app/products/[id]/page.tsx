@@ -318,9 +318,12 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
               <span className="muted">No Image</span>
             )}
           </div>
-          <a className="button secondary" href={product.surugayaUrl} rel="noreferrer" target="_blank">
-            駿河屋ページを開く
-          </a>
+          <div className="price-row">
+            <a className="button secondary" href={product.surugayaUrl} rel="noreferrer" target="_blank">
+              駿河屋ページを開く
+            </a>
+            <DownloadEditionLinks edition={downloadEdition} />
+          </div>
         </aside>
 
         <article className="detail-summary">
@@ -360,7 +363,6 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
         </div>
       </section>
 
-      <DownloadEditionLinks edition={downloadEdition} />
 
       <section className="card detail-section">
         <h2>駿河屋の商品詳細情報</h2>
