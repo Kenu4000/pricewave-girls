@@ -139,7 +139,10 @@
     app.innerHTML = '<div class="panel loading">データを読み込んでいます…</div>';
     try {
       if (requestedHash.startsWith('#/changes')) {
-        await ensureChanges();
+        // The default focused filter and the home search form both depend on
+        // complete product summaries, not the small bootstrap time-sale subset.
+        // ensureProducts loads summaries and changes in parallel.
+        await ensureProducts();
         if ((location.hash || '#/products') !== requestedHash) return;
         renderChanges();
       } else {
