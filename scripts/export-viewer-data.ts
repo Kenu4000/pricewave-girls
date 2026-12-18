@@ -37,6 +37,15 @@ function parseDetailsJson(raw: string | null): Record<string, string> {
   }
 }
 
+function exportedProductDetails(product: { detailsJson: string | null; janCode: string | null }) {
+  const details = parseDetailsJson(product.detailsJson);
+  if (product.janCode) {
+    delete details.JANコード;
+    details.JAN = product.janCode;
+  }
+  return details;
+}
+
 function latestChangedAt(
   salePriceChangedAt: Date | null,
   buyPriceChangedAt: Date | null,
@@ -109,7 +118,7 @@ async function main() {
 
   const detailIndex = new Map<string, number[]>();
   for (const product of products) {
-    for (const [label, value] of Object.entries(parseDetailsJson(product.detailsJson))) {
+    for (const [label, value] of Object.entries(exportedProductDetails(product))) {
       if (isInternalProductDetailLabel(label)) continue;
       for (const indexedValue of detailIndexValues(label, value)) {
         const key = detailFilterValue(label, indexedValue);
@@ -251,7 +260,7 @@ async function main() {
             listPrice: product.listPrice,
             modelNumber: product.modelNumber,
             category: product.category,
-            details: parseDetailsJson(product.detailsJson),
+            details: exportedProductDetails(product),
             crawlIntervalDays: product.crawlIntervalDays,
             latestSalePrice: product.latestSalePrice,
             latestRegularSalePrice: product.latestRegularSalePrice,

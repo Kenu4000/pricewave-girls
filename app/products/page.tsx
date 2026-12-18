@@ -211,7 +211,11 @@ function buildProductWhere(
   const conditions: Prisma.ProductWhereInput[] = [];
 
   if (filters.name) {
-    conditions.push({ title: { contains: filters.name } });
+    const janQuery = filters.name.normalize("NFKC").replace(/[\s-]/gu, "");
+    conditions.push({ OR: [
+      { title: { contains: filters.name } },
+      ...(/^\d{8}$|^\d{13}$/.test(janQuery) ? [{ janCode: janQuery }] : []),
+    ] });
   }
   addIndexedFilter(conditions, filters.brand, catalog.brands);
   addIndexedFilter(conditions, filters.os, catalog.operatingSystems);
@@ -433,6 +437,7 @@ export default async function ProductsPage({ searchParams }: { searchParams: Sea
       releaseDate: true,
       category: true,
       detailsJson: true,
+      janCode: true,
     },
   });
   const filterCatalog = buildProductFilterCatalog(filterSourceProducts);

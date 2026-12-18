@@ -18,6 +18,7 @@ import {
   normalizeSurugayaUrl,
   parseProductHtml,
 } from "@/lib/surugaya";
+import { withSurugayaJanCode } from "@/lib/surugaya-jan";
 import { withProductStateStorageMarkers } from "@/lib/time-sale";
 import { upsertProductSnapshotsWithTimeSale } from "@/lib/time-sale-persistence";
 
@@ -138,7 +139,12 @@ export async function POST(request: Request) {
     const fetchUrl = crawlSourceUrl ?? normalizedUrl;
     const html = await fetchSurugayaHtml(fetchUrl);
     const withState = withProductStateStorageMarkers(html, parseProductHtml(html));
-    const fetched = withProductCrawlSource(withState, crawlSourceUrl);
+    const existing = await prisma.product.findUnique({
+      where: { surugayaUrl: normalizedUrl }, select: { janCode: true },
+    });
+    const fetched = await withSurugayaJanCode(
+      withProductCrawlSource(withState, crawlSourceUrl), normalizedUrl, existing?.janCode,
+    );
     const [product] = await upsertProductSnapshotsWithTimeSale([{ surugayaUrl: normalizedUrl, fetched }]);
     if (!product) throw new Error("商品の保存に失敗しました");
 
