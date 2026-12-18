@@ -19,6 +19,7 @@ export type FetchedProduct = {
   releaseDate: string | null;
   listPrice: number | null;
   modelNumber: string | null;
+  janCode?: string;
   category: string | null;
   details: Record<string, string>;
   junkItems: FetchedJunkItem[];
@@ -52,6 +53,7 @@ const KNOWN_DETAIL_LABELS = [
   "OS",
   "対応機種",
   "JAN",
+  "JANコード",
   "ISBN",
   "原画",
   "シナリオ",

@@ -20,6 +20,7 @@ import {
   normalizeSurugayaUrl,
   parseProductHtml,
 } from "@/lib/surugaya";
+import { withSurugayaJanCode } from "@/lib/surugaya-jan";
 import { withProductStateStorageMarkers } from "@/lib/time-sale";
 
 export const runtime = "nodejs";
@@ -59,7 +60,7 @@ export async function POST(request: Request) {
     const normalizedUrl = normalizeSurugayaUrl(sourceUrl || url);
     const existing = await prisma.product.findUnique({
       where: { surugayaUrl: normalizedUrl },
-      select: { detailsJson: true },
+      select: { detailsJson: true, janCode: true },
     });
     const existingSourceUrl = crawlSourceUrlFromDetailsJson(existing?.detailsJson);
     const requestedSourceUrl = hasSurugayaCrawlSourceSelector(sourceUrl)
@@ -115,7 +116,9 @@ export async function POST(request: Request) {
           resolvedSourceUrl,
         )
       : applyCanonicalCrawlFallback(withState, existingSourceUrl, html);
-    const fetched = withProductManufacturerOverride(withSource);
+    const fetched = await withSurugayaJanCode(
+      withProductManufacturerOverride(withSource), normalizedUrl, existing?.janCode,
+    );
 
     if (sessionId) {
       const stagedCount = await stageProductSnapshot(sessionId, {

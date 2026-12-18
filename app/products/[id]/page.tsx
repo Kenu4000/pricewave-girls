@@ -212,7 +212,10 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
     checkedAt: history.checkedAt.toISOString(),
   }));
   const latestSnapshotAt = currentHistories.at(-1)?.checkedAt ?? null;
-  const productDetails = parseProductDetails(product.detailsJson);
+  const productDetails = parseProductDetails(product.detailsJson).filter(
+    ([label]) => !product.janCode || !["JAN", "JANコード"].includes(label),
+  );
+  if (product.janCode) productDetails.push(["JAN", product.janCode]);
   const otherShopSnapshot = await readOtherShopSnapshotData(product.surugayaUrl);
   const downloadEdition = await readDownloadEdition(product);
 

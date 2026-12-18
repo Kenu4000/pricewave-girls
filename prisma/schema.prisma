@@ -17,6 +17,7 @@ model Product {
   releaseDate            String?
   listPrice              Int?
   modelNumber            String?
+  janCode                String?
   category               String?
   detailsJson            String?
   latestSalePrice        Int?
@@ -48,6 +49,7 @@ model Product {
   @@index([buyPriceChangedAt])
   @@index([releaseDate])
   @@index([manufacturer])
+  @@index([janCode])
   @@index([conditionRank])
   @@index([crawlIntervalDays])
   @@index([crawlIntervalDays, crawlIntervalReviewedAt])

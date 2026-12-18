@@ -6,6 +6,7 @@ export type FilterSourceProduct = {
   releaseDate: string | null;
   category: string | null;
   detailsJson: string | null;
+  janCode?: string | null;
 };
 
 export type FilterOption = {
@@ -261,6 +262,7 @@ export function buildProductFilterCatalog(
 
   for (const product of products) {
     const details = parseDetails(product.detailsJson);
+    if (product.janCode) details.JAN = product.janCode;
     for (const [label, value] of Object.entries(details)) {
       const key = detailFilterValue(label, value);
       const productIds = detailProductIds.get(key) ?? new Set<number>();

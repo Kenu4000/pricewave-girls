@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { fetchSurugayaHtml } from "@/lib/surugaya-browser";
 import { parseProductHtml } from "@/lib/surugaya";
+import { withSurugayaJanCode } from "@/lib/surugaya-jan";
 import { withProductStateStorageMarkers } from "@/lib/time-sale";
 import { upsertProductSnapshotsWithTimeSale } from "@/lib/time-sale-persistence";
 
@@ -23,7 +24,10 @@ export async function POST(_request: Request, { params }: { params: Promise<{ id
 
   try {
     const html = await fetchSurugayaHtml(product.surugayaUrl);
-    const fetched = withProductStateStorageMarkers(html, parseProductHtml(html));
+    const fetched = await withSurugayaJanCode(
+      withProductStateStorageMarkers(html, parseProductHtml(html)),
+      product.surugayaUrl, product.janCode,
+    );
     await upsertProductSnapshotsWithTimeSale([
       { surugayaUrl: product.surugayaUrl, fetched },
     ]);
