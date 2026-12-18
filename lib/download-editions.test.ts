@@ -36,3 +36,14 @@ test("snapshot entries are rejected if product identity changed",()=>{
  assert.equal(snapshotEntry(snapshot,{...product,title:"Other"}),null);
  assert.equal(snapshotEntry(snapshot,product),match);
 });
+
+test("brand reading and parenthesized aliases require matching release day",()=>{
+ const changed={...row,brand:"Studio A(スタジオエー)",brandReading:"すたじおえー"};
+ const idx=buildIndex([changed]);
+ assert.equal(matchEdition({...product,title:"Example Game [豪華限定版]",manufacturer:"スタジオエー"},idx,stamp).status,"listed");
+ assert.equal(matchEdition({...product,title:"Example Game [豪華限定版]",manufacturer:"すたじおえー"},idx,stamp).status,"listed");
+ assert.equal(matchEdition({...product,manufacturer:"スタジオエー",releaseDate:"2001-02-04"},idx,stamp).status,"ambiguous");
+ assert.equal(matchEdition({...product,manufacturer:"別ブランド"},idx,stamp).status,"ambiguous");
+ assert.equal(matchEdition({...product,manufacturer:"スタジオエー"},buildIndex([changed,{...changed,id:2}]),stamp).status,"ambiguous");
+ assert.equal(matchEdition({...product,title:"Example Game 2",manufacturer:"スタジオエー"},idx,stamp).status,"unmatched");
+});
