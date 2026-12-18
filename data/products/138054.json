@@ -1,0 +1,140 @@
+{
+  "product": {
+    "id": 138054,
+    "title": "魔法戦士ソルシエルナイツ -魔に魅入られし姫君たち-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145085001",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145085001.jpg",
+    "manufacturer": "Triangle",
+    "releaseDate": "2026-11-27",
+    "listPrice": 10780,
+    "modelNumber": "TRIANGLE-057",
+    "category": "アダルト Windows Windows 11",
+    "details": {
+      "管理番号": "新品 ：145085001000",
+      "メーカー": "Triangle",
+      "発売日": "2026/11/27",
+      "定価": "10,780円",
+      "型番": "TRIANGLE-057",
+      "原画": "佐藤匠\n斎藤なつき\nJAMBREAD\n小宮はむし",
+      "シナリオ": "月影彰太",
+      "声優": "羽崎浮木\nかりんとうか\n桃園こよみ\n渦井ゆきの\n榎津まお",
+      "カテゴリ": "アダルト Windows Windows 11",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": 8780,
+    "latestRegularSalePrice": 8780,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-15T16:00:38.336Z"
+  },
+  "histories": [
+    {
+      "id": 138068,
+      "productId": 138054,
+      "salePrice": 7980,
+      "regularSalePrice": 7980,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-11-28T14:41:14.424Z"
+    },
+    {
+      "id": 150298,
+      "productId": 138054,
+      "salePrice": 8780,
+      "regularSalePrice": 8780,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-15T16:00:38.336Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 482951,
+      "productId": 138054,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "新品",
+      "price": 8780,
+      "checkedAt": "2026-12-15T16:00:39.000Z"
+    },
+    {
+      "id": 482950,
+      "productId": 138054,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5980,
+      "checkedAt": "2026-12-15T16:00:39.000Z"
+    },
+    {
+      "id": 482949,
+      "productId": 138054,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5900,
+      "checkedAt": "2026-12-15T16:00:39.000Z"
+    },
+    {
+      "id": 482948,
+      "productId": 138054,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5380,
+      "checkedAt": "2026-12-15T16:00:39.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "魔法戦士ソルシエルナイツ -魔に魅入られし姫君たち-",
+    "manufacturer": "Triangle",
+    "releaseDate": "2026-11-27",
+    "checkedAt": "2026-12-18T16:24:28.640Z",
+    "sourceId": 41301,
+    "sourceTitle": "魔法戦士ソルシエルナイツ ～魔に魅入られし姫君たち～",
+    "links": [],
+    "status": "not_listed"
+  },
+  "otherShopSnapshot": {
+    "productCode": "145085001",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145085001",
+    "capturedAt": "2026-12-15T16:00:38.336Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5380
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5900
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5980
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "新品",
+        "price": 8780
+      }
+    ],
+    "path": "data/other-shops/145085001.json"
+  }
+}

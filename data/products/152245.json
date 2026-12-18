@@ -1,0 +1,141 @@
+{
+  "product": {
+    "id": 152245,
+    "title": "あると[初回限定版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145013967",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145013967.jpg",
+    "manufacturer": "パープルソフトウェア",
+    "releaseDate": "2006-02-24",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145013967001",
+      "メーカー": "パープルソフトウェア",
+      "発売日": "2006/02/24",
+      "定価": "9,680円",
+      "原画": "岩崎考司",
+      "シナリオ": "秋史恭\n北川晴\n守屋天\n東トナタ",
+      "声優": "倉田まりや\n三枝霞見\n一色ヒカル\n茶谷やすら\n美咲ゆうか\n楠鈴音\n小池竹蔵\n三咲里奈\n木村あやか\n金田まひる\n藤月もか\n越智悠\n伊藤涼\n富士山一番\n三原椎名",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "850",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": 7,
+    "latestSalePrice": 800,
+    "latestRegularSalePrice": 850,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-16T11:54:52.939Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-16T11:54:52.286Z"
+  },
+  "histories": [
+    {
+      "id": 152259,
+      "productId": 152245,
+      "salePrice": 800,
+      "regularSalePrice": 850,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-16T11:54:52.286Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 487406,
+      "productId": 152245,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-16T11:54:52.000Z"
+    },
+    {
+      "id": 487405,
+      "productId": 152245,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-16T11:54:52.000Z"
+    },
+    {
+      "id": 487404,
+      "productId": 152245,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 800,
+      "checkedAt": "2026-12-16T11:54:52.000Z"
+    },
+    {
+      "id": 487403,
+      "productId": 152245,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ディスクのみ",
+      "price": 340,
+      "checkedAt": "2026-12-16T11:54:52.000Z"
+    },
+    {
+      "id": 487402,
+      "productId": 152245,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ディスクのみ",
+      "price": 340,
+      "checkedAt": "2026-12-16T11:54:52.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "あると[初回限定版]",
+    "manufacturer": "パープルソフトウェア",
+    "releaseDate": "2006-02-24",
+    "checkedAt": "2026-12-18T16:24:28.640Z",
+    "sourceId": 6788,
+    "sourceTitle": "あると",
+    "links": [
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=purple_0020/"
+      }
+    ],
+    "status": "listed"
+  },
+  "otherShopSnapshot": {
+    "productCode": "145013967",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145013967",
+    "capturedAt": "2026-12-16T11:54:52.286Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ディスクのみ",
+        "price": 340
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 800
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145013967.json"
+  }
+}

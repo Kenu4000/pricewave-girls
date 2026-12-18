@@ -1,0 +1,112 @@
+{
+  "product": {
+    "id": 152242,
+    "title": "僕と4人の女教師 [廉価版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145014122",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145014122.jpg",
+    "manufacturer": "TAKE OUT",
+    "releaseDate": "2006-03-31",
+    "listPrice": 5280,
+    "modelNumber": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145014122001",
+      "メーカー": "TAKE OUT",
+      "発売日": "2006/03/31",
+      "定価": "5,280円",
+      "原画": "白井恵利子",
+      "シナリオ": "高城一葉",
+      "声優": "どてら4号\n細田なな\n金田めい\nみすみ\n木村あやか\n羽守直\n一一",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1150,
+    "latestRegularSalePrice": 1150,
+    "latestBuyPrice": 450,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-16T11:54:51.142Z"
+  },
+  "histories": [
+    {
+      "id": 152256,
+      "productId": 152242,
+      "salePrice": 1150,
+      "regularSalePrice": 1150,
+      "buyPrice": 450,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-16T11:54:51.142Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 487389,
+      "productId": 152242,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（トールケース）",
+      "price": 1250,
+      "checkedAt": "2026-12-16T11:54:51.000Z"
+    },
+    {
+      "id": 487388,
+      "productId": 152242,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古(非常に良い)",
+      "price": 1222,
+      "checkedAt": "2026-12-16T11:54:51.000Z"
+    },
+    {
+      "id": 487387,
+      "productId": 152242,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1150,
+      "checkedAt": "2026-12-16T11:54:51.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "僕と4人の女教師 [廉価版]",
+    "manufacturer": "TAKE OUT",
+    "releaseDate": "2006-03-31",
+    "checkedAt": "2026-12-18T16:24:28.640Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "otherShopSnapshot": {
+    "productCode": "145014122",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145014122",
+    "capturedAt": "2026-12-16T11:54:51.142Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1150
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古(非常に良い)",
+        "price": 1222
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（トールケース）",
+        "price": 1250
+      }
+    ],
+    "path": "data/other-shops/145014122.json"
+  }
+}

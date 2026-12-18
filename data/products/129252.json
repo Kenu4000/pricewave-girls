@@ -1,0 +1,143 @@
+{
+  "product": {
+    "id": 129252,
+    "title": "夢見白書",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145018012",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145018012.jpg",
+    "manufacturer": "H℃(エイチドシー)",
+    "releaseDate": "2008-06-27",
+    "listPrice": 9680,
+    "modelNumber": "HDOC-003",
+    "category": "アダルト Windows Windows Vista",
+    "details": {
+      "管理番号": "145018012",
+      "メーカー": "H℃(エイチドシー)",
+      "発売日": "2008/06/27",
+      "定価": "9,680円",
+      "型番": "HDOC-003",
+      "原画": "ねみぎつかさ",
+      "シナリオ": "木村ころや",
+      "声優": "Yuki-Lin\n秋月まい\n五行なずな\n榊るな\n大花どん\n杉浦さつき\n天乃そら\n本山美奈",
+      "カテゴリ": "アダルト Windows Windows Vista",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": 7,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 1200,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-15T08:55:35.382Z"
+  },
+  "histories": [
+    {
+      "id": 129266,
+      "productId": 129252,
+      "salePrice": 1600,
+      "regularSalePrice": 1600,
+      "buyPrice": 800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-11-09T16:52:23.429Z"
+    },
+    {
+      "id": 134884,
+      "productId": 129252,
+      "salePrice": 1560,
+      "regularSalePrice": 1560,
+      "buyPrice": 1000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-11-23T18:20:25.040Z"
+    },
+    {
+      "id": 143624,
+      "productId": 129252,
+      "salePrice": 1560,
+      "regularSalePrice": 1560,
+      "buyPrice": 1000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-05T12:42:50.458Z"
+    },
+    {
+      "id": 149729,
+      "productId": 129252,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 1200,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-15T08:55:35.382Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 481625,
+      "productId": 129252,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1580,
+      "checkedAt": "2026-12-15T08:55:36.000Z"
+    },
+    {
+      "id": 481624,
+      "productId": 129252,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1520,
+      "checkedAt": "2026-12-15T08:55:36.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "夢見白書",
+    "manufacturer": "H℃(エイチドシー)",
+    "releaseDate": "2008-06-27",
+    "checkedAt": "2026-12-18T16:24:28.640Z",
+    "sourceId": 10782,
+    "sourceTitle": "夢見白書",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ003574.html"
+      }
+    ],
+    "status": "listed"
+  },
+  "otherShopSnapshot": {
+    "productCode": "145018012",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145018012",
+    "capturedAt": "2026-12-15T08:55:35.382Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1520
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1580
+      }
+    ],
+    "path": "data/other-shops/145018012.json"
+  }
+}

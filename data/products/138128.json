@@ -1,0 +1,142 @@
+{
+  "product": {
+    "id": 138128,
+    "title": "キミに迫るオトメのレッスン",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145058367",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145058367.jpg",
+    "manufacturer": "MONAKO",
+    "releaseDate": "2017-09-29",
+    "listPrice": 10780,
+    "modelNumber": null,
+    "category": "アダルト Windows Windows 10",
+    "details": {
+      "管理番号": "145058367",
+      "メーカー": "MONAKO",
+      "発売日": "2017/09/29",
+      "定価": "10,780円",
+      "原画": "kakao",
+      "シナリオ": "日下部浪漫",
+      "音楽": "MMER",
+      "声優": "佐倉もも花\n木多野あり\n榛名れん\n赤月ゆむ",
+      "カテゴリ": "アダルト Windows Windows 10",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 2500,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-15T16:00:51.416Z"
+  },
+  "histories": [
+    {
+      "id": 138142,
+      "productId": 138128,
+      "salePrice": 2900,
+      "regularSalePrice": 2900,
+      "buyPrice": 900,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-11-28T14:41:43.563Z"
+    },
+    {
+      "id": 150326,
+      "productId": 138128,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 2500,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-15T16:00:51.416Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 444484,
+      "productId": 138128,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2900,
+      "checkedAt": "2026-11-28T14:41:44.000Z"
+    },
+    {
+      "id": 444483,
+      "productId": 138128,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ディスクのみ",
+      "price": 850,
+      "checkedAt": "2026-11-28T14:41:44.000Z"
+    },
+    {
+      "id": 444482,
+      "productId": 138128,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋大垣店",
+      "condition": "中古",
+      "price": 850,
+      "checkedAt": "2026-11-28T14:41:44.000Z"
+    },
+    {
+      "id": 444481,
+      "productId": 138128,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋大垣店",
+      "condition": "中古",
+      "price": 2711,
+      "checkedAt": "2026-11-28T14:41:44.000Z"
+    },
+    {
+      "id": 444480,
+      "productId": 138128,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋大垣店",
+      "condition": "中古ディスクのみ",
+      "price": 850,
+      "checkedAt": "2026-11-28T14:41:44.000Z"
+    },
+    {
+      "id": 444479,
+      "productId": 138128,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ディスクのみ",
+      "price": 850,
+      "checkedAt": "2026-11-28T14:41:44.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "キミに迫るオトメのレッスン",
+    "manufacturer": "MONAKO",
+    "releaseDate": "2017-09-29",
+    "checkedAt": "2026-12-18T16:24:28.640Z",
+    "sourceId": 25394,
+    "sourceTitle": "キミに迫るオトメのレッスン",
+    "links": [
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=mdetk_0011/"
+      }
+    ],
+    "status": "listed"
+  },
+  "otherShopSnapshot": {
+    "productCode": "145058367",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145058367",
+    "capturedAt": "2026-12-15T16:00:51.416Z",
+    "items": [],
+    "path": "data/other-shops/145058367.json"
+  }
+}

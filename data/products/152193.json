@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 152193,
+    "title": "アンダープリンセス ピュア・ボイス",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145035426",
+    "imageUrl": "https://cdn.suruga-ya.jp/pics_webp/bgLogo.jpg.webp",
+    "manufacturer": "Freakshow",
+    "releaseDate": "2012-11-30",
+    "listPrice": 2200,
+    "modelNumber": "FSS-003",
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "145035426",
+      "メーカー": "Freakshow",
+      "発売日": "2012/11/30",
+      "定価": "2,200円",
+      "型番": "FSS-003",
+      "原画": "隅田かずあさ",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": null,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-16T11:54:28.151Z"
+  },
+  "histories": [
+    {
+      "id": 152207,
+      "productId": 152193,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": null,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-16T11:54:28.151Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 487365,
+      "productId": 152193,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/セル用/良い /レンタルアップではありません",
+      "price": 800,
+      "checkedAt": "2026-12-16T11:54:29.000Z"
+    },
+    {
+      "id": 487364,
+      "productId": 152193,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/セル用/非常に良い /レンタルアップではありません",
+      "price": 800,
+      "checkedAt": "2026-12-16T11:54:29.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "アンダープリンセス ピュア・ボイス",
+    "manufacturer": "Freakshow",
+    "releaseDate": "2012-11-30",
+    "checkedAt": "2026-12-18T16:24:28.640Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "otherShopSnapshot": {
+    "productCode": "145035426",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145035426",
+    "capturedAt": "2026-12-16T11:54:28.151Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/セル用/非常に良い /レンタルアップではありません",
+        "price": 800
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/セル用/良い /レンタルアップではありません",
+        "price": 800
+      }
+    ],
+    "path": "data/other-shops/145035426.json"
+  }
+}
