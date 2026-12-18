@@ -163,15 +163,40 @@ async function loadRelatedPriceHistories(detail) {
   return [...detail.histories, ...related.flat()].sort((a,b) =>
     new Date(a.checkedAt) - new Date(b.checkedAt) || a.productId-b.productId || a.id-b.id);
 }
+const downloadEditionBuckets = new Map();
+async function loadPublishedDownloadEdition(product) {
+  const id=Number(product.id); if(!Number.isSafeInteger(id)||id<=0)return null;
+  const bucket=id%16;
+  if(!downloadEditionBuckets.has(bucket)) {
+    const pending=fetch('./data/download-editions/'+bucket+'.json',{cache:'no-store'})
+      .then(response=>response.ok?response.json():null).catch(()=>null);
+    downloadEditionBuckets.set(bucket,pending);
+  }
+  const data=await downloadEditionBuckets.get(bucket);
+  const entry=data?.products?.[String(id)];
+  if(!entry||entry.title!==product.title||entry.manufacturer!==(product.manufacturer??null)||entry.releaseDate!==(product.releaseDate??null))return null;
+  return {...entry,checkedAt:data.checkedAt};
+}
+function renderDownloadEdition(edition) {
+  const status=edition?.status;
+  const msg=!edition?'未取得':status==='listed'?'販売リンク登録あり（現在の販売状況は未確認）':status==='not_listed'?'対象DL販売リンクの登録なし（DL版が存在しないとは限りません）':status==='ambiguous'?'作品の対応付け要確認':'批評空間で作品を特定できませんでした';
+  const links=(Array.isArray(edition?.links)?edition.links:[]).filter(link=>{
+    try{const u=new URL(link.url);return u.protocol==='https:'&&['www.dlsite.com','www.dmm.co.jp','store.steampowered.com'].includes(u.hostname)&&['DLsite','FANZA','Steam'].includes(link.store);}catch{return false;}
+  }).map(link=>'<a class="button" href="'+esc(link.url)+'" target="_blank" rel="noopener noreferrer">'+esc(link.store)+'で開く</a>').join('');
+  const source=Number.isSafeInteger(edition?.sourceId)&&edition.sourceId>0?'<p class="muted"><a href="https://erogamescape.org/~ap2/ero/toukei_kaiseki/game.php?game='+edition.sourceId+'" target="_blank" rel="noopener noreferrer">出典：ErogameScape</a> · '+esc(String(edition.checkedAt??'').slice(0,10))+'</p>':'';
+  return '<section class="panel block"><h2>DL版の販売ページ</h2><p class="muted">'+msg+'</p><div class="detail-actions">'+links+'</div>'+source+'</section>';
+}
+
 async function renderProduct(id) {
   app.innerHTML='<div class="panel loading">商品データを読み込んでいます…</div>';
   try {
     const detail=await fetch(`./data/products/${id}.json`,{cache:'no-store'}).then((r)=>{if(!r.ok)throw new Error();return r.json();}); const p=detail.product;addViewed(p.id);
-    const histories=await loadRelatedPriceHistories(detail);
+    const [histories,downloadEdition]=await Promise.all([loadRelatedPriceHistories(detail),loadPublishedDownloadEdition(p)]);
     if (location.hash !== `#/products/${id}`) return;
     const rows=filterHistoryRows(histories);
     const details=Object.entries(p.details||{}).filter(([k])=>!k.startsWith('__pricewave_'));
     app.innerHTML=`<a class="button" href="#/products">← 商品一覧</a><section class="panel block"><div class="detail-head"><div class="detail-image">${p.imageUrl?`<img src="${esc(p.imageUrl)}" alt="${esc(p.title)}">`:'<span class="muted">No Image</span>'}</div><div><h1 class="detail-title">${esc(p.title)}</h1><div class="detail-prices"><span class="badge">販売 ${yen(p.latestSalePrice)}</span><span class="badge">買取 ${yen(p.latestBuyPrice)}</span>${p.isTimeSale&&p.latestRegularSalePrice!=null?`<span class="badge">通常 ${yen(p.latestRegularSalePrice)}</span>`:''}</div><dl class="facts">${p.manufacturer?`<div><dt>ブランド</dt><dd>${esc(p.manufacturer)}</dd></div>`:''}${p.releaseDate?`<div><dt>発売日</dt><dd>${esc(p.releaseDate)}</dd></div>`:''}${p.listPrice!=null?`<div><dt>定価</dt><dd>${yen(p.listPrice)}</dd></div>`:''}<div><dt>最終取得</dt><dd>${esc(dateTime(p.updatedAt))}</dd></div></dl><div class="detail-actions"><a class="button" href="${esc(p.surugayaUrl)}" target="_blank" rel="noreferrer">駿河屋で開く</a></div></div></div></section>
+    ${renderDownloadEdition(downloadEdition)}
     <section class="panel block"><div class="section-title"><h2>価格推移</h2><span class="muted">全${histories.length}取得点</span></div>${renderChart(histories)}</section>
     <section class="panel block"><div class="section-title"><h2>価格履歴</h2><span class="muted">直近10件＋過去の異なる価格</span></div><div class="table-wrap"><table class="data-table"><thead><tr><th>取得日時</th><th>販売</th><th>通常価格</th><th>買取</th><th>状態</th></tr></thead><tbody>${rows.map((h)=>`<tr><td>${esc(dateTime(h.checkedAt))}</td><td>${yen(h.salePrice)}</td><td>${h.regularSalePrice==null?'—':yen(h.regularSalePrice)}</td><td>${yen(h.buyPrice)}</td><td>${h.isTimeSale?'タイムセール':h.conditionRank==='B'?`ランクB${h.condition?`（${esc(h.condition)}）`:''}`:'通常'}</td></tr>`).join('')}</tbody></table></div></section>
     ${detail.junkHistories.length?`<section class="panel block"><div class="section-title"><h2>ジャンク・他ショップ履歴</h2><span class="muted">${detail.junkHistories.length}件</span></div><div class="table-wrap"><table class="data-table"><thead><tr><th>取得日時</th><th>店舗</th><th>状態</th><th>価格</th></tr></thead><tbody>${detail.junkHistories.map((h)=>`<tr><td>${esc(dateTime(h.checkedAt))}</td><td>${esc(h.storeName||'駿河屋')}</td><td>${esc(h.condition)}</td><td>${yen(h.price)}</td></tr>`).join('')}</tbody></table></div></section>`:''}
