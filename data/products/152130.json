@@ -1,0 +1,113 @@
+{
+  "product": {
+    "id": 152130,
+    "title": "Hではじめた絶品バーガー 普及版",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145073293",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145073293.jpg",
+    "manufacturer": "evoLL",
+    "releaseDate": "2021-10-29",
+    "listPrice": 4180,
+    "modelNumber": "EVLL-007",
+    "category": "アダルト Windows Windows 10",
+    "details": {
+      "管理番号": "中古 ：145073293001",
+      "メーカー": "evoLL",
+      "発売日": "2021/10/29",
+      "定価": "4,180円",
+      "型番": "EVLL-007",
+      "原画": "未巳エヌ",
+      "シナリオ": "紫野\n篠尾カズノリ\n猫柳まんぼ",
+      "声優": "波野夏花\n赤月ゆむ\n八ッ橋きなこ\n関口なつみ\n月森ねね\n水野七海",
+      "カテゴリ": "アダルト Windows Windows 10",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1450,
+    "latestRegularSalePrice": 1450,
+    "latestBuyPrice": 600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-16T11:54:00.379Z"
+  },
+  "histories": [
+    {
+      "id": 152144,
+      "productId": 152130,
+      "salePrice": 1450,
+      "regularSalePrice": 1450,
+      "buyPrice": 600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-16T11:54:00.379Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 487298,
+      "productId": 152130,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "新品/未開封/新品",
+      "price": 7600,
+      "checkedAt": "2026-12-16T11:54:02.000Z"
+    },
+    {
+      "id": 487297,
+      "productId": 152130,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1450,
+      "checkedAt": "2026-12-16T11:54:02.000Z"
+    },
+    {
+      "id": 487296,
+      "productId": 152130,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/通常",
+      "price": 980,
+      "checkedAt": "2026-12-16T11:54:02.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Hではじめた絶品バーガー 普及版",
+    "manufacturer": "evoLL",
+    "releaseDate": "2021-10-29",
+    "checkedAt": "2026-12-18T17:10:04.938Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "otherShopSnapshot": {
+    "productCode": "145073293",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145073293",
+    "capturedAt": "2026-12-16T11:54:00.379Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/通常",
+        "price": 980
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1450
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "新品/未開封/新品",
+        "price": 7600
+      }
+    ],
+    "path": "data/other-shops/145073293.json"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "product": {
+    "id": 111497,
+    "title": "たいせつなきみのために、ぼくにできるいちばんのこと 黒ストランジェリー パッチCD",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145030556",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145030556.jpg",
+    "manufacturer": "だんでらいおん",
+    "releaseDate": "2011-10-28",
+    "listPrice": null,
+    "modelNumber": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145030556001",
+      "メーカー": "だんでらいおん",
+      "発売日": "2011/10/28",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": 580,
+    "latestRegularSalePrice": 580,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-15T16:03:02.144Z"
+  },
+  "histories": [
+    {
+      "id": 111511,
+      "productId": 111497,
+      "salePrice": 750,
+      "regularSalePrice": 750,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-10-15T02:27:12.151Z"
+    },
+    {
+      "id": 124221,
+      "productId": 111497,
+      "salePrice": 750,
+      "regularSalePrice": 750,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-11-04T16:00:15.031Z"
+    },
+    {
+      "id": 138524,
+      "productId": 111497,
+      "salePrice": 500,
+      "regularSalePrice": 580,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-11-29T02:15:28.645Z"
+    },
+    {
+      "id": 150594,
+      "productId": 111497,
+      "salePrice": 580,
+      "regularSalePrice": 580,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-15T16:03:02.144Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 483481,
+      "productId": 111497,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 580,
+      "checkedAt": "2026-12-15T16:03:02.000Z"
+    },
+    {
+      "id": 483480,
+      "productId": 111497,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 511,
+      "checkedAt": "2026-12-15T16:03:02.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "たいせつなきみのために、ぼくにできるいちばんのこと 黒ストランジェリー パッチCD",
+    "manufacturer": "だんでらいおん",
+    "releaseDate": "2011-10-28",
+    "checkedAt": "2026-12-18T17:10:04.938Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "otherShopSnapshot": {
+    "productCode": "145030556",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145030556",
+    "capturedAt": "2026-12-15T16:03:02.144Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 511
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 580
+      }
+    ],
+    "path": "data/other-shops/145030556.json"
+  }
+}

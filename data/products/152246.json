@@ -1,0 +1,99 @@
+{
+  "product": {
+    "id": 152246,
+    "title": "まほ☆たまシリーズ ～スク水編～[収納BOX付]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145013949",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145013949.jpg",
+    "manufacturer": "EROGOS",
+    "releaseDate": "2006-02-24",
+    "listPrice": 4180,
+    "modelNumber": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145013949001",
+      "メーカー": "EROGOS",
+      "発売日": "2006/02/24",
+      "定価": "4,180円",
+      "キャラクターデザイン": "牧だいきち",
+      "シナリオ": "高橋ひで麿\n火々野未完",
+      "声優": "御苑生メイ\n木村あやか\n九段綾奈",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "OS": "発売日 2006/02/24",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1480,
+    "latestRegularSalePrice": 1480,
+    "latestBuyPrice": 800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-16T11:54:52.657Z"
+  },
+  "histories": [
+    {
+      "id": 152260,
+      "productId": 152246,
+      "salePrice": 1480,
+      "regularSalePrice": 1480,
+      "buyPrice": 800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-16T11:54:52.657Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 487408,
+      "productId": 152246,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1500,
+      "checkedAt": "2026-12-16T11:54:53.000Z"
+    },
+    {
+      "id": 487407,
+      "productId": 152246,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1480,
+      "checkedAt": "2026-12-16T11:54:53.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "まほ☆たまシリーズ ～スク水編～[収納BOX付]",
+    "manufacturer": "EROGOS",
+    "releaseDate": "2006-02-24",
+    "checkedAt": "2026-12-18T17:10:04.938Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "otherShopSnapshot": {
+    "productCode": "145013949",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145013949",
+    "capturedAt": "2026-12-16T11:54:52.657Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1480
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1500
+      }
+    ],
+    "path": "data/other-shops/145013949.json"
+  }
+}

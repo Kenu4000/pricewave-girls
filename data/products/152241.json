@@ -1,0 +1,118 @@
+{
+  "product": {
+    "id": 152241,
+    "title": "妻とママとボイン",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145014171",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145014171.jpg",
+    "manufacturer": "G.J?",
+    "releaseDate": "2006-04-28",
+    "listPrice": 9680,
+    "modelNumber": "TSUMABOIN-RIP",
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "145014171",
+      "メーカー": "G.J?",
+      "発売日": "2006/04/28",
+      "定価": "9,680円",
+      "型番": "TSUMABOIN-RIP",
+      "原画": "佐野俊英",
+      "シナリオ": "呱々",
+      "声優": "西田こむぎ\n北都南\nかわしまりの\nKOHIRO\n緒田マリ",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 450,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-16T11:54:48.941Z"
+  },
+  "histories": [
+    {
+      "id": 152255,
+      "productId": 152241,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 450,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-16T11:54:48.941Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 487386,
+      "productId": 152241,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外箱難有",
+      "price": 1180,
+      "checkedAt": "2026-12-16T11:54:49.000Z"
+    },
+    {
+      "id": 487385,
+      "productId": 152241,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古汚れ等イタミ有り（併売品等理由で品切れの場合あり）",
+      "price": 1075,
+      "checkedAt": "2026-12-16T11:54:49.000Z"
+    },
+    {
+      "id": 487384,
+      "productId": 152241,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古（10日以内に発送可）（併売品等理由で品切れの場合あり）",
+      "price": 1075,
+      "checkedAt": "2026-12-16T11:54:49.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "妻とママとボイン",
+    "manufacturer": "G.J?",
+    "releaseDate": "2006-04-28",
+    "checkedAt": "2026-12-18T17:10:04.938Z",
+    "sourceId": 7147,
+    "sourceTitle": "妻とママとボイン",
+    "links": [
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=techarts_0013/"
+      }
+    ],
+    "status": "listed"
+  },
+  "otherShopSnapshot": {
+    "productCode": "145014171",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145014171",
+    "capturedAt": "2026-12-16T11:54:48.941Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古（10日以内に発送可）（併売品等理由で品切れの場合あり）",
+        "price": 1075
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古汚れ等イタミ有り（併売品等理由で品切れの場合あり）",
+        "price": 1075
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外箱難有",
+        "price": 1180
+      }
+    ],
+    "path": "data/other-shops/145014171.json"
+  }
+}

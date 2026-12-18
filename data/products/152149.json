@@ -1,0 +1,117 @@
+{
+  "product": {
+    "id": 152149,
+    "title": "配信ゲーム-目指せ!ネ申エロチューバー-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145063027",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145063027.jpg",
+    "manufacturer": "チャンネル奪",
+    "releaseDate": "2018-09-28",
+    "listPrice": 4180,
+    "modelNumber": "CHAU-001",
+    "category": "アダルト Windows Windows 10",
+    "details": {
+      "管理番号": "中古 ：145063027001",
+      "メーカー": "チャンネル奪",
+      "発売日": "2018/09/28",
+      "定価": "4,180円",
+      "型番": "CHAU-001",
+      "シナリオ": "山本ヨル",
+      "原画": "瀬菜モナコ",
+      "カテゴリ": "アダルト Windows Windows 10",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1650,
+    "latestRegularSalePrice": 1650,
+    "latestBuyPrice": 600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-16T11:54:09.685Z"
+  },
+  "histories": [
+    {
+      "id": 152163,
+      "productId": 152149,
+      "salePrice": 1650,
+      "regularSalePrice": 1650,
+      "buyPrice": 600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-16T11:54:09.685Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 487320,
+      "productId": 152149,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "新品通常",
+      "price": 1980,
+      "checkedAt": "2026-12-16T11:54:10.000Z"
+    },
+    {
+      "id": 487319,
+      "productId": 152149,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1650,
+      "checkedAt": "2026-12-16T11:54:10.000Z"
+    },
+    {
+      "id": 487318,
+      "productId": 152149,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-16T11:54:10.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "配信ゲーム-目指せ!ネ申エロチューバー-",
+    "manufacturer": "チャンネル奪",
+    "releaseDate": "2018-09-28",
+    "checkedAt": "2026-12-18T17:10:04.938Z",
+    "sourceId": 26962,
+    "sourceTitle": "配信ゲーム -目指せ! ネ申エロチューバー-",
+    "links": [
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=hobe_0414/"
+      }
+    ],
+    "status": "listed"
+  },
+  "otherShopSnapshot": {
+    "productCode": "145063027",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145063027",
+    "capturedAt": "2026-12-16T11:54:09.685Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1650
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "新品通常",
+        "price": 1980
+      }
+    ],
+    "path": "data/other-shops/145063027.json"
+  }
+}
