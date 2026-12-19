@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>登録漏れ照合</title>
+  <link rel="stylesheet" href="registration-audit.css">
+</head>
+<body>
+<main>
+  <h1>登録漏れ照合</h1>
+  <section class="panel" aria-labelledby="config-heading">
+    <h2 id="config-heading">照合範囲</h2>
+    <form id="audit-form">
+      <label for="preset">機種</label>
+      <select id="preset">
+        <option value="6520422">全PC機種</option>
+        <option value="652042222">Windows</option>
+        <option value="652042203">Mac</option>
+        <option value="652042204">PC-9801</option>
+        <option value="custom">検索URLを指定</option>
+      </select>
+      <label for="sources">検索結果URL（機種別に複数行を指定可能）</label>
+      <textarea id="sources" rows="3" required></textarea>
+      <div class="row years">
+        <label>開始年<input id="from-year" type="number" min="1970" value="1990" required></label>
+        <label>終了年<input id="to-year" type="number" min="1970" required></label>
+      </div>
+      <label class="check"><input id="undated" type="checkbox" checked>発売日不明も確認する（最後に全期間の一覧を照合）</label>
+      <p class="note">年別検索では品切れも対象にします。全期間補完は指定年の外の既発売商品も対象になります。照合中は商品詳細を開かず、管理番号だけで比較します。</p>
+      <div class="row actions">
+        <button id="start" type="submit">新規照合</button>
+        <button id="resume" class="secondary" type="button" disabled>停止位置から再開</button>
+        <button id="stop" class="secondary danger" type="button" disabled>停止</button>
+      </div>
+    </form>
+    <p id="notice" role="status" aria-live="polite"></p>
+    <div class="row actions">
+      <button id="restart-partition" class="secondary" type="button" hidden>未完了範囲を最初から</button>
+      <button id="skip" class="secondary" type="button" hidden>エラー範囲を飛ばす</button>
+    </div>
+  </section>
+  <section class="panel" aria-labelledby="results-heading">
+    <div class="row between"><h2 id="results-heading">照合結果</h2><button id="csv" class="secondary" disabled>CSV出力</button></div>
+    <p id="progress" class="note">照合結果はまだありません。</p>
+    <div id="summary" class="counts" aria-live="polite"></div>
+    <div class="row actions">
+      <label>追加件数（0＝全件）<input id="add-limit" type="number" min="0" value="100"></label>
+      <button id="add" type="button" disabled>未登録・失敗分を追加</button>
+    </div>
+    <p class="note">追加前にDBと再照合します。取得に失敗した商品は記録され、再試行できます。除外商品は追加しません。</p>
+    <div class="row between">
+      <label>表示<select id="filter"><option value="missing">未登録</option><option value="failed">追加失敗</option><option value="excluded">除外</option><option value="registered">登録済み</option><option value="added">追加済み</option><option value="all">全件</option></select></label>
+      <div id="pagination" class="row actions"><button id="prev" class="secondary" type="button" disabled>前へ</button><span id="page-number">1 / 1</span><button id="next" class="secondary" type="button" disabled>次へ</button></div>
+    </div>
+    <div class="table-wrap"><table>
+      <thead><tr><th>管理番号</th><th>商品名</th><th>発売年</th><th>機種</th><th>状態</th><th>照合範囲 / 失敗理由</th></tr></thead>
+      <tbody id="records"></tbody>
+    </table></div>
+  </section>
+  <section class="panel">
+    <h2>範囲別の進捗</h2>
+    <div class="table-wrap"><table><thead><tr><th>範囲</th><th>予定件数</th><th>確認件数</th><th>個別管理番号</th><th>ページ</th><th>状態</th></tr></thead><tbody id="partitions"></tbody></table></div>
+  </section>
+</main>
+<script src="registration-audit-policy.js"></script>
+<script src="registration-audit-ui.js"></script>
+</body>
+</html>
