@@ -68,6 +68,7 @@ async function main() {
   await rm(OUTPUT_DIR, { recursive: true, force: true });
   await mkdir(PRODUCT_DATA_DIR, { recursive: true });
   await cp(STATIC_DIR, OUTPUT_DIR, { recursive: true });
+  await cp(path.join(ROOT, "public", "jan-scanner"), path.join(OUTPUT_DIR, "jan-scanner"), { recursive: true });
   await exportOtherShopSnapshots(OTHER_SHOP_DATA_DIR);
   await writeFile(path.join(OUTPUT_DIR, ".nojekyll"), "", "utf8");
 
