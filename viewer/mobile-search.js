@@ -92,11 +92,11 @@
   function matchesViewerSearch(product, rawQuery, detailIds = detailMatchingProductIds(rawQuery)) {
     const query = normalizeViewerSearch(rawQuery.trim());
     if (!query) return true;
-    const fallback = [product.title, product.manufacturer, product.releaseDate]
+    const fallback = [product.title, product.manufacturer, product.releaseDate, product.janCode, product.modelNumber]
       .filter(Boolean)
       .join('\n');
     const haystack = product.searchText || fallback;
-    return normalizeViewerSearch(haystack).includes(query) || detailIds.has(Number(product.id));
+    return normalizeViewerSearch(haystack).includes(query) || normalizeViewerSearch(fallback).includes(query) || detailIds.has(Number(product.id));
   }
 
   globalThis.viewerProductMatchesSearch = (product, rawQuery) => matchesViewerSearch(product, rawQuery);
@@ -440,7 +440,7 @@
     app.innerHTML = `<div class="section-title"><h1>${esc(title)}</h1><span class="muted" id="viewer-product-count"></span></div>
       <form id="viewer-product-search" class="toolbar panel viewer-search-panel filter-panel">
         <div class="primary-search-grid">
-          <label class="filter-field primary-name-search"><span>検索</span><input class="search input" id="q" value="${esc(state.query)}" placeholder="商品名・ブランド・原画など" type="search"></label>
+          <label class="filter-field primary-name-search"><span>検索</span><input class="search input" id="q" value="${esc(state.query)}" placeholder="商品名・JAN・ブランドなど" type="search"></label>
           <label class="filter-field"><span>並び順</span><select class="select" id="sort">
             <option value="interesting_desc" ${state.sort === 'interesting_desc' ? 'selected' : ''}>注目度が高い順</option>
             <option value="updated_desc" ${state.sort === 'updated_desc' ? 'selected' : ''}>確認履歴が新しい順</option>

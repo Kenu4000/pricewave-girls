@@ -1,4 +1,5 @@
 import * as cheerio from "cheerio";
+import { detailsWithStoredIdentifiers, janCodeFromDetails, normalizeModelNumber } from "@/lib/jan-code";
 import { fetchSurugayaHtml } from "@/lib/surugaya-browser";
 
 export type StockStatus = "in_stock" | "out_of_stock" | "unknown";
@@ -19,6 +20,7 @@ export type FetchedProduct = {
   releaseDate: string | null;
   listPrice: number | null;
   modelNumber: string | null;
+  janLookupCompleted?: boolean;
   category: string | null;
   details: Record<string, string>;
   junkItems: FetchedJunkItem[];
@@ -51,6 +53,7 @@ const KNOWN_DETAIL_LABELS = [
   "動作OS",
   "OS",
   "対応機種",
+  "JANコード",
   "JAN",
   "ISBN",
   "原画",
@@ -118,7 +121,7 @@ export function extractImageUrl(html: string): string | null {
 export async function fetchProduct(url: string): Promise<FetchedProduct> {
   const productUrl = normalizeSurugayaUrl(url);
   const html = await fetchSurugayaHtml(productUrl);
-  return parseProductHtml(html);
+  return enrichProductFromBuyPage(parseProductHtml(html), productUrl);
 }
 
 export function parseProductHtml(
@@ -139,7 +142,7 @@ export function parseProductHtml(
 
   if (!title) throw new Error("商品タイトルを取得できませんでした");
 
-  const details = extractProductDetails($);
+  const details = detailsWithStoredIdentifiers(extractProductDetails($), {});
   const otherShopsHtml = explicitOtherShopsHtml ?? extractEmbeddedOtherShopsHtml($);
 
   return {
@@ -149,7 +152,7 @@ export function parseProductHtml(
     manufacturer: details["メーカー"] ?? null,
     releaseDate: normalizeReleaseDate(details["発売日"]),
     listPrice: details["定価"] ? normalizePrice(details["定価"]) : null,
-    modelNumber: details["型番"] ?? null,
+    modelNumber: normalizeModelNumber(details["型番"]),
     category: details["カテゴリ"] ?? null,
     details,
     junkItems: deduplicateJunkItems([
@@ -160,6 +163,44 @@ export function parseProductHtml(
     buyPrice: extractBuyPrice($),
     stockStatus: detectStockStatus(html),
   };
+}
+
+// Only identifiers are imported from the buy detail. Never replace the sale
+// snapshot's title, prices, condition or history with the buy page's values.
+export function withBuyPageProductIdentifiers(
+  fetched: FetchedProduct,
+  productUrl: string,
+  buyHtml: string,
+): FetchedProduct {
+  if (!buyHtml || /cf-chl-|challenge-platform|<title>\s*(?:Just a moment|Attention Required)/i.test(buyHtml)) {
+    return fetched;
+  }
+  const productCode = normalizeSurugayaUrl(productUrl).split("/").at(-1);
+  const buyDetails = extractProductDetails(cheerio.load(buyHtml));
+  // A redirect or a different edition must never be a source of this barcode.
+  if (!productCode || buyDetails["管理番号"]?.normalize("NFKC").trim() !== productCode) {
+    return fetched;
+  }
+  const janCode = janCodeFromDetails(fetched.details) ?? janCodeFromDetails(buyDetails);
+  const modelNumber = normalizeModelNumber(fetched.modelNumber) ?? normalizeModelNumber(buyDetails["型番"]);
+  const details = detailsWithStoredIdentifiers(fetched.details, { janCode, modelNumber });
+  return { ...fetched, details, modelNumber, janLookupCompleted: true };
+}
+
+export async function enrichProductFromBuyPage(
+  fetched: FetchedProduct,
+  productUrl: string,
+  shouldLookup = true,
+): Promise<FetchedProduct> {
+  if (!shouldLookup || janCodeFromDetails(fetched.details)) return fetched;
+  try {
+    const buyUrl = normalizeSurugayaUrl(productUrl).replace("/product/detail/", "/kaitori/kaitori_detail/");
+    const html = await fetchSurugayaHtml(buyUrl);
+    return withBuyPageProductIdentifiers(fetched, productUrl, html);
+  } catch {
+    // Optional metadata must never discard the successful price snapshot.
+    return fetched;
+  }
 }
 
 export function normalizeSurugayaUrl(rawUrl: string): string {
@@ -515,9 +556,9 @@ function extractProductDetails($: cheerio.CheerioAPI): Record<string, string> {
   });
 
   const bodyText = normalizeText($("body").text());
-  const markerIndex = bodyText.indexOf("商品詳細情報");
-  if (markerIndex >= 0) {
-    const afterMarker = bodyText.slice(markerIndex + "商品詳細情報".length);
+  const marker = /商品詳細情報|商品の詳細/u.exec(bodyText);
+  if (marker?.index !== undefined) {
+    const afterMarker = bodyText.slice(marker.index + marker[0].length);
     const endIndex = afterMarker.search(/(?:商品詳細情報)?\s*備考|商品情報の訂正|商品レビュー/);
     const detailText = endIndex >= 0 ? afterMarker.slice(0, endIndex) : afterMarker.slice(0, 1200);
     const labelPattern = KNOWN_DETAIL_LABELS.map(escapeRegExp).join("|");

@@ -557,7 +557,7 @@ export default async function ProductsPage({ searchParams }: { searchParams: Sea
               className="input"
               defaultValue={filters.name}
               name="name"
-              placeholder="商品名の一部を入力"
+              placeholder="商品名・JAN・型番"
               type="search"
             />
           </label>

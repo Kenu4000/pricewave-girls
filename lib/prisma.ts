@@ -17,6 +17,7 @@ async function matchingProductTitleIds(
       releaseDate: true,
       category: true,
       modelNumber: true,
+      janCode: true,
       managementNumber: true,
       detailsJson: true,
     },

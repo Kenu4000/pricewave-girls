@@ -19,6 +19,7 @@ import {
   InvalidSurugayaUrlError,
   normalizeSurugayaUrl,
   parseProductHtml,
+  withBuyPageProductIdentifiers,
 } from "@/lib/surugaya";
 import { withProductStateStorageMarkers } from "@/lib/time-sale";
 
@@ -34,6 +35,8 @@ export async function POST(request: Request) {
       url?: unknown;
       sourceUrl?: unknown;
       html?: unknown;
+      buyPageHtml?: unknown;
+      checkedAt?: unknown;
       sessionId?: unknown;
     };
     const url = typeof body.url === "string" ? body.url.trim() : "";
@@ -87,9 +90,14 @@ export async function POST(request: Request) {
       }
     }
 
-    // 100件バッチでDBへ保存される時刻ではなく、各商品HTMLが届いた時刻を
-    // 価格取得時刻として保持する。これにより更新順が実際の取得順になる。
-    const checkedAt = new Date();
+    // JANの補助取得を待つ前に販売ページを確認した時刻を保持する。
+    // 旧拡張機能・不正な時刻の場合は従来どおり受信時刻を使用する。
+    const receivedAt = new Date();
+    const observedAt = typeof body.checkedAt === "string" ? new Date(body.checkedAt) : null;
+    const checkedAt = observedAt && Number.isFinite(observedAt.getTime()) &&
+      observedAt.getTime() <= receivedAt.getTime() &&
+      receivedAt.getTime() - observedAt.getTime() <= 2 * 60 * 60_000
+      ? observedAt : receivedAt;
 
     // /product/other/ は一度だけ取得し、表示端末に依存しない構造化データへ変換して保存する。
     // スナップショット保存失敗で価格取込自体を止めない。
@@ -103,7 +111,10 @@ export async function POST(request: Request) {
       console.error("他店舗一覧スナップショットの保存に失敗しました", snapshotError);
     }
 
-    const parsed = parseProductHtml(html);
+    const saleProduct = parseProductHtml(html);
+    const parsed = typeof body.buyPageHtml === "string" && body.buyPageHtml.length <= 2 * 1024 * 1024
+      ? withBuyPageProductIdentifiers(saleProduct, normalizedUrl, body.buyPageHtml)
+      : saleProduct;
     const withSafeConditions = replaceAlternateConditionItems(html, parsed);
     const withSafeOtherShops = replaceEmbeddedOtherShopItems(html, withSafeConditions);
     const withPeople = preserveIndividualDetailPeople(html, withSafeOtherShops);

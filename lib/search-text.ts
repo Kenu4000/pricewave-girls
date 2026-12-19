@@ -7,6 +7,7 @@ export type SearchableProductText = {
   releaseDate?: string | null;
   category?: string | null;
   modelNumber?: string | null;
+  janCode?: string | null;
   managementNumber?: string | null;
   detailsJson?: string | null;
 };
@@ -49,6 +50,7 @@ export function productSearchValues(product: SearchableProductText): string[] {
     product.releaseDate,
     product.category,
     product.modelNumber,
+    product.janCode,
     product.managementNumber,
     ...detailSearchValues(product.detailsJson),
   ].filter((value): value is string => typeof value === "string" && value.trim().length > 0);
