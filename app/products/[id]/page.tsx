@@ -1,3 +1,4 @@
+import { detailsWithStoredIdentifiers } from "@/lib/jan-code";
 import { DownloadEditionLinks } from "@/components/DownloadEditionLinks";
 import { readDownloadEdition } from "@/lib/download-edition-snapshot";
 import Link from "next/link";
@@ -67,6 +68,10 @@ function productListUrl(params: Record<string, string>) {
 
 function DetailValueLinks({ label, value }: { label: string; value: string }) {
   const labelKey = normalizeFilterChoiceValue(label);
+
+  if (["jan", "janコード", "型番"].includes(labelKey.toLowerCase())) {
+    return <Link href={productListUrl({ name: value })}>{value}</Link>;
+  }
 
   if (["メーカー", "ブランド"].includes(labelKey)) {
     return <Link href={productListUrl({ brand: normalizeFilterChoiceValue(value) })}>{value}</Link>;
@@ -212,7 +217,9 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
     checkedAt: history.checkedAt.toISOString(),
   }));
   const latestSnapshotAt = currentHistories.at(-1)?.checkedAt ?? null;
-  const productDetails = parseProductDetails(product.detailsJson);
+  const productDetails = Object.entries(detailsWithStoredIdentifiers(
+    Object.fromEntries(parseProductDetails(product.detailsJson)), product,
+  ));
   const otherShopSnapshot = await readOtherShopSnapshotData(product.surugayaUrl);
   const downloadEdition = await readDownloadEdition(product);
 

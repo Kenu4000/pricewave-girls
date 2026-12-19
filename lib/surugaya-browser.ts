@@ -93,7 +93,9 @@ async function fetchSurugayaHtmlUnlocked(url: string): Promise<string> {
       );
     }
 
-    if (!heading || !html.includes("商品詳細情報")) {
+    const isBuyPage = new URL(url).pathname.startsWith("/kaitori/kaitori_detail/");
+    const hasDetails = html.includes("商品詳細情報") || (isBuyPage && html.includes("管理番号") && html.includes("商品の詳細"));
+    if (!heading || !hasDetails) {
       throw new SurugayaBrowserError("駿河屋の商品詳細ページを確認できませんでした");
     }
 

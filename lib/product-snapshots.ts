@@ -1,3 +1,4 @@
+import { janCodeFromDetails, storedJanCode, normalizeModelNumber } from "@/lib/jan-code";
 import { prisma } from "@/lib/prisma";
 import { notifyProductsChanged } from "@/lib/product-events";
 import type { FetchedProduct } from "@/lib/surugaya";
@@ -34,6 +35,8 @@ type StoredProductSnapshot = {
 type ExistingPriceState = {
   latestSalePrice: number | null;
   latestBuyPrice: number | null;
+  janCode?: string | null;
+  detailsJson?: string | null;
 };
 
 function latestPriceChange(
@@ -61,12 +64,17 @@ function buildProductUpsertArgs(
   };
   const detailsJson =
     Object.keys(fetched.details).length > 0 ? JSON.stringify(fetched.details) : null;
+  const janCode = janCodeFromDetails(fetched.details) ?? storedJanCode(existing ?? {});
+  const janLookupAt = fetched.janLookupCompleted ? checkedAt : null;
+  const modelNumber = normalizeModelNumber(fetched.modelNumber);
   const details = {
     managementNumber: fetched.managementNumber,
     manufacturer: fetched.manufacturer,
     releaseDate: fetched.releaseDate,
     listPrice: fetched.listPrice,
-    modelNumber: fetched.modelNumber,
+    modelNumber,
+    janCode,
+    janLookupAt,
     category: fetched.category,
     detailsJson,
   };
@@ -78,7 +86,9 @@ function buildProductUpsertArgs(
     ...(fetched.manufacturer !== null ? { manufacturer: fetched.manufacturer } : {}),
     ...(fetched.releaseDate !== null ? { releaseDate: fetched.releaseDate } : {}),
     ...(fetched.listPrice !== null ? { listPrice: fetched.listPrice } : {}),
-    ...(fetched.modelNumber !== null ? { modelNumber: fetched.modelNumber } : {}),
+    ...(modelNumber !== null ? { modelNumber } : {}),
+    ...(janCode !== null ? { janCode } : {}),
+    ...(janLookupAt !== null ? { janLookupAt } : {}),
     ...(fetched.category !== null ? { category: fetched.category } : {}),
     ...(detailsJson !== null ? { detailsJson } : {}),
   };
@@ -164,7 +174,7 @@ export async function upsertProductSnapshot(
 ) {
   const existing = await prisma.product.findUnique({
     where: { surugayaUrl },
-    select: { latestSalePrice: true, latestBuyPrice: true },
+    select: { latestSalePrice: true, latestBuyPrice: true, janCode: true, detailsJson: true },
   });
   const product = await prisma.product.upsert(
     buildProductUpsertArgs(surugayaUrl, fetched, existing, new Date()),
@@ -186,7 +196,7 @@ export async function upsertProductSnapshots(
   }));
   const existingProducts = await prisma.product.findMany({
     where: { surugayaUrl: { in: normalizedInputs.map((input) => input.surugayaUrl) } },
-    select: { surugayaUrl: true, latestSalePrice: true, latestBuyPrice: true },
+    select: { surugayaUrl: true, latestSalePrice: true, latestBuyPrice: true, janCode: true, detailsJson: true },
   });
   const existingUrls = new Set(existingProducts.map((product) => product.surugayaUrl));
   const existingProductsByUrl = new Map(
@@ -208,7 +218,9 @@ export async function upsertProductSnapshots(
         ${fetched.manufacturer},
         ${fetched.releaseDate},
         ${fetched.listPrice},
-        ${fetched.modelNumber},
+        ${normalizeModelNumber(fetched.modelNumber)},
+        ${janCodeFromDetails(fetched.details) ?? storedJanCode(existingProductsByUrl.get(surugayaUrl) ?? {})},
+        ${fetched.janLookupCompleted ? checkedAt : null},
         ${fetched.category},
         ${detailsJson},
         ${fetched.salePrice},
@@ -268,6 +280,8 @@ export async function upsertProductSnapshots(
           "releaseDate",
           "listPrice",
           "modelNumber",
+          "janCode",
+          "janLookupAt",
           "category",
           "detailsJson",
           "latestSalePrice",
@@ -284,6 +298,8 @@ export async function upsertProductSnapshots(
           "releaseDate" = COALESCE(excluded."releaseDate", "Product"."releaseDate"),
           "listPrice" = COALESCE(excluded."listPrice", "Product"."listPrice"),
           "modelNumber" = COALESCE(excluded."modelNumber", "Product"."modelNumber"),
+          "janCode" = COALESCE(excluded."janCode", "Product"."janCode"),
+          "janLookupAt" = COALESCE(excluded."janLookupAt", "Product"."janLookupAt"),
           "category" = COALESCE(excluded."category", "Product"."category"),
           "detailsJson" = COALESCE(excluded."detailsJson", "Product"."detailsJson"),
           "latestSalePrice" = excluded."latestSalePrice",

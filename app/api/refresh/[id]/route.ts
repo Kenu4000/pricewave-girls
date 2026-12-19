@@ -1,7 +1,8 @@
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { fetchSurugayaHtml } from "@/lib/surugaya-browser";
-import { parseProductHtml } from "@/lib/surugaya";
+import { needsJanLookup } from "@/lib/jan-code";
+import { enrichProductFromBuyPage, parseProductHtml } from "@/lib/surugaya";
 import { withProductStateStorageMarkers } from "@/lib/time-sale";
 import { upsertProductSnapshotsWithTimeSale } from "@/lib/time-sale-persistence";
 
@@ -23,9 +24,11 @@ export async function POST(_request: Request, { params }: { params: Promise<{ id
 
   try {
     const html = await fetchSurugayaHtml(product.surugayaUrl);
-    const fetched = withProductStateStorageMarkers(html, parseProductHtml(html));
+    const checkedAt = new Date();
+    const withIdentifiers = await enrichProductFromBuyPage(parseProductHtml(html), product.surugayaUrl, needsJanLookup(product));
+    const fetched = withProductStateStorageMarkers(html, withIdentifiers);
     await upsertProductSnapshotsWithTimeSale([
-      { surugayaUrl: product.surugayaUrl, fetched },
+      { surugayaUrl: product.surugayaUrl, fetched, checkedAt },
     ]);
 
     return NextResponse.json({ ok: true });

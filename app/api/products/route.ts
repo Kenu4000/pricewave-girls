@@ -1,3 +1,4 @@
+import { needsJanLookup } from "@/lib/jan-code";
 import { NextResponse } from "next/server";
 import {
   crawlPriorityForProduct,
@@ -14,6 +15,7 @@ import { prisma } from "@/lib/prisma";
 import { releaseDayCrawlDecision } from "@/lib/release-day-crawl";
 import { fetchSurugayaHtml } from "@/lib/surugaya-browser";
 import {
+  enrichProductFromBuyPage,
   InvalidSurugayaUrlError,
   normalizeSurugayaUrl,
   parseProductHtml,
@@ -80,6 +82,8 @@ export async function GET() {
       manufacturer: true,
       releaseDate: true,
       detailsJson: true,
+      janCode: true,
+      janLookupAt: true,
       crawlIntervalDays: true,
       createdAt: true,
       releaseCrawlPromotedForDate: true,
@@ -113,6 +117,7 @@ export async function GET() {
         id: product.id,
         title: product.title,
         url: productCrawlUrl(product.surugayaUrl, product.detailsJson),
+        needsJanLookup: needsJanLookup(product, now),
         crawlIntervalDays: promotedIds.has(product.id) ? 1 : product.crawlIntervalDays,
         lastCheckedAt: product.histories[0]?.checkedAt.toISOString() ?? null,
         // 旧拡張機能との互換用。新しい自動巡回判定には使用しない。
@@ -137,9 +142,12 @@ export async function POST(request: Request) {
       : null;
     const fetchUrl = crawlSourceUrl ?? normalizedUrl;
     const html = await fetchSurugayaHtml(fetchUrl);
-    const withState = withProductStateStorageMarkers(html, parseProductHtml(html));
+    const checkedAt = new Date();
+    const existing = await prisma.product.findUnique({ where: { surugayaUrl: normalizedUrl }, select: { janCode: true, janLookupAt: true, detailsJson: true } });
+    const withIdentifiers = await enrichProductFromBuyPage(parseProductHtml(html), normalizedUrl, !existing || needsJanLookup(existing));
+    const withState = withProductStateStorageMarkers(html, withIdentifiers);
     const fetched = withProductCrawlSource(withState, crawlSourceUrl);
-    const [product] = await upsertProductSnapshotsWithTimeSale([{ surugayaUrl: normalizedUrl, fetched }]);
+    const [product] = await upsertProductSnapshotsWithTimeSale([{ surugayaUrl: normalizedUrl, fetched, checkedAt }]);
     if (!product) throw new Error("商品の保存に失敗しました");
 
     return NextResponse.json({ id: product.id }, { status: 201 });

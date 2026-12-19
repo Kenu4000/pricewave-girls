@@ -364,6 +364,73 @@ async function collectUnregisteredProducts(
   return collected;
 }
 
+// Extra JAN requests use the already-open product tab, with a separate
+// serial queue so even the fast price-crawl mode cannot burst these requests.
+let janLookupQueue = Promise.resolve();
+let janLookupPausedUntil = 0;
+let lastJanLookupAt = 0;
+
+async function readBuyPageForJan(tabId, product) {
+  if (product.needsJanLookup === false || Date.now() < janLookupPausedUntil) return null;
+
+  const lookup = janLookupQueue.then(async () => {
+    if (cancelRequested || Date.now() < janLookupPausedUntil) return null;
+    const waitMs = Math.max(0, lastJanLookupAt + 1_000 - Date.now());
+    if (waitMs) await sleep(waitMs);
+    if (cancelRequested || Date.now() < janLookupPausedUntil) return null;
+    lastJanLookupAt = Date.now();
+
+    try {
+      const [injection] = await chrome.scripting.executeScript({
+        target: { tabId },
+        func: async () => {
+          const { pathname, origin } = window.location;
+          const code = pathname.match(/^\/product\/detail\/([0-9A-Za-z]+)\/?$/)?.[1];
+          if (!code) return null;
+          // Use a valid JAN already visible on the sale page without another request.
+          const cells = Array.from(document.querySelectorAll("th, td, dt"));
+          const hasJan = cells.some((cell) => {
+            if (!/^JAN(?:コード)?[:：]?$/i.test(cell.textContent.trim().normalize("NFKC"))) return false;
+            const value = (cell.nextElementSibling?.textContent || "").normalize("NFKC").replace(/[\s-]/gu, "");
+            if (!/^(?:\d{8}|\d{13})$/.test(value) || /^0+$/.test(value)) return false;
+            return Array.from(value).reduce((sum, digit, i) =>
+              sum + Number(digit) * ((value.length - 1 - i) % 2 === 0 ? 1 : 3), 0) % 10 === 0;
+          });
+          if (hasJan) return null;
+
+          const url = new URL(`/kaitori/kaitori_detail/${code}`, origin);
+          const response = await fetch(url, {
+            credentials: "same-origin",
+            signal: AbortSignal.timeout(10_000),
+          });
+          if ([403, 429, 503].includes(response.status) || response.headers.get("cf-mitigated") === "challenge") {
+            return { blocked: true };
+          }
+          if (!response.ok || new URL(response.url).origin !== origin ||
+              new URL(response.url).pathname.replace(/\/$/, "") !== url.pathname) return null;
+          const buyPageHtml = await response.text();
+          if (/cf-chl-|challenge-platform|<title>\s*(?:Just a moment|Attention Required)/i.test(buyPageHtml)) {
+            return { blocked: true };
+          }
+          return buyPageHtml.length <= 2 * 1024 * 1024 ? { buyPageHtml } : null;
+        },
+      });
+      const result = injection?.result;
+      if (result?.blocked) {
+        // Respect rate limits/challenges: pause only the supplemental lookup.
+        // The existing price crawler's access-confirmation policy is unchanged.
+        janLookupPausedUntil = Date.now() + 60 * 60_000;
+        return null;
+      }
+      return typeof result?.buyPageHtml === "string" ? result.buyPageHtml : null;
+    } catch {
+      return null;
+    }
+  });
+  janLookupQueue = lookup.catch(() => null);
+  return lookup;
+}
+
 async function updateOneProduct(product, sessionId = null) {
   const tab = await chrome.tabs.create({ url: product.url, active: false });
   if (!tab.id) {
@@ -372,10 +439,12 @@ async function updateOneProduct(product, sessionId = null) {
 
   try {
     const page = await readProductPage(tab.id);
+    const checkedAt = new Date().toISOString();
+    const buyPageHtml = await readBuyPageForJan(tab.id, product);
     await requestLocal("/api/import", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ url: page.url, html: page.html, sessionId }),
+      body: JSON.stringify({ url: page.url, html: page.html, buyPageHtml, checkedAt, sessionId }),
     });
   } finally {
     await chrome.tabs.remove(tab.id).catch(() => {});

@@ -37,7 +37,7 @@ test("Viewer検索はmainと同じ上段構成を持つ", () => {
   assert.match(script, /<span>表示件数<\/span>/u);
   assert.match(script, />検索<\/button>/u);
   assert.match(script, />クリア<\/button>/u);
-  assert.match(script, /商品名・ブランド・原画など/u);
+  assert.match(script, /商品名・JAN・ブランドなど/u);
 });
 
 test("Viewer詳細検索はmainと同じ項目を持つ", () => {

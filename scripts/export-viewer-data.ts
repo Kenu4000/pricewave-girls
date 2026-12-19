@@ -1,3 +1,4 @@
+import { detailsWithStoredIdentifiers, storedJanCode } from "@/lib/jan-code";
 import { readDownloadSnapshot } from "@/lib/download-edition-snapshot";
 import { snapshotEntry } from "@/lib/download-editions.mjs";
 import { PrismaClient } from "@prisma/client";
@@ -107,9 +108,10 @@ async function main() {
     latestChangeByProduct.set(change.productId, current);
   }
 
+  const publicDetails = (product: (typeof products)[number]) => detailsWithStoredIdentifiers(parseDetailsJson(product.detailsJson), product);
   const detailIndex = new Map<string, number[]>();
   for (const product of products) {
-    for (const [label, value] of Object.entries(parseDetailsJson(product.detailsJson))) {
+    for (const [label, value] of Object.entries(publicDetails(product))) {
       if (isInternalProductDetailLabel(label)) continue;
       for (const indexedValue of detailIndexValues(label, value)) {
         const key = detailFilterValue(label, indexedValue);
@@ -130,6 +132,8 @@ async function main() {
       manufacturer: product.manufacturer,
       releaseDate: product.releaseDate,
       listPrice: product.listPrice,
+      janCode: storedJanCode(product),
+      modelNumber: product.modelNumber,
       crawlIntervalDays: product.crawlIntervalDays,
       latestSalePrice: product.latestSalePrice,
       latestRegularSalePrice: product.latestRegularSalePrice,
@@ -250,8 +254,9 @@ async function main() {
             releaseDate: product.releaseDate,
             listPrice: product.listPrice,
             modelNumber: product.modelNumber,
+            janCode: storedJanCode(product),
             category: product.category,
-            details: parseDetailsJson(product.detailsJson),
+            details: publicDetails(product),
             crawlIntervalDays: product.crawlIntervalDays,
             latestSalePrice: product.latestSalePrice,
             latestRegularSalePrice: product.latestRegularSalePrice,
