@@ -161,6 +161,7 @@
         if (changeViewState.scope === next) return;
         changeViewState.scope = next;
         changeViewState.page = 1;
+        history.replaceState(null, '', next === 'all' ? '#/changes?scope=all' : '#/changes');
         renderChanges();
       });
     });
@@ -177,6 +178,12 @@
   }
 
   renderChanges = function renderChangesMainUi() {
+    // The header link always opens all changes; the brand/home link keeps the focused view.
+    const scope = location.hash === '#/changes?scope=all' ? 'all' : 'focused';
+    if (changeViewState.scope !== scope) {
+      changeViewState.scope = scope;
+      changeViewState.page = 1;
+    }
     const allChanges = Array.isArray(state.data?.priceChanges) ? state.data.priceChanges : [];
     const changes = filteredChanges(allChanges);
     const totalPages = Math.max(1, Math.ceil(changes.length / changeViewState.perPage));
@@ -187,7 +194,7 @@
     app.innerHTML = `<section class="viewer-change-page">
       <div class="viewer-change-heading">
         <div>
-          <h1>価格変更</h1>
+          <h1>${changeViewState.scope === 'all' ? '全ての価格変更' : '価格変更'}</h1>
           <p class="muted">${changes.length.toLocaleString('ja-JP')}件</p>
         </div>
         <div class="viewer-change-scope" aria-label="価格変更の表示対象">
