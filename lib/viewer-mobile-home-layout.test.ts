@@ -7,7 +7,7 @@ test("Viewerはモバイルでも価格変更をホームにして商品一覧�
   const home = await readFile(new URL("../viewer/home-ui.js", import.meta.url), "utf8");
   const mobile = await readFile(new URL("../viewer/mobile-home-layout.css", import.meta.url), "utf8");
 
-  assert.match(index, /href="#\/changes">価格変更<\/a>/u);
+  assert.match(index, /href="#\/changes\?scope=all">全ての価格変更<\/a>/u);
   assert.doesNotMatch(index, />商品一覧<\/a>/u);
   assert.match(index, /home-ui\.js/u);
   assert.match(index, /mobile-home-layout\.css/u);

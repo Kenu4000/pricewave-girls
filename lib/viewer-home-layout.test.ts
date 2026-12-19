@@ -30,7 +30,7 @@ test("Viewerの通常入口は価格変更ホームで商品一覧ナビを持�
   const html = await text("viewer/index.html");
   assert.match(source, /history\.replaceState\(null, '', '#\/changes'\)/u);
   assert.match(html, /<a class="brand" href="#\/changes">/u);
-  assert.match(html, /<a href="#\/changes">価格変更<\/a>/u);
+  assert.match(html, /<a href="#\/changes\?scope=all">全ての価格変更<\/a>/u);
   assert.match(html, /<a href="#\/history">履歴<\/a>/u);
   assert.doesNotMatch(html, /<a href="#\/products">商品一覧<\/a>/u);
 });
