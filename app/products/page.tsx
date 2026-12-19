@@ -551,16 +551,22 @@ export default async function ProductsPage({ searchParams }: { searchParams: Sea
           </div>
         ) : null}
         <div className="primary-search-grid">
-          <label className="filter-field primary-name-search">
-            <span>商品名</span>
-            <input
-              className="input"
-              defaultValue={filters.name}
-              name="name"
-              placeholder="商品名・JAN・型番"
-              type="search"
-            />
-          </label>
+          <div className="filter-field primary-name-search">
+            <label htmlFor="product-search-name"><span>商品名</span></label>
+            <div className="jan-search-row">
+              <input
+                className="input"
+                id="product-search-name"
+                defaultValue={filters.name}
+                name="name"
+                placeholder="商品名・JAN・型番"
+                type="search"
+              />
+              <button className="jan-scan-button" type="button" data-jan-scan="local" aria-label="カメラでJANを読み取る">
+                JAN読取
+              </button>
+            </div>
+          </div>
           <label className="filter-field">
             <span>並び順</span>
             <select className="select" defaultValue={sort} name="sort">

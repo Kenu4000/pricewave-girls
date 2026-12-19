@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import Script from "next/script";
+import "../public/jan-scanner/scanner.css";
 import { LiveRefresh } from "@/app/live-refresh";
 import { BrandFeaturedGroupLabel } from "@/components/BrandFeaturedGroupLabel";
 import { ProductCrawlSourceLink } from "@/components/ProductCrawlSourceLink";
@@ -39,6 +41,7 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
   return (
     <html lang="ja">
       <body>
+        <Script src="/jan-scanner/scanner.js?v=20261219" strategy="afterInteractive" />
         <LiveRefresh />
         <ViewedProductTracker />
         <BrandFeaturedGroupLabel />

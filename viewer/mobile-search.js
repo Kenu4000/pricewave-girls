@@ -100,6 +100,7 @@
   }
 
   globalThis.viewerProductMatchesSearch = (product, rawQuery) => matchesViewerSearch(product, rawQuery);
+  globalThis.pricewaveViewerJanMatches = (code) => (state.data?.products || []).filter(product => String(product.janCode || '') === code);
 
   function addOption(index, rawLabel, productIds) {
     const label = String(rawLabel || '').trim();
@@ -440,7 +441,7 @@
     app.innerHTML = `<div class="section-title"><h1>${esc(title)}</h1><span class="muted" id="viewer-product-count"></span></div>
       <form id="viewer-product-search" class="toolbar panel viewer-search-panel filter-panel">
         <div class="primary-search-grid">
-          <label class="filter-field primary-name-search"><span>検索</span><input class="search input" id="q" value="${esc(state.query)}" placeholder="商品名・JAN・ブランドなど" type="search"></label>
+          <div class="filter-field primary-name-search"><label for="q"><span>検索</span></label><div class="jan-search-row"><input class="search input" id="q" value="${esc(state.query)}" placeholder="商品名・JAN・ブランドなど" type="search"><button class="jan-scan-button" type="button" data-jan-scan="viewer" aria-label="カメラでJANを読み取る">JAN読取</button></div></div>
           <label class="filter-field"><span>並び順</span><select class="select" id="sort">
             <option value="interesting_desc" ${state.sort === 'interesting_desc' ? 'selected' : ''}>注目度が高い順</option>
             <option value="updated_desc" ${state.sort === 'updated_desc' ? 'selected' : ''}>確認履歴が新しい順</option>
