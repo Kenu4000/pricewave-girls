@@ -439,6 +439,12 @@ async function updateOneProduct(product, sessionId = null) {
 
   try {
     const page = await readProductPage(tab.id);
+    if (product.auditExpectedId) {
+      const observed = globalThis.PricewaveRegistrationAuditPolicy.productId(page.url);
+      if (!observed || observed.toUpperCase() !== String(product.auditExpectedId).toUpperCase()) {
+        throw new Error("照合対象と取得した商品の管理番号が一致しません。");
+      }
+    }
     const checkedAt = new Date().toISOString();
     const buyPageHtml = await readBuyPageForJan(tab.id, product);
     await requestLocal("/api/import", {
@@ -848,6 +854,10 @@ chrome.runtime.onMessage.addListener((message, _sender, sendResponse) => {
       const limit = normalizeAutoAddLimit(message.limit, 1);
       await chrome.storage.local.set({ autoAddSourceUrl: sourceUrl, autoAddLimit: limit });
       return { ok: startTask(() => runAutoAdd(sourceUrl, limit)) };
+    }
+
+    if (typeof message?.type === "string" && message.type.startsWith("registration-audit:")) {
+      return await globalThis.PricewaveRegistrationAudit.handle(message);
     }
 
     if (message?.type === "task:cancel") {

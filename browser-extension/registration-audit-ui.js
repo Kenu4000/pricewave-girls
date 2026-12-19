@@ -1,0 +1,155 @@
+(() => {
+  "use strict";
+  const $ = id => document.getElementById(id);
+  const policy = globalThis.PricewaveRegistrationAuditPolicy;
+  let report = null, busy = false, active = false, currentPage = 1, initialized = false, sending = false;
+  const PAGE_SIZE = 100;
+  const labels = { registered: "登録済み", missing: "未登録", "excluded-condition": "状態違い（除外）", "excluded-future": "発売前（除外）", failed: "追加失敗", added: "追加済み" };
+  const stateLabels = { scanning: "照合中", adding: "追加中", complete: "完了", partial: "一部未確認", paused: "停止中", blocked: "アクセス確認で停止", error: "エラーで停止" };
+
+  async function send(type, extra = {}) {
+    return chrome.runtime.sendMessage({ type: "registration-audit:" + type, ...extra });
+  }
+
+  function tr(values) {
+    const row = document.createElement("tr");
+    for (const value of values) { const cell = document.createElement("td"); cell.textContent = value ?? "—"; row.append(cell); }
+    return row;
+  }
+
+  function matches(item, filter) {
+    return filter === "all" || (filter === "excluded" ? item.status.startsWith("excluded-") : item.status === filter);
+  }
+
+  function renderRows() {
+    const items = Object.values(report?.records || {}).filter(x => matches(x, $("filter").value))
+      .sort((a,b) => (a.year ?? 9999) - (b.year ?? 9999) || a.id.localeCompare(b.id));
+    const pages = Math.max(1, Math.ceil(items.length / PAGE_SIZE));
+    currentPage = Math.min(currentPage, pages);
+    const fragment = document.createDocumentFragment();
+    for (const item of items.slice((currentPage - 1) * PAGE_SIZE, currentPage * PAGE_SIZE)) {
+      fragment.append(tr([item.id, item.title, item.releaseDate || item.year, item.platform, labels[item.status] || item.status, item.error || item.source]));
+    }
+    if (!items.length) fragment.append(tr(["—", "該当なし", "—", "—", "—", "—"]));
+    $("records").replaceChildren(fragment);
+    $("page-number").textContent = `${currentPage} / ${pages}（${items.length.toLocaleString("ja-JP")}件）`;
+    $("prev").disabled = currentPage <= 1;
+    $("next").disabled = currentPage >= pages;
+  }
+
+  function render() {
+    $("start").disabled = busy || sending;
+    $("stop").disabled = !active || sending;
+    $("resume").disabled = busy || sending || !report || !report.partitions.some(p => !p.done && !p.skipped);
+    $("restart-partition").hidden = !report?.partitions.some(p => !p.done && !p.skipped && p.error);
+    $("skip").hidden = $("restart-partition").hidden;
+    $("restart-partition").disabled = busy || sending;
+    $("skip").disabled = busy || sending;
+    const summary = report?.summary || policy.summarize({});
+    $("add").disabled = busy || sending || !report || !(summary.missing + summary.failed);
+    $("csv").disabled = !report;
+    const counts = [["確認済み管理番号", summary.total], ["登録済み", summary.registered], ["未登録", summary.missing], ["除外", summary.excluded], ["追加失敗", summary.failed], ["追加済み", summary.added]];
+    $("summary").replaceChildren(...counts.map(([name,value]) => {
+      const box = document.createElement("div"); box.className = "count";
+      const strong = document.createElement("strong"); strong.textContent = value.toLocaleString("ja-JP");
+      const label = document.createElement("span"); label.textContent = name;
+      box.append(strong,label); return box;
+    }));
+    if (report) {
+      const parts = report.partitions;
+      const current = parts.find(p => !p.done && !p.skipped);
+      const done = parts.filter(p => p.done).length;
+      const status = !active && ["scanning", "adding"].includes(report.status) ? "中断（再開可能）" : stateLabels[report.status] || report.status;
+      $("progress").textContent = `${status}　確認完了 ${done}/${parts.length}範囲　延べ${parts.reduce((n,p)=>n+p.rows,0).toLocaleString("ja-JP")}件・${parts.reduce((n,p)=>n+p.pages,0)}ページ` + (current ? `　次: ${current.label} ${current.pages+1}ページ目` : "");
+      $("notice").textContent = report.error || (busy && !active ? "別の巡回処理が実行中です。" : "");
+      $("partitions").replaceChildren(...parts.map(p => tr([p.label, p.expected, p.rows, p.seenIds.length, p.pages, p.done ? "完了" : p.skipped ? "スキップ（未確認）" : p.error || "未完了"])));
+    } else {
+      $("progress").textContent = "照合結果はまだありません。";
+      $("notice").textContent = busy ? "別の巡回処理が実行中です。" : "";
+      $("partitions").replaceChildren();
+    }
+    renderRows();
+  }
+
+  async function refresh() {
+    try {
+      const result = await send("get");
+      if (!result?.ok) throw new Error(result?.error || "照合状態を取得できません。");
+      const wasInitialized = initialized;
+      report = result.report; active = result.active; busy = result.busy;
+      if (!wasInitialized && report?.config) {
+        $("sources").value = report.config.sources;
+        $("from-year").value = report.config.fromYear;
+        $("to-year").value = report.config.toYear;
+        $("undated").checked = report.config.includeUndated;
+        $("preset").value = "custom";
+      }
+      initialized = true;
+      render();
+    } catch (e) { $("notice").textContent = e.message || String(e); }
+  }
+
+  async function action(type, extra = {}) {
+    if (sending) return;
+    sending = true; render();
+    let errorMessage = "";
+    try {
+      const result = type === "stop" ? await chrome.runtime.sendMessage({ type: "task:cancel" }) : await send(type, extra);
+      if (!result?.ok) throw new Error(result?.error || "処理を開始できませんでした。");
+      await refresh();
+    } catch (e) { errorMessage = e.message || String(e); }
+    finally { sending = false; render(); if (errorMessage) $("notice").textContent = errorMessage; }
+  }
+
+  function csvCell(value) {
+    let s = String(value ?? "");
+    // Spreadsheet formula injection protection for untrusted product titles.
+    if (/^[\s]*[=+\-@\t\r]/u.test(s)) s = "'" + s;
+    return '"' + s.replaceAll('"', '""') + '"';
+  }
+
+  $("csv").addEventListener("click", () => {
+    if (!report) return;
+    const rows = [
+      ["管理番号", "商品名", "発売日", "発売年", "機種", "状態", "照合範囲", "追加失敗理由"],
+      ...Object.values(report.records).map(item => [item.id, item.title, item.releaseDate, item.year, item.platform, labels[item.status], item.source, item.error]),
+      [],
+      ["照合範囲", "検索URL", "予定件数", "確認件数", "個別管理番号", "ページ", "完了", "エラー"],
+      ...report.partitions.map(p => [p.label,p.url,p.expected,p.rows,p.seenIds.length,p.pages,p.done ? "完了" : p.skipped ? "スキップ" : "未完了",p.error]),
+    ];
+    const blob = new Blob(["\uFEFF" + rows.map(row => row.map(csvCell).join(",")).join("\r\n")], { type: "text/csv;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a"); link.href = url; link.download = "registration-audit-" + report.today + ".csv"; link.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  });
+  $("sources").value = policy.DEFAULT_SOURCE;
+  const year = new Date().getFullYear();
+  $("to-year").value = year; $("to-year").max = year; $("from-year").max = year;
+  $("preset").addEventListener("change", () => {
+    if ($("preset").value === "custom") return;
+    const url = new URL(policy.DEFAULT_SOURCE); url.searchParams.set("category", $("preset").value); $("sources").value = url.toString();
+  });
+  $("sources").addEventListener("input", () => { $("preset").value = "custom"; });
+  $("audit-form").addEventListener("submit", event => {
+    event.preventDefault();
+    if (report && !confirm("前回の照合結果を上書きします。必要な場合はCSVを保存してください。")) return;
+    action("start", { sources: $("sources").value, fromYear: Number($("from-year").value), toYear: Number($("to-year").value), includeUndated: $("undated").checked, confirmReplace: Boolean(report) });
+  });
+  $("resume").addEventListener("click", () => action("resume"));
+  $("stop").addEventListener("click", () => action("stop"));
+  $("restart-partition").addEventListener("click", () => { if (confirm("未完了範囲のページを最初から確認します。既に確認した管理番号は保持します。")) action("restart-partition"); });
+  $("skip").addEventListener("click", () => { if (confirm("この範囲は未確認として記録します。")) action("skip"); });
+  $("add").addEventListener("click", () => {
+    const limit = Number($("add-limit").value);
+    if (!Number.isInteger(limit) || limit < 0) { $("notice").textContent = "追加件数は0以上の整数を指定してください。"; return; }
+    if (confirm("未登録・追加失敗の商品だけを取得してDBに保存します。開始しますか？")) action("add", { limit });
+  });
+  $("filter").addEventListener("change", () => { currentPage = 1; renderRows(); });
+  $("prev").addEventListener("click", () => { currentPage--; renderRows(); });
+  $("next").addEventListener("click", () => { currentPage++; renderRows(); });
+  chrome.storage.onChanged.addListener((changes, area) => {
+    if (area === "local" && (changes.registrationAuditReportV1 || changes.updateStatus)) void refresh();
+  });
+  setInterval(() => { if (busy || active || sending) void refresh(); }, 5000);
+  void refresh();
+})();
