@@ -6,7 +6,7 @@ test("Viewerヘッダーは価格変更をホームにして履歴だけを併�
   const html = await readFile(new URL("../viewer/index.html", import.meta.url), "utf8");
 
   assert.match(html, /<a class="brand" href="#\/changes">駿河屋価格トラッキング<\/a>/u);
-  assert.match(html, /<a href="#\/changes">価格変更<\/a>/u);
+  assert.match(html, /<a href="#\/changes\?scope=all">全ての価格変更<\/a>/u);
   assert.match(html, /<a href="#\/history">履歴<\/a>/u);
   assert.doesNotMatch(html, /<a href="#\/products">商品一覧<\/a>/u);
   assert.doesNotMatch(html, />リクエスト</u);
