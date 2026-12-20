@@ -37,11 +37,43 @@
     $("next").disabled = currentPage >= pages;
   }
 
+  function allPageIssues() {
+    return (report?.partitions || []).flatMap(part =>
+      (part.pageIssues || []).map(issue => ({ part, issue }))
+    ).sort((a, b) => Number(a.issue.resolved) - Number(b.issue.resolved) ||
+      (a.part.year ?? 9999) - (b.part.year ?? 9999) || a.issue.page - b.issue.page);
+  }
+
+  function renderPageIssues() {
+    const rows = allPageIssues();
+    const pending = rows.filter(({ issue }) => !issue.resolved).length;
+    $("issue-count").textContent = `未確認 ${pending.toLocaleString("ja-JP")}ページ / 解消済み ${(rows.length - pending).toLocaleString("ja-JP")}ページ`;
+    const fragment = document.createDocumentFragment();
+    for (const { part, issue } of rows) {
+      const row = tr([part.label, `${issue.page}ページ目`, issue.count == null ? "—" : `${issue.confirmed ?? 0}/${issue.count}`, issue.resolved ? "解消済み" : issue.advanced ? "一部未確認・続行" : "未確認・範囲保留", issue.attempts ?? 1, ""]);
+      if (policy.sameSearch(part.url, issue.url) && policy.pageNumber(issue.url) === issue.page) {
+        const link = document.createElement("a");
+        link.href = issue.url;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = `${issue.page}ページ目を開く`;
+        row.children[1].replaceChildren(link);
+      }
+      const detail = [issue.error, ...(issue.issues || []).map(i =>
+        `${i.index ? `${i.index}件目: ` : ""}${i.title || ""}${i.id ? `（${i.id}）` : ""} ${i.reason}`)].filter(Boolean);
+      row.lastElementChild.textContent = [...new Set(detail)].join("\n");
+      row.lastElementChild.className = "issue-detail";
+      fragment.append(row);
+    }
+    if (!rows.length) fragment.append(tr(["—", "未確認ページなし", "—", "—", "—", "—"]));
+    $("page-issues").replaceChildren(fragment);
+  }
+
   function render() {
     $("start").disabled = busy || sending;
     $("stop").disabled = !active || sending;
     $("resume").disabled = busy || sending || !report || !report.partitions.some(p => !p.done && !p.skipped);
-    $("restart-partition").hidden = !report?.partitions.some(p => !p.done && !p.skipped && p.error);
+    $("restart-partition").hidden = !report?.partitions.some(p => !p.done && !p.skipped && (p.error || (p.pageIssues || []).some(i => !i.resolved)));
     $("skip").hidden = $("restart-partition").hidden;
     $("restart-partition").disabled = busy || sending;
     $("skip").disabled = busy || sending;
@@ -58,19 +90,21 @@
     }));
     if (report) {
       const parts = report.partitions;
-      const current = parts.find(p => !p.done && !p.skipped && !p.deferred);
+      const current = parts.find(p => p.nextUrl && !p.done && !p.skipped && !p.deferred);
+      const pending = parts.reduce((n,p) => n+(p.pageIssues || []).filter(i=>!i.resolved).length,0);
       const deferred = parts.filter(p => p.deferred && !p.done && !p.skipped).length;
       const done = parts.filter(p => p.done).length;
       const status = !active && ["scanning", "adding"].includes(report.status) ? "中断（再開可能）" : stateLabels[report.status] || report.status;
-      $("progress").textContent = `${status}　最大${report.parallelTabs ?? 1}タブ　確認完了 ${done}/${parts.length}範囲　延べ${parts.reduce((n,p)=>n+p.rows,0).toLocaleString("ja-JP")}件・${parts.reduce((n,p)=>n+p.pages,0)}ページ` + (deferred ? `　保留 ${deferred}範囲` : "") + (current ? `　次: ${current.label} ${current.pages+1}ページ目` : "");
+      $("progress").textContent = `${status}　最大${report.parallelTabs ?? 1}タブ　確認完了 ${done}/${parts.length}範囲　延べ${parts.reduce((n,p)=>n+p.rows,0).toLocaleString("ja-JP")}件・${parts.reduce((n,p)=>n+p.pages,0)}ページ` + (pending ? `　未確認 ${pending}ページ` : "") + (deferred ? `　保留 ${deferred}範囲` : "") + (current ? `　次: ${current.label} ${current.pages+1}ページ目` : "");
       $("notice").textContent = report.error || (busy && !active ? "別の巡回処理が実行中です。" : "");
-      $("partitions").replaceChildren(...parts.map(p => tr([p.label, p.expected, p.rows, p.seenIds.length, p.pages, p.done ? "完了" : p.skipped ? "スキップ（未確認）" : p.deferred ? "保留（未確認）: " + p.error : p.error || "未完了"])));
+      $("partitions").replaceChildren(...parts.map(p => tr([p.label, p.expected, p.rows, p.seenIds.length, p.pages, p.done ? "完了" : p.skipped ? "スキップ（未確認）" : p.deferred ? "保留（未確認）: " + p.error : (p.pageIssues || []).some(i=>!i.resolved) ? `${p.nextUrl ? "照合中・" : "最終ページ到達・"}未確認${p.pageIssues.filter(i=>!i.resolved).length}ページ` : p.error || "未完了"])));
     } else {
       $("progress").textContent = "照合結果はまだありません。";
       $("notice").textContent = busy ? "別の巡回処理が実行中です。" : "";
       $("partitions").replaceChildren();
     }
     renderRows();
+    renderPageIssues();
   }
 
   async function refresh() {
@@ -123,9 +157,10 @@
       config: { fromYear: report.config?.fromYear, toYear: report.config?.toYear, includeUndated: report.config?.includeUndated },
       summary: report.summary,
       partitions: report.partitions.map(p => ({
-        range: p.label, expected: p.expected, rows: p.rows, pages: p.pages,
+        range: p.label, expected: p.expected, rows: p.rows, scannedRows: p.scannedRows ?? p.rows, pages: p.pages,
         nextPage: policy.pageNumber(p.nextUrl), done: p.done, skipped: p.skipped,
         deferred: Boolean(p.deferred), failedAttempts: p.failedAttempts || 0, error: p.error,
+        pageIssues: (p.pageIssues || []).map(i => ({ page: i.page, count: i.count, confirmed: i.confirmed, resolved: i.resolved, advanced: i.advanced, attempts: i.attempts, error: i.error, positions: (i.issues || []).map(x => ({ index: x.index, reason: x.reason })) })),
       })),
     };
     const value = JSON.stringify(diagnostics, null, 2);
@@ -151,6 +186,9 @@
       [],
       ["照合範囲", "検索URL", "予定件数", "確認件数", "個別管理番号", "ページ", "完了", "エラー"],
       ...report.partitions.map(p => [p.label,p.url,p.expected,p.rows,p.seenIds.length,p.pages,p.done ? "完了" : p.skipped ? "スキップ" : p.deferred ? "保留" : "未完了",p.error]),
+      [],
+      ["未確認ページ・履歴", "ページ番号", "検索URL", "予定件数", "確認件数", "状態", "試行回数", "一覧内位置", "表示タイトル", "管理番号", "エラー"],
+      ...allPageIssues().flatMap(({part, issue}) => (issue.issues?.length ? issue.issues : [{}]).map(i => [part.label,issue.page,issue.url,issue.count,issue.confirmed,issue.resolved ? "解消済み" : issue.advanced ? "一部未確認" : "保留",issue.attempts,i.index,i.title,i.id,i.reason || issue.error])),
     ];
     const blob = new Blob(["\uFEFF" + rows.map(row => row.map(csvCell).join(",")).join("\r\n")], { type: "text/csv;charset=utf-8" });
     const url = URL.createObjectURL(blob);

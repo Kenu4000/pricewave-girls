@@ -99,11 +99,12 @@
     for (const part of partitions) {
       if (part.done || part.skipped || !part.nextUrl) continue;
       const first = pageNumber(part.nextUrl);
-      const size = Number(part.pageSize) || (part.pages > 0 ? part.rows / part.pages : 0);
+      const scanned = part.scannedRows ?? part.rows;
+      const size = Number(part.pageSize) || (part.pages > 0 ? scanned / part.pages : 0);
       const remaining = budget - jobs.length;
       // Old checkpoints have no pageSize. Estimate only from completed pages.
       const count = Number.isInteger(size) && size > 0 && Number.isSafeInteger(part.expected)
-        ? Math.max(1, Math.ceil((part.expected - part.rows) / size)) : 1;
+        ? Math.max(1, Math.ceil((part.expected - scanned) / size)) : 1;
       for (let i = 0; i < Math.min(remaining, first === null || retrying.has(part) ? 1 : count); i++) {
         const url = new URL(part.nextUrl);
         if (i > 0) url.searchParams.set("page", String(first + i));
@@ -114,7 +115,7 @@
     return jobs;
   }
 
-  function validatePage(partition, page) {
+  function inspectPage(partition, page) {
     const hit = parseHit(page.hit);
     if (!hit) throw new Error("検索結果件数が確認できません。正常な一覧が表示されているか確認してください。");
     if (!sameSearch(partition.url, page.url)) throw new Error("検索条件が変化しました。照合を停止します。");
@@ -124,15 +125,9 @@
     if (!Number.isSafeInteger(total) || !Number.isSafeInteger(count) || total < 0 ||
         count < 0 || (total && (first < 1 || last < first || last > total))) throw new Error("検索結果件数が不正です。");
     if (partition.expected !== null && partition.expected !== total) throw new Error("検索結果の総件数が途中で変わりました。範囲を再確認してください。");
-    if (total && first !== partition.rows + 1) throw new Error("ページの表示範囲が連続していません。");
-    if (!total && partition.rows !== 0) throw new Error("検索結果が途中で0件になりました。");
-    if (!Array.isArray(page.cards) || page.cards.length !== count) throw new Error(`一覧表示件数が不足しています（表示予定${count}件 / 読取${page.cards?.length ?? 0}件）。`);
-    const cards = page.cards.map((card, index) => {
-      const id = productId(card.url, page.url);
-      const title = String(card.title || "").trim();
-      if (!id || !title) throw new Error(`管理番号またはタイトルを確認できない商品があります（一覧${index + 1}/${count}件目、管理番号:${id ? "あり" : "なし"}、タイトル:${title ? "あり" : "なし"}）。`);
-      return { id, title: String(card.title).trim().slice(0, 240), releaseDate: card.releaseDate || null, platform: String(card.platform || "").trim().slice(0, 80) };
-    });
+    const scanned = partition.scannedRows ?? partition.rows;
+    if (total && first !== scanned + 1) throw new Error("ページの表示範囲が連続していません。");
+    if (!total && scanned !== 0) throw new Error("検索結果が途中で0件になりました。");
     const nextUrl = page.nextUrl ? new URL(page.nextUrl, page.url).toString() : null;
     if (last < total) {
       if (!nextUrl || !sameSearch(partition.url, nextUrl)) throw new Error("最終ページではないのに有効な次ページが見つかりません。");
@@ -142,7 +137,35 @@
     } else if (nextUrl) {
       throw new Error("検索件数と次ページの有無が一致しません。");
     }
-    return { expected: total, count, cards, nextUrl };
+    // Pagination is verified independently of the cards. Never invent an ID,
+    // or mark a page complete just because its metadata is correct.
+    const issues = [];
+    const cards = [];
+    const input = Array.isArray(page.cards) ? page.cards : [];
+    if (input.length !== count) {
+      issues.push({ index: null, reason: `一覧表示件数が一致しません（表示予定${count}件 / 読取${input.length}件）。` });
+    }
+    // A surplus of cards cannot be mapped reliably to the declared range.
+    if (input.length <= count) input.forEach((card, index) => {
+      const id = productId(card.url, page.url);
+      const title = String(card.title || "").trim().slice(0, 240);
+      if (!id || !title) {
+        issues.push({
+          index: index + 1, title, id,
+          reason: `管理番号またはタイトルを確認できない商品があります（一覧${index + 1}/${count}件目、管理番号:${id ? "あり" : "なし"}、タイトル:${title ? "あり" : "なし"}）。`,
+        });
+        return;
+      }
+      cards.push({ id, title, releaseDate: card.releaseDate || null, platform: String(card.platform || "").trim().slice(0, 80) });
+    });
+    return { expected: total, first, last, count, cards, nextUrl, issues };
+  }
+
+  // Strict validation remains available for callers that require a complete page.
+  function validatePage(partition, page) {
+    const result = inspectPage(partition, page);
+    if (result.issues.length) throw new Error(result.issues[0].reason);
+    return result;
   }
 
   function classify(card, registered, today, discoveryPolicy) {
@@ -166,7 +189,7 @@
     return result;
   }
 
-  const policy = { DEFAULT_SOURCE, normalizeSource, productId, buildPartitions, parseHit, sameSearch, pageNumber, planBatch, validatePage, classify, summarize };
+  const policy = { DEFAULT_SOURCE, normalizeSource, productId, buildPartitions, parseHit, sameSearch, pageNumber, planBatch, inspectPage, validatePage, classify, summarize };
   globalObject.PricewaveRegistrationAuditPolicy = policy;
   if (typeof module !== "undefined" && module.exports) module.exports = policy;
 })(typeof globalThis === "undefined" ? self : globalThis);

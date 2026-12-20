@@ -40,6 +40,12 @@
       <button id="skip" class="secondary" type="button" hidden>エラー範囲を飛ばす</button>
     </div>
   </section>
+  <section class="panel" aria-labelledby="issues-heading">
+    <h2 id="issues-heading">未確認ページ一覧</h2>
+    <p id="issue-count" class="note">未確認 0ページ</p>
+    <p class="note">読み取れた商品は保存し、次のページへ進みます。ページ番号を押すと元の検索結果を確認できます。停止位置から再開すると未確認ページも再照合します。</p>
+    <div class="table-wrap"><table><thead><tr><th>範囲</th><th>ページ</th><th>確認/予定</th><th>状態</th><th>失敗回数</th><th>エラー・商品情報</th></tr></thead><tbody id="page-issues"></tbody></table></div>
+  </section>
   <section class="panel" aria-labelledby="results-heading">
     <div class="row between"><h2 id="results-heading">照合結果</h2><div class="row"><button id="diagnostics" class="secondary" disabled>診断情報コピー</button><button id="csv" class="secondary" disabled>CSV出力</button></div></div>
     <p id="diagnostic-status" class="note" role="status"></p>

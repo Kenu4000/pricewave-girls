@@ -57,7 +57,7 @@ test("表示件数・次ページ・範囲が一致したページだけを受�
   const part = partition();
   const page = { url: part.url, hit: "該当件数:3件中 1-2件", cards: [card("145002555"), card("GG1234")], nextUrl: nextUrl(part.url) };
   assert.equal(policy.validatePage(part, page).cards.length, 2);
-  assert.throws(() => policy.validatePage(part, { ...page, cards: [card("145002555")] }), /不足/);
+  assert.throws(() => policy.validatePage(part, { ...page, cards: [card("145002555")] }), /一致しません/);
   assert.throws(() => policy.validatePage(part, { ...page, cards: [card("145002555"), { url: "https://www.suruga-ya.jp/product/detail", title: "" }] }), /管理番号/);
   assert.throws(() => policy.validatePage(part, { ...page, nextUrl: null }), /次ページ/);
   assert.throws(() => policy.validatePage(part, { ...page, nextUrl: nextUrl(part.url).replace("inStock=On", "inStock=Off") }), /次ページ/);
@@ -92,7 +92,7 @@ test("照合は失敗ページを保存、再開して全件確認し、追加�
         const page = Number(new URL(url).searchParams.get("page"));
         return [{ result: page === 1
           ? { url, hit: "該当件数:4件中 1-2件", cards: [card("145000001"), card("145002555")], nextUrl: nextUrl(url) }
-          : { url, hit: "該当件数:4件中 3-4件", cards: failSecond ? [card("145000003")] : [card("145000003", "試験作品（ランクB）"), card("GG1234")], nextUrl: null }
+          : { url, hit: "該当件数:4件中 3-4件", cards: failSecond ? [card("145000003", "試験作品（ランクB）")] : [card("145000003", "試験作品（ランクB）"), card("GG1234")], nextUrl: null }
         }];
       } },
     },
@@ -126,16 +126,23 @@ test("照合は失敗ページを保存、再開して全件確認し、追加�
   await running;
   let report = await get();
   assert.equal(report.status, "partial");
-  assert.equal(report.partitions[0].deferred, true);
-  assert.equal(report.partitions[0].failedAttempts, 2);
-  assert.equal(report.partitions[0].pages, 1);
-  assert.equal(report.summary.total, 2);
+  assert.equal(report.partitions[0].deferred, false);
+  assert.equal(report.partitions[0].failedAttempts, 1);
+  assert.equal(report.partitions[0].pages, 2);
+  assert.equal(report.partitions[0].rows, 3);
+  assert.equal(report.partitions[0].scannedRows, 4);
+  assert.equal(report.partitions[0].pageIssues[0].page, 2);
+  assert.equal(report.partitions[0].pageIssues[0].confirmed, 1);
+  assert.equal(report.summary.total, 3);
   failSecond = false;
   assert.equal((await audit.handle({ type: "registration-audit:resume" })).ok, true);
   await running;
   report = await get();
   assert.equal(report.status, "complete");
   assert.equal(report.summary.total, 4);
+  assert.equal(report.partitions[0].rows, 4);
+  assert.equal(report.partitions[0].pages, 2);
+  assert.equal(report.partitions[0].pageIssues[0].resolved, true);
   assert.equal(report.summary.missing, 2);
   assert.equal(report.summary.excluded, 1);
   // A manually added product after the audit is not downloaded again.
@@ -162,6 +169,8 @@ test("拡張機能から照合を起動でき、DB全件専用APIを使用する
   assert.doesNotThrow(() => new vm.Script(ui));
   assert.match(readFileSync("browser-extension/registration-audit.html", "utf8"), /id="diagnostics"/u);
   assert.match(ui, /navigator\.clipboard\.writeText/u);
+  assert.match(readFileSync("browser-extension/registration-audit.html", "utf8"), /id="page-issues"/u);
+  assert.match(ui, /link.href = issue.url/u);
 });
 
 test("並列照合は既知のページ数と他の年を使い、タブ上限を超えない", () => {
@@ -177,7 +186,7 @@ test("並列照合は既知のページ数と他の年を使い、タブ上限�
   assert.equal(policy.planBatch([{ ...first, done: true }, second], 10).length, 1);
 });
 
-test("並列ページが順不同で完了しても失敗ページを越えず、別の年は保存して再開できる", async () => {
+test("並列照合は1ページ目と中間ページの一部未確認を記録して最終ページまで進み、未確認ページだけ再照合する", async () => {
   const storage: Record<string, any> = {};
   const registered = new Set<string>();
   const opened = new Map<number, string>();
@@ -218,7 +227,9 @@ test("並列ページが順不同で完了しても失敗ページを越えず�
         const cards = [card(year + String(page) + "01"), card(year + String(page) + "02")];
         return [{ result: {
           url, hit: "該当件数:" + total + "件中 " + (page * 2 - 1) + "-" + page * 2 + "件",
-          cards: failPage && year === "1999" && page === 3 ? cards.slice(0, 1) : cards,
+          cards: failPage && year === "1999" && page === 1
+            ? [cards[0], { url: "https://www.suruga-ya.jp/product/detail", title: "確認用タイトル" }]
+            : failPage && year === "1999" && page === 3 ? cards.slice(0, 1) : cards,
           nextUrl: page * 2 < total ? next.toString() : null,
         } }];
       } },
@@ -252,22 +263,32 @@ test("並列ページが順不同で完了しても失敗ページを越えず�
   assert.equal(peak, 3);
   assert.equal(opened.size, 0);
   assert.equal(report.status, "partial");
-  assert.equal(report.partitions[0].deferred, true);
+  assert.equal(report.partitions[0].deferred, false);
   assert.equal(report.partitions[0].failedAttempts, 2);
-  assert.equal(report.partitions[0].pages, 2);
-  assert.equal(policy.pageNumber(report.partitions[0].nextUrl), 3);
+  assert.equal(report.partitions[0].pages, 4);
+  assert.equal(report.partitions[0].scannedRows, 8);
+  assert.equal(report.partitions[0].rows, 6);
+  assert.equal(report.partitions[0].nextUrl, null);
+  assert.equal(report.partitions[0].done, false);
+  assert.deepEqual(report.partitions[0].pageIssues.map((i: any) => i.page), [1, 3]);
+  assert.equal(report.partitions[0].pageIssues[0].issues[0].title, "確認用タイトル");
+  assert.equal(report.partitions[0].pageIssues[0].issues[0].index, 2);
+  assert.equal(policy.pageNumber(report.partitions[0].pageIssues[0].url), 1);
   assert.equal(report.partitions[1].done, true);
   assert.equal(report.partitions[2].done, true);
-  assert.equal(report.summary.total, 14);
+  assert.equal(report.summary.total, 16);
   assert.ok(fetched.includes("2000/4"));
   assert.ok(fetched.includes("1999/4"));
-  assert.equal(report.records["1999401"], undefined);
+  assert.ok(report.records["1999401"]);
   failPage = false;
   const beforeResume = fetched.length;
   assert.equal((await audit.handle({ type: "registration-audit:resume" })).ok, true);
   await running;
   report = await get();
-  assert.deepEqual(fetched.slice(beforeResume), ["1999/3", "1999/4"]);
+  assert.deepEqual(fetched.slice(beforeResume), ["1999/1", "1999/3"]);
+  assert.equal(report.partitions[0].rows, 8);
+  assert.equal(report.partitions[0].pages, 4);
+  assert.ok(report.partitions[0].pageIssues.every((i: any) => i.resolved));
   assert.equal(report.status, "complete");
   assert.equal(report.summary.total, 18);
   assert.equal(report.summary.missing, 18);
@@ -329,9 +350,16 @@ test("管理番号未取得はページを再試行して正常取得でき、�
   assert.equal((await audit.handle({ type: "registration-audit:start", ...config })).ok, true);
   await running;
   let report = (await audit.handle({ type: "registration-audit:get" })).report;
-  assert.equal(report.status, "complete");
+  assert.equal(report.status, "partial");
   assert.equal(report.partitions[0].failedAttempts, 1);
   assert.equal(report.partitions[0].deferred, false);
+  assert.equal(report.partitions[0].rows, 0);
+  assert.equal(opened, 1);
+  assert.equal((await audit.handle({ type: "registration-audit:resume" })).ok, true);
+  await running;
+  report = (await audit.handle({ type: "registration-audit:get" })).report;
+  assert.equal(report.status, "complete");
+  assert.equal(report.partitions[0].rows, 1);
   assert.equal(opened, 2);
   assert.equal(reads, 3);
   challenge = true;
@@ -344,6 +372,25 @@ test("管理番号未取得はページを再試行して正常取得でき、�
   assert.equal(opened, 3);
   assert.equal(reads, 4);
   assert.equal(tabs.size, 0);
+  // Reproduce a v0.13.2 checkpoint: a first-page failure has no pageIssues
+  // or scannedRows yet. Resume imports the exact stopped page and keeps it in history.
+  challenge = false;
+  const old = storage.registrationAuditReportV1;
+  const p = old.partitions[0];
+  delete p.pageIssues;
+  delete p.scannedRows;
+  p.error = "旧版: 管理番号またはタイトルを確認できない商品があります";
+  p.deferred = true;
+  old.partitions = [p];
+  old.status = "partial";
+  assert.equal((await audit.handle({ type: "registration-audit:resume" })).ok, true);
+  await running;
+  report = (await audit.handle({ type: "registration-audit:get" })).report;
+  assert.equal(report.status, "complete");
+  assert.equal(report.partitions[0].rows, 1);
+  assert.equal(report.partitions[0].scannedRows, 1);
+  assert.equal(report.partitions[0].pageIssues[0].page, 1);
+  assert.equal(report.partitions[0].pageIssues[0].resolved, true);
 });
 
 test("商品カードは表示中のタイトルと明確な商品リンクだけを読み取る", () => {
@@ -385,4 +432,26 @@ test("商品カードは表示中のタイトルと明確な商品リンクだ�
   assert.equal(page.cards[3].url, "");
   assert.equal(page.cards[4].url, "");
   assert.throws(() => policy.validatePage(partition(), page), /3\/5件目、管理番号:なし、タイトル:なし/);
+});
+
+
+test("24件中1商品の管理番号がないページでも23件を保存でき、次ページを判定する", () => {
+  const p = partition();
+  const cards = Array.from({ length: 24 }, (_, i) => i === 8
+    ? { url: "https://www.suruga-ya.jp/product/detail", title: "確認用タイトル" }
+    : card(String(145000001 + i)));
+  const result = policy.inspectPage(p, { url: p.url, hit: "該当件数:154件中 1-24件", cards, nextUrl: nextUrl(p.url) });
+  assert.equal(result.count, 24);
+  assert.equal(result.cards.length, 23);
+  assert.equal(result.issues.length, 1);
+  assert.equal(result.issues[0].index, 9);
+  assert.equal(result.issues[0].title, "確認用タイトル");
+  assert.equal(result.issues[0].id, null);
+  assert.equal(policy.pageNumber(result.nextUrl), 2);
+  const next = policy.inspectPage({ ...p, expected: 154, rows: 23, scannedRows: 24, nextUrl: result.nextUrl }, {
+    url: result.nextUrl, hit: "該当件数:154件中 25-48件", cards: Array.from({ length: 24 }, (_, i) => card(String(145000025 + i))),
+    nextUrl: result.nextUrl.replace(/page=2/, "page=3"),
+  });
+  assert.equal(next.cards.length, 24);
+  assert.equal(next.issues.length, 0);
 });
