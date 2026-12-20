@@ -175,6 +175,20 @@ function renderDownloadEditionLinks(edition) {
   }).map(link=>'<a class="button" href="'+esc(link.url)+'" target="_blank" rel="noopener noreferrer" title="批評空間の登録情報（現在の販売状況は未確認）">'+esc(link.store)+'で開く</a>').join('');
   return sourceLink+links;
 }
+function viewerProductDetails(product) {
+  const normalizeJan = value => {
+    if (typeof value !== 'string') return null;
+    const code = value.normalize('NFKC').replace(/[\s-]/gu, '');
+    if (!/^(?:\d{8}|\d{13})$/.test(code) || /^0+$/.test(code)) return null;
+    const sum = [...code].reduce((total, digit, i) =>
+      total + Number(digit) * ((code.length - 1 - i) % 2 === 0 ? 1 : 3), 0);
+    return sum % 10 === 0 ? code : null;
+  };
+  const details = product.details || {};
+  const jan = normalizeJan(product.janCode) ?? normalizeJan(details.JAN) ?? normalizeJan(details['JANコード']);
+  return [['JAN', jan ?? '未取得'], ...Object.entries(details).filter(([key]) =>
+    !key.startsWith('__pricewave_') && key !== 'JAN' && key !== 'JANコード')];
+}
 async function renderProduct(id) {
   app.innerHTML='<div class="panel loading">商品データを読み込んでいます…</div>';
   try {
@@ -182,12 +196,12 @@ async function renderProduct(id) {
     const histories=await loadRelatedPriceHistories(detail);
     if (location.hash !== `#/products/${id}`) return;
     const rows=filterHistoryRows(histories);
-    const details=Object.entries(p.details||{}).filter(([k])=>!k.startsWith('__pricewave_'));
+    const details=viewerProductDetails(p);
     app.innerHTML=`<a class="button" href="#/products">← 商品一覧</a><section class="panel block"><div class="detail-head"><div class="detail-image">${p.imageUrl?`<img src="${esc(p.imageUrl)}" alt="${esc(p.title)}">`:'<span class="muted">No Image</span>'}</div><div><h1 class="detail-title">${esc(p.title)}</h1><div class="detail-prices"><span class="badge">販売 ${yen(p.latestSalePrice)}</span><span class="badge">買取 ${yen(p.latestBuyPrice)}</span>${p.isTimeSale&&p.latestRegularSalePrice!=null?`<span class="badge">通常 ${yen(p.latestRegularSalePrice)}</span>`:''}</div><dl class="facts">${p.manufacturer?`<div><dt>ブランド</dt><dd>${esc(p.manufacturer)}</dd></div>`:''}${p.releaseDate?`<div><dt>発売日</dt><dd>${esc(p.releaseDate)}</dd></div>`:''}${p.listPrice!=null?`<div><dt>定価</dt><dd>${yen(p.listPrice)}</dd></div>`:''}<div><dt>最終取得</dt><dd>${esc(dateTime(p.updatedAt))}</dd></div></dl><div class="detail-actions"><a class="button" href="${esc(p.surugayaUrl)}" target="_blank" rel="noreferrer">駿河屋で開く</a>${renderDownloadEditionLinks(detail.downloadEdition)}</div></div></div></section>
     <section class="panel block"><div class="section-title"><h2>価格推移</h2><span class="muted">全${histories.length}取得点</span></div>${renderChart(histories)}</section>
     <section class="panel block"><div class="section-title"><h2>価格履歴</h2><span class="muted">直近10件＋過去の異なる価格</span></div><div class="table-wrap"><table class="data-table"><thead><tr><th>取得日時</th><th>販売</th><th>通常価格</th><th>買取</th><th>状態</th></tr></thead><tbody>${rows.map((h)=>`<tr><td>${esc(dateTime(h.checkedAt))}</td><td>${yen(h.salePrice)}</td><td>${h.regularSalePrice==null?'—':yen(h.regularSalePrice)}</td><td>${yen(h.buyPrice)}</td><td>${h.isTimeSale?'タイムセール':h.conditionRank==='B'?`ランクB${h.condition?`（${esc(h.condition)}）`:''}`:'通常'}</td></tr>`).join('')}</tbody></table></div></section>
     ${detail.junkHistories.length?`<section class="panel block"><div class="section-title"><h2>ジャンク・他ショップ履歴</h2><span class="muted">${detail.junkHistories.length}件</span></div><div class="table-wrap"><table class="data-table"><thead><tr><th>取得日時</th><th>店舗</th><th>状態</th><th>価格</th></tr></thead><tbody>${detail.junkHistories.map((h)=>`<tr><td>${esc(dateTime(h.checkedAt))}</td><td>${esc(h.storeName||'駿河屋')}</td><td>${esc(h.condition)}</td><td>${yen(h.price)}</td></tr>`).join('')}</tbody></table></div></section>`:''}
-    ${details.length?`<section class="panel block"><h2>駿河屋の商品詳細情報</h2><dl class="details-list">${details.map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></section>`:''}`;
+    <section class="panel block"><h2>駿河屋の商品詳細情報</h2><dl class="details-list">${details.map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></section>`;
     bindChartTooltips();
   } catch { app.innerHTML='<div class="panel empty">商品データを読み込めませんでした。</div>'; }
 }

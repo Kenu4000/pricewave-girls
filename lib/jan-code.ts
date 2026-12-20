@@ -53,3 +53,13 @@ export function detailsWithStoredIdentifiers(
   if (modelNumber) result["型番"] = modelNumber;
   return result;
 }
+
+
+// Presentation only: keep the placeholder out of the DB and search indexes.
+export function productDetailsWithJanRow(
+  details: Record<string, string>,
+  product: { janCode?: string | null; modelNumber?: string | null },
+): Array<[string, string]> {
+  const { JAN, ...remaining } = detailsWithStoredIdentifiers(details, product);
+  return [["JAN", JAN ?? "未取得"], ...Object.entries(remaining)];
+}

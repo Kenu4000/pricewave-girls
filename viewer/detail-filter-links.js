@@ -127,6 +127,7 @@
       const valueElement = row.querySelector('dd');
       const value = valueElement?.textContent?.trim() ?? '';
       if (!label || !value || !valueElement || valueElement.querySelector('a')) return;
+      if (label === 'JAN' && value === '未取得') return;
 
       const parts = splitDetailValues(label, value);
       const nodes = [];
