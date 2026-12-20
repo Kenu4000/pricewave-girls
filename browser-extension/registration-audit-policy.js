@@ -84,10 +84,41 @@
     } catch { return false; }
   }
 
+  function pageNumber(url) {
+    try {
+      const n = Number(new URL(url).searchParams.get("page") || 1);
+      return Number.isSafeInteger(n) && n >= 1 ? n : null;
+    } catch { return null; }
+  }
+
+  // Each range starts with its real next-page URL. Fetch further pages in
+  // parallel only after observing a non-final page's result count.
+  function planBatch(partitions, limit) {
+    const jobs = [];
+    const budget = Math.min(100, Math.max(1, Math.floor(Number(limit) || 1)));
+    for (const part of partitions) {
+      if (part.done || part.skipped || !part.nextUrl) continue;
+      const first = pageNumber(part.nextUrl);
+      const size = Number(part.pageSize) || (part.pages > 0 ? part.rows / part.pages : 0);
+      const remaining = budget - jobs.length;
+      // Old checkpoints have no pageSize. Estimate only from completed pages.
+      const count = Number.isInteger(size) && size > 0 && Number.isSafeInteger(part.expected)
+        ? Math.max(1, Math.ceil((part.expected - part.rows) / size)) : 1;
+      for (let i = 0; i < Math.min(remaining, first === null ? 1 : count); i++) {
+        const url = new URL(part.nextUrl);
+        if (i > 0) url.searchParams.set("page", String(first + i));
+        jobs.push({ part, url: url.toString(), page: first === null ? null : first + i });
+      }
+      if (jobs.length >= budget) break;
+    }
+    return jobs;
+  }
+
   function validatePage(partition, page) {
     const hit = parseHit(page.hit);
     if (!hit) throw new Error("検索結果件数が確認できません。正常な一覧が表示されているか確認してください。");
     if (!sameSearch(partition.url, page.url)) throw new Error("検索条件が変化しました。照合を停止します。");
+    if (pageNumber(partition.nextUrl) === null || pageNumber(partition.nextUrl) !== pageNumber(page.url)) throw new Error("取得したページ番号が一致しません。");
     const { total, first, last } = hit;
     const count = total ? last - first + 1 : 0;
     if (!Number.isSafeInteger(total) || !Number.isSafeInteger(count) || total < 0 ||
@@ -134,7 +165,7 @@
     return result;
   }
 
-  const policy = { DEFAULT_SOURCE, normalizeSource, productId, buildPartitions, parseHit, sameSearch, validatePage, classify, summarize };
+  const policy = { DEFAULT_SOURCE, normalizeSource, productId, buildPartitions, parseHit, sameSearch, pageNumber, planBatch, validatePage, classify, summarize };
   globalObject.PricewaveRegistrationAuditPolicy = policy;
   if (typeof module !== "undefined" && module.exports) module.exports = policy;
 })(typeof globalThis === "undefined" ? self : globalThis);
