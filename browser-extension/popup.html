@@ -56,6 +56,10 @@
         <button id="resume-task-button" class="secondary" type="button" disabled>停止位置から再開</button>
         <button id="stop-task-button" class="secondary danger" type="button">実行中の処理を停止</button>
         <p id="auto-status" role="status"></p>
+        <details id="jan-crawl-details" hidden>
+          <summary>JANが取得できなかった商品（最近30件）</summary>
+          <ul id="jan-crawl-issues"></ul>
+        </details>
         <p class="note">自動実行と「今すぐ巡回」はどちらも、巡回開始時に全商品の周期をまとめて確認し、同じ均等化アルゴリズムで本日の対象を決めます。同日中は周期構成に変更がなければ既存プランを使い、変更があれば再計算します。アクセス確認を検出すると確認画面のタブを残して停止します。画面を手動で確認した後、停止位置から再開してください。</p>
       </section>
 

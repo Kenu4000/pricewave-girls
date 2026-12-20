@@ -1,4 +1,4 @@
-import { needsJanLookup } from "@/lib/jan-code";
+import { needsJanLookup, storedJanCode } from "@/lib/jan-code";
 import { NextResponse } from "next/server";
 import {
   crawlPriorityForProduct,
@@ -118,6 +118,7 @@ export async function GET() {
         title: product.title,
         url: productCrawlUrl(product.surugayaUrl, product.detailsJson),
         needsJanLookup: needsJanLookup(product, now),
+        hasStoredJanCode: Boolean(storedJanCode(product)),
         crawlIntervalDays: promotedIds.has(product.id) ? 1 : product.crawlIntervalDays,
         lastCheckedAt: product.histories[0]?.checkedAt.toISOString() ?? null,
         // 旧拡張機能との互換用。新しい自動巡回判定には使用しない。
