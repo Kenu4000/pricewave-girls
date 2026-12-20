@@ -17,6 +17,7 @@
     "cleanup:created-products": "node --import tsx scripts/delete-created-products.ts",
     "cleanup:first-seen-products": "node --import tsx scripts/delete-first-seen-products.ts",
     "cleanup:condition-duplicates": "node --import tsx scripts/delete-condition-duplicate-products.ts",
+    "crawl:disable-today-all": "node --import tsx scripts/disable-today-all.ts",
     "crawl:disable-today-excluded-title": "node --import tsx scripts/disable-today-excluded-title.ts",
     "crawl:disable-today-low-price": "node --import tsx scripts/disable-today-low-price.ts",
     "crawl:disable-today-out-of-stock": "node --import tsx scripts/disable-today-out-of-stock.ts",
