@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { importJanDiagnostic } from "@/lib/jan-import-diagnostic";
 import { replaceAlternateConditionItems } from "@/lib/alternate-condition-items";
 import { replaceEmbeddedOtherShopItems } from "@/lib/other-shop-items";
 import { syncOtherShopSnapshotFromProductHtml } from "@/lib/other-shop-html-snapshot";
@@ -37,6 +38,7 @@ export async function POST(request: Request) {
       sourceUrl?: unknown;
       html?: unknown;
       buyPageHtml?: unknown;
+      janLookupState?: unknown;
       checkedAt?: unknown;
       sessionId?: unknown;
       registrationAuditInStockOnly?: unknown;
@@ -64,7 +66,7 @@ export async function POST(request: Request) {
     const normalizedUrl = normalizeSurugayaUrl(sourceUrl || url);
     const existing = await prisma.product.findUnique({
       where: { surugayaUrl: normalizedUrl },
-      select: { detailsJson: true },
+      select: { detailsJson: true, janCode: true },
     });
     const existingSourceUrl = crawlSourceUrlFromDetailsJson(existing?.detailsJson);
     const requestedSourceUrl = hasSurugayaCrawlSourceSelector(sourceUrl)
@@ -117,6 +119,10 @@ export async function POST(request: Request) {
         )
       : applyCanonicalCrawlFallback(withState, existingSourceUrl, html);
     const fetched = withProductManufacturerOverride(withSource);
+    const jan = importJanDiagnostic({
+      existing, saleProduct, fetched, lookupState: body.janLookupState,
+      buyHtmlReceived: typeof body.buyPageHtml === "string" && body.buyPageHtml.length > 0,
+    });
 
     // This exclusion is opt-in for registration audits only. Check the
     // current page before writing history, staging a product or saving a shop snapshot.
@@ -150,7 +156,7 @@ export async function POST(request: Request) {
         fetched,
         checkedAt,
       });
-      return NextResponse.json({ staged: true, stagedCount }, { status: 202 });
+      return NextResponse.json({ staged: true, stagedCount, jan }, { status: 202 });
     }
 
     const product = await productImportQueue.enqueue({
@@ -159,7 +165,7 @@ export async function POST(request: Request) {
       checkedAt,
     });
 
-    return NextResponse.json({ id: product.id }, { status: 201 });
+    return NextResponse.json({ id: product.id, jan }, { status: 201 });
   } catch (caught) {
     const message = caught instanceof Error ? caught.message : "商品の取込に失敗しました";
     const status = caught instanceof InvalidSurugayaUrlError ? 400 : 422;

@@ -22,5 +22,5 @@ test("import queueはDB保存時の一律refresh通知を止める", () => {
 
 test("手動記録は従来どおり通常通知、自動更新はsession側で通知を分けられる", () => {
   assert.match(routeSource, /const product = await productImportQueue\.enqueue\(\{/u);
-  assert.match(routeSource, /return NextResponse\.json\(\{ id: product\.id \}/u);
+  assert.match(routeSource, /return NextResponse\.json\(\{ id: product\.id, jan \}/u);
 });

@@ -397,24 +397,32 @@ let janLookupQueue = Promise.resolve();
 let janLookupPausedUntil = 0;
 let lastJanLookupAt = 0;
 
-async function readBuyPageForJan(tabId, product) {
-  if (product.needsJanLookup === false || Date.now() < janLookupPausedUntil) return null;
+async function readBuyPageForJan(tabId, product, manual = false) {
+  const skipped = janLookupState => ({ buyPageHtml: null, janLookupState });
+  if (!manual && product.needsJanLookup === false) return skipped("not_needed");
+  if (Date.now() < janLookupPausedUntil) return skipped("paused");
 
   const lookup = janLookupQueue.then(async () => {
-    if (cancelRequested || Date.now() < janLookupPausedUntil) return null;
+    if (!manual && cancelRequested) return skipped("cancelled");
+    if (Date.now() < janLookupPausedUntil) return skipped("paused");
     const waitMs = Math.max(0, lastJanLookupAt + 1_000 - Date.now());
     if (waitMs) await sleep(waitMs);
-    if (cancelRequested || Date.now() < janLookupPausedUntil) return null;
+    if (!manual && cancelRequested) return skipped("cancelled");
+    if (Date.now() < janLookupPausedUntil) return skipped("paused");
     lastJanLookupAt = Date.now();
 
     try {
+      const expected = new URL(product.url).pathname.match(/^\/product\/detail\/([0-9A-Za-z]+)\/?$/)?.[1];
+      if (!expected) return skipped("wrong_page");
       const [injection] = await chrome.scripting.executeScript({
         target: { tabId },
-        func: async () => {
+        args: [expected],
+        func: async (expectedCode) => {
           const { pathname, origin } = window.location;
           const code = pathname.match(/^\/product\/detail\/([0-9A-Za-z]+)\/?$/)?.[1];
-          if (!code) return null;
-          // Use a valid JAN already visible on the sale page without another request.
+          if (!code || code !== expectedCode || !/^https:\/\/(?:[a-z0-9-]+\.)*suruga-ya\.jp$/i.test(origin)) {
+            return { janLookupState: "wrong_page" };
+          }
           const cells = Array.from(document.querySelectorAll("th, td, dt"));
           const hasJan = cells.some((cell) => {
             if (!/^JAN(?:コード)?[:：]?$/i.test(cell.textContent.trim().normalize("NFKC"))) return false;
@@ -423,7 +431,7 @@ async function readBuyPageForJan(tabId, product) {
             return Array.from(value).reduce((sum, digit, i) =>
               sum + Number(digit) * ((value.length - 1 - i) % 2 === 0 ? 1 : 3), 0) % 10 === 0;
           });
-          if (hasJan) return null;
+          if (hasJan) return { janLookupState: "sale_present" };
 
           const url = new URL(`/kaitori/kaitori_detail/${code}`, origin);
           const response = await fetch(url, {
@@ -431,31 +439,56 @@ async function readBuyPageForJan(tabId, product) {
             signal: AbortSignal.timeout(10_000),
           });
           if ([403, 429, 503].includes(response.status) || response.headers.get("cf-mitigated") === "challenge") {
-            return { blocked: true };
+            return { janLookupState: "blocked", httpStatus: response.status };
           }
-          if (!response.ok || new URL(response.url).origin !== origin ||
-              new URL(response.url).pathname.replace(/\/$/, "") !== url.pathname) return null;
+          if (!response.ok) return { janLookupState: "http_error", httpStatus: response.status };
+          if (new URL(response.url).origin !== origin ||
+              new URL(response.url).pathname.replace(/\/$/, "") !== url.pathname) return { janLookupState: "redirected" };
           const buyPageHtml = await response.text();
-          if (/cf-chl-|challenge-platform|<title>\s*(?:Just a moment|Attention Required)/i.test(buyPageHtml)) {
-            return { blocked: true };
+          // Normal pages may also load Cloudflare's challenge-platform scripts.
+          // Only actual challenge titles or dedicated form/element IDs signal a block.
+          if (/<title[^>]*>\s*(?:Just a moment|Attention Required|Access Denied|403 Forbidden|429 Too Many Requests)/i.test(buyPageHtml) ||
+              /<(?:form|div|main|section)\b[^>]*\bid\s*=\s*["'](?:challenge-form|challenge-running|cf-challenge-running|challenge-stage)["']/i.test(buyPageHtml)) {
+            return { janLookupState: "blocked" };
           }
-          return buyPageHtml.length <= 2 * 1024 * 1024 ? { buyPageHtml } : null;
+          return buyPageHtml.length <= 2 * 1024 * 1024
+            ? { janLookupState: "received", buyPageHtml }
+            : { janLookupState: "too_large" };
         },
       });
       const result = injection?.result;
-      if (result?.blocked) {
-        // Respect rate limits/challenges: pause only the supplemental lookup.
-        // The existing price crawler's access-confirmation policy is unchanged.
+      if (result?.janLookupState === "blocked") {
+        // Respect rate limits and challenges: stop the supplemental lookup
+        // for an hour, including manual records. Never retry around a block.
         janLookupPausedUntil = Date.now() + 60 * 60_000;
-        return null;
       }
-      return typeof result?.buyPageHtml === "string" ? result.buyPageHtml : null;
-    } catch {
-      return null;
+      return { ...skipped("unavailable"), ...(result || {}) };
+    } catch (error) {
+      if (error instanceof AccessChallengeError) {
+        janLookupPausedUntil = Date.now() + 60 * 60_000;
+        return skipped("blocked");
+      }
+      return skipped("network_error");
     }
   });
-  janLookupQueue = lookup.catch(() => null);
+  janLookupQueue = lookup.catch(() => skipped("unavailable"));
   return lookup;
+}
+
+// Keep the JAN outcome separate from price success/failure.
+let janCrawlStats = null;
+async function recordJanCrawlOutcome(product, diagnostic) {
+  if (!janCrawlStats) return;
+  const state = diagnostic?.state;
+  if (state === "acquired") janCrawlStats.acquired++;
+  else if (state === "stored" || state === "not_needed") janCrawlStats.skipped++;
+  else if (state === "not_listed") janCrawlStats.notListed++;
+  else janCrawlStats.failed++;
+  if (state !== "stored" && state !== "not_needed") {
+    janCrawlStats.last = { product: String(product.title || product.id || "商品").slice(0, 100),
+      message: diagnostic?.message || "ローカル版からJAN結果が返りません。更新を確認してください。" };
+  }
+  await chrome.storage.local.set({ janCrawlStats: { ...janCrawlStats } }).catch(() => {});
 }
 
 async function updateOneProduct(product, sessionId = null) {
@@ -474,15 +507,17 @@ async function updateOneProduct(product, sessionId = null) {
       }
     }
     const checkedAt = new Date().toISOString();
-    const buyPageHtml = await readBuyPageForJan(tab.id, product);
+    const lookup = await readBuyPageForJan(tab.id, product);
+    const buyPageHtml = lookup?.buyPageHtml ?? null;
     const response = await requestLocal("/api/import", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ url: page.url, html: page.html, buyPageHtml, checkedAt, sessionId,
+      body: JSON.stringify({ url: page.url, html: page.html, buyPageHtml, janLookupState: lookup?.janLookupState, checkedAt, sessionId,
         ...(product.auditExpectedId ? { registrationAuditInStockOnly: true } : {}),
       }),
       ...(product.auditExpectedId ? { signal: AbortSignal.timeout(120_000) } : {}),
     });
+    if (sessionId) await recordJanCrawlOutcome(product, response?.result?.jan);
     if (product.auditExpectedId) {
       if (response?.result?.skipped === "out_of_stock") return { skipped: "out_of_stock" };
       if (response?.result?.skipped === "excluded_title") return { skipped: "excluded_title", keyword: response.result.keyword };
@@ -500,6 +535,8 @@ async function updateOneProduct(product, sessionId = null) {
 }
 
 async function processProductsAndCommit(products, requestedParallelTabs, describeProduct) {
+  janCrawlStats = { acquired: 0, skipped: 0, notListed: 0, failed: 0, last: null };
+  await chrome.storage.local.set({ janCrawlStats }).catch(() => {});
   const sessionId = crypto.randomUUID();
   let result = { succeeded: 0, failed: 0 };
   let processingError = null;
@@ -865,13 +902,28 @@ chrome.runtime.onMessage.addListener((message, _sender, sendResponse) => {
       const autoAddSettings = await getAutoAddSettings();
       const status = await getStatus();
       const alarm = await chrome.alarms.get(AUTO_UPDATE_ALARM);
+      const storedJanStats = await chrome.storage.local.get("janCrawlStats");
       return {
         ok: true,
         settings,
         autoAddSettings,
         status,
+        janStats: storedJanStats.janCrawlStats ?? null,
         nextRunAt: alarm?.scheduledTime ?? null,
       };
+    }
+
+    if (message?.type === "jan:lookup-current") {
+      if (!Number.isInteger(message.tabId)) throw new Error("商品タブを取得できません。");
+      const tab = await chrome.tabs.get(message.tabId);
+      const expected = new URL(String(message.url || ""));
+      const observed = new URL(String(tab.url || ""));
+      if (expected.origin !== observed.origin || expected.pathname !== observed.pathname ||
+          !/^https:\/\/(?:[a-z0-9-]+\.)*suruga-ya\.jp$/i.test(observed.origin) ||
+          !/^\/product\/detail\/[0-9A-Za-z]+\/?$/.test(observed.pathname)) {
+        return { ok: false, janLookupState: "wrong_page" };
+      }
+      return { ok: true, ...await readBuyPageForJan(tab.id, { url: observed.href }, true) };
     }
 
     if (message?.type === "auto:save") {
