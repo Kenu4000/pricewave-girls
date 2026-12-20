@@ -201,6 +201,7 @@
   async function readPage(url, captureLinks = false) {
     const tab = await chrome.tabs.create({ url, active: false });
     if (!tab.id) throw new Error("照合用のタブを作成できませんでした。");
+    let keepTab = false;
     try {
       await waitForTabComplete(tab.id);
       await sleep(2500);
@@ -218,8 +219,14 @@
         await sleep(1500);
       }
       return page;
+    } catch (error) {
+      if (error instanceof AccessChallengeError) {
+        keepTab = true;
+        await keepAccessChallengeTab(tab.id, error);
+      }
+      throw error;
     } finally {
-      await chrome.tabs.remove(tab.id).catch(() => {});
+      if (!keepTab) await chrome.tabs.remove(tab.id).catch(() => {});
     }
   }
 

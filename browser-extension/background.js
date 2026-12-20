@@ -29,6 +29,21 @@ let cancelRequested = false;
 class AccessChallengeError extends Error {}
 class TaskCancelledError extends Error {}
 
+// Hand the original tab to the user. Never interact with or reload the
+// access-confirmation page, and never automatically retry this error.
+async function keepAccessChallengeTab(tabId, error) {
+  error.manualConfirmationRequired = true;
+  error.nonSkippable = true;
+  error.message += " 確認画面のタブを残しました。内容を確認してください。";
+  // Release the safe-mode scheduler's ownership, not the actual tab.
+  if (typeof releaseManagedTab === "function") releaseManagedTab(tabId);
+  try {
+    await chrome.tabs.update(tabId, { active: true });
+  } catch {
+    // The tab may have been manually closed or activation may be unavailable.
+  }
+}
+
 function sleep(milliseconds) {
   return new Promise((resolve) => setTimeout(resolve, milliseconds));
 }
@@ -305,10 +320,17 @@ async function readSearchPageAtUrl(pageUrl) {
   const tab = await chrome.tabs.create({ url: pageUrl, active: false });
   if (!tab.id) throw new Error("検索結果を開くタブを作成できませんでした。");
 
+  let keepTab = false;
   try {
     return await readSearchPage(tab.id);
+  } catch (error) {
+    if (error instanceof AccessChallengeError) {
+      keepTab = true;
+      await keepAccessChallengeTab(tab.id, error);
+    }
+    throw error;
   } finally {
-    await chrome.tabs.remove(tab.id).catch(() => {});
+    if (!keepTab) await chrome.tabs.remove(tab.id).catch(() => {});
   }
 }
 
@@ -437,6 +459,7 @@ async function updateOneProduct(product, sessionId = null) {
     throw new Error("自動更新用のタブを作成できませんでした。");
   }
 
+  let keepTab = false;
   try {
     const page = await readProductPage(tab.id);
     if (product.auditExpectedId) {
@@ -453,8 +476,14 @@ async function updateOneProduct(product, sessionId = null) {
       body: JSON.stringify({ url: page.url, html: page.html, buyPageHtml, checkedAt, sessionId }),
       ...(product.auditExpectedId ? { signal: AbortSignal.timeout(120_000) } : {}),
     });
+  } catch (error) {
+    if (error instanceof AccessChallengeError) {
+      keepTab = true;
+      await keepAccessChallengeTab(tab.id, error);
+    }
+    throw error;
   } finally {
-    await chrome.tabs.remove(tab.id).catch(() => {});
+    if (!keepTab) await chrome.tabs.remove(tab.id).catch(() => {});
   }
 }
 

@@ -34,13 +34,13 @@
       );
     }
 
-    // テストON時はアクセス確認・実HTTP 403/429とも、その商品を失敗扱いで飛ばす。
+    // テストONでも手動確認用に残したタブのエラーは停止する。その他の模擬エラーは失敗扱いで飛ばす。
     // 制限ページの再試行や突破は行わず、巡回処理が最後まで進むかだけを検証する。
     const processorIgnoringAccessChallenges = async (product) => {
       try {
         return await processor(product);
       } catch (error) {
-        if (!(error instanceof AccessChallengeError)) {
+        if (!(error instanceof AccessChallengeError) || error.manualConfirmationRequired) {
           throw error;
         }
 
@@ -53,7 +53,7 @@
     };
 
     await setStatus({
-      message: "テストモードON: アクセス確認・HTTP 403/429は停止せず失敗扱いでスキップします。",
+      message: "テストモードON: 手動確認用のタブを残した場合は停止します。",
     });
 
     return originalProcessProductsInParallel(

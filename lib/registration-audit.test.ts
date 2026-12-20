@@ -347,12 +347,14 @@ test("管理番号未取得はページを再試行して正常取得でき、�
   const tabs = new Map<number, string>();
   let running: Promise<void> | null = null;
   let opened = 0, reads = 0;
+  const keptTabs: number[] = [];
   let challenge = false;
   class AccessChallengeError extends Error {}
   class TaskCancelledError extends Error {}
   const ctx = vm.createContext({
     URL, TextEncoder, console, AccessChallengeError, TaskCancelledError,
     PricewaveNewProductDiscoveryPolicy: discovery, currentRun: null, importScripts() {},
+    async keepAccessChallengeTab(id: number, error: Error) { keptTabs.push(id); error.message += " タブを残しました。"; },
     chrome: {
       storage: { local: {
         async get(key: string) { return { [key]: structuredClone(storage[key]) }; },
@@ -419,7 +421,10 @@ test("管理番号未取得はページを再試行して正常取得でき、�
   assert.equal(report.partitions[1].pages, 0);
   assert.equal(opened, 4);
   assert.equal(reads, 5);
-  assert.equal(tabs.size, 0);
+  assert.equal(tabs.size, 1);
+  assert.equal(tabs.has(4), true);
+  assert.deepEqual(keptTabs, [4]);
+  assert.match(report.error, /タブを残しました/);
   // Reproduce a v0.13.2 checkpoint: a first-page failure has no pageIssues
   // or scannedRows yet. Resume imports the exact stopped page and keeps it in history.
   challenge = false;
