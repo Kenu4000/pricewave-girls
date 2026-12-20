@@ -5,7 +5,7 @@ import vm from "node:vm";
 
 const source = readFileSync(new URL("../browser-extension/background.js", import.meta.url), "utf8");
 
-function background(options: { janOnSale?: string; status?: number; reject?: boolean; auditResult?: Record<string, unknown> } = {}) {
+function background(options: { janOnSale?: string; status?: number; reject?: boolean; buyHtml?: string; auditResult?: Record<string, unknown> } = {}) {
   const requests: string[] = [];
   const imports: Record<string, unknown>[] = [];
   const listener = { addListener() {}, removeListener() {} };
@@ -23,8 +23,8 @@ function background(options: { janOnSale?: string; status?: number; reject?: boo
       alarms: { onAlarm: listener },
       tabs: { async create() { return { id: 1 }; }, async remove() {} },
       scripting: {
-        async executeScript({ func }: { func: () => Promise<unknown> }) {
-          return [{ result: await func() }];
+        async executeScript({ func, args = [] }: { func: (...args: any[]) => Promise<unknown>; args?: unknown[] }) {
+          return [{ result: await func(...args) }];
         },
       },
     },
@@ -35,7 +35,7 @@ function background(options: { janOnSale?: string; status?: number; reject?: boo
       return {
         status, ok: status === 200, url: rawUrl.toString(),
         headers: { get: () => null },
-        text: async () => "<table><tr><th>管理番号</th><td>145031109</td><th>JAN</th><td>4560100333591</td></tr></table>",
+        text: async () => options.buyHtml ?? "<table><tr><th>管理番号</th><td>145031109</td><th>JAN</th><td>4560100333591</td></tr></table>",
       };
     },
     PricewaveRegistrationAuditPolicy: { productId: () => "145031109" },
@@ -63,6 +63,7 @@ test("巡回では未取得商品の買取詳細を追加し、既存の取込AP
   assert.equal(worker.imports[0].html, "<h1>sale</h1>");
   assert.match(String(worker.imports[0].buyPageHtml), /4560100333591/);
   assert.equal(worker.imports[0].sessionId, "session");
+  assert.equal(worker.imports[0].janLookupState, "received");
   assert.equal(worker.imports[0].registrationAuditInStockOnly, undefined);
   assert.ok(Number.isFinite(Date.parse(String(worker.imports[0].checkedAt))));
 });
@@ -71,6 +72,7 @@ test("取得済み商品と販売ページに正しいJANがある商品は買�
   const known = background();
   await known.update(false);
   assert.equal(known.requests.length, 0);
+  assert.equal(known.imports[0].janLookupState, "not_needed");
   assert.equal(known.imports.length, 1);
   const shown = background({ janOnSale: "4560100333591" });
   await shown.update(true);
@@ -82,12 +84,14 @@ test("買取ページの失敗や429は価格取込を妨げず、429時は追�
   const failed = background({ reject: true });
   await failed.update(true);
   assert.equal(failed.imports[0].buyPageHtml, null);
+  assert.equal(failed.imports[0].janLookupState, "network_error");
   const blocked = background({ status: 429 });
   await blocked.update(true);
   await blocked.update(true);
   assert.equal(blocked.requests.length, 1);
   assert.equal(blocked.imports.length, 2);
   assert.ok(blocked.imports.every((body) => body.buyPageHtml === null));
+  assert.deepEqual(blocked.imports.map(body => body.janLookupState), ["blocked", "paused"]);
 });
 
 test("登録漏れ追加に限って在庫除外を要求し、除外を成功扱いしない", async () => {
@@ -101,4 +105,43 @@ test("登録漏れ追加に限って在庫除外を要求し、除外を成功�
   await available.audit();
   const unknown = background({ auditResult: {} });
   await assert.rejects(unknown.audit(), /登録結果を確認できません/);
+});
+
+
+test("通常ページのCloudflare用スクリプトだけではJAN取得を停止しない", async () => {
+  const worker = background({ buyHtml: '<title>商品名</title><script src="/cdn-cgi/challenge-platform/scripts/jsd/main.js"></script><table><tr><th>管理番号</th><td>145031109</td><th>JAN</th><td>4560100333591</td></tr></table>' });
+  await worker.update(true);
+  assert.equal(worker.imports[0].janLookupState, "received");
+  assert.match(String(worker.imports[0].buyPageHtml), /4560100333591/);
+  const challenge = background({ buyHtml: '<title>Just a moment...</title><form id="challenge-form"></form>' });
+  await challenge.update(true);
+  assert.equal(challenge.imports[0].janLookupState, "blocked");
+  assert.equal(challenge.imports[0].buyPageHtml, null);
+});
+
+test("この商品を記録は共通のJAN取得処理を通して取込APIに買取HTMLを送る", async () => {
+  const popup = readFileSync("browser-extension/popup.js", "utf8");
+  const fn = popup.slice(popup.indexOf("async function importCurrentPage()"), popup.indexOf('importButton.addEventListener("click", importCurrentPage)'));
+  const requests: any[] = [], messages: any[] = [], status: string[] = [];
+  const url = "https://www.suruga-ya.jp/product/detail/145059371?branch_number=0008";
+  const ctx = vm.createContext({
+    importButton: {}, productLink: {}, Date, isSurugayaProductUrl: () => true,
+    showStatus: (message: string) => status.push(message),
+    chrome: {
+      tabs: { query: async () => [{ id: 10, url }] },
+      scripting: { executeScript: async () => [{ result: { url, html: "<h1>試験作品</h1>", title: "試験作品" } }] },
+      runtime: { sendMessage: async (message: unknown) => { messages.push(message); return { ok: true, buyPageHtml: "<table>4935066506820</table>", janLookupState: "received" }; } },
+    },
+    fetch: async (_url: string, options: any) => {
+      requests.push(JSON.parse(options.body));
+      return { ok: true, json: async () => ({ id: 123, jan: { message: "JAN: 4935066506820（買取ページ）" } }) };
+    },
+  });
+  vm.runInContext(fn, ctx);
+  await vm.runInContext("importCurrentPage()", ctx);
+  assert.equal(messages[0].type, "jan:lookup-current");
+  assert.equal(messages[0].tabId, 10);
+  assert.equal(requests[0].buyPageHtml, "<table>4935066506820</table>");
+  assert.equal(requests[0].janLookupState, "received");
+  assert.match(status.at(-1)!, /4935066506820/);
 });

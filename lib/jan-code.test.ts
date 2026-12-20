@@ -83,3 +83,22 @@ test("商品詳細情報はJAN行を必ず先頭に表示し、未取得の値�
   ]);
   assert.deepEqual(detailsWithStoredIdentifiers({}, {}), {});
 });
+
+
+test("実際の照合例の買取JANを通常のCloudflareスクリプトがあっても補完する", () => {
+  const sale = parseProductHtml('<h1>BALDR MASTERPIECE CHRONICLE</h1><table><tr><th>管理番号</th><td>中古：145059371001</td><th>メーカー</th><td>GIGA</td></tr></table>');
+  const url = "https://www.suruga-ya.jp/product/detail/145059371?branch_number=0008";
+  const html = '<html><head><title>買取商品</title><script src="/cdn-cgi/challenge-platform/scripts/jsd/main.js"></script></head><body><h3>商品の詳細</h3><table><tr><td>ＪＡＮ</td><td>4935066506820</td><td>管理番号</td><td>145059371</td><td>発売日</td><td>2017/12/22</td></tr></table></body></html>';
+  const parsed = withBuyPageProductIdentifiers(sale, url, html);
+  assert.equal(parsed.details.JAN, "4935066506820");
+  assert.equal(parsed.janLookupCompleted, true);
+  assert.equal(withBuyPageProductIdentifiers(sale, url, html.replace("145059371", "145059372")), sale);
+  assert.equal(withBuyPageProductIdentifiers(sale, url, html.replace("<body>", '<body><form id="challenge-form"></form>')), sale);
+});
+
+test("旧版で未取得と判定された記録を次回の巡回時に1度だけ再照合する", () => {
+  const now = new Date("2026-12-21T01:00:00+09:00");
+  assert.equal(needsJanLookup({ janLookupAt: new Date("2026-12-20T20:00:00+09:00") }, now), true);
+  assert.equal(needsJanLookup({ janLookupAt: new Date("2026-12-21T00:30:00+09:00") }, now), false);
+  assert.equal(needsJanLookup({ janCode: "4935066506820" }, now), false);
+});

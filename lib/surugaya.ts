@@ -172,13 +172,16 @@ export function withBuyPageProductIdentifiers(
   productUrl: string,
   buyHtml: string,
 ): FetchedProduct {
-  if (!buyHtml || /cf-chl-|challenge-platform|<title>\s*(?:Just a moment|Attention Required)/i.test(buyHtml)) {
-    return fetched;
-  }
+  if (!buyHtml) return fetched;
+  const $ = cheerio.load(buyHtml);
+  // A normal catalogue page may include Cloudflare's JS challenge-platform
+  // asset; it is not evidence that the displayed page is an access check.
+  if (/^(?:Just a moment|Attention Required|Access Denied|403 Forbidden|429 Too Many Requests)/i.test($("title").text().trim()) ||
+      $("#challenge-form, #challenge-running, #cf-challenge-running, #challenge-stage").length > 0) return fetched;
   const productCode = normalizeSurugayaUrl(productUrl).split("/").at(-1);
-  const buyDetails = extractProductDetails(cheerio.load(buyHtml));
+  const buyDetails = extractProductDetails($);
   // A redirect or a different edition must never be a source of this barcode.
-  if (!productCode || buyDetails["管理番号"]?.normalize("NFKC").trim() !== productCode) {
+  if (!productCode || buyDetails["管理番号"]?.normalize("NFKC").replace(/^[:：]\s*/u, "").trim() !== productCode) {
     return fetched;
   }
   const janCode = janCodeFromDetails(fetched.details) ?? janCodeFromDetails(buyDetails);
@@ -566,7 +569,7 @@ function extractProductDetails($: cheerio.CheerioAPI): Record<string, string> {
     for (const label of KNOWN_DETAIL_LABELS) {
       if (details[label]) continue;
       const match = detailText.match(
-        new RegExp(`${escapeRegExp(label)}\\s*(.+?)\\s*(?=${labelPattern}|$)`),
+        new RegExp(`${escapeRegExp(label)}\\s*[:：]?\\s*(.+?)\\s*(?=${labelPattern}|$)`),
       );
       const value = match ? normalizeText(match[1]) : "";
       if (value) details[label] = value;
@@ -577,7 +580,7 @@ function extractProductDetails($: cheerio.CheerioAPI): Record<string, string> {
 }
 
 function cleanDetailLabel(text: string): string {
-  return normalizeText(text).replace(/[：:]$/u, "").trim();
+  return normalizeText(text).normalize("NFKC").replace(/[：:]$/u, "").trim();
 }
 
 function isPlausibleDetailPair(label: string, value: string): boolean {

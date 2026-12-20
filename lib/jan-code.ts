@@ -30,6 +30,9 @@ export function storedJanCode(product: { janCode?: string | null; detailsJson?: 
   }
 }
 
+// Revisit old negative results once after the buy-page parser/transport fix.
+const JAN_LOOKUP_REVISION_AT = Date.parse("2026-12-21T00:10:11+09:00");
+
 export function needsJanLookup(
   product: { janCode?: string | null; detailsJson?: string | null; janLookupAt?: Date | null },
   now = new Date(),
@@ -37,7 +40,10 @@ export function needsJanLookup(
   if (storedJanCode(product)) return false;
   // An actual buy detail with no JAN is checked again after 30 days.
   // Network errors are not recorded as a successful check.
-  return !product.janLookupAt || now.getTime() - product.janLookupAt.getTime() >= 30 * 86_400_000;
+  if (!product.janLookupAt) return true;
+  const last = product.janLookupAt.getTime();
+  return now.getTime() - last >= 30 * 86_400_000 ||
+    (now.getTime() >= JAN_LOOKUP_REVISION_AT && last < JAN_LOOKUP_REVISION_AT);
 }
 
 export function detailsWithStoredIdentifiers(

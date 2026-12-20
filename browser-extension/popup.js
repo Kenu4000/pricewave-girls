@@ -263,10 +263,18 @@ async function importCurrentPage() {
       );
     }
 
+    const checkedAt = new Date().toISOString();
+    showStatus("JANの補助取得を確認しています…", "");
+    // Both manual and scheduled capture share the worker's serial queue and
+    // restriction pause. A failed JAN request must not lose the price record.
+    const lookup = await chrome.runtime.sendMessage({
+      type: "jan:lookup-current", tabId: tab.id, url: page.url,
+    }).catch(() => ({ janLookupState: "unavailable" }));
     const response = await fetch("http://localhost:3000/api/import", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ url: page.url, html: page.html }),
+      body: JSON.stringify({ url: page.url, html: page.html, checkedAt,
+        buyPageHtml: lookup?.buyPageHtml ?? null, janLookupState: lookup?.janLookupState ?? "unavailable" }),
     });
     const result = await response.json();
 
@@ -275,9 +283,10 @@ async function importCurrentPage() {
     }
 
     showStatus(
-      page.hasOtherShops
+      (page.hasOtherShops
         ? "販売・買取価格、在庫状態、他ショップ価格を記録しました。"
-        : "販売価格・買取価格・在庫状態を記録しました。",
+        : "販売価格・買取価格・在庫状態を記録しました。") +
+        " " + (result.jan?.message || "JAN結果はローカル版から返りません。更新を確認してください。"),
       "success",
     );
     productLink.href = `http://localhost:3000/products/${result.id}`;
@@ -314,7 +323,9 @@ function renderAutoStatus(response) {
   const next = response.settings?.autoUpdateEnabled
     ? ` 次回: ${formatDateTime(response.nextRunAt)}`
     : "";
-  autoStatus.textContent = `${response.status?.message || "待機中"}${progress}${next}`;
+  const jan = response.janStats;
+  const janText = jan ? `　JAN新規取得 ${jan.acquired}件 / 取得済・再確認待ち ${jan.skipped}件 / 未掲載 ${jan.notListed}件 / 未確認 ${jan.failed}件${jan.last ? `　直近: ${jan.last.product} — ${jan.last.message}` : ""}` : "";
+  autoStatus.textContent = `${response.status?.message || "待機中"}${progress}${next}${janText}`;
   autoStatus.dataset.kind = ["error", "blocked"].includes(response.status?.state)
     ? "error"
     : response.status?.state === "completed"
