@@ -169,38 +169,44 @@
     };
   }
 
-  function normalizedPageText(page) {
-    return [page?.title, page?.bodyText, page?.html]
-      .filter((value) => typeof value === "string")
-      .join("\n")
-      .normalize("NFKC")
-      .toLocaleLowerCase("en");
+  // Do not inspect the full HTML: numbers in prices, CSS, scripts and
+  // embedded data are not HTTP response codes or access confirmation.
+  function normalizedLine(value) {
+    return typeof value === "string" ? value.normalize("NFKC").trim().replace(/\s+/gu, " ") : "";
+  }
+
+  const BLOCKED_LINE = /^(?:just a moment(?:[.!…]|$)|attention required(?:[!：:|｜\s]|$)|(?:http\s+(?:error\s+)?)?403\s+forbidden\b|(?:http\s+(?:error\s+)?)?429\s+too many requests\b|http\s+(?:error\s+)?(?:403|429)(?:\s|$)|too many requests\b|access denied\b|rate limit exceeded\b|(?:現在、?\s*)?アクセスが集中|時間をおいてアクセス|アクセスを拒否|このページへのアクセスは制限)/iu;
+  const TEMPORARY_LINE = /^(?:500 internal server error\b|502 bad gateway\b|503 service unavailable\b|504 gateway timeout\b|サーバーエラー|(?:現在、?\s*)?一時的にご利用いただけません|メンテナンス中)/iu;
+
+  function classifyPageDetails(page) {
+    const title = normalizedLine(page?.title);
+    if (page?.isAccessChallenge === true) {
+      const titleMatch = BLOCKED_LINE.exec(title);
+      return { state: "blocked", reason: titleMatch ? `ページタイトル: ${titleMatch[0].trim()}` : "アクセス確認専用のDOM要素" };
+    }
+    const candidates = [
+      { source: "ページタイトル", line: title },
+      ...(Array.isArray(page?.headings) ? page.headings.slice(0, 8).map(value => ({ source: "表示中の見出し", line: normalizedLine(value) })) : []),
+    ];
+    // Only use complete, short visible error-screen text. A sentence in a
+    // large catalogue/product description is not evidence of a block.
+    const body = typeof page?.bodyText === "string" ? page.bodyText.trim() : "";
+    if (body && body.length <= 3000) {
+      candidates.push(...body.split(/\r?\n/u).map(value => ({ source: "表示中のエラー文", line: normalizedLine(value) })).filter(c => c.line.length <= 240));
+    }
+    for (const { source, line } of candidates) {
+      const match = BLOCKED_LINE.exec(line);
+      if (match) return { state: "blocked", reason: `${source}: ${match[0].trim()}` };
+    }
+    for (const { source, line } of candidates) {
+      const match = TEMPORARY_LINE.exec(line);
+      if (match) return { state: "temporary", reason: `${source}: ${match[0].trim()}` };
+    }
+    return { state: "ok", reason: null };
   }
 
   function classifyPage(page) {
-    if (page?.isAccessChallenge) return "blocked";
-
-    const text = normalizedPageText(page);
-    if (
-      /just a moment|attention required|cf-chl-|challenge-platform/u.test(text) ||
-      /(?:^|\D)429(?:\D|$)|too many requests|rate limit|アクセスが集中|時間をおいてアクセス/u.test(
-        text,
-      ) ||
-      /403 forbidden|access denied|アクセスを拒否|このページへのアクセスは制限/u.test(text)
-    ) {
-      return "blocked";
-    }
-
-    if (
-      /500 internal server error|502 bad gateway|503 service unavailable|504 gateway timeout/u.test(
-        text,
-      ) ||
-      /サーバーエラー|一時的にご利用いただけません|メンテナンス中/u.test(text)
-    ) {
-      return "temporary";
-    }
-
-    return "ok";
+    return classifyPageDetails(page).state;
   }
 
   function serverRetryDelay(failureCount) {
@@ -228,6 +234,7 @@
     crawlBrandAliases,
     selectScheduledProducts,
     classifyPage,
+    classifyPageDetails,
     serverRetryDelay,
   };
 

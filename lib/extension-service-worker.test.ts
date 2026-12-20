@@ -72,3 +72,52 @@ test("人気順更新・新商品探索・安全巡回Workerを同じService Wor
     });
   });
 });
+
+test("安全巡回ラッパーは商品HTML内の429では停止せず、実際の確認画面には根拠を付与する", async () => {
+  const listener = { addListener() {}, removeListener() {} };
+  let snapshot: Record<string, unknown> = {};
+  const context = vm.createContext({
+    chrome: {
+      storage: {
+        local: { async get() { return {}; }, async set() {} },
+        onChanged: listener,
+      },
+      tabs: { async create() { return { id: 1 }; }, async remove() {}, onRemoved: listener, onUpdated: listener },
+      scripting: { async executeScript() { return [{ result: { ...snapshot } }]; } },
+      runtime: { onMessage: listener },
+      alarms: { onAlarm: listener },
+    },
+    fetch: async () => { throw new Error("通信しないテスト"); },
+    URL, Headers, Response, setTimeout, clearTimeout,
+  });
+  context.importScripts = (...names: string[]) => {
+    for (const name of names) {
+      if (name === "background.js") continue;
+      vm.runInContext(extensionSource(name), context);
+    }
+  };
+  vm.runInContext(extensionSource("safe-background.js"), context);
+  const read = () => vm.runInContext("chrome.scripting.executeScript({ target: { tabId: 1 } })", context);
+  snapshot = { title: "商品 | 駿河屋", html: "<script>const height=429;const path='cf-chl-platform';</script><h1>商品</h1>", bodyText: "商品\n429円", isAccessChallenge: false };
+  const [normal] = await read();
+  assert.equal(normal.result.isAccessChallenge, false);
+  assert.equal(normal.result.accessChallengeReason, undefined);
+
+  snapshot = { title: "429 Too Many Requests", html: "<h1>429 Too Many Requests</h1>", bodyText: "429 Too Many Requests", isAccessChallenge: false };
+  const [blocked] = await read();
+  assert.equal(blocked.result.isAccessChallenge, true);
+  assert.match(blocked.result.accessChallengeReason, /ページタイトル.*429/);
+
+  snapshot = { title: "Just a moment...", isAccessChallenge: true };
+  const [challenge] = await read();
+  assert.equal(challenge.result.isAccessChallenge, true);
+  assert.match(challenge.result.accessChallengeReason, /ページタイトル.*Just a moment/i);
+
+  snapshot = { title: "商品", isAccessChallenge: true };
+  const [marker] = await read();
+  assert.equal(marker.result.isAccessChallenge, true);
+  assert.match(marker.result.accessChallengeReason, /アクセス確認専用のDOM要素/);
+
+  snapshot = { title: "503 Service Unavailable" };
+  await assert.rejects(read(), /一時的なサーバーエラー.*503/);
+});

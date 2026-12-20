@@ -33,8 +33,10 @@ type CrawlPolicy = {
     title?: string;
     bodyText?: string;
     html?: string;
+    headings?: string[];
     isAccessChallenge?: boolean;
   }): "ok" | "blocked" | "temporary";
+  classifyPageDetails(page: { title?: string; bodyText?: string; headings?: string[]; html?: string; isAccessChallenge?: boolean }): { state: string; reason: string | null };
   serverRetryDelay(failureCount: number): number;
 };
 const policy = require("../browser-extension/crawl-policy.js") as CrawlPolicy;
@@ -165,8 +167,21 @@ test("巡回ポリシーを再読込しても後付けの周期選定ロジッ�
 
 test("アクセス確認、403、429を停止対象として判定する", () => {
   assert.equal(policy.classifyPage({ title: "Just a moment..." }), "blocked");
-  assert.equal(policy.classifyPage({ html: "<h1>403 Forbidden</h1>" }), "blocked");
+  assert.equal(policy.classifyPage({ title: "403 Forbidden", html: "<h1>403 Forbidden</h1>" }), "blocked");
   assert.equal(policy.classifyPage({ bodyText: "429 Too Many Requests" }), "blocked");
+  assert.equal(policy.classifyPage({ title: "HTTP 429" }), "blocked");
+  assert.equal(policy.classifyPage({ isAccessChallenge: true, title: "普通の商品", bodyText: "429円" }), "blocked");
+  assert.equal(policy.classifyPage({ headings: ["Access Denied"], bodyText: "長いフッター".repeat(1000) }), "blocked");
+  assert.equal(policy.classifyPage({ bodyText: "現在、アクセスが集中しております。\n時間をおいてアクセスしてください。" }), "blocked");
+  assert.match(policy.classifyPageDetails({ title: "429 Too Many Requests" }).reason || "", /ページタイトル.*429/);
+});
+
+test("通常の商品ページの429円・内部データ・スクリプトをアクセス制限と誤認しない", () => {
+  const html = '<h1>通常商品</h1><span>429円</span><script>const config = { height: 429, challenge: "cf-chl-platform", message: "rate limit", error: "503 Service Unavailable" };</script>';
+  assert.equal(policy.classifyPage({ title: "通常商品 | 駿河屋", bodyText: "通常商品\n429円\n429\n在庫あり", headings: ["通常商品"], html }), "ok");
+  assert.equal(policy.classifyPage({ title: "検索結果", bodyText: "429 件", html: "<div data-rank='429'>商品</div>" }), "ok");
+  assert.equal(policy.classifyPage({ title: "通常商品", bodyText: "ゲームの説明：Access Denied の文字が現れる。", html: "challenge-platform" }), "ok");
+  assert.equal(policy.classifyPage({ title: "通常商品", bodyText: "429", html: "<script>429</script>" }), "ok");
 });
 
 test("5xxを一時障害として判定する", () => {

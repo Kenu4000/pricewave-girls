@@ -195,7 +195,8 @@
       (document.querySelector("#search_result, .search_option") && !cards.length &&
         /該当する商品が(?:見つかりません|ありません)|該当商品が(?:見つかりません|ありません)|検索条件に一致する商品が(?:見つかりません|ありません)/u.test(bodyText)
         ? "該当件数:0件" : "");
-    return { title, bodyText: bodyText.slice(0, 10000), isAccessChallenge, url: location.href, hit, cards, nextUrl: next?.href || null };
+    const headings = Array.from(document.querySelectorAll("h1")).filter(visible).slice(0, 8).map(el => el.innerText || "");
+    return { title, bodyText: bodyText.slice(0, 10000), headings, isAccessChallenge, url: location.href, hit, cards, nextUrl: next?.href || null };
   }
 
   async function readPage(url, captureLinks = false) {
@@ -210,7 +211,8 @@
         assertTaskContinues();
         const [injection] = await chrome.scripting.executeScript({ target: { tabId: tab.id }, func: extractPage, args: [captureLinks] });
         page = injection?.result;
-        if (!page || page.isAccessChallenge) throw new AccessChallengeError("検索結果でアクセス確認・制限を検出したか、読み取り結果が返らなかったため停止しました。");
+        if (page?.isAccessChallenge) throw new AccessChallengeError(`検索結果でアクセス確認・制限を検出したため停止しました。判定: ${page.accessChallengeReason || "アクセス確認専用のDOM要素または確認画面のタイトル"}`);
+        if (!page) throw new Error("検索結果を読み取れませんでした。");
         const hit = policy.parseHit(page.hit);
         const incomplete = !hit || page.cards?.length !== (hit.total ? hit.last - hit.first + 1 : 0) ||
           page.cards.some(card => !policy.productId(card.url, page.url) || !String(card.title || "").trim());

@@ -218,6 +218,8 @@ async function readProductPage(tabId) {
       url: window.location.href,
       html: document.documentElement?.outerHTML || "",
       title: document.title,
+      bodyText: (document.body?.innerText || "").slice(0, 4000),
+      headings: Array.from(document.querySelectorAll("h1")).filter(el => el.getClientRects().length > 0 && getComputedStyle(el).visibility === "visible").slice(0, 8).map(el => el.innerText || ""),
       isAccessChallenge:
         /^(Just a moment|Attention Required)/i.test(document.title.trim()) ||
         Boolean(
@@ -229,14 +231,12 @@ async function readProductPage(tabId) {
   });
   const page = injection?.result;
 
-  if (
-    !page?.html ||
-    page.isAccessChallenge
-  ) {
+  if (page?.isAccessChallenge) {
     throw new AccessChallengeError(
-      "駿河屋のアクセス確認が表示されたため、自動更新を停止しました。",
+      `駿河屋のアクセス確認が表示されたため、自動更新を停止しました。判定: ${page.accessChallengeReason || "アクセス確認専用のDOM要素または確認画面のタイトル"}`,
     );
   }
+  if (!page?.html) throw new Error("商品ページのHTMLを読み取れませんでした。");
 
   return page;
 }
@@ -293,6 +293,10 @@ function extractSearchPageFromDocument() {
   );
 
   return {
+    url: window.location.href,
+    title: document.title,
+    bodyText: (document.body?.innerText || "").slice(0, 4000),
+    headings: Array.from(document.querySelectorAll("h1")).filter(el => el.getClientRects().length > 0 && getComputedStyle(el).visibility === "visible").slice(0, 8).map(el => el.innerText || ""),
     isAccessChallenge,
     productUrls: [...new Set(productUrls)],
     nextUrl: nextAnchor ? new URL(nextAnchor.href, window.location.href).toString() : null,
@@ -308,11 +312,12 @@ async function readSearchPage(tabId) {
     func: extractSearchPageFromDocument,
   });
   const page = injection?.result;
-  if (!page || page.isAccessChallenge) {
+  if (page?.isAccessChallenge) {
     throw new AccessChallengeError(
-      "駿河屋のアクセス確認が表示されたため、自動追加を停止しました。",
+      `駿河屋のアクセス確認が表示されたため、自動追加を停止しました。判定: ${page.accessChallengeReason || "アクセス確認専用のDOM要素または確認画面のタイトル"}`,
     );
   }
+  if (!page) throw new Error("検索結果を読み取れませんでした。");
   return page;
 }
 
