@@ -122,12 +122,56 @@
     }
   }
 
-  function applyPage(report, part, result, registered) {
-    const seen = new Set(part.seenIds);
-    if (result.count > 0 && result.cards.every(card => seen.has(card.id.toUpperCase()))) {
-      throw new Error("別のページなのに全管理番号が重複しています。検索結果を再確認してください。");
+  function pageIssues(part) {
+    return part.pageIssues ||= [];
+  }
+
+  function pendingPages(part) {
+    return pageIssues(part).filter(issue => !issue.resolved);
+  }
+
+  function updateCompletion(part) {
+    part.done = !part.nextUrl && pendingPages(part).length === 0 &&
+      part.expected !== null && (part.scannedRows ?? part.rows) === part.expected && part.rows === part.expected;
+  }
+
+  function logIssue(part, url, result, message, advanced = false) {
+    const page = policy.pageNumber(url);
+    const list = pageIssues(part);
+    let entry = list.find(e => e.page === page);
+    if (!entry) {
+      entry = { page, url, attempts: 0 };
+      list.push(entry);
     }
-    for (const card of result.cards) {
+    entry.attempts++;
+    entry.updatedAt = new Date().toISOString();
+    entry.resolved = false;
+    entry.advanced = advanced || Boolean(entry.advanced);
+    entry.error = message;
+    if (result) {
+      entry.first = result.first;
+      entry.last = result.last;
+      entry.count = result.count;
+      entry.expected = result.expected;
+      entry.confirmed = result.cards.length;
+      entry.confirmedIds = result.cards.map(card => card.id.toUpperCase());
+      entry.issues = result.issues;
+    }
+    return entry;
+  }
+
+  function resolveIssue(part, url, count) {
+    const entry = pageIssues(part).find(e => e.page === policy.pageNumber(url));
+    if (!entry) return;
+    entry.resolved = true;
+    entry.confirmed = count;
+    entry.count ??= count;
+    entry.resolvedAt = new Date().toISOString();
+  }
+
+  function recordCards(report, part, cards, registered) {
+    const seen = new Set(part.seenIds);
+    for (const card of cards) {
       const key = card.id.toUpperCase();
       seen.add(key);
       const date = discovery.normalizeReleaseDate(card.releaseDate);
@@ -143,15 +187,79 @@
       report.records[key] = { ...card, releaseDate: date, year: date ? Number(date.slice(0, 4)) : part.year, status, source: part.label };
     }
     part.seenIds = [...seen];
+  }
+
+  function applyPage(report, part, result, registered, url) {
+    const seen = new Set(part.seenIds);
+    if (result.cards.length > 0 && result.cards.every(card => seen.has(card.id.toUpperCase()))) {
+      // The declared range is valid, but the item list repeats a previous page.
+      // Treat it as unverified and continue rather than falsely counting it.
+      result = { ...result, cards: [], issues: [...result.issues, { index: null, reason: "別のページなのに全管理番号が重複しています。" }] };
+    }
+    recordCards(report, part, result.cards, registered);
     part.expected = result.expected;
-    part.rows += result.count;
+    part.scannedRows = (part.scannedRows ?? part.rows) + result.count;
+    part.rows += result.cards.length;
     part.pages += 1;
     part.nextUrl = result.nextUrl;
-    part.done = !part.nextUrl;
-    if (!part.done) part.pageSize = result.count;
+    if (part.nextUrl) part.pageSize = result.count;
+    if (result.issues.length) {
+      logIssue(part, url, result, result.issues[0].reason, true);
+      part.failedAttempts = (part.failedAttempts || 0) + 1;
+    } else {
+      resolveIssue(part, url, result.cards.length);
+    }
     part.error = null;
     part.deferred = false;
-    if (part.done && part.rows !== part.expected) throw new Error("集計件数と読取件数が一致しません。");
+    updateCompletion(part);
+  }
+
+  async function retryRecordedPages(report, registered, limit) {
+    // Snapshot the old gaps so a failure during this run never creates an
+    // endless retry loop. Later pages of each range keep their checkpoints.
+    const jobs = report.partitions.flatMap(part => part.skipped ? [] :
+      pendingPages(part).filter(issue => issue.advanced).map(issue => ({ part, issue })));
+    for (let offset = 0; offset < jobs.length; offset += limit) {
+      assertTaskContinues();
+      const batch = jobs.slice(offset, offset + limit);
+      await setStatus({ message: `登録漏れ照合: 未確認ページ再照合 ${offset + 1}/${jobs.length}` });
+      const outcomes = await Promise.allSettled(batch.map(({ issue }) => readPage(issue.url)));
+      let stop = null;
+      for (let i = 0; i < batch.length; i++) {
+        const { part, issue } = batch[i], outcome = outcomes[i];
+        try {
+          if (outcome.status === "rejected") throw outcome.reason;
+          const result = policy.inspectPage({ ...part, expected: issue.expected, scannedRows: issue.first - 1, nextUrl: issue.url }, outcome.value);
+          if (result.first !== issue.first || result.last !== issue.last || result.count !== issue.count) {
+            throw new Error("再照合時に表示範囲が変わりました。範囲を最初から確認してください。");
+          }
+          const seen = new Set(part.seenIds);
+          const previousIds = new Set(issue.confirmedIds || []);
+          if (result.cards.length && result.cards.every(card => seen.has(card.id.toUpperCase())) &&
+              !result.cards.some(card => previousIds.has(card.id.toUpperCase()))) {
+            throw new Error("別のページなのに全管理番号が重複しています。");
+          }
+          recordCards(report, part, result.cards, registered);
+          // Replace only this page's confirmed count; never count it twice.
+          part.rows += result.cards.length - issue.confirmed;
+          if (result.issues.length) {
+            part.failedAttempts = (part.failedAttempts || 0) + 1;
+            logIssue(part, issue.url, result, result.issues[0].reason, true);
+          }
+          else resolveIssue(part, issue.url, result.cards.length);
+          updateCompletion(part);
+        } catch (error) {
+          part.failedAttempts = (part.failedAttempts || 0) + 1;
+          logIssue(part, issue.url, null, error instanceof Error ? error.message : String(error), true);
+          if (error instanceof AccessChallengeError || error instanceof TaskCancelledError) {
+            stop = stop instanceof AccessChallengeError ? stop : error;
+          }
+        }
+      }
+      await save(report);
+      if (stop) throw stop;
+      if (offset + batch.length < jobs.length) await sleep(BATCH_WAIT_MS);
+    }
   }
 
   async function runAudit(report) {
@@ -162,13 +270,22 @@
       await setStatus({ state: "running", current: 0, total: report.partitions.length, succeeded: 0, failed: 0, message: "登録漏れ照合: 全登録管理番号を取得中" });
       report.status = "scanning";
       report.error = null;
-      for (const part of report.partitions) part.deferred = false;
+      for (const part of report.partitions) {
+        part.scannedRows ??= part.rows;
+        pageIssues(part);
+        part.deferred = false;
+        // Import the previous extension's exact blocked page into the new log.
+        if (part.error && part.nextUrl && !part.pageIssues.some(e => e.page === policy.pageNumber(part.nextUrl))) {
+          logIssue(part, part.nextUrl, null, part.error);
+        }
+      }
       await save(report);
       const registered = await registeredIds();
       reconcile(report, registered);
+      await retryRecordedPages(report, registered, limit);
 
-      // Failed pages get one fresh attempt during this run. If it still fails,
-      // keep its exact checkpoint and continue with independent ranges.
+      // Only structurally invalid pagination holds a range after one retry.
+      // Pages with incomplete cards are logged and traversed normally.
       const held = new Set();
       const retrying = new Set();
       while (true) {
@@ -193,18 +310,19 @@
           const outcome = results[i];
           // A previous validated page may have been the last page; discard
           // speculative excess requests rather than writing duplicate rows.
-          if (part.done) continue;
+          if (!part.nextUrl) continue;
           try {
             if (outcome.status === "rejected") throw outcome.reason;
             if (!policy.sameSearch(part.nextUrl, url) || policy.pageNumber(part.nextUrl) !== page) {
               throw new Error("並列取得したページと再開位置が一致しません。");
             }
-            applyPage(report, part, policy.validatePage(part, outcome.value), registered);
+            applyPage(report, part, policy.inspectPage(part, outcome.value), registered, url);
             retrying.delete(part);
           } catch (error) {
             const message = error instanceof Error ? error.message : String(error);
             part.error = `${part.label} / ${page ?? "不明"}ページ目: ${message}`;
             part.failedAttempts = (part.failedAttempts || 0) + 1;
+            logIssue(part, url, null, message);
             failedParts.add(part);
             if (error instanceof AccessChallengeError || error instanceof TaskCancelledError) {
               failure = failure instanceof AccessChallengeError ? failure : error;
@@ -217,14 +335,15 @@
             }
           }
         }
-        // One durable checkpoint for the completed batch; never advance past
-        // a failed/missing page in its range. Successful independent ranges persist.
+        // One durable checkpoint for the batch. Partial cards and their exact
+        // page issues persist together; unverified pagination never advances.
         await save(report);
         if (failure) throw failure;
-        if (report.partitions.some(p => !p.done && !p.skipped && !held.has(p))) await sleep(BATCH_WAIT_MS);
+        if (report.partitions.some(p => p.nextUrl && !p.skipped && !held.has(p))) await sleep(BATCH_WAIT_MS);
       }
       report.status = report.partitions.every(p => p.done) ? "complete" : "partial";
-      report.error = held.size ? `${held.size}範囲を再試行後も確認できなかったため保留しました。確認済みの結果は保存されています。「停止位置から再開」で保留範囲を再試行できます。` : null;
+      const unresolved = report.partitions.reduce((n, p) => n + pendingPages(p).length, 0);
+      report.error = unresolved || held.size ? `未確認ページ${unresolved}件、保留範囲${held.size}件。検証できた商品を保存しました。未確認ページ一覧から確認でき、「停止位置から再開」で再照合できます。` : null;
       await save(report);
       await setStatus({ state: "completed", current: report.partitions.filter(p => p.done).length, total: report.partitions.length, message: `登録漏れ照合: ${report.status === "complete" ? "完了" : "一部未確認"} / 未登録${report.summary.missing}件` });
     } catch (error) {
@@ -295,7 +414,7 @@
   function createReport(config) {
     const today = discovery.localDateKey();
     const partitions = policy.buildPartitions(config, today).map(part => ({
-      ...part, expected: null, rows: 0, pages: 0, pageSize: null, seenIds: [], nextUrl: part.url,
+      ...part, expected: null, rows: 0, scannedRows: 0, pages: 0, pageSize: null, seenIds: [], pageIssues: [], nextUrl: part.url,
       done: false, skipped: false, error: null, failedAttempts: 0,
     }));
     return { version: 1, today, createdAt: new Date().toISOString(), config, status: "paused", error: null, partitions, records: {}, summary: policy.summarize({}) };
@@ -314,16 +433,16 @@
     if (!report || report.version !== 1) return { ok: false, error: "先に登録漏れ照合を実行してください。" };
     if (message.type === "registration-audit:resume") return { ok: startTask(() => runAudit(report)) };
     if (message.type === "registration-audit:restart-partition") {
-      const part = report.partitions.find(p => !p.done && !p.skipped && p.error) || report.partitions.find(p => !p.done && !p.skipped);
+      const part = report.partitions.find(p => !p.done && !p.skipped && (p.error || pendingPages(p).length)) || report.partitions.find(p => !p.done && !p.skipped);
       if (!part) return { ok: false, error: "未完了範囲が見つかりません。" };
-      Object.assign(part, { expected: null, rows: 0, pages: 0, pageSize: null, seenIds: [], nextUrl: part.url, error: null, deferred: false });
+      Object.assign(part, { expected: null, rows: 0, scannedRows: 0, pages: 0, pageSize: null, seenIds: [], pageIssues: [], nextUrl: part.url, error: null, deferred: false });
       report.status = "paused";
       report.error = null;
       await save(report);
       return { ok: true };
     }
     if (message.type === "registration-audit:skip") {
-      const part = report.partitions.find(p => !p.done && !p.skipped && p.error);
+      const part = report.partitions.find(p => !p.done && !p.skipped && (p.error || pendingPages(p).length));
       if (!part) return { ok: false, error: "エラーのある未完了範囲が見つかりません。" };
       part.skipped = true;
       report.status = "partial";
