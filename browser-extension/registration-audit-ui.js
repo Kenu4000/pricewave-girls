@@ -60,7 +60,7 @@
       const current = parts.find(p => !p.done && !p.skipped);
       const done = parts.filter(p => p.done).length;
       const status = !active && ["scanning", "adding"].includes(report.status) ? "中断（再開可能）" : stateLabels[report.status] || report.status;
-      $("progress").textContent = `${status}　確認完了 ${done}/${parts.length}範囲　延べ${parts.reduce((n,p)=>n+p.rows,0).toLocaleString("ja-JP")}件・${parts.reduce((n,p)=>n+p.pages,0)}ページ` + (current ? `　次: ${current.label} ${current.pages+1}ページ目` : "");
+      $("progress").textContent = `${status}　最大${report.parallelTabs ?? 1}タブ　確認完了 ${done}/${parts.length}範囲　延べ${parts.reduce((n,p)=>n+p.rows,0).toLocaleString("ja-JP")}件・${parts.reduce((n,p)=>n+p.pages,0)}ページ` + (current ? `　次: ${current.label} ${current.pages+1}ページ目` : "");
       $("notice").textContent = report.error || (busy && !active ? "別の巡回処理が実行中です。" : "");
       $("partitions").replaceChildren(...parts.map(p => tr([p.label, p.expected, p.rows, p.seenIds.length, p.pages, p.done ? "完了" : p.skipped ? "スキップ（未確認）" : p.error || "未完了"])));
     } else {

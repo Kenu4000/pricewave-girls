@@ -96,6 +96,7 @@ test("照合は失敗ページを保存、再開して全件確認し、追加�
         }];
       } },
     },
+    async getSettings() { return { parallelTabs: 1 }; },
     async waitForTabComplete() {},
     async sleep() {},
     async setStatus() {},
@@ -157,4 +158,116 @@ test("拡張機能から照合を起動でき、DB全件専用APIを使用する
   assert.match(readFileSync("browser-extension/popup.html", "utf8"), /registration-audit\.html/u);
   assert.match(readFileSync("app/api/products/registration-ids/route.ts", "utf8"), /product\.findMany\(\{ select: \{ surugayaUrl: true \}/u);
   assert.doesNotThrow(() => new vm.Script(ui));
+});
+
+test("並列照合は既知のページ数と他の年を使い、タブ上限を超えない", () => {
+  const first = { ...partition(), pages: 1, rows: 24, expected: 80, nextUrl: nextUrl(partition().url) };
+  const second = { ...partition(), pages: 0, rows: 0, expected: null };
+  const jobs = policy.planBatch([first, second], 4);
+  assert.equal(jobs.length, 4);
+  assert.deepEqual(jobs.map((j: any) => j.page), [2, 3, 4, 1]);
+  assert.equal(jobs[3].part, second);
+  assert.equal(policy.planBatch([first, second], 1).length, 1);
+  assert.equal(policy.planBatch([first, second], 2).length, 2);
+  assert.equal(policy.planBatch([{ ...first, done: true }, second], 10).length, 1);
+});
+
+test("並列ページが順不同で完了しても失敗ページを越えず、別の年は保存して再開できる", async () => {
+  const storage: Record<string, any> = {};
+  const registered = new Set<string>();
+  const opened = new Map<number, string>();
+  const delays = (ms: number) => new Promise(resolve => setTimeout(resolve, ms));
+  let running: Promise<void> | null = null;
+  let nextTab = 0, peak = 0, adding = 0, addPeak = 0;
+  let failPage = true;
+  const fetched: string[] = [];
+  class AccessChallengeError extends Error {}
+  class TaskCancelledError extends Error {}
+  const ctx = vm.createContext({
+    URL, TextEncoder, console, AccessChallengeError, TaskCancelledError,
+    PricewaveNewProductDiscoveryPolicy: discovery, currentRun: null, importScripts() {},
+    chrome: {
+      storage: { local: {
+        async get(key: string) { return { [key]: structuredClone(storage[key]) }; },
+        async set(values: Record<string, unknown>) { Object.assign(storage, structuredClone(values)); },
+      } },
+      tabs: {
+        async create({ url }: { url: string }) {
+          const id = ++nextTab;
+          opened.set(id, url);
+          peak = Math.max(peak, opened.size);
+          return { id };
+        },
+        async remove(id: number) { opened.delete(id); },
+      },
+      scripting: { async executeScript({ target }: { target: { tabId: number } }) {
+        const url = opened.get(target.tabId)!;
+        const params = new URL(url).searchParams;
+        const year = params.get("release_date")?.slice(1,5);
+        const page = Number(params.get("page"));
+        fetched.push(year + "/" + page);
+        // Later pages complete before earlier ones.
+        await delays(4 - Math.min(3, page));
+        const total = year === "1999" ? 8 : 2;
+        const next = new URL(url); next.searchParams.set("page", String(page + 1));
+        const cards = [card(year + String(page) + "01"), card(year + String(page) + "02")];
+        return [{ result: {
+          url, hit: "該当件数:" + total + "件中 " + (page * 2 - 1) + "-" + page * 2 + "件",
+          cards: failPage && year === "1999" && page === 3 ? cards.slice(0, 1) : cards,
+          nextUrl: page * 2 < total ? next.toString() : null,
+        } }];
+      } },
+    },
+    async getSettings() { return { parallelTabs: 3 }; },
+    async waitForTabComplete() {}, async sleep() {}, async setStatus() {},
+    async requestLocal() { return { result: { ids: [...registered], count: registered.size } }; },
+    assertTaskContinues() {},
+    startTask(fn: () => Promise<void>) {
+      if (running) return false;
+      running = fn().finally(() => { running = null; ctx.currentRun = null; });
+      ctx.currentRun = running;
+      return true;
+    },
+    async updateOneProduct(product: { id: string; auditExpectedId: string }) {
+      assert.equal(product.id, product.auditExpectedId);
+      adding++;
+      addPeak = Math.max(addPeak, adding);
+      await delays(3);
+      registered.add(product.id);
+      adding--;
+    },
+  });
+  vm.runInContext(readFileSync("browser-extension/registration-audit-policy.js", "utf8"), ctx);
+  vm.runInContext(source, ctx);
+  const audit = ctx.PricewaveRegistrationAudit;
+  const get = async () => (await audit.handle({ type: "registration-audit:get" })).report;
+  assert.equal((await audit.handle({ type: "registration-audit:start", ...config, toYear: 2000 })).ok, true);
+  await running;
+  let report = await get();
+  assert.equal(peak, 3);
+  assert.equal(opened.size, 0);
+  assert.equal(report.status, "error");
+  assert.equal(report.partitions[0].pages, 2);
+  assert.equal(policy.pageNumber(report.partitions[0].nextUrl), 3);
+  assert.equal(report.partitions[1].done, true);
+  assert.equal(report.summary.total, 6);
+  assert.ok(fetched.includes("1999/4"));
+  assert.equal(report.records["1999401"], undefined);
+  failPage = false;
+  const beforeResume = fetched.length;
+  assert.equal((await audit.handle({ type: "registration-audit:resume" })).ok, true);
+  await running;
+  report = await get();
+  assert.deepEqual(fetched.slice(beforeResume), ["1999/3", "1999/4"]);
+  assert.equal(report.status, "complete");
+  assert.equal(report.summary.total, 10);
+  assert.equal(report.summary.missing, 10);
+  assert.equal(report.parallelTabs, 3);
+  assert.equal((await audit.handle({ type: "registration-audit:add", limit: 0 })).ok, true);
+  await running;
+  report = await get();
+  assert.equal(addPeak, 3);
+  assert.equal(registered.size, 10);
+  assert.equal(report.summary.added, 10);
+  assert.equal(report.summary.missing, 0);
 });

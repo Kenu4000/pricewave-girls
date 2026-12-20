@@ -3,7 +3,14 @@
   const policy = globalThis.PricewaveRegistrationAuditPolicy;
   const discovery = globalThis.PricewaveNewProductDiscoveryPolicy;
   const KEY = "registrationAuditReportV1";
-  const WAIT_MS = 8000;
+  // Keep the regular crawler's batch spacing and effective tab setting.
+  // Normal mode still uses the shared safe tab scheduler.
+  const BATCH_WAIT_MS = 1000;
+
+  async function parallelTabs() {
+    const settings = await getSettings();
+    return Math.min(100, Math.max(1, Math.floor(Number(settings.parallelTabs) || 1)));
+  }
   let active = false;
 
   async function load() {
@@ -88,60 +95,89 @@
     }
   }
 
+  function applyPage(report, part, result, registered) {
+    const seen = new Set(part.seenIds);
+    if (result.count > 0 && result.cards.every(card => seen.has(card.id.toUpperCase()))) {
+      throw new Error("別のページなのに全管理番号が重複しています。検索結果を再確認してください。");
+    }
+    for (const card of result.cards) {
+      const key = card.id.toUpperCase();
+      seen.add(key);
+      const date = discovery.normalizeReleaseDate(card.releaseDate);
+      if (Object.hasOwn(report.records, key)) {
+        const old = report.records[key];
+        if (!old.releaseDate && date) old.releaseDate = date;
+        if (!old.year && (date || part.year)) old.year = date ? Number(date.slice(0, 4)) : part.year;
+        if (!old.platform && card.platform) old.platform = card.platform;
+        if (old.status === "missing" && date && date > report.today) old.status = "excluded-future";
+        continue;
+      }
+      const status = policy.classify(card, registered, report.today, discovery);
+      report.records[key] = { ...card, releaseDate: date, year: date ? Number(date.slice(0, 4)) : part.year, status, source: part.label };
+    }
+    part.seenIds = [...seen];
+    part.expected = result.expected;
+    part.rows += result.count;
+    part.pages += 1;
+    part.nextUrl = result.nextUrl;
+    part.done = !part.nextUrl;
+    if (!part.done) part.pageSize = result.count;
+    part.error = null;
+    if (part.done && part.rows !== part.expected) throw new Error("集計件数と読取件数が一致しません。");
+  }
+
   async function runAudit(report) {
     active = true;
     try {
+      const limit = await parallelTabs();
+      report.parallelTabs = limit;
       await setStatus({ state: "running", current: 0, total: report.partitions.length, succeeded: 0, failed: 0, message: "登録漏れ照合: 全登録管理番号を取得中" });
       report.status = "scanning";
       report.error = null;
       await save(report);
       const registered = await registeredIds();
       reconcile(report, registered);
-      for (const part of report.partitions) {
-        if (part.done || part.skipped) continue;
-        while (part.nextUrl) {
-          assertTaskContinues();
-          await setStatus({ current: report.partitions.filter(p => p.done || p.skipped).length, message: `登録漏れ照合: ${part.label} / ${part.pages + 1}ページ目` });
-          let result;
+
+      while (true) {
+        const jobs = policy.planBatch(report.partitions, limit);
+        if (!jobs.length) break;
+        assertTaskContinues();
+        await setStatus({
+          current: report.partitions.filter(p => p.done || p.skipped).length,
+          message: `登録漏れ照合: ${jobs[0].part.label} / ${jobs[0].page}ページ目から ${jobs.length}タブ（上限${limit}）`,
+        });
+        // Network results can arrive in any order, but each partition is
+        // validated and applied only in contiguous page order.
+        const results = await Promise.allSettled(jobs.map(job => readPage(job.url)));
+        const failedParts = new Set();
+        // Never issue a new batch after an access check, even if the
+        // corresponding speculative page could otherwise be discarded.
+        let failure = results.find(r => r.status === "rejected" && r.reason instanceof AccessChallengeError)?.reason || null;
+        for (let i = 0; i < jobs.length; i++) {
+          const { part, url, page } = jobs[i];
+          if (failedParts.has(part)) continue;
+          const outcome = results[i];
+          // A previous validated page may have been the last page; discard
+          // speculative excess requests rather than writing duplicate rows.
+          if (part.done) continue;
           try {
-            result = policy.validatePage(part, await readPage(part.nextUrl));
+            if (outcome.status === "rejected") throw outcome.reason;
+            if (!policy.sameSearch(part.nextUrl, url) || policy.pageNumber(part.nextUrl) !== page) {
+              throw new Error("並列取得したページと再開位置が一致しません。");
+            }
+            applyPage(report, part, policy.validatePage(part, outcome.value), registered);
           } catch (error) {
             part.error = error instanceof Error ? error.message : String(error);
             part.failedAttempts = (part.failedAttempts || 0) + 1;
-            throw error;
+            failedParts.add(part);
+            if (!failure || error instanceof AccessChallengeError) failure = error;
           }
-          const seen = new Set(part.seenIds);
-          if (result.count > 0 && result.cards.every(card => seen.has(card.id.toUpperCase()))) {
-            part.error = "別のページなのに全管理番号が重複しています。検索結果を再確認してください。";
-            part.failedAttempts = (part.failedAttempts || 0) + 1;
-            throw new Error(part.error);
-          }
-          for (const card of result.cards) {
-            const key = card.id.toUpperCase();
-            seen.add(key);
-            const date = discovery.normalizeReleaseDate(card.releaseDate);
-            if (Object.hasOwn(report.records, key)) {
-              const old = report.records[key];
-              if (!old.releaseDate && date) old.releaseDate = date;
-              if (!old.year && (date || part.year)) old.year = date ? Number(date.slice(0, 4)) : part.year;
-              if (!old.platform && card.platform) old.platform = card.platform;
-              if (old.status === "missing" && date && date > report.today) old.status = "excluded-future";
-              continue;
-            }
-            const status = policy.classify(card, registered, report.today, discovery);
-            report.records[key] = { ...card, releaseDate: date, year: date ? Number(date.slice(0, 4)) : part.year, status, source: part.label };
-          }
-          part.seenIds = [...seen];
-          part.expected = result.expected;
-          part.rows += result.count;
-          part.pages += 1;
-          part.nextUrl = result.nextUrl;
-          part.done = !part.nextUrl;
-          part.error = null;
-          if (part.done && part.rows !== part.expected) throw new Error("集計件数と読取件数が一致しません。");
-          await save(report); // checkpoint after every fully verified page
-          if (part.nextUrl || report.partitions.some(p => !p.done && !p.skipped)) await sleep(WAIT_MS);
         }
+        // One durable checkpoint for the completed batch; never advance past
+        // a failed/missing page in its range. Successful independent ranges persist.
+        await save(report);
+        if (failure) throw failure;
+        if (report.partitions.some(p => !p.done && !p.skipped)) await sleep(BATCH_WAIT_MS);
       }
       report.status = report.partitions.every(p => p.done) ? "complete" : "partial";
       report.error = null;
@@ -167,28 +203,38 @@
       const selected = limit === 0 ? all : all.slice(0, limit);
       report.status = "adding";
       report.error = null;
+      const parallel = await parallelTabs();
+      report.parallelTabs = parallel;
       await save(report);
       let succeeded = 0, failed = 0;
       await setStatus({ total: selected.length });
-      for (const item of selected) {
+      for (let offset = 0; offset < selected.length; offset += parallel) {
         assertTaskContinues();
-        try {
-          // A separate single-product import commits immediately. Each success is durable.
-          // Hold the exact selected management number even if the displayed page redirects.
-          await updateOneProduct({ id: item.id, auditExpectedId: item.id, url: "https://www.suruga-ya.jp/product/detail/" + item.id });
-          item.status = "added";
-          item.error = null;
-          succeeded++;
-        } catch (error) {
-          item.status = "failed";
-          item.error = error instanceof Error ? error.message : String(error);
-          failed++;
-          if (error instanceof AccessChallengeError || error instanceof TaskCancelledError) throw error;
-        } finally {
-          await save(report);
-          await setStatus({ current: succeeded + failed, succeeded, failed, message: `登録漏れ追加: 成功${succeeded}件 / 失敗${failed}件` });
+        const items = selected.slice(offset, offset + parallel);
+        // Each API import commits independently. Avoid concurrent mutation of
+        // the saved report; apply outcomes together after all tabs finish.
+        const outcomes = await Promise.allSettled(items.map(item =>
+          updateOneProduct({ id: item.id, auditExpectedId: item.id, url: "https://www.suruga-ya.jp/product/detail/" + item.id })
+        ));
+        let stopError = null;
+        for (let i = 0; i < items.length; i++) {
+          const item = items[i], outcome = outcomes[i];
+          if (outcome.status === "fulfilled") {
+            item.status = "added";
+            item.error = null;
+            succeeded++;
+          } else {
+            const error = outcome.reason;
+            item.status = "failed";
+            item.error = error instanceof Error ? error.message : String(error);
+            failed++;
+            if (error instanceof AccessChallengeError || error instanceof TaskCancelledError) stopError = error;
+          }
         }
-        await sleep(WAIT_MS);
+        await save(report);
+        await setStatus({ current: succeeded + failed, succeeded, failed, message: `登録漏れ追加: 成功${succeeded}件 / 失敗${failed}件（最大${parallel}タブ）` });
+        if (stopError) throw stopError;
+        if (offset + items.length < selected.length) await sleep(BATCH_WAIT_MS);
       }
       reconcile(report, await registeredIds());
       report.status = scanStatus;
@@ -205,7 +251,7 @@
   function createReport(config) {
     const today = discovery.localDateKey();
     const partitions = policy.buildPartitions(config, today).map(part => ({
-      ...part, expected: null, rows: 0, pages: 0, seenIds: [], nextUrl: part.url,
+      ...part, expected: null, rows: 0, pages: 0, pageSize: null, seenIds: [], nextUrl: part.url,
       done: false, skipped: false, error: null, failedAttempts: 0,
     }));
     return { version: 1, today, createdAt: new Date().toISOString(), config, status: "paused", error: null, partitions, records: {}, summary: policy.summarize({}) };
@@ -224,17 +270,17 @@
     if (!report || report.version !== 1) return { ok: false, error: "先に登録漏れ照合を実行してください。" };
     if (message.type === "registration-audit:resume") return { ok: startTask(() => runAudit(report)) };
     if (message.type === "registration-audit:restart-partition") {
-      const part = report.partitions.find(p => !p.done && !p.skipped);
+      const part = report.partitions.find(p => !p.done && !p.skipped && p.error) || report.partitions.find(p => !p.done && !p.skipped);
       if (!part) return { ok: false, error: "未完了範囲が見つかりません。" };
-      Object.assign(part, { expected: null, rows: 0, pages: 0, seenIds: [], nextUrl: part.url, error: null });
+      Object.assign(part, { expected: null, rows: 0, pages: 0, pageSize: null, seenIds: [], nextUrl: part.url, error: null });
       report.status = "paused";
       report.error = null;
       await save(report);
       return { ok: true };
     }
     if (message.type === "registration-audit:skip") {
-      const part = report.partitions.find(p => !p.done && !p.skipped);
-      if (!part || !part.error) return { ok: false, error: "エラーのある未完了範囲が見つかりません。" };
+      const part = report.partitions.find(p => !p.done && !p.skipped && p.error);
+      if (!part) return { ok: false, error: "エラーのある未完了範囲が見つかりません。" };
       part.skipped = true;
       report.status = "partial";
       await save(report);
