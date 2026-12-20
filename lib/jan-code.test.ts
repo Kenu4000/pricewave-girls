@@ -71,3 +71,15 @@ test("後の販売ページにJANがなくても専用列から表示・検索�
   assert.equal(productIncludesSearchText(product, "yspg-0006"), true);
   assert.match(buildProductSearchText(product), /4560100333591/u);
 });
+
+test("商品詳細情報はJAN行を必ず先頭に表示し、未取得の値は保存しない", async () => {
+  const { productDetailsWithJanRow } = await import("./jan-code");
+  assert.deepEqual(productDetailsWithJanRow({}, {}), [["JAN", "未取得"]]);
+  assert.deepEqual(productDetailsWithJanRow({ "メーカー": "試験ブランド", "JANコード": "0" }, { janCode: "4560100333591" }), [
+    ["JAN", "4560100333591"], ["メーカー", "試験ブランド"],
+  ]);
+  assert.deepEqual(productDetailsWithJanRow({ "JANコード": "４９０１２３４７", "型番": "ABC" }, {}), [
+    ["JAN", "49012347"], ["型番", "ABC"],
+  ]);
+  assert.deepEqual(detailsWithStoredIdentifiers({}, {}), {});
+});

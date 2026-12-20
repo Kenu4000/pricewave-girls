@@ -59,3 +59,21 @@ test("Viewerは同一タイトルの別IDの履歴をグラフと履歴表へ統
   assert.match(appSource, /renderChart\(histories\)/u);
   assert.match(appSource, /filterHistoryRows\(histories\)/u);
 });
+
+test("Viewerの商品詳細情報は未取得でもJAN行を表示し専用列を優先する", () => {
+  const ctx = vm.createContext({
+    document: { querySelector: () => ({}) },
+    fetch: () => new Promise(() => {}),
+  });
+  vm.runInContext(appSource, ctx);
+  const details = (product: unknown) => JSON.parse(JSON.stringify(ctx.viewerProductDetails(product)));
+  assert.deepEqual(details({}), [["JAN", "未取得"]]);
+  assert.deepEqual(details({ janCode: "4560100333591", details: { "JANコード": "49012347", "メーカー": "試験ブランド" } }), [
+    ["JAN", "4560100333591"], ["メーカー", "試験ブランド"],
+  ]);
+  assert.deepEqual(details({ details: { JAN: "0", "JANコード": "４９０１２３４７", __pricewave_test: "非表示" } }), [["JAN", "49012347"]]);
+  assert.deepEqual(details({ janCode: "4560100333592" }), [["JAN", "未取得"]]);
+  assert.match(appSource, /const details=viewerProductDetails\(p\)/u);
+  const detailLinks = readFileSync(new URL("../viewer/detail-filter-links.js", import.meta.url), "utf8");
+  assert.match(detailLinks, /label === 'JAN' && value === '未取得'\) return/u);
+});

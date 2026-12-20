@@ -63,7 +63,7 @@ test("Viewer商品詳細改善スクリプトをindexから読み込む", async 
   const html = await text("viewer/index.html");
   assert.match(html, /enhancement-runtime\.js\?v=202609041230/u);
   assert.match(html, /crawl-interval-display\.js\?v=202609041230/u);
-  assert.match(html, /detail-filter-links\.js\?v=202608191453/u);
+  assert.match(html, /detail-filter-links\.js\?v=20261221-jan-row/u);
   assert.match(html, /product-detail-enhancements\.js\?v=20261210-preview5/u);
   assert.match(html, /product-detail-enhancements\.css\?v=20261210-preview5/u);
   assert.match(html, /mobile-detail-compact\.css\?v=202608191514/u);

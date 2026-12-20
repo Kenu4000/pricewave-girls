@@ -1,4 +1,4 @@
-import { detailsWithStoredIdentifiers } from "@/lib/jan-code";
+import { productDetailsWithJanRow } from "@/lib/jan-code";
 import { DownloadEditionLinks } from "@/components/DownloadEditionLinks";
 import { readDownloadEdition } from "@/lib/download-edition-snapshot";
 import Link from "next/link";
@@ -70,6 +70,7 @@ function DetailValueLinks({ label, value }: { label: string; value: string }) {
   const labelKey = normalizeFilterChoiceValue(label);
 
   if (["jan", "janコード", "型番"].includes(labelKey.toLowerCase())) {
+    if (value === "未取得") return <span className="muted">{value}</span>;
     return <Link href={productListUrl({ name: value })}>{value}</Link>;
   }
 
@@ -217,9 +218,9 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
     checkedAt: history.checkedAt.toISOString(),
   }));
   const latestSnapshotAt = currentHistories.at(-1)?.checkedAt ?? null;
-  const productDetails = Object.entries(detailsWithStoredIdentifiers(
+  const productDetails = productDetailsWithJanRow(
     Object.fromEntries(parseProductDetails(product.detailsJson)), product,
-  ));
+  );
   const otherShopSnapshot = await readOtherShopSnapshotData(product.surugayaUrl);
   const downloadEdition = await readDownloadEdition(product);
 
@@ -374,20 +375,19 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
 
       <section className="card detail-section">
         <h2>駿河屋の商品詳細情報</h2>
-        {productDetails.length > 0 ? (
-          <dl className="surugaya-detail-grid">
-            {productDetails.map(([label, value]) => (
-              <div key={label}>
-                <dt>{label}</dt>
-                <dd><DetailValueLinks label={label} value={value} /></dd>
-              </div>
-            ))}
-          </dl>
-        ) : (
+        <dl className="surugaya-detail-grid">
+          {productDetails.map(([label, value]) => (
+            <div key={label}>
+              <dt>{label}</dt>
+              <dd><DetailValueLinks label={label} value={value} /></dd>
+            </div>
+          ))}
+        </dl>
+        {productDetails.length === 1 && productDetails[0][1] === "未取得" ? (
           <p className="muted">
             詳細情報は未取得です。Edgeでこの商品を開き、拡張機能からもう一度記録すると補完されます。
           </p>
-        )}
+        ) : null}
       </section>
 
       <JunkHistorySections
