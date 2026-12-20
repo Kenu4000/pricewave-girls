@@ -176,7 +176,7 @@
   }
 
   function excludedTitle(title) {
-    return String(title || "").normalize("NFKC").match(/特典|スペシャル|体験版|CG|プロモーション|壁紙|パッチ/iu)?.[0] || null;
+    return String(title || "").normalize("NFKC").match(/特典|スペシャル|体験版|CG|プロモーション|壁紙|パッチ|説明書のみ|ジャケットのみ/iu)?.[0] || null;
   }
 
   function classify(card, registered, today, discoveryPolicy) {

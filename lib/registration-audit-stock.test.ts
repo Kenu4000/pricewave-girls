@@ -26,9 +26,17 @@ test("登録漏れの在庫判定が永続化よりも前に行われ、通常�
 
 test("商品名除外の判定が一覧と商品詳細で一致する", () => {
   const policy = createRequire(import.meta.url)("../browser-extension/registration-audit-policy.js");
-  for (const title of ["特典", "スペシャル", "体験版", "CG", "cg", "ＣＧ集", "プロモーション", "壁紙", "パッチ", "通常版"]) {
+  for (const title of ["特典", "スペシャル", "体験版", "CG", "cg", "ＣＧ集", "プロモーション", "壁紙", "パッチ", "説明書のみ", "ジャケットのみ", "通常版"]) {
     const expected = title === "通常版" ? null : title.normalize("NFKC").replace(/集$/, "");
     assert.equal(registrationAuditExcludedTitle(title), expected);
     assert.equal(registrationAuditExcludedTitle(title), policy.excludedTitle(title));
+  }
+  for (const [title, expected] of [
+    ["[説明書のみ] 試験作品", "説明書のみ"],
+    ["［ｼﾞｬｹｯﾄのみ］試験作品", "ジャケットのみ"],
+    ["説明書付き・ジャケット付き 通常版", null],
+  ] as const) {
+    assert.equal(registrationAuditExcludedTitle(title), expected);
+    assert.equal(policy.excludedTitle(title), expected);
   }
 });
