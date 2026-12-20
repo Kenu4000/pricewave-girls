@@ -49,15 +49,32 @@
   function extractPage() {
     const title = document.title || "";
     const bodyText = document.body?.innerText || "";
-    const isAccessChallenge = /^(Just a moment|Attention Required)/i.test(title.trim()) ||
+    const isAccessChallenge = /^(Just a moment|Attention Required|Access Denied|403 Forbidden|429 Too Many Requests)/i.test(title.trim()) ||
       Boolean(document.querySelector("#challenge-running, #cf-challenge-running, form#challenge-form"));
+    // Only use links and titles visible in the normal search result card.
+    // A title can be plain text with the product link on its image.
+    const visible = el => Boolean(el?.getClientRects().length) &&
+      getComputedStyle(el).visibility === "visible" && getComputedStyle(el).display !== "none";
+    const productLinkId = anchor => {
+      if (!visible(anchor)) return null;
+      try {
+        const url = new URL(anchor.href, location.href);
+        if (url.protocol !== "https:" || !["suruga-ya.jp", "www.suruga-ya.jp"].includes(url.hostname) || url.username || url.password || url.port) return null;
+        return url.pathname.match(/^\/product\/detail\/([0-9A-Za-z]+)\/?$/u)?.[1] || null;
+      } catch { return null; }
+    };
     const cards = [...document.querySelectorAll("#search_result .item")].map(item => {
-      const anchor = item.querySelector(".item_detail .title a[href], .title a[href]");
-      const text = item.innerText || item.textContent || "";
+      const titleNode = item.querySelector(".item_detail .title, .title");
+      const preferred = [...(titleNode?.querySelectorAll("a[href]") || [])].find(a => productLinkId(a));
+      const links = [...item.querySelectorAll("a[href]")].filter(a => productLinkId(a));
+      const unique = new Set(links.map(productLinkId));
+      const anchor = preferred || (unique.size === 1 ? links[0] : null);
+      const titleText = (preferred?.innerText || (visible(titleNode) ? titleNode.innerText : "") || "").trim();
+      const text = item.innerText || "";
       const date = text.match(/(?:発売予定日|発売日)\s*[:：]?\s*(\d{4}\s*(?:[\/.-]|年)\s*\d{1,2}\s*(?:[\/.-]|月)\s*\d{1,2}\s*日?)/u)?.[1] || null;
       return {
         url: anchor?.href || "",
-        title: anchor?.innerText?.trim() || anchor?.textContent?.trim() || "",
+        title: titleText,
         releaseDate: date,
         platform: item.querySelector(".background-kishu")?.textContent?.trim() || "",
       };
@@ -76,9 +93,19 @@
     try {
       await waitForTabComplete(tab.id);
       await sleep(2500);
-      const [injection] = await chrome.scripting.executeScript({ target: { tabId: tab.id }, func: extractPage });
-      const page = injection?.result;
-      if (!page || page.isAccessChallenge) throw new AccessChallengeError("検索結果でアクセス確認・制限を検出したため停止しました。");
+      let page;
+      for (let attempt = 0; attempt < 2; attempt++) {
+        assertTaskContinues();
+        const [injection] = await chrome.scripting.executeScript({ target: { tabId: tab.id }, func: extractPage });
+        page = injection?.result;
+        if (!page || page.isAccessChallenge) throw new AccessChallengeError("検索結果でアクセス確認・制限を検出したか、読み取り結果が返らなかったため停止しました。");
+        const hit = policy.parseHit(page.hit);
+        const incomplete = !hit || page.cards?.length !== (hit.total ? hit.last - hit.first + 1 : 0) ||
+          page.cards.some(card => !policy.productId(card.url, page.url) || !String(card.title || "").trim());
+        if (!incomplete || attempt === 1) break;
+        // Allow delayed normal DOM rendering without requesting another page.
+        await sleep(1500);
+      }
       return page;
     } finally {
       await chrome.tabs.remove(tab.id).catch(() => {});
@@ -123,6 +150,7 @@
     part.done = !part.nextUrl;
     if (!part.done) part.pageSize = result.count;
     part.error = null;
+    part.deferred = false;
     if (part.done && part.rows !== part.expected) throw new Error("集計件数と読取件数が一致しません。");
   }
 
@@ -134,12 +162,17 @@
       await setStatus({ state: "running", current: 0, total: report.partitions.length, succeeded: 0, failed: 0, message: "登録漏れ照合: 全登録管理番号を取得中" });
       report.status = "scanning";
       report.error = null;
+      for (const part of report.partitions) part.deferred = false;
       await save(report);
       const registered = await registeredIds();
       reconcile(report, registered);
 
+      // Failed pages get one fresh attempt during this run. If it still fails,
+      // keep its exact checkpoint and continue with independent ranges.
+      const held = new Set();
+      const retrying = new Set();
       while (true) {
-        const jobs = policy.planBatch(report.partitions, limit);
+        const jobs = policy.planBatch(report.partitions.filter(p => !held.has(p)), limit, retrying);
         if (!jobs.length) break;
         assertTaskContinues();
         await setStatus({
@@ -152,7 +185,8 @@
         const failedParts = new Set();
         // Never issue a new batch after an access check, even if the
         // corresponding speculative page could otherwise be discarded.
-        let failure = results.find(r => r.status === "rejected" && r.reason instanceof AccessChallengeError)?.reason || null;
+        let failure = results.find(r => r.status === "rejected" && r.reason instanceof AccessChallengeError)?.reason ||
+          results.find(r => r.status === "rejected" && r.reason instanceof TaskCancelledError)?.reason || null;
         for (let i = 0; i < jobs.length; i++) {
           const { part, url, page } = jobs[i];
           if (failedParts.has(part)) continue;
@@ -166,21 +200,31 @@
               throw new Error("並列取得したページと再開位置が一致しません。");
             }
             applyPage(report, part, policy.validatePage(part, outcome.value), registered);
+            retrying.delete(part);
           } catch (error) {
-            part.error = error instanceof Error ? error.message : String(error);
+            const message = error instanceof Error ? error.message : String(error);
+            part.error = `${part.label} / ${page ?? "不明"}ページ目: ${message}`;
             part.failedAttempts = (part.failedAttempts || 0) + 1;
             failedParts.add(part);
-            if (!failure || error instanceof AccessChallengeError) failure = error;
+            if (error instanceof AccessChallengeError || error instanceof TaskCancelledError) {
+              failure = failure instanceof AccessChallengeError ? failure : error;
+            } else if (retrying.has(part)) {
+              held.add(part);
+              part.deferred = true;
+              retrying.delete(part);
+            } else {
+              retrying.add(part);
+            }
           }
         }
         // One durable checkpoint for the completed batch; never advance past
         // a failed/missing page in its range. Successful independent ranges persist.
         await save(report);
         if (failure) throw failure;
-        if (report.partitions.some(p => !p.done && !p.skipped)) await sleep(BATCH_WAIT_MS);
+        if (report.partitions.some(p => !p.done && !p.skipped && !held.has(p))) await sleep(BATCH_WAIT_MS);
       }
       report.status = report.partitions.every(p => p.done) ? "complete" : "partial";
-      report.error = null;
+      report.error = held.size ? `${held.size}範囲を再試行後も確認できなかったため保留しました。確認済みの結果は保存されています。「停止位置から再開」で保留範囲を再試行できます。` : null;
       await save(report);
       await setStatus({ state: "completed", current: report.partitions.filter(p => p.done).length, total: report.partitions.length, message: `登録漏れ照合: ${report.status === "complete" ? "完了" : "一部未確認"} / 未登録${report.summary.missing}件` });
     } catch (error) {
@@ -272,7 +316,7 @@
     if (message.type === "registration-audit:restart-partition") {
       const part = report.partitions.find(p => !p.done && !p.skipped && p.error) || report.partitions.find(p => !p.done && !p.skipped);
       if (!part) return { ok: false, error: "未完了範囲が見つかりません。" };
-      Object.assign(part, { expected: null, rows: 0, pages: 0, pageSize: null, seenIds: [], nextUrl: part.url, error: null });
+      Object.assign(part, { expected: null, rows: 0, pages: 0, pageSize: null, seenIds: [], nextUrl: part.url, error: null, deferred: false });
       report.status = "paused";
       report.error = null;
       await save(report);

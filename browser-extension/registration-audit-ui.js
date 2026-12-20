@@ -48,6 +48,7 @@
     const summary = report?.summary || policy.summarize({});
     $("add").disabled = busy || sending || !report || !(summary.missing + summary.failed);
     $("csv").disabled = !report;
+    $("diagnostics").disabled = !report;
     const counts = [["確認済み管理番号", summary.total], ["登録済み", summary.registered], ["未登録", summary.missing], ["除外", summary.excluded], ["追加失敗", summary.failed], ["追加済み", summary.added]];
     $("summary").replaceChildren(...counts.map(([name,value]) => {
       const box = document.createElement("div"); box.className = "count";
@@ -57,12 +58,13 @@
     }));
     if (report) {
       const parts = report.partitions;
-      const current = parts.find(p => !p.done && !p.skipped);
+      const current = parts.find(p => !p.done && !p.skipped && !p.deferred);
+      const deferred = parts.filter(p => p.deferred && !p.done && !p.skipped).length;
       const done = parts.filter(p => p.done).length;
       const status = !active && ["scanning", "adding"].includes(report.status) ? "中断（再開可能）" : stateLabels[report.status] || report.status;
-      $("progress").textContent = `${status}　最大${report.parallelTabs ?? 1}タブ　確認完了 ${done}/${parts.length}範囲　延べ${parts.reduce((n,p)=>n+p.rows,0).toLocaleString("ja-JP")}件・${parts.reduce((n,p)=>n+p.pages,0)}ページ` + (current ? `　次: ${current.label} ${current.pages+1}ページ目` : "");
+      $("progress").textContent = `${status}　最大${report.parallelTabs ?? 1}タブ　確認完了 ${done}/${parts.length}範囲　延べ${parts.reduce((n,p)=>n+p.rows,0).toLocaleString("ja-JP")}件・${parts.reduce((n,p)=>n+p.pages,0)}ページ` + (deferred ? `　保留 ${deferred}範囲` : "") + (current ? `　次: ${current.label} ${current.pages+1}ページ目` : "");
       $("notice").textContent = report.error || (busy && !active ? "別の巡回処理が実行中です。" : "");
-      $("partitions").replaceChildren(...parts.map(p => tr([p.label, p.expected, p.rows, p.seenIds.length, p.pages, p.done ? "完了" : p.skipped ? "スキップ（未確認）" : p.error || "未完了"])));
+      $("partitions").replaceChildren(...parts.map(p => tr([p.label, p.expected, p.rows, p.seenIds.length, p.pages, p.done ? "完了" : p.skipped ? "スキップ（未確認）" : p.deferred ? "保留（未確認）: " + p.error : p.error || "未完了"])));
     } else {
       $("progress").textContent = "照合結果はまだありません。";
       $("notice").textContent = busy ? "別の巡回処理が実行中です。" : "";
@@ -108,6 +110,39 @@
     return '"' + s.replaceAll('"', '""') + '"';
   }
 
+  $("diagnostics").addEventListener("click", async () => {
+    if (!report) return;
+    // No cookies, page HTML, product records or search terms.
+    const diagnostics = {
+      extension: chrome.runtime.getManifest().version,
+      updatedAt: report.updatedAt,
+      status: report.status,
+      active, busy,
+      parallelTabs: report.parallelTabs,
+      error: report.error,
+      config: { fromYear: report.config?.fromYear, toYear: report.config?.toYear, includeUndated: report.config?.includeUndated },
+      summary: report.summary,
+      partitions: report.partitions.map(p => ({
+        range: p.label, expected: p.expected, rows: p.rows, pages: p.pages,
+        nextPage: policy.pageNumber(p.nextUrl), done: p.done, skipped: p.skipped,
+        deferred: Boolean(p.deferred), failedAttempts: p.failedAttempts || 0, error: p.error,
+      })),
+    };
+    const value = JSON.stringify(diagnostics, null, 2);
+    const field = $("diagnostic-text");
+    try {
+      await navigator.clipboard.writeText(value);
+      $("diagnostic-status").textContent = "診断情報をコピーしました。チャットに貼り付けられます。";
+      field.hidden = true;
+    } catch {
+      field.value = value;
+      field.hidden = false;
+      field.focus();
+      field.select();
+      $("diagnostic-status").textContent = "診断情報を選択しました。Ctrl+C でコピーしてください。";
+    }
+  });
+
   $("csv").addEventListener("click", () => {
     if (!report) return;
     const rows = [
@@ -115,7 +150,7 @@
       ...Object.values(report.records).map(item => [item.id, item.title, item.releaseDate, item.year, item.platform, labels[item.status], item.source, item.error]),
       [],
       ["照合範囲", "検索URL", "予定件数", "確認件数", "個別管理番号", "ページ", "完了", "エラー"],
-      ...report.partitions.map(p => [p.label,p.url,p.expected,p.rows,p.seenIds.length,p.pages,p.done ? "完了" : p.skipped ? "スキップ" : "未完了",p.error]),
+      ...report.partitions.map(p => [p.label,p.url,p.expected,p.rows,p.seenIds.length,p.pages,p.done ? "完了" : p.skipped ? "スキップ" : p.deferred ? "保留" : "未完了",p.error]),
     ];
     const blob = new Blob(["\uFEFF" + rows.map(row => row.map(csvCell).join(",")).join("\r\n")], { type: "text/csv;charset=utf-8" });
     const url = URL.createObjectURL(blob);

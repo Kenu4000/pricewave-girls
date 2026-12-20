@@ -125,7 +125,9 @@ test("照合は失敗ページを保存、再開して全件確認し、追加�
   assert.equal((await audit.handle({ type: "registration-audit:start", ...config })).ok, true);
   await running;
   let report = await get();
-  assert.equal(report.status, "error");
+  assert.equal(report.status, "partial");
+  assert.equal(report.partitions[0].deferred, true);
+  assert.equal(report.partitions[0].failedAttempts, 2);
   assert.equal(report.partitions[0].pages, 1);
   assert.equal(report.summary.total, 2);
   failSecond = false;
@@ -158,6 +160,8 @@ test("拡張機能から照合を起動でき、DB全件専用APIを使用する
   assert.match(readFileSync("browser-extension/popup.html", "utf8"), /registration-audit\.html/u);
   assert.match(readFileSync("app/api/products/registration-ids/route.ts", "utf8"), /product\.findMany\(\{ select: \{ surugayaUrl: true \}/u);
   assert.doesNotThrow(() => new vm.Script(ui));
+  assert.match(readFileSync("browser-extension/registration-audit.html", "utf8"), /id="diagnostics"/u);
+  assert.match(ui, /navigator\.clipboard\.writeText/u);
 });
 
 test("並列照合は既知のページ数と他の年を使い、タブ上限を超えない", () => {
@@ -169,6 +173,7 @@ test("並列照合は既知のページ数と他の年を使い、タブ上限�
   assert.equal(jobs[3].part, second);
   assert.equal(policy.planBatch([first, second], 1).length, 1);
   assert.equal(policy.planBatch([first, second], 2).length, 2);
+  assert.deepEqual(policy.planBatch([first, second], 4, new Set([first])).map((j: any) => j.page), [2, 1]);
   assert.equal(policy.planBatch([{ ...first, done: true }, second], 10).length, 1);
 });
 
@@ -208,7 +213,7 @@ test("並列ページが順不同で完了しても失敗ページを越えず�
         fetched.push(year + "/" + page);
         // Later pages complete before earlier ones.
         await delays(4 - Math.min(3, page));
-        const total = year === "1999" ? 8 : 2;
+        const total = year === "1999" || year === "2000" ? 8 : 2;
         const next = new URL(url); next.searchParams.set("page", String(page + 1));
         const cards = [card(year + String(page) + "01"), card(year + String(page) + "02")];
         return [{ result: {
@@ -241,16 +246,20 @@ test("並列ページが順不同で完了しても失敗ページを越えず�
   vm.runInContext(source, ctx);
   const audit = ctx.PricewaveRegistrationAudit;
   const get = async () => (await audit.handle({ type: "registration-audit:get" })).report;
-  assert.equal((await audit.handle({ type: "registration-audit:start", ...config, toYear: 2000 })).ok, true);
+  assert.equal((await audit.handle({ type: "registration-audit:start", ...config, toYear: 2001 })).ok, true);
   await running;
   let report = await get();
   assert.equal(peak, 3);
   assert.equal(opened.size, 0);
-  assert.equal(report.status, "error");
+  assert.equal(report.status, "partial");
+  assert.equal(report.partitions[0].deferred, true);
+  assert.equal(report.partitions[0].failedAttempts, 2);
   assert.equal(report.partitions[0].pages, 2);
   assert.equal(policy.pageNumber(report.partitions[0].nextUrl), 3);
   assert.equal(report.partitions[1].done, true);
-  assert.equal(report.summary.total, 6);
+  assert.equal(report.partitions[2].done, true);
+  assert.equal(report.summary.total, 14);
+  assert.ok(fetched.includes("2000/4"));
   assert.ok(fetched.includes("1999/4"));
   assert.equal(report.records["1999401"], undefined);
   failPage = false;
@@ -260,14 +269,120 @@ test("並列ページが順不同で完了しても失敗ページを越えず�
   report = await get();
   assert.deepEqual(fetched.slice(beforeResume), ["1999/3", "1999/4"]);
   assert.equal(report.status, "complete");
-  assert.equal(report.summary.total, 10);
-  assert.equal(report.summary.missing, 10);
+  assert.equal(report.summary.total, 18);
+  assert.equal(report.summary.missing, 18);
   assert.equal(report.parallelTabs, 3);
   assert.equal((await audit.handle({ type: "registration-audit:add", limit: 0 })).ok, true);
   await running;
   report = await get();
   assert.equal(addPeak, 3);
-  assert.equal(registered.size, 10);
-  assert.equal(report.summary.added, 10);
+  assert.equal(registered.size, 18);
+  assert.equal(report.summary.added, 18);
   assert.equal(report.summary.missing, 0);
+});
+
+
+test("管理番号未取得はページを再試行して正常取得でき、アクセス確認は再試行せず停止する", async () => {
+  const storage: Record<string, any> = {};
+  const tabs = new Map<number, string>();
+  let running: Promise<void> | null = null;
+  let opened = 0, reads = 0;
+  let challenge = false;
+  class AccessChallengeError extends Error {}
+  class TaskCancelledError extends Error {}
+  const ctx = vm.createContext({
+    URL, TextEncoder, console, AccessChallengeError, TaskCancelledError,
+    PricewaveNewProductDiscoveryPolicy: discovery, currentRun: null, importScripts() {},
+    chrome: {
+      storage: { local: {
+        async get(key: string) { return { [key]: structuredClone(storage[key]) }; },
+        async set(values: Record<string, unknown>) { Object.assign(storage, structuredClone(values)); },
+      } },
+      tabs: {
+        async create({ url }: { url: string }) { tabs.set(++opened, url); return { id: opened }; },
+        async remove(id: number) { tabs.delete(id); },
+      },
+      scripting: { async executeScript({ target }: { target: { tabId: number } }) {
+        const url = tabs.get(target.tabId)!;
+        reads++;
+        return [{ result: {
+          url, isAccessChallenge: challenge,
+          hit: "該当件数:1件中 1-1件",
+          cards: opened === 1 ? [{ url: "https://www.suruga-ya.jp/product/detail", title: "" }] : [card("145002555")],
+          nextUrl: null,
+        } }];
+      } },
+    },
+    async getSettings() { return { parallelTabs: 1 }; },
+    async waitForTabComplete() {}, async sleep() {}, async setStatus() {},
+    async requestLocal() { return { result: { ids: [], count: 0 } }; },
+    assertTaskContinues() {},
+    startTask(fn: () => Promise<void>) {
+      running = fn().finally(() => { running = null; ctx.currentRun = null; });
+      ctx.currentRun = running;
+      return true;
+    },
+  });
+  vm.runInContext(readFileSync("browser-extension/registration-audit-policy.js", "utf8"), ctx);
+  vm.runInContext(source, ctx);
+  const audit = ctx.PricewaveRegistrationAudit;
+  assert.equal((await audit.handle({ type: "registration-audit:start", ...config })).ok, true);
+  await running;
+  let report = (await audit.handle({ type: "registration-audit:get" })).report;
+  assert.equal(report.status, "complete");
+  assert.equal(report.partitions[0].failedAttempts, 1);
+  assert.equal(report.partitions[0].deferred, false);
+  assert.equal(opened, 2);
+  assert.equal(reads, 3);
+  challenge = true;
+  assert.equal((await audit.handle({ type: "registration-audit:start", ...config, toYear: 2000, confirmReplace: true })).ok, true);
+  await running;
+  report = (await audit.handle({ type: "registration-audit:get" })).report;
+  assert.equal(report.status, "blocked");
+  assert.equal(report.partitions[0].pages, 0);
+  assert.equal(report.partitions[1].pages, 0);
+  assert.equal(opened, 3);
+  assert.equal(reads, 4);
+  assert.equal(tabs.size, 0);
+});
+
+test("商品カードは表示中のタイトルと明確な商品リンクだけを読み取る", () => {
+  function anchor(id: string, title: string, visible = true) {
+    return { href: "https://www.suruga-ya.jp/product/detail/" + id, innerText: title, getClientRects: () => visible ? [{}] : [] };
+  }
+  function item(title: string, titleLinks: any[], otherLinks: any[] = [], visible = true) {
+    const titleNode = { innerText: title, querySelectorAll: () => titleLinks, getClientRects: () => visible ? [{}] : [] };
+    return {
+      innerText: title,
+      querySelector: (selector: string) => selector.includes(".title") ? titleNode : null,
+      querySelectorAll: () => [...titleLinks, ...otherLinks],
+    };
+  }
+  const normal = item("通常", [anchor("145000001", "通常")]);
+  const plain = item("別形式", [], [anchor("145000002", "")]);
+  const hidden = item("非表示", [anchor("145000003", "非表示", false)], [], false);
+  const ambiguous = item("候補複数", [], [anchor("145000004", ""), anchor("145000005", "")]);
+  const placeholder = item("", [anchor("", "")]);
+  const ctx = vm.createContext({
+    URL, PricewaveNewProductDiscoveryPolicy: discovery, importScripts() {},
+    location: { href: partition().url },
+    getComputedStyle() { return { visibility: "visible", display: "block" }; },
+    document: {
+      title: "検索結果", body: { innerText: "" },
+      querySelector: (selector: string) => selector === ".hit" ? { textContent: "該当件数:5件中 1-5件" } : null,
+      querySelectorAll: (selector: string) => selector === "#search_result .item" ? [normal, plain, hidden, ambiguous, placeholder] : [],
+    },
+  });
+  vm.runInContext(readFileSync("browser-extension/registration-audit-policy.js", "utf8"), ctx);
+  vm.runInContext(source, ctx);
+  const page = ctx.PricewaveRegistrationAudit.extractPage();
+  assert.equal(page.cards[0].url, "https://www.suruga-ya.jp/product/detail/145000001");
+  assert.equal(page.cards[0].title, "通常");
+  assert.equal(page.cards[1].url, "https://www.suruga-ya.jp/product/detail/145000002");
+  assert.equal(page.cards[1].title, "別形式");
+  assert.equal(page.cards[2].url, "");
+  assert.equal(page.cards[2].title, "");
+  assert.equal(page.cards[3].url, "");
+  assert.equal(page.cards[4].url, "");
+  assert.throws(() => policy.validatePage(partition(), page), /3\/5件目、管理番号:なし、タイトル:なし/);
 });
