@@ -272,14 +272,15 @@ chrome.scripting.executeScript = async (injection) => {
     const page = result?.result;
     if (!page || typeof page !== "object") continue;
 
-    const classification = policy.classifyPage(page);
-    if (classification === "blocked") {
+    const classified = policy.classifyPageDetails(page);
+    if (classified.state === "blocked") {
       page.isAccessChallenge = true;
+      page.accessChallengeReason = classified.reason;
       temporaryFailureCount = 0;
       continue;
     }
 
-    if (classification === "temporary") {
+    if (classified.state === "temporary") {
       temporaryFailureCount += 1;
       const delayMs = policy.serverRetryDelay(temporaryFailureCount);
       nextManagedTabAt = Math.max(nextManagedTabAt, Date.now() + delayMs);
@@ -287,7 +288,7 @@ chrome.scripting.executeScript = async (injection) => {
         safeCrawlPausedUntil: nextManagedTabAt,
       });
       throw new Error(
-        `駿河屋側の一時的なサーバーエラーを検出しました。${Math.ceil(delayMs / 60_000)}分待機します。`,
+        `駿河屋側の一時的なサーバーエラーを検出しました（${classified.reason}）。${Math.ceil(delayMs / 60_000)}分待機します。`,
       );
     }
 

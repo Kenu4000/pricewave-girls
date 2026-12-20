@@ -80,3 +80,24 @@ test("自動追加の一覧取得でHTTP制限を検出したタブも閉じず�
   assert.deepEqual(mock.focused, [3]);
   assert.equal(mock.imports, 0);
 });
+
+test("読み取り結果が空の場合はアクセス確認と区別し、明確な確認画面では根拠を伝える", async () => {
+  let output: unknown = null;
+  const listener = { addListener() {}, removeListener() {} };
+  const context = vm.createContext({
+    URL, Date, setTimeout, clearTimeout,
+    chrome: {
+      runtime: { onInstalled: listener, onStartup: listener, onMessage: listener },
+      alarms: { onAlarm: listener },
+      scripting: { async executeScript() { return [{ result: output }]; } },
+    },
+  });
+  vm.runInContext(source, context);
+  vm.runInContext("waitForTabComplete = async () => {}; sleep = async () => {};", context);
+  await assert.rejects(vm.runInContext("readProductPage(1)", context), (error: any) =>
+    /HTMLを読み取れません/.test(error.message) && !error.message.includes("アクセス確認"));
+  await assert.rejects(vm.runInContext("readSearchPage(1)", context), /検索結果を読み取れません/);
+  output = { isAccessChallenge: true, accessChallengeReason: "ページタイトル: Just a moment", html: "<h1>確認</h1>" };
+  await assert.rejects(vm.runInContext("readProductPage(1)", context), /判定: ページタイトル: Just a moment/);
+  await assert.rejects(vm.runInContext("readSearchPage(1)", context), /判定: ページタイトル: Just a moment/);
+});
