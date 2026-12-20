@@ -92,11 +92,15 @@ async function runScenario(context: TestContext, outcomes: string[]) {
             10,
             () => "",
             async (product) => {
-              if (product.outcome === "challenge" || product.outcome === "hard-block") {
+              if (product.outcome === "challenge" || product.outcome === "hard-block" || product.outcome === "manual-confirmation") {
                 const error = new AccessChallengeError("アクセス確認");
                 if (product.outcome === "hard-block") {
                   error.nonSkippable = true;
                   error.httpStatus = 403;
+                }
+                if (product.outcome === "manual-confirmation") {
+                  error.nonSkippable = true;
+                  error.manualConfirmationRequired = true;
                 }
                 throw error;
               }
@@ -148,4 +152,13 @@ test("テストモードOFFでは通常のアクセス確認停止を変更し�
   const result = await runScenario(createContext(false), ["challenge", "success"]);
   assert.equal(result.kind, "error");
   assert.equal(result.failed, 1);
+});
+
+
+test("テストモードでも実際に手動確認タブを残した場合は停止する", async () => {
+  const result = await runScenario(createContext(true), ["manual-confirmation", "success"]);
+  assert.equal(result.kind, "error");
+  assert.equal(result.succeeded, 0);
+  assert.equal(result.failed, 1);
+  assert.equal(result.nonSkippable, true);
 });
