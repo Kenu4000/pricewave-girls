@@ -39,6 +39,7 @@ export async function POST(request: Request) {
       html?: unknown;
       buyPageHtml?: unknown;
       janLookupState?: unknown;
+      janLookupHttpStatus?: unknown;
       checkedAt?: unknown;
       sessionId?: unknown;
       registrationAuditInStockOnly?: unknown;
@@ -120,7 +121,7 @@ export async function POST(request: Request) {
       : applyCanonicalCrawlFallback(withState, existingSourceUrl, html);
     const fetched = withProductManufacturerOverride(withSource);
     const jan = importJanDiagnostic({
-      existing, saleProduct, fetched, lookupState: body.janLookupState,
+      existing, saleProduct, fetched, lookupState: body.janLookupState, httpStatus: body.janLookupHttpStatus,
       buyHtmlReceived: typeof body.buyPageHtml === "string" && body.buyPageHtml.length > 0,
     });
 

@@ -274,7 +274,7 @@ async function importCurrentPage() {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ url: page.url, html: page.html, checkedAt,
-        buyPageHtml: lookup?.buyPageHtml ?? null, janLookupState: lookup?.janLookupState ?? "unavailable" }),
+        buyPageHtml: lookup?.buyPageHtml ?? null, janLookupState: lookup?.janLookupState ?? "unavailable", janLookupHttpStatus: lookup?.httpStatus }),
     });
     const result = await response.json();
 
@@ -324,8 +324,29 @@ function renderAutoStatus(response) {
     ? ` 次回: ${formatDateTime(response.nextRunAt)}`
     : "";
   const jan = response.janStats;
-  const janText = jan ? `　JAN新規取得 ${jan.acquired}件 / 取得済・再確認待ち ${jan.skipped}件 / 未掲載 ${jan.notListed}件 / 未確認 ${jan.failed}件${jan.last ? `　直近: ${jan.last.product} — ${jan.last.message}` : ""}` : "";
+  const janText = jan ? `　JAN新規取得 ${jan.acquired}件 / 取得済 ${jan.stored ?? jan.skipped ?? 0}件 / 再確認待ち ${jan.deferred ?? 0}件 / 未掲載 ${jan.notListed}件 / 未確認 ${jan.failed}件${jan.last ? `　最後に確認したJAN結果: ${jan.last.product} — ${jan.last.message}` : ""}` : "";
   autoStatus.textContent = `${response.status?.message || "待機中"}${progress}${next}${janText}`;
+  const issues = document.querySelector("#jan-crawl-issues");
+  if (issues) {
+    issues.replaceChildren();
+    for (const issue of jan?.issues ?? []) {
+      const row = document.createElement("li");
+      row.textContent = `${issue.product}：${issue.message}`;
+      try {
+        if (isSurugayaProductUrl(issue.url)) {
+          const link = document.createElement("a");
+          link.href = issue.url;
+          link.target = "_blank";
+          link.rel = "noopener noreferrer";
+          link.textContent = " 商品ページ";
+          row.append(link);
+        }
+      } catch {}
+      issues.append(row);
+    }
+    const section = document.querySelector("#jan-crawl-details");
+    if (section) section.hidden = !jan?.issues?.length;
+  }
   autoStatus.dataset.kind = ["error", "blocked"].includes(response.status?.state)
     ? "error"
     : response.status?.state === "completed"

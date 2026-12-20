@@ -397,9 +397,13 @@ let janLookupQueue = Promise.resolve();
 let janLookupPausedUntil = 0;
 let lastJanLookupAt = 0;
 
-async function readBuyPageForJan(tabId, product, manual = false) {
+async function readBuyPageForJan(tabId, product, manual = false, forceMissing = false) {
   const skipped = janLookupState => ({ buyPageHtml: null, janLookupState });
-  if (!manual && product.needsJanLookup === false) return skipped("not_needed");
+  // The automatic schedule may defer confirmed negative results, but a
+  // user-triggered crawl explicitly rechecks missing JANs. Never mistake
+  // "not due yet" for a barcode already stored in the database.
+  if (!manual && (product.hasStoredJanCode === true ||
+      (product.needsJanLookup === false && !forceMissing))) return skipped("not_needed");
   if (Date.now() < janLookupPausedUntil) return skipped("paused");
 
   const lookup = janLookupQueue.then(async () => {
@@ -423,20 +427,13 @@ async function readBuyPageForJan(tabId, product, manual = false) {
           if (!code || code !== expectedCode || !/^https:\/\/(?:[a-z0-9-]+\.)*suruga-ya\.jp$/i.test(origin)) {
             return { janLookupState: "wrong_page" };
           }
-          const cells = Array.from(document.querySelectorAll("th, td, dt"));
-          const hasJan = cells.some((cell) => {
-            if (!/^JAN(?:コード)?[:：]?$/i.test(cell.textContent.trim().normalize("NFKC"))) return false;
-            const value = (cell.nextElementSibling?.textContent || "").normalize("NFKC").replace(/[\s-]/gu, "");
-            if (!/^(?:\d{8}|\d{13})$/.test(value) || /^0+$/.test(value)) return false;
-            return Array.from(value).reduce((sum, digit, i) =>
-              sum + Number(digit) * ((value.length - 1 - i) % 2 === 0 ? 1 : 3), 0) % 10 === 0;
-          });
-          if (hasJan) return { janLookupState: "sale_present" };
-
+          // Use the server's single authoritative sale-HTML parser. A JAN-like
+          // cell elsewhere in the DOM (or not in the saved snapshot) cannot
+          // stand in for a barcode that has actually been persisted.
           const url = new URL(`/kaitori/kaitori_detail/${code}`, origin);
           const response = await fetch(url, {
             credentials: "same-origin",
-            signal: AbortSignal.timeout(10_000),
+            signal: AbortSignal.timeout(20_000),
           });
           if ([403, 429, 503].includes(response.status) || response.headers.get("cf-mitigated") === "challenge") {
             return { janLookupState: "blocked", httpStatus: response.status };
@@ -477,21 +474,30 @@ async function readBuyPageForJan(tabId, product, manual = false) {
 
 // Keep the JAN outcome separate from price success/failure.
 let janCrawlStats = null;
+let janCrawlStatsWrite = Promise.resolve();
 async function recordJanCrawlOutcome(product, diagnostic) {
   if (!janCrawlStats) return;
   const state = diagnostic?.state;
   if (state === "acquired") janCrawlStats.acquired++;
-  else if (state === "stored" || state === "not_needed") janCrawlStats.skipped++;
+  else if (state === "stored") janCrawlStats.stored++;
+  else if (state === "not_needed") janCrawlStats.deferred++;
   else if (state === "not_listed") janCrawlStats.notListed++;
   else janCrawlStats.failed++;
   if (state !== "stored" && state !== "not_needed") {
-    janCrawlStats.last = { product: String(product.title || product.id || "商品").slice(0, 100),
+    const entry = { product: String(product.title || product.id || "商品").slice(0, 100),
+      url: product.url,
       message: diagnostic?.message || "ローカル版からJAN結果が返りません。更新を確認してください。" };
+    janCrawlStats.last = entry;
+    if (state !== "acquired") {
+      janCrawlStats.issues = [entry, ...janCrawlStats.issues].slice(0, 30);
+    }
   }
-  await chrome.storage.local.set({ janCrawlStats: { ...janCrawlStats } }).catch(() => {});
+  const snapshot = { ...janCrawlStats };
+  janCrawlStatsWrite = janCrawlStatsWrite.catch(() => {}).then(() => chrome.storage.local.set({ janCrawlStats: snapshot })).catch(() => {});
+  await janCrawlStatsWrite;
 }
 
-async function updateOneProduct(product, sessionId = null) {
+async function updateOneProduct(product, sessionId = null, forceMissingJan = false) {
   const tab = await chrome.tabs.create({ url: product.url, active: false });
   if (!tab.id) {
     throw new Error("自動更新用のタブを作成できませんでした。");
@@ -507,12 +513,12 @@ async function updateOneProduct(product, sessionId = null) {
       }
     }
     const checkedAt = new Date().toISOString();
-    const lookup = await readBuyPageForJan(tab.id, product);
+    const lookup = await readBuyPageForJan(tab.id, product, false, forceMissingJan);
     const buyPageHtml = lookup?.buyPageHtml ?? null;
     const response = await requestLocal("/api/import", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ url: page.url, html: page.html, buyPageHtml, janLookupState: lookup?.janLookupState, checkedAt, sessionId,
+      body: JSON.stringify({ url: page.url, html: page.html, buyPageHtml, janLookupState: lookup?.janLookupState, janLookupHttpStatus: lookup?.httpStatus, checkedAt, sessionId,
         ...(product.auditExpectedId ? { registrationAuditInStockOnly: true } : {}),
       }),
       ...(product.auditExpectedId ? { signal: AbortSignal.timeout(120_000) } : {}),
@@ -534,8 +540,8 @@ async function updateOneProduct(product, sessionId = null) {
   }
 }
 
-async function processProductsAndCommit(products, requestedParallelTabs, describeProduct) {
-  janCrawlStats = { acquired: 0, skipped: 0, notListed: 0, failed: 0, last: null };
+async function processProductsAndCommit(products, requestedParallelTabs, describeProduct, forceMissingJan = false) {
+  janCrawlStats = { acquired: 0, stored: 0, deferred: 0, notListed: 0, failed: 0, last: null, issues: [] };
   await chrome.storage.local.set({ janCrawlStats }).catch(() => {});
   const sessionId = crypto.randomUUID();
   let result = { succeeded: 0, failed: 0 };
@@ -546,7 +552,17 @@ async function processProductsAndCommit(products, requestedParallelTabs, describ
       products,
       requestedParallelTabs,
       describeProduct,
-      (product) => updateOneProduct(product, sessionId),
+      async (product) => {
+        try {
+          return await updateOneProduct(product, sessionId, forceMissingJan);
+        } catch (error) {
+          await recordJanCrawlOutcome(product, {
+            state: "unconfirmed",
+            message: `JAN未確認：商品ページの取得・保存に失敗（${String(error?.message || error).slice(0, 200)}）`,
+          });
+          throw error;
+        }
+      },
     );
   } catch (error) {
     processingError = error;
@@ -698,6 +714,7 @@ async function runAllProducts(trigger) {
       products,
       settings.parallelTabs,
       (product, index, total) => `${index + 1}/${total}件目: ${product.title}`,
+      trigger === "manual",
     ));
 
     if (trigger !== "manual") {

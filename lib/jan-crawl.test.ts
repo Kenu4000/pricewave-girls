@@ -49,8 +49,8 @@ function background(options: { janOnSale?: string; status?: number; reject?: boo
   return {
     requests, imports,
     audit: () => vm.runInContext('updateOneProduct({ url: "https://www.suruga-ya.jp/product/detail/145031109", auditExpectedId: "145031109" })', context),
-    update: (needsJanLookup: boolean) => vm.runInContext(
-      `updateOneProduct({ url: "https://www.suruga-ya.jp/product/detail/145031109", needsJanLookup: ${needsJanLookup} }, "session")`,
+    update: (needsJanLookup: boolean, options: { stored?: boolean; force?: boolean } = {}) => vm.runInContext(
+      `updateOneProduct({ url: "https://www.suruga-ya.jp/product/detail/145031109", needsJanLookup: ${needsJanLookup}, hasStoredJanCode: ${options.stored} }, "session", ${Boolean(options.force)})`,
       context,
     ) as Promise<void>,
   };
@@ -68,16 +68,16 @@ test("巡回では未取得商品の買取詳細を追加し、既存の取込AP
   assert.ok(Number.isFinite(Date.parse(String(worker.imports[0].checkedAt))));
 });
 
-test("取得済み商品と販売ページに正しいJANがある商品は買取を再取得しない", async () => {
+test("保存済みJANと定期巡回の再確認待機は補助取得を省略する", async () => {
   const known = background();
   await known.update(false);
   assert.equal(known.requests.length, 0);
   assert.equal(known.imports[0].janLookupState, "not_needed");
   assert.equal(known.imports.length, 1);
-  const shown = background({ janOnSale: "4560100333591" });
-  await shown.update(true);
-  assert.equal(shown.requests.length, 0);
-  assert.equal(shown.imports.length, 1);
+  const stored = background();
+  await stored.update(false, { stored: true, force: true });
+  assert.equal(stored.requests.length, 0);
+  assert.equal(stored.imports[0].janLookupState, "not_needed");
 });
 
 test("買取ページの失敗や429は価格取込を妨げず、429時は追加取得を休止する", async () => {
@@ -144,4 +144,40 @@ test("この商品を記録は共通のJAN取得処理を通して取込APIに�
   assert.equal(requests[0].buyPageHtml, "<table>4935066506820</table>");
   assert.equal(requests[0].janLookupState, "received");
   assert.match(status.at(-1)!, /4935066506820/);
+});
+
+test("今すぐ巡回はJAN未取得の再確認待ち商品も買取詳細から読み取る", async () => {
+  const worker = background();
+  await worker.update(false, { stored: false, force: true });
+  assert.equal(worker.requests.length, 1);
+  assert.match(String(worker.imports[0].buyPageHtml), /4560100333591/);
+  assert.equal(worker.imports[0].janLookupState, "received");
+});
+
+test("保存されていないJANはDOMの別の箇所にJANが表示されていても買取詳細を確認する", async () => {
+  const worker = background({ janOnSale: "4560100333591" });
+  await worker.update(true);
+  assert.equal(worker.requests.length, 1);
+  assert.match(String(worker.imports[0].buyPageHtml), /4560100333591/);
+});
+
+test("今すぐ巡回は手動実行フラグを価格とJANの共通処理まで渡す", async () => {
+  const listener = { addListener() {}, removeListener() {} };
+  const calls: unknown[][] = [];
+  const ctx = vm.createContext({
+    Date, calls,
+    chrome: { runtime: { onInstalled: listener, onStartup: listener, onMessage: listener }, alarms: { onAlarm: listener, clear: async () => {}, get: async () => null }, storage: { local: { set: async () => {} } } },
+  });
+  vm.runInContext(source, ctx);
+  vm.runInContext(`
+    requestLocal = async () => ({ result: { products: [{ title: "JANなし", needsJanLookup: false, hasStoredJanCode: false }] } });
+    getSettings = async () => ({ parallelTabs: 15 });
+    setStatus = async () => {};
+    configureAlarm = async () => {};
+    processProductsAndCommit = async (...args) => { calls.push(args); return { succeeded: 1, failed: 0 }; };
+  `, ctx);
+  await vm.runInContext('runAllProducts("manual")', ctx);
+  await vm.runInContext('runAllProducts("scheduled")', ctx);
+  assert.equal(calls[0][3], true);
+  assert.equal(calls[1][3], false);
 });

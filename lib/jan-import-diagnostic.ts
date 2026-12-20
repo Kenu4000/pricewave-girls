@@ -7,6 +7,7 @@ export function importJanDiagnostic(input: {
   saleProduct: JanProduct;
   fetched: JanProduct;
   lookupState?: unknown;
+  httpStatus?: unknown;
   buyHtmlReceived: boolean;
 }): { state: string; code: string | null; message: string } {
   const known = storedJanCode(input.existing ?? {});
@@ -35,5 +36,8 @@ export function importJanDiagnostic(input: {
   const state = typeof input.lookupState === "string" ? input.lookupState : "";
   const reason = input.buyHtmlReceived ? "買取詳細の管理番号またはページ内容を確認できない"
     : Object.hasOwn(reasons, state) ? reasons[state] : "買取詳細を受信していない";
-  return { state: state === "not_needed" ? "not_needed" : "unconfirmed", code: null, message: `JAN未取得：${reason}` };
+  const httpStatus = (state === "blocked" || state === "http_error") &&
+    typeof input.httpStatus === "number" && Number.isInteger(input.httpStatus) &&
+    input.httpStatus >= 100 && input.httpStatus <= 599 ? `（HTTP ${input.httpStatus}）` : "";
+  return { state: state === "not_needed" ? "not_needed" : "unconfirmed", code: null, message: `JAN未取得：${reason}${httpStatus}` };
 }

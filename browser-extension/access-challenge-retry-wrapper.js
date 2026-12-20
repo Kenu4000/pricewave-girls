@@ -24,6 +24,7 @@ importScripts("popular-refresh-wrapper.js");
       title: typeof product?.title === "string" ? product.title : String(product?.id ?? "商品"),
       url: typeof product?.url === "string" ? product.url : "",
       ...(typeof product?.needsJanLookup === "boolean" ? { needsJanLookup: product.needsJanLookup } : {}),
+      ...(typeof product?.hasStoredJanCode === "boolean" ? { hasStoredJanCode: product.hasStoredJanCode } : {}),
     };
   }
 

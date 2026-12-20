@@ -11,7 +11,7 @@ test("JAN結果は保存済み・新規取得・未掲載・未確認を区別�
   });
   assert.equal(importJanDiagnostic({ ...base, fetched: saleProduct, existing: { janCode: "4935066506820" } }).state, "stored");
   assert.equal(importJanDiagnostic({ ...base, fetched: { ...saleProduct, janLookupCompleted: true } }).state, "not_listed");
-  assert.match(importJanDiagnostic({ ...base, fetched: saleProduct, lookupState: "blocked" }).message, /アクセス確認/);
+  assert.match(importJanDiagnostic({ ...base, fetched: saleProduct, lookupState: "blocked", httpStatus: 429 }).message, /アクセス確認.*HTTP 429/);
   assert.match(importJanDiagnostic({ ...base, fetched: saleProduct, buyHtmlReceived: true }).message, /管理番号/);
   assert.equal(importJanDiagnostic({ ...base, fetched: saleProduct, lookupState: "not_needed" }).state, "not_needed");
 });
