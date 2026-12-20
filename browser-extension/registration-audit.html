@@ -56,9 +56,11 @@
     <p id="progress" class="note">照合結果はまだありません。</p>
     <div id="summary" class="counts" aria-live="polite"></div>
     <div class="row actions">
-      <label>追加件数（0＝全件）<input id="add-limit" type="number" min="0" value="100"></label>
+      <label>追加件数（0＝全件）<input id="add-limit" type="number" min="0" value="0"></label>
       <button id="add" type="button" disabled>未登録・失敗分を追加</button>
     </div>
+    <p id="add-progress" class="note" role="status" aria-live="polite"></p>
+    <p id="add-reason" class="note" role="status"></p>
     <p class="note">追加前にDBと再照合します。取得に失敗した商品は記録され、再試行できます。除外商品は追加しません。</p>
     <div class="row between">
       <label>表示<select id="filter"><option value="missing">未登録</option><option value="failed">追加失敗</option><option value="excluded">除外</option><option value="registered">登録済み</option><option value="added">追加済み</option><option value="all">全件</option></select></label>

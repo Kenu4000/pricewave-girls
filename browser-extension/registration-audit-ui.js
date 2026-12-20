@@ -3,6 +3,7 @@
   const $ = id => document.getElementById(id);
   const policy = globalThis.PricewaveRegistrationAuditPolicy;
   let report = null, busy = false, active = false, currentPage = 1, initialized = false, sending = false;
+  let taskStatus = null, refreshSeq = 0, refreshTimer = null;
   const PAGE_SIZE = 100;
   const labels = { registered: "登録済み", missing: "未登録", "excluded-condition": "状態違い（除外）", "excluded-future": "発売前（除外）", failed: "追加失敗", added: "追加済み" };
   const stateLabels = { scanning: "照合中", adding: "追加中", complete: "完了", partial: "一部未確認", paused: "停止中", blocked: "アクセス確認で停止", error: "エラーで停止" };
@@ -69,6 +70,27 @@
     $("page-issues").replaceChildren(fragment);
   }
 
+  function renderAddProgress() {
+    const add = report?.addProgress;
+    if (!add) {
+      $("add-progress").textContent = "";
+      $("add-reason").textContent = "";
+      return;
+    }
+    const adding = report.status === "adding" && active;
+    const live = adding && taskStatus?.state === "running" && taskStatus.message?.startsWith("登録漏れ追加:") && taskStatus.updatedAt >= Date.parse(add.startedAt);
+    const state = !adding && ["preparing", "running"].includes(add.state) ? "中断（再開可能）"
+      : ({ preparing: "準備中", running: "追加中", completed: "処理終了", blocked: "アクセス確認で停止", paused: "停止", error: "エラーで停止" })[add.state] || add.state;
+    const current = live ? taskStatus.current : add.attempted;
+    const succeeded = live ? taskStatus.succeeded : add.succeeded;
+    const failed = live ? taskStatus.failed : add.failed;
+    const total = add.total;
+    const lastUpdate = live ? taskStatus.updatedAt : report.updatedAt;
+    const pending = total == null ? "" : `　未処理 ${Math.max(0, total - current).toLocaleString("ja-JP")}件`;
+    $("add-progress").textContent = `追加: ${state}　${current.toLocaleString("ja-JP")}/${total == null ? "確認中" : total.toLocaleString("ja-JP")}件　成功 ${succeeded.toLocaleString("ja-JP")}件　失敗 ${failed.toLocaleString("ja-JP")}件` + pending + (lastUpdate ? `　更新: ${new Date(lastUpdate).toLocaleTimeString("ja-JP")}` : "");
+    $("add-reason").textContent = [adding && add.batch?.length ? `処理中の管理番号: ${add.batch.join(", ")}` : "", add.stopReason, add.stopProduct ? `停止した管理番号: ${add.stopProduct}` : "", add.lastError ? `直近の失敗: ${add.lastError.id} — ${add.lastError.message}` : "", !adding && !add.stopReason ? "処理が中断されました。DBと再照合して残りを追加できます。" : ""].filter(Boolean).join("　");
+  }
+
   function render() {
     $("start").disabled = busy || sending;
     $("stop").disabled = !active || sending;
@@ -95,25 +117,29 @@
       const pending = parts.reduce((n,p) => n+(p.pageIssues || []).filter(i=>!i.resolved).length,0);
       const deferred = parts.filter(p => p.deferred && !p.done && !p.skipped).length;
       const done = parts.filter(p => p.done).length;
-      const status = !active && ["scanning", "adding"].includes(report.status) ? "中断（再開可能）" : stateLabels[report.status] || report.status;
-      $("progress").textContent = `${status}　最大${report.parallelTabs ?? 1}タブ　確認完了 ${done}/${parts.length}範囲　延べ${parts.reduce((n,p)=>n+p.rows,0).toLocaleString("ja-JP")}件・${parts.reduce((n,p)=>n+p.pages,0)}ページ` + (pending ? `　未確認 ${pending}ページ` : "") + (deferred ? `　保留 ${deferred}範囲` : "") + (current ? `　次: ${current.label} ${current.pages+1}ページ目` : "");
-      $("notice").textContent = report.error || (busy && !active ? "別の巡回処理が実行中です。" : "");
+      const scanStatus = report.status === "adding" ? report.scanBeforeAdd?.status || "partial" : report.status;
+      const status = !active && scanStatus === "scanning" ? "中断（再開可能）" : stateLabels[scanStatus] || scanStatus;
+      $("progress").textContent = `照合: ${status}　最大${report.parallelTabs ?? 1}タブ　確認完了 ${done}/${parts.length}範囲　延べ${parts.reduce((n,p)=>n+p.rows,0).toLocaleString("ja-JP")}件・${parts.reduce((n,p)=>n+p.pages,0)}ページ` + (pending ? `　未確認 ${pending}ページ` : "") + (deferred ? `　保留 ${deferred}範囲` : "") + (current ? `　次: ${current.label} ${current.pages+1}ページ目` : "");
+      $("notice").textContent = (report.status === "adding" ? report.scanBeforeAdd?.error : report.error) || (busy && !active ? "別の巡回処理が実行中です。" : "");
       $("partitions").replaceChildren(...parts.map(p => tr([p.label, p.expected, p.rows, p.seenIds.length, p.pages, p.done ? "完了" : p.skipped ? "スキップ（未確認）" : p.deferred ? "保留（未確認）: " + p.error : (p.pageIssues || []).some(i=>!i.resolved) ? `${p.nextUrl ? "照合中・" : "最終ページ到達・"}未確認${p.pageIssues.filter(i=>!i.resolved).length}ページ` : p.error || "未完了"])));
     } else {
       $("progress").textContent = "照合結果はまだありません。";
       $("notice").textContent = busy ? "別の巡回処理が実行中です。" : "";
       $("partitions").replaceChildren();
     }
+    renderAddProgress();
     renderRows();
     renderPageIssues();
   }
 
   async function refresh() {
+    const seq = ++refreshSeq;
     try {
       const result = await send("get");
+      if (seq !== refreshSeq) return;
       if (!result?.ok) throw new Error(result?.error || "照合状態を取得できません。");
       const wasInitialized = initialized;
-      report = result.report; active = result.active; busy = result.busy;
+      report = result.report; active = result.active; busy = result.busy; taskStatus = result.taskStatus;
       if (!wasInitialized && report?.config) {
         $("sources").value = report.config.sources;
         $("from-year").value = report.config.fromYear;
@@ -123,7 +149,7 @@
       }
       initialized = true;
       render();
-    } catch (e) { $("notice").textContent = e.message || String(e); }
+    } catch (e) { if (seq === refreshSeq) $("notice").textContent = e.message || String(e); }
   }
 
   async function action(type, extra = {}) {
@@ -197,6 +223,13 @@
       error: report.error,
       config: { fromYear: report.config?.fromYear, toYear: report.config?.toYear, includeUndated: report.config?.includeUndated },
       summary: report.summary,
+      storageInfo: report.storageInfo,
+      addition: report.addProgress ? {
+        ...report.addProgress, batch: report.addProgress.batch?.length,
+        lastProduct: undefined, stopProduct: undefined,
+        lastError: report.addProgress.lastError?.message,
+      } : null,
+      taskStatus: taskStatus ? { state: taskStatus.state, current: taskStatus.current, total: taskStatus.total, updatedAt: taskStatus.updatedAt } : null,
       partitions: report.partitions.map(p => ({
         range: p.label, expected: p.expected, rows: p.rows, scannedRows: p.scannedRows ?? p.rows, pages: p.pages,
         nextPage: policy.pageNumber(p.nextUrl), done: p.done, skipped: p.skipped,
@@ -256,13 +289,22 @@
   $("add").addEventListener("click", () => {
     const limit = Number($("add-limit").value);
     if (!Number.isInteger(limit) || limit < 0) { $("notice").textContent = "追加件数は0以上の整数を指定してください。"; return; }
-    if (confirm("未登録・追加失敗の商品だけを取得してDBに保存します。開始しますか？")) action("add", { limit });
+    const available = (report?.summary?.missing || 0) + (report?.summary?.failed || 0);
+    const count = limit === 0 ? available : Math.min(limit, available);
+    if (confirm(`未登録・追加失敗の商品を${count.toLocaleString("ja-JP")}件まで取得します。DBと再照合後に開始しますか？`)) action("add", { limit });
   });
   $("filter").addEventListener("change", () => { currentPage = 1; renderRows(); });
   $("prev").addEventListener("click", () => { currentPage--; renderRows(); });
   $("next").addEventListener("click", () => { currentPage++; renderRows(); });
   chrome.storage.onChanged.addListener((changes, area) => {
-    if (area === "local" && (changes.registrationAuditReportV1 || changes.updateStatus)) void refresh();
+    if (area !== "local") return;
+    if (changes.updateStatus) {
+      taskStatus = changes.updateStatus.newValue;
+      renderAddProgress();
+    }
+    if (changes.registrationAuditReportV1 || (changes.updateStatus && (!active || taskStatus?.state !== "running"))) {
+      if (refreshTimer === null) refreshTimer = setTimeout(() => { refreshTimer = null; void refresh(); }, 200);
+    }
   });
   setInterval(() => { if (busy || active || sending) void refresh(); }, 5000);
   void refresh();
