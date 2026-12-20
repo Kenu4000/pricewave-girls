@@ -81,6 +81,7 @@
     $("add").disabled = busy || sending || !report || !(summary.missing + summary.failed);
     $("csv").disabled = !report;
     $("diagnostics").disabled = !report;
+    $("test-page").disabled = busy || sending || !allPageIssues().some(({issue}) => !issue.resolved);
     const counts = [["確認済み管理番号", summary.total], ["登録済み", summary.registered], ["未登録", summary.missing], ["除外", summary.excluded], ["追加失敗", summary.failed], ["追加済み", summary.added]];
     $("summary").replaceChildren(...counts.map(([name,value]) => {
       const box = document.createElement("div"); box.className = "count";
@@ -143,6 +144,46 @@
     if (/^[\s]*[=+\-@\t\r]/u.test(s)) s = "'" + s;
     return '"' + s.replaceAll('"', '""') + '"';
   }
+
+  async function copyPageTest() {
+    const field = $("page-test-text");
+    if (!field.value) return;
+    try {
+      await navigator.clipboard.writeText(field.value);
+      $("page-test-copy-status").textContent = "コピーしました。チャットへ貼り付けてください。";
+    } catch {
+      field.focus();
+      field.select();
+      $("page-test-copy-status").textContent = "Ctrl+Cでコピーしてください。";
+    }
+  }
+
+  $("test-page").addEventListener("click", async () => {
+    if (busy || sending) return;
+    sending = true;
+    render();
+    $("page-test-status").textContent = "先頭の未確認ページを1枚だけ確認中…";
+    $("page-test-copy-status").textContent = "";
+    $("page-test-text").hidden = true;
+    $("page-test-copy").hidden = true;
+    try {
+      const result = await send("test-page");
+      if (!result?.ok) throw new Error(result?.error || "テストに失敗しました。");
+      const d = result.diagnostics;
+      $("page-test-status").textContent = `${d.range} / ${d.page}ページ目: ${d.validationError || `確認できた商品 ${d.confirmed}/${d.expected}件（前回 ${d.previousConfirmed ?? "不明"}件）`}`;
+      const field = $("page-test-text");
+      field.value = JSON.stringify({ extension: chrome.runtime.getManifest().version, ...d }, null, 2);
+      field.hidden = false;
+      $("page-test-copy").hidden = false;
+      await copyPageTest();
+    } catch (error) {
+      $("page-test-status").textContent = error.message || String(error);
+    } finally {
+      sending = false;
+      await refresh();
+    }
+  });
+  $("page-test-copy").addEventListener("click", copyPageTest);
 
   $("diagnostics").addEventListener("click", async () => {
     if (!report) return;
