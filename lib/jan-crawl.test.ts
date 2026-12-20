@@ -5,7 +5,7 @@ import vm from "node:vm";
 
 const source = readFileSync(new URL("../browser-extension/background.js", import.meta.url), "utf8");
 
-function background(options: { janOnSale?: string; status?: number; reject?: boolean } = {}) {
+function background(options: { janOnSale?: string; status?: number; reject?: boolean; auditResult?: Record<string, unknown> } = {}) {
   const requests: string[] = [];
   const imports: Record<string, unknown>[] = [];
   const listener = { addListener() {}, removeListener() {} };
@@ -38,7 +38,8 @@ function background(options: { janOnSale?: string; status?: number; reject?: boo
         text: async () => "<table><tr><th>管理番号</th><td>145031109</td><th>JAN</th><td>4560100333591</td></tr></table>",
       };
     },
-    recordImport(body: string) { imports.push(JSON.parse(body)); },
+    PricewaveRegistrationAuditPolicy: { productId: () => "145031109" },
+    recordImport(body: string) { imports.push(JSON.parse(body)); return { result: options.auditResult }; },
   });
   vm.runInContext(source, context);
   vm.runInContext(`
@@ -47,6 +48,7 @@ function background(options: { janOnSale?: string; status?: number; reject?: boo
   `, context);
   return {
     requests, imports,
+    audit: () => vm.runInContext('updateOneProduct({ url: "https://www.suruga-ya.jp/product/detail/145031109", auditExpectedId: "145031109" })', context),
     update: (needsJanLookup: boolean) => vm.runInContext(
       `updateOneProduct({ url: "https://www.suruga-ya.jp/product/detail/145031109", needsJanLookup: ${needsJanLookup} }, "session")`,
       context,
@@ -61,6 +63,7 @@ test("巡回では未取得商品の買取詳細を追加し、既存の取込AP
   assert.equal(worker.imports[0].html, "<h1>sale</h1>");
   assert.match(String(worker.imports[0].buyPageHtml), /4560100333591/);
   assert.equal(worker.imports[0].sessionId, "session");
+  assert.equal(worker.imports[0].registrationAuditInStockOnly, undefined);
   assert.ok(Number.isFinite(Date.parse(String(worker.imports[0].checkedAt))));
 });
 
@@ -85,4 +88,17 @@ test("買取ページの失敗や429は価格取込を妨げず、429時は追�
   assert.equal(blocked.requests.length, 1);
   assert.equal(blocked.imports.length, 2);
   assert.ok(blocked.imports.every((body) => body.buyPageHtml === null));
+});
+
+test("登録漏れ追加に限って在庫除外を要求し、除外を成功扱いしない", async () => {
+  const worker = background({ auditResult: { skipped: "out_of_stock" } });
+  const result = await worker.audit();
+  assert.equal(result.skipped, "out_of_stock");
+  assert.equal(worker.imports[0].registrationAuditInStockOnly, true);
+  const excluded = background({ auditResult: { skipped: "excluded_title", keyword: "特典" } });
+  assert.equal((await excluded.audit()).skipped, "excluded_title");
+  const available = background({ auditResult: { id: 123 } });
+  await available.audit();
+  const unknown = background({ auditResult: {} });
+  await assert.rejects(unknown.audit(), /登録結果を確認できません/);
 });

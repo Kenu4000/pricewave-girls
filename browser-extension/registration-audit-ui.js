@@ -5,7 +5,7 @@
   let report = null, busy = false, active = false, currentPage = 1, initialized = false, sending = false;
   let taskStatus = null, refreshSeq = 0, refreshTimer = null;
   const PAGE_SIZE = 100;
-  const labels = { registered: "登録済み", missing: "未登録", "excluded-condition": "状態違い（除外）", "excluded-future": "発売前（除外）", failed: "追加失敗", added: "追加済み" };
+  const labels = { registered: "登録済み", missing: "未登録", "excluded-condition": "状態違い（除外）", "excluded-future": "発売前（除外）", "excluded-out-of-stock": "在庫なし（除外）", "excluded-title": "商品名（除外）", failed: "追加失敗", added: "追加済み" };
   const stateLabels = { scanning: "照合中", adding: "追加中", complete: "完了", partial: "一部未確認", paused: "停止中", blocked: "アクセス確認で停止", error: "エラーで停止" };
 
   async function send(type, extra = {}) {
@@ -84,20 +84,22 @@
     const current = live ? taskStatus.current : add.attempted;
     const succeeded = live ? taskStatus.succeeded : add.succeeded;
     const failed = live ? taskStatus.failed : add.failed;
+    const skipped = (live ? taskStatus.skipped : add.skipped) ?? 0;
     const total = add.total;
     const lastUpdate = live ? taskStatus.updatedAt : report.updatedAt;
     const pending = total == null ? "" : `　未処理 ${Math.max(0, total - current).toLocaleString("ja-JP")}件`;
-    $("add-progress").textContent = `追加: ${state}　${current.toLocaleString("ja-JP")}/${total == null ? "確認中" : total.toLocaleString("ja-JP")}件　成功 ${succeeded.toLocaleString("ja-JP")}件　失敗 ${failed.toLocaleString("ja-JP")}件` + pending + (lastUpdate ? `　更新: ${new Date(lastUpdate).toLocaleTimeString("ja-JP")}` : "");
+    $("add-progress").textContent = `追加: ${state}　${current.toLocaleString("ja-JP")}/${total == null ? "確認中" : total.toLocaleString("ja-JP")}件　成功 ${succeeded.toLocaleString("ja-JP")}件　除外 ${skipped.toLocaleString("ja-JP")}件　失敗 ${failed.toLocaleString("ja-JP")}件` + pending + (lastUpdate ? `　更新: ${new Date(lastUpdate).toLocaleTimeString("ja-JP")}` : "");
     $("add-reason").textContent = [adding && add.batch?.length ? `処理中の管理番号: ${add.batch.join(", ")}` : "", add.stopReason, add.stopProduct ? `停止した管理番号: ${add.stopProduct}` : "", add.lastError ? `直近の失敗: ${add.lastError.id} — ${add.lastError.message}` : "", !adding && !add.stopReason ? "処理が中断されました。DBと再照合して残りを追加できます。" : ""].filter(Boolean).join("　");
   }
 
   function render() {
     $("start").disabled = busy || sending;
     $("stop").disabled = !active || sending;
-    $("resume").disabled = busy || sending || !report || !report.partitions.some(p => !p.done && !p.skipped);
+    const legacy = report?.partitions.some(p => policy.includesSoldOut(p.url));
+    $("resume").disabled = legacy || busy || sending || !report || !report.partitions.some(p => !p.done && !p.skipped);
     $("restart-partition").hidden = !report?.partitions.some(p => !p.done && !p.skipped && (p.error || (p.pageIssues || []).some(i => !i.resolved)));
     $("skip").hidden = $("restart-partition").hidden;
-    $("restart-partition").disabled = busy || sending;
+    $("restart-partition").disabled = legacy || busy || sending;
     $("skip").disabled = busy || sending;
     const summary = report?.summary || policy.summarize({});
     $("add").disabled = busy || sending || !report || !(summary.missing + summary.failed);
@@ -120,7 +122,7 @@
       const scanStatus = report.status === "adding" ? report.scanBeforeAdd?.status || "partial" : report.status;
       const status = !active && scanStatus === "scanning" ? "中断（再開可能）" : stateLabels[scanStatus] || scanStatus;
       $("progress").textContent = `照合: ${status}　最大${report.parallelTabs ?? 1}タブ　確認完了 ${done}/${parts.length}範囲　延べ${parts.reduce((n,p)=>n+p.rows,0).toLocaleString("ja-JP")}件・${parts.reduce((n,p)=>n+p.pages,0)}ページ` + (pending ? `　未確認 ${pending}ページ` : "") + (deferred ? `　保留 ${deferred}範囲` : "") + (current ? `　次: ${current.label} ${current.pages+1}ページ目` : "");
-      $("notice").textContent = (report.status === "adding" ? report.scanBeforeAdd?.error : report.error) || (busy && !active ? "別の巡回処理が実行中です。" : "");
+      $("notice").textContent = [(report.status === "adding" ? report.scanBeforeAdd?.error : report.error) || (busy && !active ? "別の巡回処理が実行中です。" : ""), legacy ? "旧版の照合は品切れも含みます。CSV保存後、新規照合で在庫ありのみ確認できます。既存結果から追加する場合も在庫を確認します。" : ""].filter(Boolean).join("　");
       $("partitions").replaceChildren(...parts.map(p => tr([p.label, p.expected, p.rows, p.seenIds.length, p.pages, p.done ? "完了" : p.skipped ? "スキップ（未確認）" : p.deferred ? "保留（未確認）: " + p.error : (p.pageIssues || []).some(i=>!i.resolved) ? `${p.nextUrl ? "照合中・" : "最終ページ到達・"}未確認${p.pageIssues.filter(i=>!i.resolved).length}ページ` : p.error || "未完了"])));
     } else {
       $("progress").textContent = "照合結果はまだありません。";

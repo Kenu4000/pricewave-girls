@@ -475,12 +475,19 @@ async function updateOneProduct(product, sessionId = null) {
     }
     const checkedAt = new Date().toISOString();
     const buyPageHtml = await readBuyPageForJan(tab.id, product);
-    await requestLocal("/api/import", {
+    const response = await requestLocal("/api/import", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ url: page.url, html: page.html, buyPageHtml, checkedAt, sessionId }),
+      body: JSON.stringify({ url: page.url, html: page.html, buyPageHtml, checkedAt, sessionId,
+        ...(product.auditExpectedId ? { registrationAuditInStockOnly: true } : {}),
+      }),
       ...(product.auditExpectedId ? { signal: AbortSignal.timeout(120_000) } : {}),
     });
+    if (product.auditExpectedId) {
+      if (response?.result?.skipped === "out_of_stock") return { skipped: "out_of_stock" };
+      if (response?.result?.skipped === "excluded_title") return { skipped: "excluded_title", keyword: response.result.keyword };
+      if (!Number.isInteger(response?.result?.id)) throw new Error("登録結果を確認できませんでした。");
+    }
   } catch (error) {
     if (error instanceof AccessChallengeError) {
       keepTab = true;

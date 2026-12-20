@@ -14,6 +14,7 @@ import { preserveIndividualDetailPeople } from "@/lib/product-detail-people";
 import { productImportQueue } from "@/lib/product-import-queue";
 import { stageProductSnapshot } from "@/lib/product-import-sessions";
 import { withProductManufacturerOverride } from "@/lib/product-manufacturer-override";
+import { registrationAuditExcludedTitle, registrationAuditStockDecision } from "@/lib/registration-audit-stock";
 import { prisma } from "@/lib/prisma";
 import {
   InvalidSurugayaUrlError,
@@ -38,6 +39,7 @@ export async function POST(request: Request) {
       buyPageHtml?: unknown;
       checkedAt?: unknown;
       sessionId?: unknown;
+      registrationAuditInStockOnly?: unknown;
     };
     const url = typeof body.url === "string" ? body.url.trim() : "";
     const sourceUrl = typeof body.sourceUrl === "string" ? body.sourceUrl.trim() : url;
@@ -99,18 +101,6 @@ export async function POST(request: Request) {
       receivedAt.getTime() - observedAt.getTime() <= 2 * 60 * 60_000
       ? observedAt : receivedAt;
 
-    // /product/other/ は一度だけ取得し、表示端末に依存しない構造化データへ変換して保存する。
-    // スナップショット保存失敗で価格取込自体を止めない。
-    try {
-      await syncOtherShopSnapshotFromProductHtml({
-        surugayaUrl: normalizedUrl,
-        productHtml: html,
-        checkedAt,
-      });
-    } catch (snapshotError) {
-      console.error("他店舗一覧スナップショットの保存に失敗しました", snapshotError);
-    }
-
     const saleProduct = parseProductHtml(html);
     const parsed = typeof body.buyPageHtml === "string" && body.buyPageHtml.length <= 2 * 1024 * 1024
       ? withBuyPageProductIdentifiers(saleProduct, normalizedUrl, body.buyPageHtml)
@@ -127,6 +117,32 @@ export async function POST(request: Request) {
         )
       : applyCanonicalCrawlFallback(withState, existingSourceUrl, html);
     const fetched = withProductManufacturerOverride(withSource);
+
+    // This exclusion is opt-in for registration audits only. Check the
+    // current page before writing history, staging a product or saving a shop snapshot.
+    if (body.registrationAuditInStockOnly === true) {
+      const keyword = registrationAuditExcludedTitle(saleProduct.title);
+      if (keyword) return NextResponse.json({ skipped: "excluded_title", keyword });
+      const decision = registrationAuditStockDecision(withSafeOtherShops);
+      if (decision === "out_of_stock") {
+        return NextResponse.json({ skipped: "out_of_stock" });
+      }
+      if (decision === "unknown") {
+        return NextResponse.json({ error: "在庫状態を確認できないため登録を見送りました。" }, { status: 422 });
+      }
+    }
+
+    // /product/other/ は一度だけ取得し、表示端末に依存しない構造化データへ変換して保存する。
+    // スナップショット保存失敗で価格取込自体を止めない。
+    try {
+      await syncOtherShopSnapshotFromProductHtml({
+        surugayaUrl: normalizedUrl,
+        productHtml: html,
+        checkedAt,
+      });
+    } catch (snapshotError) {
+      console.error("他店舗一覧スナップショットの保存に失敗しました", snapshotError);
+    }
 
     if (sessionId) {
       const stagedCount = await stageProductSnapshot(sessionId, {
