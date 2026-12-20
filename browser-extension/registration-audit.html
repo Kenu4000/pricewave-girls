@@ -41,7 +41,9 @@
     </div>
   </section>
   <section class="panel" aria-labelledby="results-heading">
-    <div class="row between"><h2 id="results-heading">照合結果</h2><button id="csv" class="secondary" disabled>CSV出力</button></div>
+    <div class="row between"><h2 id="results-heading">照合結果</h2><div class="row"><button id="diagnostics" class="secondary" disabled>診断情報コピー</button><button id="csv" class="secondary" disabled>CSV出力</button></div></div>
+    <p id="diagnostic-status" class="note" role="status"></p>
+    <textarea id="diagnostic-text" aria-label="診断情報" rows="8" readonly hidden></textarea>
     <p id="progress" class="note">照合結果はまだありません。</p>
     <div id="summary" class="counts" aria-live="polite"></div>
     <div class="row actions">

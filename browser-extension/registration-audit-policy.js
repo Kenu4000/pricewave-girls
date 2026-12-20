@@ -93,7 +93,7 @@
 
   // Each range starts with its real next-page URL. Fetch further pages in
   // parallel only after observing a non-final page's result count.
-  function planBatch(partitions, limit) {
+  function planBatch(partitions, limit, retrying = new Set()) {
     const jobs = [];
     const budget = Math.min(100, Math.max(1, Math.floor(Number(limit) || 1)));
     for (const part of partitions) {
@@ -104,7 +104,7 @@
       // Old checkpoints have no pageSize. Estimate only from completed pages.
       const count = Number.isInteger(size) && size > 0 && Number.isSafeInteger(part.expected)
         ? Math.max(1, Math.ceil((part.expected - part.rows) / size)) : 1;
-      for (let i = 0; i < Math.min(remaining, first === null ? 1 : count); i++) {
+      for (let i = 0; i < Math.min(remaining, first === null || retrying.has(part) ? 1 : count); i++) {
         const url = new URL(part.nextUrl);
         if (i > 0) url.searchParams.set("page", String(first + i));
         jobs.push({ part, url: url.toString(), page: first === null ? null : first + i });
@@ -127,9 +127,10 @@
     if (total && first !== partition.rows + 1) throw new Error("ページの表示範囲が連続していません。");
     if (!total && partition.rows !== 0) throw new Error("検索結果が途中で0件になりました。");
     if (!Array.isArray(page.cards) || page.cards.length !== count) throw new Error(`一覧表示件数が不足しています（表示予定${count}件 / 読取${page.cards?.length ?? 0}件）。`);
-    const cards = page.cards.map(card => {
+    const cards = page.cards.map((card, index) => {
       const id = productId(card.url, page.url);
-      if (!id || !String(card.title || "").trim()) throw new Error("管理番号またはタイトルを確認できない商品があります。");
+      const title = String(card.title || "").trim();
+      if (!id || !title) throw new Error(`管理番号またはタイトルを確認できない商品があります（一覧${index + 1}/${count}件目、管理番号:${id ? "あり" : "なし"}、タイトル:${title ? "あり" : "なし"}）。`);
       return { id, title: String(card.title).trim().slice(0, 240), releaseDate: card.releaseDate || null, platform: String(card.platform || "").trim().slice(0, 80) };
     });
     const nextUrl = page.nextUrl ? new URL(page.nextUrl, page.url).toString() : null;
