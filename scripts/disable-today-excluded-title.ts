@@ -11,7 +11,7 @@ async function main() {
   const apply = args.includes("--apply");
   const result = await disableTodayExcludedTitle(prisma, { apply });
   console.log(`登録日（JST）: ${result.date}`);
-  console.log("除外語: 特典・スペシャル・体験版・CG・プロモーション・壁紙・パッチ");
+  console.log("除外語: 特典・スペシャル・体験版・CG・プロモーション・壁紙・パッチ・説明書のみ・ジャケットのみ");
   console.log(`本日新規登録・除外語を含む商品名・巡回有効: ${result.eligible}件`);
   if (apply) {
     console.log(`${result.changed}件を巡回なし（無）に変更しました。価格履歴と商品データは保持しています。`);

@@ -53,7 +53,7 @@ test("管理番号は英数字・URL違いを照合し、予約・状態違い�
   assert.equal(classify({ id: "145000001", title: "試験作品（ランクB）" }), "excluded-condition");
   assert.equal(classify({ id: "145000002", title: "試験作品", releaseDate: "2027/01/01" }), "excluded-future");
   assert.equal(classify({ id: "145000003", title: "発売日不明" }), "missing");
-  for (const keyword of ["特典", "スペシャル", "体験版", "cg", "ＣＧ", "プロモーション", "壁紙", "パッチ"]) {
+  for (const keyword of ["特典", "スペシャル", "体験版", "cg", "ＣＧ", "プロモーション", "壁紙", "パッチ", "[説明書のみ]", "［ジャケットのみ］"]) {
     assert.equal(classify({ id: "145000003", title: "試験作品 " + keyword }), "excluded-title");
     assert.equal(classify({ id: "gg1234", title: "試験作品 " + keyword }), "registered");
   }
@@ -192,7 +192,11 @@ test("照合は失敗ページを保存、再開して全件確認し、追加�
   old.records["145009999"] = { id: "145009999", title: "試験作品", year: 1999, status: "missing" };
   old.records["145008888"] = { id: "145008888", title: "試験作品 特典", year: 1999, status: "missing" };
   old.records["145008887"] = { id: "145008887", title: "試験作品 ＣＧ", year: 1999, status: "failed", error: "旧エラー" };
+  old.records["145008886"] = { id: "145008886", title: "［説明書のみ］試験作品", year: 1999, status: "missing" };
+  old.records["145008885"] = { id: "145008885", title: "[ジャケットのみ]試験作品", year: 1999, status: "failed" };
   report = await get();
+  assert.equal(report.records["145008886"].status, "excluded-title");
+  assert.equal(report.records["145008885"].status, "excluded-title");
   assert.equal(report.records["145008888"].status, "excluded-title");
   assert.equal(report.records["145008887"].status, "excluded-title");
   supportStockGate = false;

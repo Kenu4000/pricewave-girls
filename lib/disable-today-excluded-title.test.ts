@@ -45,24 +45,28 @@ test("本日新規登録した除外語入りの商品だけ巡回なしにし�
     await seed(12, "CG", today, null);
     await seed(13, "壁紙", today, 1, "2026/12/20");
     await seed(14, "パッチ", today, 1, "2026/12/21");
+    await seed(15, "[説明書のみ] 試験作品");
+    await seed(16, "［ｼﾞｬｹｯﾄのみ］試験作品");
+    await seed(17, "[説明書のみ] 既存作品", yesterday);
+    await seed(18, "[説明書付き・ジャケット付き] 通常版");
 
     assert.deepEqual(await disableTodayExcludedTitle(prisma, { apply: false, now }), {
-      date: "2026-12-20", eligible: 10, changed: 0,
+      date: "2026-12-20", eligible: 12, changed: 0,
     });
     assert.equal(await prisma.product.count({ where: { crawlIntervalDays: null } }), 1);
     assert.deepEqual(await disableTodayExcludedTitle(prisma, { apply: true, now }), {
-      date: "2026-12-20", eligible: 10, changed: 10,
+      date: "2026-12-20", eligible: 12, changed: 12,
     });
     const rows = await prisma.product.findMany({
       orderBy: { id: "asc" },
       select: { id: true, title: true, crawlIntervalDays: true, crawlIntervalReviewedAt: true, releaseCrawlPromotedForDate: true },
     });
-    assert.deepEqual(rows.filter(row => row.crawlIntervalDays === null).map(row => row.id), [1,2,3,4,5,6,7,8,12,13,14]);
-    assert.ok(rows.filter(row => [1,2,3,4,5,6,7,8,13,14].includes(row.id)).every(row => row.crawlIntervalReviewedAt === null));
+    assert.deepEqual(rows.filter(row => row.crawlIntervalDays === null).map(row => row.id), [1,2,3,4,5,6,7,8,12,13,14,15,16]);
+    assert.ok(rows.filter(row => [1,2,3,4,5,6,7,8,13,14,15,16].includes(row.id)).every(row => row.crawlIntervalReviewedAt === null));
     assert.equal(rows.find(row => row.id === 13)?.releaseCrawlPromotedForDate, "2026-12-20");
     assert.equal(rows.find(row => row.id === 14)?.releaseCrawlPromotedForDate, null);
     assert.equal(rows.find(row => row.id === 9)?.title, "作品 通常版");
-    assert.equal(await prisma.priceHistory.count(), 14);
+    assert.equal(await prisma.priceHistory.count(), 18);
     assert.equal((await disableTodayExcludedTitle(prisma, { apply: true, now })).changed, 0);
   } finally {
     await prisma.$disconnect();
