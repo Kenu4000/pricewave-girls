@@ -42,6 +42,7 @@ test("照合は品切れを含む年別検索と機種別のURL、発売日不�
 
 test("管理番号は英数字・URL違いを照合し、予約・状態違いを区別する", () => {
   assert.equal(policy.productId("/product/detail/145002555?tenpo_cd=1"), "145002555");
+  assert.equal(policy.productId("https://www.suruga-ya.jp/product/detail/145000499#item_detailInfo"), "145000499");
   assert.equal(policy.productId("https://www.suruga-ya.jp/product/detail/GG1234"), "GG1234");
   assert.equal(policy.productId("https://other.example/product/detail/145002555"), null);
   const ids = new Set(["GG1234"]);
@@ -171,6 +172,7 @@ test("拡張機能から照合を起動でき、DB全件専用APIを使用する
   assert.match(ui, /navigator\.clipboard\.writeText/u);
   assert.match(readFileSync("browser-extension/registration-audit.html", "utf8"), /id="page-issues"/u);
   assert.match(ui, /link.href = issue.url/u);
+  assert.match(readFileSync("browser-extension/registration-audit.html", "utf8"), /id="test-page"/u);
 });
 
 test("並列照合は既知のページ数と他の年を使い、タブ上限を超えない", () => {
@@ -355,13 +357,22 @@ test("管理番号未取得はページを再試行して正常取得でき、�
   assert.equal(report.partitions[0].deferred, false);
   assert.equal(report.partitions[0].rows, 0);
   assert.equal(opened, 1);
+  const beforeTest = structuredClone(storage.registrationAuditReportV1);
+  const tested = await audit.handle({ type: "registration-audit:test-page" });
+  assert.equal(tested.ok, true);
+  assert.equal(tested.diagnostics.page, 1);
+  assert.equal(tested.diagnostics.previousConfirmed, 0);
+  assert.equal(tested.diagnostics.confirmed, 1);
+  assert.equal(tested.diagnostics.expected, 1);
+  assert.deepEqual(storage.registrationAuditReportV1, beforeTest);
+  assert.equal(opened, 2);
   assert.equal((await audit.handle({ type: "registration-audit:resume" })).ok, true);
   await running;
   report = (await audit.handle({ type: "registration-audit:get" })).report;
   assert.equal(report.status, "complete");
   assert.equal(report.partitions[0].rows, 1);
-  assert.equal(opened, 2);
-  assert.equal(reads, 3);
+  assert.equal(opened, 3);
+  assert.equal(reads, 4);
   challenge = true;
   assert.equal((await audit.handle({ type: "registration-audit:start", ...config, toYear: 2000, confirmReplace: true })).ok, true);
   await running;
@@ -369,8 +380,8 @@ test("管理番号未取得はページを再試行して正常取得でき、�
   assert.equal(report.status, "blocked");
   assert.equal(report.partitions[0].pages, 0);
   assert.equal(report.partitions[1].pages, 0);
-  assert.equal(opened, 3);
-  assert.equal(reads, 4);
+  assert.equal(opened, 4);
+  assert.equal(reads, 5);
   assert.equal(tabs.size, 0);
   // Reproduce a v0.13.2 checkpoint: a first-page failure has no pageIssues
   // or scannedRows yet. Resume imports the exact stopped page and keeps it in history.
@@ -454,4 +465,49 @@ test("24件中1商品の管理番号がないページでも23件を保存でき
   });
   assert.equal(next.cards.length, 24);
   assert.equal(next.issues.length, 0);
+});
+
+
+test("タイトルを囲む商品リンク・同じタイトルのリンクを優先し、表示中のリンクだけを診断する", () => {
+  function anchor(href: string, text: string, display = "block", rects = true, children: any[] = []) {
+    return { href, innerText: text, getClientRects: () => rects ? [{}] : [], style: { display }, querySelectorAll: () => children };
+  }
+  const target = "https://www.suruga-ya.jp/product/detail/145000499#item_detailInfo";
+  const wrapper = anchor(target, "試験作品");
+  const unrelated = anchor("https://www.suruga-ya.jp/product/detail/145000123", "別商品");
+  const titleInside = { innerText: "試験作品", tagName: "SPAN", getClientRects: () => [{}], querySelectorAll: () => [], closest: () => wrapper };
+  const wrapped = { innerText: "試験作品", querySelector: (s: string) => s.includes(".title") ? titleInside : null, querySelectorAll: () => [wrapper, unrelated] };
+  const matching = anchor("https://www.suruga-ya.jp/product/detail/145000500", "同名作品");
+  const titlePlain = { innerText: "同名作品", getClientRects: () => [{}], querySelectorAll: () => [], closest: () => null };
+  const matched = { innerText: "同名作品", querySelector: (s: string) => s.includes(".title") ? titlePlain : null, querySelectorAll: () => [matching, unrelated] };
+  const visibleChild = { getClientRects: () => [{}] };
+  const contents = anchor("https://www.suruga-ya.jp/product/detail/145000501", "表示中", "contents", false, [visibleChild]);
+  const containedTitle = { innerText: "表示中", getClientRects: () => [{}], querySelectorAll: () => [contents], closest: () => null };
+  const contentsItem = { innerText: "表示中", querySelector: (s: string) => s.includes(".title") ? containedTitle : null, querySelectorAll: () => [contents, unrelated] };
+  const badLink = anchor("https://www.suruga-ya.jp/product/detail?session=SECRET", "リンク不明");
+  const hiddenLink = anchor("https://www.suruga-ya.jp/product/detail/111222333", "", "none", false);
+  const badTitle = { innerText: "リンク不明", getClientRects: () => [{}], tagName: "DIV", querySelectorAll: () => [badLink], closest: () => null };
+  const badItem = { innerText: "リンク不明", querySelector: (s: string) => s.includes(".title") ? badTitle : null, querySelectorAll: () => [badLink, hiddenLink] };
+  const ctx = vm.createContext({
+    URL, PricewaveNewProductDiscoveryPolicy: discovery, importScripts() {},
+    location: { href: partition().url },
+    getComputedStyle(el: any) { return { visibility: "visible", display: el.style?.display || "block", opacity: "1" }; },
+    document: {
+      title: "検索結果", body: { innerText: "" },
+      querySelector: (selector: string) => selector === ".hit" ? { textContent: "該当件数:4件中 1-4件" } : null,
+      querySelectorAll: (selector: string) => selector === "#search_result .item" ? [wrapped, matched, contentsItem, badItem] : [],
+    },
+  });
+  vm.runInContext(readFileSync("browser-extension/registration-audit-policy.js", "utf8"), ctx);
+  vm.runInContext(source, ctx);
+  const page = ctx.PricewaveRegistrationAudit.extractPage(true);
+  assert.equal(page.cards[0].url, target);
+  assert.equal(policy.productId(page.cards[0].url), "145000499");
+  assert.equal(policy.productId(page.cards[1].url), "145000500");
+  assert.equal(policy.productId(page.cards[2].url), "145000501");
+  assert.equal(page.cards[3].url, "");
+  assert.equal(page.cards[3].linkDiagnostic.links.length, 1);
+  assert.equal(page.cards[3].linkDiagnostic.links[0].href, "https://www.suruga-ya.jp/product/detail（クエリあり）");
+  assert.ok(!JSON.stringify(page.cards[3].linkDiagnostic).includes("SECRET"));
+  assert.ok(!JSON.stringify(page.cards[3].linkDiagnostic).includes("111222333"));
 });

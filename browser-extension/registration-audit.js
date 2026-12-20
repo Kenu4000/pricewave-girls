@@ -46,38 +46,103 @@
     return new Set(result.ids.map(id => String(id).toUpperCase()));
   }
 
-  function extractPage() {
+  function extractPage(captureLinks = false) {
     const title = document.title || "";
     const bodyText = document.body?.innerText || "";
     const isAccessChallenge = /^(Just a moment|Attention Required|Access Denied|403 Forbidden|429 Too Many Requests)/i.test(title.trim()) ||
       Boolean(document.querySelector("#challenge-running, #cf-challenge-running, form#challenge-form"));
-    // Only use links and titles visible in the normal search result card.
-    // A title can be plain text with the product link on its image.
-    const visible = el => Boolean(el?.getClientRects().length) &&
-      getComputedStyle(el).visibility === "visible" && getComputedStyle(el).display !== "none";
+    // Only use normal rendered links in the card. An anchor may be the
+    // title itself, wrap the title, or have display:contents with a visible child.
+    const visibilityCache = new WeakMap();
+    const idCache = new WeakMap();
+    const visibleBox = el => {
+      if (!el?.getClientRects().length) return false;
+      const style = getComputedStyle(el);
+      return style.visibility === "visible" && style.display !== "none" && style.opacity !== "0" &&
+        (typeof el.checkVisibility !== "function" || el.checkVisibility({ checkOpacity: true, checkVisibilityCSS: true }));
+    };
+    const visible = el => {
+      if (!el) return false;
+      if (visibilityCache.has(el)) return visibilityCache.get(el);
+      let rendered = visibleBox(el);
+      if (!rendered) {
+        const style = getComputedStyle(el);
+        rendered = style.display === "contents" && style.visibility === "visible" && style.opacity !== "0" &&
+          [...(el.querySelectorAll?.("*") || [])].some(visibleBox);
+      }
+      visibilityCache.set(el, rendered);
+      return rendered;
+    };
     const productLinkId = anchor => {
-      if (!visible(anchor)) return null;
+      if (!anchor || !visible(anchor)) return null;
+      if (idCache.has(anchor)) return idCache.get(anchor);
+      let id = null;
       try {
         const url = new URL(anchor.href, location.href);
-        if (url.protocol !== "https:" || !["suruga-ya.jp", "www.suruga-ya.jp"].includes(url.hostname) || url.username || url.password || url.port) return null;
-        return url.pathname.match(/^\/product\/detail\/([0-9A-Za-z]+)\/?$/u)?.[1] || null;
-      } catch { return null; }
+        if (url.protocol === "https:" && ["suruga-ya.jp", "www.suruga-ya.jp"].includes(url.hostname) && !url.username && !url.password && !url.port) {
+          id = url.pathname.match(/^\/product\/detail\/([0-9A-Za-z]+)\/?$/u)?.[1] || null;
+        }
+      } catch {}
+      idCache.set(anchor, id);
+      return id;
+    };
+    const uniqueProduct = links => {
+      const candidates = [...new Set(links)].filter(a => productLinkId(a));
+      return new Set(candidates.map(productLinkId)).size === 1 ? candidates[0] : null;
+    };
+    const normalizedText = value => String(value || "").normalize("NFKC").replace(/\s+/gu, "").trim();
+    const diagnosticHref = anchor => {
+      // Report the visible route, not script code, cookies, query values or tokens.
+      try {
+        const url = new URL(anchor.href, location.href);
+        if (!["https:", "http:"].includes(url.protocol)) return url.protocol;
+        if (!["suruga-ya.jp", "www.suruga-ya.jp"].includes(url.hostname)) return url.origin;
+        return url.origin + url.pathname.slice(0, 200) +
+          (url.hash === "#item_detailInfo" ? url.hash : "") +
+          (url.search ? "（クエリあり）" : "");
+      } catch { return "URL解析不能"; }
     };
     const cards = [...document.querySelectorAll("#search_result .item")].map(item => {
       const titleNode = item.querySelector(".item_detail .title, .title");
-      const preferred = [...(titleNode?.querySelectorAll("a[href]") || [])].find(a => productLinkId(a));
-      const links = [...item.querySelectorAll("a[href]")].filter(a => productLinkId(a));
-      const unique = new Set(links.map(productLinkId));
-      const anchor = preferred || (unique.size === 1 ? links[0] : null);
-      const titleText = (preferred?.innerText || (visible(titleNode) ? titleNode.innerText : "") || "").trim();
+      const titleText = visible(titleNode) ? (titleNode.innerText || "").trim() : "";
+      const inside = [...item.querySelectorAll("a[href]")];
+      const enclosing = titleNode?.closest?.("a[href]") || null;
+      // Allow a wrapper only if it belongs to this single product card.
+      const inCard = enclosing && (inside.includes(enclosing) ||
+        (enclosing.contains?.(item) && enclosing.querySelectorAll?.(".item")?.length === 1));
+      const titleLinks = [...new Set([
+        ...(inCard ? [enclosing] : []),
+        ...(titleNode?.querySelectorAll("a[href]") || []),
+      ])];
+      const links = [...new Set([...inside, ...(inCard ? [enclosing] : [])])];
+      // Prefer an explicit link associated with the rendered title. Only fall
+      // back to the card's other links if they identify one unique product.
+      const matchingTitle = titleText ? links.filter(a => visible(a) &&
+        normalizedText(a.innerText) === normalizedText(titleText)) : [];
+      const anchor = uniqueProduct(titleLinks) || uniqueProduct(matchingTitle) || uniqueProduct(links);
       const text = item.innerText || "";
       const date = text.match(/(?:発売予定日|発売日)\s*[:：]?\s*(\d{4}\s*(?:[\/.-]|年)\s*\d{1,2}\s*(?:[\/.-]|月)\s*\d{1,2}\s*日?)/u)?.[1] || null;
-      return {
+      const card = {
         url: anchor?.href || "",
-        title: titleText,
+        title: titleText || (anchor && titleLinks.includes(anchor) ? (anchor.innerText || "").trim() : ""),
         releaseDate: date,
         platform: item.querySelector(".background-kishu")?.textContent?.trim() || "",
       };
+      if (captureLinks) {
+        card.linkDiagnostic = {
+          titleTag: titleNode?.tagName || null,
+          titleVisible: visible(titleNode),
+          visibleLinkCount: links.filter(visible).length,
+          titleLinkCount: titleLinks.filter(visible).length,
+          links: links.filter(visible).slice(0, 16).map(a => ({
+            href: diagnosticHref(a),
+            text: String(a.innerText || "").trim().slice(0, 100),
+            id: productLinkId(a),
+            titleAssociated: titleLinks.includes(a),
+          })),
+        };
+      }
+      return card;
     });
     const next = [...document.querySelectorAll("a[href]")].find(a => /次のページ/u.test(a.textContent?.replace(/\s+/gu, "") || ""));
     const hit = document.querySelector(".hit")?.textContent ||
@@ -87,7 +152,7 @@
     return { title, bodyText: bodyText.slice(0, 10000), isAccessChallenge, url: location.href, hit, cards, nextUrl: next?.href || null };
   }
 
-  async function readPage(url) {
+  async function readPage(url, captureLinks = false) {
     const tab = await chrome.tabs.create({ url, active: false });
     if (!tab.id) throw new Error("照合用のタブを作成できませんでした。");
     try {
@@ -96,7 +161,7 @@
       let page;
       for (let attempt = 0; attempt < 2; attempt++) {
         assertTaskContinues();
-        const [injection] = await chrome.scripting.executeScript({ target: { tabId: tab.id }, func: extractPage });
+        const [injection] = await chrome.scripting.executeScript({ target: { tabId: tab.id }, func: extractPage, args: [captureLinks] });
         page = injection?.result;
         if (!page || page.isAccessChallenge) throw new AccessChallengeError("検索結果でアクセス確認・制限を検出したか、読み取り結果が返らなかったため停止しました。");
         const hit = policy.parseHit(page.hit);
@@ -260,6 +325,50 @@
       if (stop) throw stop;
       if (offset + batch.length < jobs.length) await sleep(BATCH_WAIT_MS);
     }
+  }
+
+  async function testFirstUnconfirmed(report) {
+    const job = report.partitions.flatMap(part =>
+      pendingPages(part).map(issue => ({ part, issue }))
+    ).sort((a, b) => (a.part.year ?? 9999) - (b.part.year ?? 9999) || a.issue.page - b.issue.page)
+      .find(({ part, issue }) => policy.sameSearch(part.url, issue.url) &&
+        policy.pageNumber(issue.url) === issue.page);
+    if (!job) return { ok: false, error: "未確認ページが見つかりません。" };
+    const { part, issue } = job;
+    let response;
+    const started = startTask(async () => {
+      try {
+        const page = await readPage(issue.url, true);
+        const previous = new Map((issue.issues || []).filter(i => Number.isInteger(i.index)).map(i => [i.index, i.title]));
+        let inspected = null, validationError = null;
+        try {
+          inspected = policy.inspectPage(issue.advanced
+            ? { ...part, expected: issue.expected, scannedRows: issue.first - 1, nextUrl: issue.url }
+            : { ...part, nextUrl: issue.url }, page);
+          if (issue.advanced && (inspected.first !== issue.first || inspected.last !== issue.last || inspected.count !== issue.count)) {
+            throw new Error("再照合時に表示範囲が変化しました。");
+          }
+        } catch (error) { validationError = error instanceof Error ? error.message : String(error); }
+        const relevant = page.cards.flatMap((card, i) => {
+          const index = i + 1, id = policy.productId(card.url, page.url);
+          return previous.has(index) || !id || !card.title ? [{
+            index, previousTitle: previous.get(index), title: card.title || "", id, detail: card.linkDiagnostic || null,
+          }] : [];
+        });
+        response = { ok: true, diagnostics: {
+          range: part.label, page: issue.page, hit: page.hit,
+          previousConfirmed: issue.confirmed ?? null,
+          expected: inspected?.count ?? issue.count ?? null,
+          confirmed: inspected && !validationError ? inspected.cards.length : null,
+          validationError, products: relevant,
+        } };
+      } catch (error) {
+        response = { ok: false, error: error instanceof Error ? error.message : String(error) };
+      }
+    });
+    if (!started) return { ok: false, error: "別の巡回処理が実行中です。" };
+    await currentRun;
+    return response;
   }
 
   async function runAudit(report) {
@@ -431,6 +540,7 @@
     }
     const report = await load();
     if (!report || report.version !== 1) return { ok: false, error: "先に登録漏れ照合を実行してください。" };
+    if (message.type === "registration-audit:test-page") return await testFirstUnconfirmed(report);
     if (message.type === "registration-audit:resume") return { ok: startTask(() => runAudit(report)) };
     if (message.type === "registration-audit:restart-partition") {
       const part = report.partitions.find(p => !p.done && !p.skipped && (p.error || pendingPages(p).length)) || report.partitions.find(p => !p.done && !p.skipped);
