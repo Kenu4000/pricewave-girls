@@ -26,15 +26,16 @@ function nextUrl(url: string) {
   return u.toString();
 }
 
-test("照合は品切れを含む年別検索と機種別のURL、発売日不明補完を構築する", () => {
+test("照合は品切れを除く年別検索と機種別のURL、発売日不明補完を構築する", () => {
   const parts = policy.buildPartitions({
-    sources: sourceUrl + "\nhttps://www.suruga-ya.jp/search?category=652042222&search_word=&page=7&inStock=Off",
+    sources: sourceUrl + "\nhttps://www.suruga-ya.jp/search?category=652042222&search_word=&page=7&inStock=On",
     fromYear: 2025, toYear: 2026, includeUndated: true,
   }, today);
   assert.equal(parts.length, 6);
   const urls = parts.map((p: { url: string }) => new URL(p.url));
   assert.deepEqual(urls.map((u: URL) => u.searchParams.get("release_date")), ["[20250101,20251231]", "[20260101,20261219]", null, "[20250101,20251231]", "[20260101,20261219]", null]);
-  assert.ok(urls.every((u: URL) => u.searchParams.get("inStock") === "On" && u.searchParams.get("page") === "1"));
+  assert.ok(urls.every((u: URL) => !u.searchParams.has("inStock") && u.searchParams.get("page") === "1"));
+  assert.equal(policy.normalizeSource(sourceUrl + "&inStock=Off").searchParams.has("inStock"), false);
   assert.equal(urls[3].searchParams.get("category"), "652042222");
   assert.throws(() => policy.buildPartitions({ ...config, sources: "https://example.com/search" }, today));
   assert.throws(() => policy.buildPartitions({ ...config, fromYear: 2027 }, today));
@@ -52,6 +53,10 @@ test("管理番号は英数字・URL違いを照合し、予約・状態違い�
   assert.equal(classify({ id: "145000001", title: "試験作品（ランクB）" }), "excluded-condition");
   assert.equal(classify({ id: "145000002", title: "試験作品", releaseDate: "2027/01/01" }), "excluded-future");
   assert.equal(classify({ id: "145000003", title: "発売日不明" }), "missing");
+  for (const keyword of ["特典", "スペシャル", "体験版", "cg", "ＣＧ", "プロモーション", "壁紙", "パッチ"]) {
+    assert.equal(classify({ id: "145000003", title: "試験作品 " + keyword }), "excluded-title");
+    assert.equal(classify({ id: "gg1234", title: "試験作品 " + keyword }), "registered");
+  }
 });
 
 test("表示件数・次ページ・範囲が一致したページだけを受け入れる", () => {
@@ -61,7 +66,8 @@ test("表示件数・次ページ・範囲が一致したページだけを受�
   assert.throws(() => policy.validatePage(part, { ...page, cards: [card("145002555")] }), /一致しません/);
   assert.throws(() => policy.validatePage(part, { ...page, cards: [card("145002555"), { url: "https://www.suruga-ya.jp/product/detail", title: "" }] }), /管理番号/);
   assert.throws(() => policy.validatePage(part, { ...page, nextUrl: null }), /次ページ/);
-  assert.throws(() => policy.validatePage(part, { ...page, nextUrl: nextUrl(part.url).replace("inStock=On", "inStock=Off") }), /次ページ/);
+  assert.throws(() => policy.validatePage(part, { ...page, nextUrl: nextUrl(part.url) + "&inStock=On" }), /次ページ/);
+  assert.equal(policy.validatePage(part, { ...page, nextUrl: nextUrl(part.url) + "&inStock=Off" }).cards.length, 2);
   assert.throws(() => policy.validatePage(part, { ...page, hit: "該当件数:3件中 2-3件" }), /連続/);
   assert.throws(() => policy.validatePage({ ...part, expected: 4 }, page), /総件数/);
   assert.equal(policy.validatePage(part, { url: part.url, hit: "該当件数:0件", cards: [], nextUrl: null }).count, 0);
@@ -75,7 +81,7 @@ test("照合は失敗ページを保存、再開して全件確認し、追加�
   let running: Promise<void> | null = null;
   let url = "";
   let failSecond = true;
-  let failImport = true, blockImport = false;
+  let failImport = true, blockImport = false, supportStockGate = true;
   class AccessChallengeError extends Error {}
   class TaskCancelledError extends Error {}
   const ctx = vm.createContext({
@@ -103,7 +109,7 @@ test("照合は失敗ページを保存、再開して全件確認し、追加�
     async setStatus() {},
     async requestLocal(path: string) {
       assert.equal(path, "/api/products/registration-ids");
-      return { result: { ids: [...registered], count: registered.size } };
+      return { result: { ids: [...registered], count: registered.size, registrationAuditInStockOnly: supportStockGate } };
     },
     assertTaskContinues() {},
     startTask(fn: () => Promise<void>) {
@@ -117,6 +123,7 @@ test("照合は失敗ページを保存、再開して全件確認し、追加�
       imported.push(product.id);
       if (blockImport) throw new AccessChallengeError("アクセス確認");
       if (product.id === "GG1234" && failImport) throw new Error("取得失敗");
+      if (product.id === "145009999") return { skipped: "out_of_stock" };
       registered.add(product.id);
     },
   });
@@ -178,6 +185,37 @@ test("照合は失敗ページを保存、再開して全件確認し、追加�
   assert.equal(report.summary.added, 1);
   assert.equal(report.summary.failed, 0);
   assert.equal(report.summary.missing, 0);
+  // Old reports remain readable, but may not resume the sold-out search.
+  const old = storage.registrationAuditReportV1;
+  old.partitions[0].url += "&inStock=On";
+  assert.equal((await audit.handle({ type: "registration-audit:resume" })).ok, false);
+  old.records["145009999"] = { id: "145009999", title: "試験作品", year: 1999, status: "missing" };
+  old.records["145008888"] = { id: "145008888", title: "試験作品 特典", year: 1999, status: "missing" };
+  old.records["145008887"] = { id: "145008887", title: "試験作品 ＣＧ", year: 1999, status: "failed", error: "旧エラー" };
+  report = await get();
+  assert.equal(report.records["145008888"].status, "excluded-title");
+  assert.equal(report.records["145008887"].status, "excluded-title");
+  supportStockGate = false;
+  const previous = imported.length;
+  assert.equal((await audit.handle({ type: "registration-audit:add", limit: 0 })).ok, true);
+  await running;
+  report = await get();
+  assert.match(report.addProgress.stopReason, /在庫除外に未対応/);
+  assert.equal(imported.length, previous);
+  // Even an old report's additions are checked at the current product page.
+  supportStockGate = true;
+  assert.equal((await audit.handle({ type: "registration-audit:add", limit: 0 })).ok, true);
+  await running;
+  report = await get();
+  assert.equal(report.records["145009999"].status, "excluded-out-of-stock");
+  assert.equal(report.addProgress.skipped, 1);
+  assert.equal(report.addProgress.succeeded, 0);
+  assert.equal(report.addProgress.failed, 0);
+  assert.equal(registered.has("145009999"), false);
+  assert.equal(report.summary.missing, 0);
+  assert.equal((await audit.handle({ type: "registration-audit:add", limit: 0 })).ok, true);
+  await running;
+  assert.equal(imported.length, previous + 1);
 });
 
 test("拡張機能から照合を起動でき、DB全件専用APIを使用する", () => {
@@ -256,7 +294,7 @@ test("並列照合は1ページ目と中間ページの一部未確認を記録�
     },
     async getSettings() { return { parallelTabs: 3 }; },
     async waitForTabComplete() {}, async sleep() {}, async setStatus() {},
-    async requestLocal() { return { result: { ids: [...registered], count: registered.size } }; },
+    async requestLocal() { return { result: { ids: [...registered], count: registered.size, registrationAuditInStockOnly: true } }; },
     assertTaskContinues() {},
     startTask(fn: () => Promise<void>) {
       if (running) return false;
@@ -377,7 +415,7 @@ test("管理番号未取得はページを再試行して正常取得でき、�
     },
     async getSettings() { return { parallelTabs: 1 }; },
     async waitForTabComplete() {}, async sleep() {}, async setStatus() {},
-    async requestLocal() { return { result: { ids: [], count: 0 } }; },
+    async requestLocal() { return { result: { ids: [], count: 0, registrationAuditInStockOnly: true } }; },
     assertTaskContinues() {},
     startTask(fn: () => Promise<void>) {
       running = fn().finally(() => { running = null; ctx.currentRun = null; });

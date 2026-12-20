@@ -16,5 +16,5 @@ export async function GET() {
       return [];
     }
   }))];
-  return NextResponse.json({ ids, count: ids.length }, { headers: { "Cache-Control": "no-store" } });
+  return NextResponse.json({ ids, count: ids.length, registrationAuditInStockOnly: true }, { headers: { "Cache-Control": "no-store" } });
 }

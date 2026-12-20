@@ -54,8 +54,23 @@
     return report;
   }
 
+  function applyTitleExclusions(report) {
+    let changed = false;
+    for (const item of Object.values(report.records || {})) {
+      if (!["missing", "failed"].includes(item.status)) continue;
+      const keyword = policy.excludedTitle(item.title);
+      if (!keyword) continue;
+      item.status = "excluded-title";
+      item.error = "商品名による除外: " + keyword;
+      changed = true;
+    }
+    if (changed) report.summary = policy.summarize(report.records);
+  }
+
   async function load() {
-    return await decodeReport((await chrome.storage.local.get(KEY))[KEY]);
+    const report = await decodeReport((await chrome.storage.local.get(KEY))[KEY]);
+    if (report?.version === 1) applyTitleExclusions(report);
+    return report;
   }
 
   async function save(report) {
@@ -82,12 +97,15 @@
     }
   }
 
-  async function registeredIds() {
+  async function registeredIds(requireStockGate = false) {
     // Unique audit-specific endpoint avoids daily-crawl wrappers filtering /api/products.
     const { result } = await requestLocal("/api/products/registration-ids",
       typeof AbortSignal !== "undefined" && typeof AbortSignal.timeout === "function" ? { signal: AbortSignal.timeout(30_000) } : {});
     if (!Array.isArray(result?.ids) || !Number.isInteger(result.count) || result.count !== result.ids.length) {
       throw new Error("全登録商品の管理番号を取得できませんでした。ローカル版を最新版にしてください。");
+    }
+    if (requireStockGate && result.registrationAuditInStockOnly !== true) {
+      throw new Error("ローカル版が在庫除外に未対応です。git pull 後にローカルアプリを再起動してください。");
     }
     return new Set(result.ids.map(id => String(id).toUpperCase()));
   }
@@ -235,7 +253,10 @@
   function reconcile(report, registered) {
     for (const item of Object.values(report.records)) {
       if (registered.has(item.id.toUpperCase())) {
-        if (item.status !== "added") item.status = "registered";
+        if (item.status !== "added") {
+          if (item.status === "excluded-title" || item.status === "excluded-out-of-stock") item.error = null;
+          item.status = "registered";
+        }
       } else if (item.status === "registered" || item.status === "added") {
         item.status = policy.classify(item, registered, report.today, discovery);
       }
@@ -304,7 +325,9 @@
         continue;
       }
       const status = policy.classify(card, registered, report.today, discovery);
-      report.records[key] = { ...card, releaseDate: date, year: date ? Number(date.slice(0, 4)) : part.year, status, source: part.label };
+      report.records[key] = { ...card, releaseDate: date, year: date ? Number(date.slice(0, 4)) : part.year, status, source: part.label,
+        ...(status === "excluded-title" ? { error: "商品名による除外: " + policy.excludedTitle(card.title) } : {}),
+      };
     }
     part.seenIds = [...seen];
   }
@@ -533,7 +556,7 @@
     report.scanBeforeAdd = scanState;
     const progress = report.addProgress = {
       state: "preparing", requestedLimit: limit, total: null, attempted: 0,
-      succeeded: 0, failed: 0, startedAt: new Date().toISOString(), batch: [],
+      succeeded: 0, failed: 0, skipped: 0, startedAt: new Date().toISOString(), batch: [],
       lastProduct: null, lastError: null, stopReason: null,
     };
     report.status = "adding";
@@ -544,10 +567,11 @@
       return statusQueue;
     };
     try {
-      await statusUpdate({ state: "running", current: 0, total: 0, succeeded: 0, failed: 0, message: "登録漏れ追加: 最新の管理番号を照合中" });
+      await statusUpdate({ state: "running", current: 0, total: 0, succeeded: 0, failed: 0, skipped: 0, message: "登録漏れ追加: 最新の管理番号を照合中" });
       await save(report);
-      const registered = await registeredIds();
+      const registered = await registeredIds(true);
       reconcile(report, registered);
+      applyTitleExclusions(report);
       const all = Object.values(report.records).filter(item => ["missing", "failed"].includes(item.status))
         .sort((a, b) => Number(a.status === "failed") - Number(b.status === "failed") ||
           (a.year ?? 9999) - (b.year ?? 9999) || a.id.localeCompare(b.id));
@@ -559,8 +583,8 @@
       progress.availableAtStart = all.length;
       const announce = () => statusUpdate({
         state: "running", current: progress.attempted, total: selected.length,
-        succeeded: progress.succeeded, failed: progress.failed,
-        message: `登録漏れ追加: ${progress.attempted}/${selected.length}件（成功${progress.succeeded} / 失敗${progress.failed}、最大${parallel}タブ）`,
+        succeeded: progress.succeeded, failed: progress.failed, skipped: progress.skipped,
+        message: `登録漏れ追加: ${progress.attempted}/${selected.length}件（成功${progress.succeeded} / 除外${progress.skipped} / 失敗${progress.failed}、最大${parallel}タブ）`,
       });
       await save(report);
       await announce();
@@ -575,10 +599,20 @@
         // as soon as it finishes, while saving a durable batch checkpoint.
         await Promise.allSettled(items.map(async item => {
           try {
-            await updateOneProduct({id: item.id, auditExpectedId: item.id, url: "https://www.suruga-ya.jp/product/detail/" + item.id});
-            item.status = "added";
-            item.error = null;
-            progress.succeeded++;
+            const result = await updateOneProduct({id: item.id, auditExpectedId: item.id, url: "https://www.suruga-ya.jp/product/detail/" + item.id});
+            if (result?.skipped === "out_of_stock") {
+              item.status = "excluded-out-of-stock";
+              item.error = "在庫なしのため追加対象外";
+              progress.skipped++;
+            } else if (result?.skipped === "excluded_title") {
+              item.status = "excluded-title";
+              item.error = "商品名による除外: " + String(result.keyword || "");
+              progress.skipped++;
+            } else {
+              item.status = "added";
+              item.error = null;
+              progress.succeeded++;
+            }
           } catch (error) {
             item.status = "failed";
             item.error = (error instanceof Error ? error.message : String(error)).slice(0, 1000);
@@ -611,7 +645,7 @@
       report.error = scanState.error;
       progress.finishedAt = new Date().toISOString();
       await save(report);
-      await statusUpdate({ state: "completed", message: `登録漏れ追加完了: 成功${progress.succeeded}件、失敗${progress.failed}件。 ${progress.stopReason}` });
+      await statusUpdate({ state: "completed", message: `登録漏れ追加完了: 成功${progress.succeeded}件、除外${progress.skipped}件、失敗${progress.failed}件。 ${progress.stopReason}` });
     } catch (error) {
       progress.state = error instanceof AccessChallengeError ? "blocked" : error instanceof TaskCancelledError ? "paused" : "error";
       progress.stopReason = error instanceof Error ? error.message : String(error);
@@ -647,6 +681,10 @@
     const report = await load();
     if (!report || report.version !== 1) return { ok: false, error: "先に登録漏れ照合を実行してください。" };
     if (message.type === "registration-audit:test-page") return await testFirstUnconfirmed(report);
+    if (["registration-audit:resume", "registration-audit:restart-partition"].includes(message.type) &&
+        report.partitions.some(part => policy.includesSoldOut(part.url))) {
+      return { ok: false, error: "旧版の照合は品切れも含みます。在庫ありのみ照合するには新規照合を開始してください。既存の結果からの追加は在庫を確認します。" };
+    }
     if (message.type === "registration-audit:resume") return { ok: startTask(() => runAudit(report)) };
     if (message.type === "registration-audit:restart-partition") {
       const part = report.partitions.find(p => !p.done && !p.skipped && (p.error || pendingPages(p).length)) || report.partitions.find(p => !p.done && !p.skipped);

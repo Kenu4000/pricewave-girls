@@ -15,7 +15,8 @@
     url.hash = "";
     for (const field of [...DATE_FIELDS, "page"]) url.searchParams.delete(field);
     // The official detailed-search form uses On to include sold-out products.
-    url.searchParams.set("inStock", "On");
+    // Remove even an explicitly supplied flag so the default excludes them.
+    url.searchParams.delete("inStock");
     url.searchParams.set("rankBy", "release_date(int):ascending");
     url.searchParams.sort();
     return url;
@@ -66,6 +67,10 @@
     return null;
   }
 
+  function includesSoldOut(url) {
+    try { return new URL(url).searchParams.get("inStock")?.toLowerCase() === "on"; } catch { return false; }
+  }
+
   function sameSearch(a, b) {
     try {
       const first = new URL(a), second = new URL(b);
@@ -78,7 +83,9 @@
       // The website may add ignorable UI flags. All source filters must survive.
       for (const key of keys) {
         if (["page", "searchbox", "ck"].includes(key)) continue;
-        if (first.searchParams.get(key) !== second.searchParams.get(key)) return false;
+        const a = first.searchParams.get(key), b = second.searchParams.get(key);
+        if (key === "inStock" && [a, b].every(value => value === null || value === "Off")) continue;
+        if (a !== b) return false;
       }
       return true;
     } catch { return false; }
@@ -168,8 +175,13 @@
     return result;
   }
 
+  function excludedTitle(title) {
+    return String(title || "").normalize("NFKC").match(/特典|スペシャル|体験版|CG|プロモーション|壁紙|パッチ/iu)?.[0] || null;
+  }
+
   function classify(card, registered, today, discoveryPolicy) {
     if (registered.has(card.id.toUpperCase())) return "registered";
+    if (excludedTitle(card.title)) return "excluded-title";
     if (discoveryPolicy.isConditionVariantTitle(card.title)) return "excluded-condition";
     const date = discoveryPolicy.normalizeReleaseDate(card.releaseDate);
     if (date && date > today) return "excluded-future";
@@ -189,7 +201,7 @@
     return result;
   }
 
-  const policy = { DEFAULT_SOURCE, normalizeSource, productId, buildPartitions, parseHit, sameSearch, pageNumber, planBatch, inspectPage, validatePage, classify, summarize };
+  const policy = { DEFAULT_SOURCE, normalizeSource, productId, buildPartitions, parseHit, includesSoldOut, sameSearch, pageNumber, planBatch, inspectPage, validatePage, excludedTitle, classify, summarize };
   globalObject.PricewaveRegistrationAuditPolicy = policy;
   if (typeof module !== "undefined" && module.exports) module.exports = policy;
 })(typeof globalThis === "undefined" ? self : globalThis);
