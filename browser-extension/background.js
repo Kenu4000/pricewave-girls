@@ -451,6 +451,7 @@ async function updateOneProduct(product, sessionId = null) {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ url: page.url, html: page.html, buyPageHtml, checkedAt, sessionId }),
+      ...(product.auditExpectedId ? { signal: AbortSignal.timeout(120_000) } : {}),
     });
   } finally {
     await chrome.tabs.remove(tab.id).catch(() => {});

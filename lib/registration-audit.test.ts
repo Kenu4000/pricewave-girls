@@ -75,7 +75,7 @@ test("照合は失敗ページを保存、再開して全件確認し、追加�
   let running: Promise<void> | null = null;
   let url = "";
   let failSecond = true;
-  let failImport = true;
+  let failImport = true, blockImport = false;
   class AccessChallengeError extends Error {}
   class TaskCancelledError extends Error {}
   const ctx = vm.createContext({
@@ -115,6 +115,7 @@ test("照合は失敗ページを保存、再開して全件確認し、追加�
     async updateOneProduct(product: { id: string; auditExpectedId: string }) {
       assert.equal(product.id, product.auditExpectedId);
       imported.push(product.id);
+      if (blockImport) throw new AccessChallengeError("アクセス確認");
       if (product.id === "GG1234" && failImport) throw new Error("取得失敗");
       registered.add(product.id);
     },
@@ -153,6 +154,23 @@ test("照合は失敗ページを保存、再開して全件確認し、追加�
   assert.deepEqual(imported, ["GG1234"]);
   report = await get();
   assert.equal(report.summary.failed, 1);
+  assert.equal(report.addProgress.state, "completed");
+  assert.equal(report.addProgress.failed, 1);
+  assert.equal(report.addProgress.lastError.id, "GG1234");
+  assert.match(report.addProgress.stopReason, /失敗分は再試行/);
+  blockImport = true;
+  // A blocked addition must retain the last scan status/error independently.
+  storage.registrationAuditReportV1.status = "partial";
+  storage.registrationAuditReportV1.error = "以前の照合エラー";
+  assert.equal((await audit.handle({ type: "registration-audit:add", limit: 0 })).ok, true);
+  await running;
+  report = await get();
+  assert.equal(report.status, "partial");
+  assert.equal(report.error, "以前の照合エラー");
+  assert.equal(report.addProgress.state, "blocked");
+  assert.match(report.addProgress.stopReason, /アクセス確認/);
+  assert.equal(report.addProgress.stopProduct, "GG1234");
+  blockImport = false;
   failImport = false;
   assert.equal((await audit.handle({ type: "registration-audit:add", limit: 0 })).ok, true);
   await running;
@@ -284,10 +302,20 @@ test("並列照合は1ページ目と中間ページの一部未確認を記録�
   assert.ok(report.records["1999401"]);
   failPage = false;
   const beforeResume = fetched.length;
+  // Simulate a checkpoint from a run interrupted with both old gaps and
+  // unvisited pages. Previous gaps must not delay first-pass coverage.
+  const saved = storage.registrationAuditReportV1;
+  const unfinished = saved.partitions[1];
+  const unreadUrl = new URL(unfinished.url);
+  unreadUrl.searchParams.set("page", "3");
+  Object.assign(unfinished, { pages: 2, rows: 4, scannedRows: 4, done: false,
+    nextUrl: unreadUrl.toString(), seenIds: unfinished.seenIds.slice(0,4) });
+  for (const id of ["2000301", "2000302", "2000401", "2000402"]) delete saved.records[id];
+
   assert.equal((await audit.handle({ type: "registration-audit:resume" })).ok, true);
   await running;
   report = await get();
-  assert.deepEqual(fetched.slice(beforeResume), ["1999/1", "1999/3"]);
+  assert.deepEqual(fetched.slice(beforeResume), ["2000/3", "2000/4", "1999/1", "1999/3"]);
   assert.equal(report.partitions[0].rows, 8);
   assert.equal(report.partitions[0].pages, 4);
   assert.ok(report.partitions[0].pageIssues.every((i: any) => i.resolved));
@@ -295,6 +323,15 @@ test("並列照合は1ページ目と中間ページの一部未確認を記録�
   assert.equal(report.summary.total, 18);
   assert.equal(report.summary.missing, 18);
   assert.equal(report.parallelTabs, 3);
+  assert.equal((await audit.handle({ type: "registration-audit:add", limit: 5 })).ok, true);
+  await running;
+  report = await get();
+  assert.equal(report.summary.added, 5);
+  assert.equal(report.summary.missing, 13);
+  assert.equal(report.status, "complete");
+  assert.equal(report.addProgress.attempted, 5);
+  assert.equal(report.addProgress.succeeded, 5);
+  assert.match(report.addProgress.stopReason, /上限5件/);
   assert.equal((await audit.handle({ type: "registration-audit:add", limit: 0 })).ok, true);
   await running;
   report = await get();
@@ -510,4 +547,28 @@ test("タイトルを囲む商品リンク・同じタイトルのリンクを�
   assert.equal(page.cards[3].linkDiagnostic.links[0].href, "https://www.suruga-ya.jp/product/detail（クエリあり）");
   assert.ok(!JSON.stringify(page.cards[3].linkDiagnostic).includes("SECRET"));
   assert.ok(!JSON.stringify(page.cards[3].linkDiagnostic).includes("111222333"));
+});
+
+
+test("8MiBを超える大規模照合結果を圧縮保存し旧形式も読み込める", async () => {
+  const ctx = vm.createContext({
+    importScripts() {}, TextEncoder, CompressionStream, DecompressionStream, Blob, Response, btoa, atob,
+  });
+  vm.runInContext(source, ctx);
+  const audit = ctx.PricewaveRegistrationAudit;
+  const legacy = { version: 1, status: "partial", records: { "1": { id: "1", title: "試験" } }, partitions: [] };
+  assert.deepEqual(await audit.decodeReport(legacy), legacy);
+  const large = { ...legacy, records: Object.fromEntries(Array.from({ length: 19000 }, (_, i) => {
+    const id = String(145000000 + i);
+    return [id, { id, title: "長い試験作品のタイトル".repeat(15), status: "missing", year: 2000, source: "年別照合" }];
+  })) };
+  assert.ok(Buffer.byteLength(JSON.stringify(large)) > 8 * 1024 * 1024);
+  const packed = await audit.encodeReport(large);
+  assert.equal(packed.encoding, "gzip-base64");
+  assert.ok(Buffer.byteLength(JSON.stringify(packed)) < 8 * 1024 * 1024);
+  const { storageInfo, ...decoded } = await audit.decodeReport(packed);
+  assert.equal(storageInfo.encoding, "gzip-base64");
+  assert.equal(JSON.stringify(decoded), JSON.stringify(large));
+  const repacked = await audit.encodeReport({ ...decoded, storageInfo });
+  assert.equal(repacked.rawBytes, packed.rawBytes);
 });

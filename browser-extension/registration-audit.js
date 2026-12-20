@@ -13,17 +13,55 @@
   }
   let active = false;
 
+  const MAX_STORED_BYTES = 8 * 1024 * 1024;
+  const COMPRESS_FROM_BYTES = 512 * 1024;
+
+  async function encodeReport(report) {
+    // Preserve the existing storage key and support the old plain JSON format.
+    // Compression avoids the 8 MiB raw JSON limit without new permissions.
+    const { storageInfo: _previousStorageInfo, ...persisted } = report;
+    const json = JSON.stringify(persisted);
+    const rawBytes = new TextEncoder().encode(json).length;
+    if (rawBytes >= COMPRESS_FROM_BYTES && typeof CompressionStream === "function") {
+      const bytes = new Uint8Array(await new Response(new Blob([json]).stream()
+        .pipeThrough(new CompressionStream("gzip"))).arrayBuffer());
+      let binary = "";
+      for (let offset = 0; offset < bytes.length; offset += 32768) {
+        binary += String.fromCharCode(...bytes.subarray(offset, offset + 32768));
+      }
+      const data = btoa(binary);
+      const packed = { encoding: "gzip-base64", rawBytes, data };
+      const storedBytes = JSON.stringify(packed).length;
+      if (storedBytes < rawBytes && storedBytes <= MAX_STORED_BYTES) return packed;
+    }
+    if (rawBytes > MAX_STORED_BYTES) {
+      throw new Error("照合データが保存上限に達しました。CSVを保存して範囲を分割してください。");
+    }
+    return persisted;
+  }
+
+  async function decodeReport(stored) {
+    if (!stored) return null;
+    if (stored.encoding !== "gzip-base64") return stored;
+    const bytes = Uint8Array.from(atob(stored.data), c => c.charCodeAt(0));
+    const json = await new Response(new Blob([bytes]).stream()
+      .pipeThrough(new DecompressionStream("gzip"))).text();
+    const report = JSON.parse(json);
+    report.storageInfo = {
+      encoding: stored.encoding, rawBytes: stored.rawBytes,
+      storedBytes: JSON.stringify(stored).length,
+    };
+    return report;
+  }
+
   async function load() {
-    return (await chrome.storage.local.get(KEY))[KEY] || null;
+    return await decodeReport((await chrome.storage.local.get(KEY))[KEY]);
   }
 
   async function save(report) {
     report.updatedAt = new Date().toISOString();
     report.summary = policy.summarize(report.records);
-    if (new TextEncoder().encode(JSON.stringify(report)).length > 8 * 1024 * 1024) {
-      throw new Error("照合データが保存上限に近づきました。CSVに出力し、年範囲や機種を分割してください。");
-    }
-    await chrome.storage.local.set({ [KEY]: report });
+    await chrome.storage.local.set({ [KEY]: await encodeReport(report) });
   }
 
   async function saveFailure(report) {
@@ -31,15 +69,23 @@
     catch (storageError) {
       const last = await load();
       if (!last) return;
-      last.status = "error";
-      last.error = storageError instanceof Error ? storageError.message : String(storageError);
+      const message = storageError instanceof Error ? storageError.message : String(storageError);
+      if (last.status === "adding" && report.addProgress?.stopReason) {
+        last.addProgress = { ...last.addProgress, state: "error", stopReason: "保存失敗: " + message, finishedAt: new Date().toISOString() };
+        last.status = report.status;
+        last.error = report.error;
+      } else {
+        last.status = "error";
+        last.error = message;
+      }
       await save(last).catch(() => {});
     }
   }
 
   async function registeredIds() {
     // Unique audit-specific endpoint avoids daily-crawl wrappers filtering /api/products.
-    const { result } = await requestLocal("/api/products/registration-ids");
+    const { result } = await requestLocal("/api/products/registration-ids",
+      typeof AbortSignal !== "undefined" && typeof AbortSignal.timeout === "function" ? { signal: AbortSignal.timeout(30_000) } : {});
     if (!Array.isArray(result?.ids) || !Number.isInteger(result.count) || result.count !== result.ids.length) {
       throw new Error("全登録商品の管理番号を取得できませんでした。ローカル版を最新版にしてください。");
     }
@@ -279,11 +325,14 @@
     updateCompletion(part);
   }
 
-  async function retryRecordedPages(report, registered, limit) {
-    // Snapshot the old gaps so a failure during this run never creates an
-    // endless retry loop. Later pages of each range keep their checkpoints.
-    const jobs = report.partitions.flatMap(part => part.skipped ? [] :
+  function recordedPageJobs(report) {
+    return report.partitions.flatMap(part => part.skipped ? [] :
       pendingPages(part).filter(issue => issue.advanced).map(issue => ({ part, issue })));
+  }
+
+  async function retryRecordedPages(report, registered, limit, jobs) {
+    // Only previously recorded gaps, not newly failed pages from this run.
+    jobs = jobs.filter(({part, issue}) => !part.skipped && !issue.resolved);
     for (let offset = 0; offset < jobs.length; offset += limit) {
       assertTaskContinues();
       const batch = jobs.slice(offset, offset + limit);
@@ -391,8 +440,9 @@
       await save(report);
       const registered = await registeredIds();
       reconcile(report, registered);
-      await retryRecordedPages(report, registered, limit);
+      const oldGaps = recordedPageJobs(report);
 
+      // Continue unread pages before spending time on old gaps.
       // Only structurally invalid pagination holds a range after one retry.
       // Pages with incomplete cards are logged and traversed normally.
       const held = new Set();
@@ -450,6 +500,7 @@
         if (failure) throw failure;
         if (report.partitions.some(p => p.nextUrl && !p.skipped && !held.has(p))) await sleep(BATCH_WAIT_MS);
       }
+      await retryRecordedPages(report, registered, limit, oldGaps);
       report.status = report.partitions.every(p => p.done) ? "complete" : "partial";
       const unresolved = report.partitions.reduce((n, p) => n + pendingPages(p).length, 0);
       report.error = unresolved || held.size ? `未確認ページ${unresolved}件、保留範囲${held.size}件。検証できた商品を保存しました。未確認ページ一覧から確認でき、「停止位置から再開」で再照合できます。` : null;
@@ -465,58 +516,101 @@
 
   async function addMissing(report, limit) {
     active = true;
-    const scanStatus = report.partitions.every(p => p.done) ? "complete" : "partial";
+    // Addition is independent of whether the scan stopped or completed.
+    // Do not lose its last error or pretend that an interrupted scan finished.
+    const scanState = report.status === "adding"
+      ? report.scanBeforeAdd || { status: "partial", error: null }
+      : { status: report.status === "scanning" ? "paused" : report.status, error: report.error };
+    report.scanBeforeAdd = scanState;
+    const progress = report.addProgress = {
+      state: "preparing", requestedLimit: limit, total: null, attempted: 0,
+      succeeded: 0, failed: 0, startedAt: new Date().toISOString(), batch: [],
+      lastProduct: null, lastError: null, stopReason: null,
+    };
+    report.status = "adding";
+    report.error = null;
+    let statusQueue = Promise.resolve();
+    const statusUpdate = patch => {
+      statusQueue = statusQueue.then(() => setStatus(patch)).catch(() => {});
+      return statusQueue;
+    };
     try {
-      await setStatus({ state: "running", current: 0, total: 0, succeeded: 0, failed: 0, message: "登録漏れ追加: 最新の管理番号を照合中" });
+      await statusUpdate({ state: "running", current: 0, total: 0, succeeded: 0, failed: 0, message: "登録漏れ追加: 最新の管理番号を照合中" });
+      await save(report);
       const registered = await registeredIds();
       reconcile(report, registered);
       const all = Object.values(report.records).filter(item => ["missing", "failed"].includes(item.status))
-        .sort((a, b) => (a.year ?? 9999) - (b.year ?? 9999) || a.id.localeCompare(b.id));
+        .sort((a, b) => Number(a.status === "failed") - Number(b.status === "failed") ||
+          (a.year ?? 9999) - (b.year ?? 9999) || a.id.localeCompare(b.id));
       const selected = limit === 0 ? all : all.slice(0, limit);
-      report.status = "adding";
-      report.error = null;
       const parallel = await parallelTabs();
       report.parallelTabs = parallel;
+      progress.total = selected.length;
+      progress.state = "running";
+      progress.availableAtStart = all.length;
+      const announce = () => statusUpdate({
+        state: "running", current: progress.attempted, total: selected.length,
+        succeeded: progress.succeeded, failed: progress.failed,
+        message: `登録漏れ追加: ${progress.attempted}/${selected.length}件（成功${progress.succeeded} / 失敗${progress.failed}、最大${parallel}タブ）`,
+      });
       await save(report);
-      let succeeded = 0, failed = 0;
-      await setStatus({ total: selected.length });
+      await announce();
       for (let offset = 0; offset < selected.length; offset += parallel) {
         assertTaskContinues();
         const items = selected.slice(offset, offset + parallel);
-        // Each API import commits independently. Avoid concurrent mutation of
-        // the saved report; apply outcomes together after all tabs finish.
-        const outcomes = await Promise.allSettled(items.map(item =>
-          updateOneProduct({ id: item.id, auditExpectedId: item.id, url: "https://www.suruga-ya.jp/product/detail/" + item.id })
-        ));
+        progress.batch = items.map(item => item.id);
+        await save(report);
         let stopError = null;
-        for (let i = 0; i < items.length; i++) {
-          const item = items[i], outcome = outcomes[i];
-          if (outcome.status === "fulfilled") {
+        let stopProduct = null;
+        // The local import commits independently. Display each actual result
+        // as soon as it finishes, while saving a durable batch checkpoint.
+        await Promise.allSettled(items.map(async item => {
+          try {
+            await updateOneProduct({id: item.id, auditExpectedId: item.id, url: "https://www.suruga-ya.jp/product/detail/" + item.id});
             item.status = "added";
             item.error = null;
-            succeeded++;
-          } else {
-            const error = outcome.reason;
+            progress.succeeded++;
+          } catch (error) {
             item.status = "failed";
-            item.error = error instanceof Error ? error.message : String(error);
-            failed++;
-            if (error instanceof AccessChallengeError || error instanceof TaskCancelledError) stopError = error;
+            item.error = (error instanceof Error ? error.message : String(error)).slice(0, 1000);
+            progress.failed++;
+            progress.lastError = { id: item.id, message: item.error };
+            if ((error instanceof AccessChallengeError || error instanceof TaskCancelledError) &&
+                !(stopError instanceof AccessChallengeError)) {
+              stopError = error;
+              stopProduct = item.id;
+            }
+          } finally {
+            progress.attempted++;
+            progress.lastProduct = item.id;
+            await announce();
           }
-        }
+        }));
+        progress.batch = [];
+        if (stopError) progress.stopProduct = stopProduct;
         await save(report);
-        await setStatus({ current: succeeded + failed, succeeded, failed, message: `登録漏れ追加: 成功${succeeded}件 / 失敗${failed}件（最大${parallel}タブ）` });
         if (stopError) throw stopError;
+        assertTaskContinues();
         if (offset + items.length < selected.length) await sleep(BATCH_WAIT_MS);
       }
       reconcile(report, await registeredIds());
-      report.status = scanStatus;
+      progress.state = "completed";
+      progress.stopReason = selected.length < all.length
+        ? `指定された追加上限${limit}件に達しました。`
+        : progress.failed ? "今回の対象をすべて処理しました。失敗分は再試行できます。" : "今回の対象をすべて処理しました。";
+      report.status = scanState.status;
+      report.error = scanState.error;
+      progress.finishedAt = new Date().toISOString();
       await save(report);
-      await setStatus({ state: "completed", message: `登録漏れ追加完了: 成功${succeeded}件、失敗${failed}件` });
+      await statusUpdate({ state: "completed", message: `登録漏れ追加完了: 成功${progress.succeeded}件、失敗${progress.failed}件。 ${progress.stopReason}` });
     } catch (error) {
-      report.status = scanStatus;
-      report.error = error instanceof Error ? error.message : String(error);
+      progress.state = error instanceof AccessChallengeError ? "blocked" : error instanceof TaskCancelledError ? "paused" : "error";
+      progress.stopReason = error instanceof Error ? error.message : String(error);
+      progress.finishedAt = new Date().toISOString();
+      report.status = scanState.status;
+      report.error = scanState.error;
       await saveFailure(report);
-      await setStatus({ state: error instanceof AccessChallengeError ? "blocked" : error instanceof TaskCancelledError ? "cancelled" : "error", message: report.error });
+      await statusUpdate({ state: progress.state === "blocked" ? "blocked" : progress.state === "paused" ? "cancelled" : "error", message: progress.stopReason });
     } finally { active = false; }
   }
 
@@ -530,7 +624,10 @@
   }
 
   async function handle(message) {
-    if (message.type === "registration-audit:get") return { ok: true, report: await load(), active, busy: Boolean(currentRun) };
+    if (message.type === "registration-audit:get") return {
+      ok: true, report: await load(), active, busy: Boolean(currentRun),
+      taskStatus: typeof getStatus === "function" ? await getStatus() : null,
+    };
     if (currentRun) return { ok: false, error: "巡回・自動追加・照合のいずれかが実行中です。" };
     if (message.type === "registration-audit:start") {
       if (message.confirmReplace !== true && await load()) return { ok: false, error: "前回結果を上書きする確認が必要です。" };
@@ -567,5 +664,5 @@
     return { ok: false, error: "不明な照合操作です。" };
   }
 
-  globalThis.PricewaveRegistrationAudit = { handle, extractPage };
+  globalThis.PricewaveRegistrationAudit = { handle, extractPage, encodeReport, decodeReport };
 })();
