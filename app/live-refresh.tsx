@@ -30,9 +30,15 @@ export function LiveRefresh() {
     let refreshTimer: ReturnType<typeof setTimeout> | null = null;
     let connectedOnce = false;
 
-    const refresh = () => {
+    const refresh = (expectedPathname?: string) => {
       if (refreshTimer) clearTimeout(refreshTimer);
-      refreshTimer = setTimeout(() => router.refresh(), 250);
+      refreshTimer = setTimeout(() => {
+        refreshTimer = null;
+        // A detail-only refresh must not reorder the list after navigation.
+        if (!expectedPathname || window.location.pathname === expectedPathname) {
+          router.refresh();
+        }
+      }, 250);
     };
 
     const finishIfDrained = (sessionId: string) => {
@@ -45,9 +51,9 @@ export function LiveRefresh() {
         return;
       }
 
-      // 各商品の保存時点で products-changed が発火しており、一覧はすでに最新化される。
-      // 取込完了時に追加の再読込を行うと、更新中に見えていた並びを
-      // サーバー描画結果で丸ごと置き換えてしまうため、完了時はセッション整理だけ行う。
+      // 一覧は products-batch の商品プレビューで更新する。
+      // 取込完了時に一覧を再読込すると表示順が上書きされるため、
+      // 完了時はセッション整理のみ行う。詳細ページは該当商品の保存通知で更新する。
       finishedSessionsRef.current.delete(sessionId);
     };
 
@@ -73,6 +79,14 @@ export function LiveRefresh() {
     const receiveBatch = (message: MessageEvent<string>) => {
       try {
         const batch = JSON.parse(message.data) as BatchEvent;
+        // Automatic imports deliberately emit products-batch instead of
+        // products-changed. Detail pages read JAN/price history from the
+        // server, not from list previews; refresh only the matching detail.
+        const pathname = window.location.pathname;
+        if (batch.products.some((product) => pathname === `/products/${product.id}` ||
+          pathname === `/products/${product.id}/`)) {
+          refresh(pathname);
+        }
         queueRef.current.push(
           ...batch.products.map((product) => ({
             sessionId: batch.sessionId,
@@ -95,7 +109,7 @@ export function LiveRefresh() {
       }
     };
 
-    events.addEventListener("products-changed", refresh);
+    events.addEventListener("products-changed", () => refresh());
     events.addEventListener("products-batch", receiveBatch as EventListener);
     events.addEventListener("products-import-finished", receiveFinished as EventListener);
     events.addEventListener("open", () => {
