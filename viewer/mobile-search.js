@@ -33,6 +33,7 @@
   state.saleBand = state.saleBand || '';
   state.buyBand = state.buyBand || '';
   state.stock = state.stock || '';
+  state.downloadLink = state.downloadLink || '';
   state.conditionTitle = state.conditionTitle || '';
 
   let detailSearchEntries = [];
@@ -173,6 +174,17 @@
     return product.stockStatus === state.stock;
   }
 
+  function matchesDownloadLink(product) {
+    // Legacy summaries have no status; treat them as unknown, not confirmed
+    // no-download titles. A single summary field avoids fetching each detail.
+    const status = product.downloadLinkStatus;
+    if (state.downloadLink === 'listed') return status === 'listed';
+    if (state.downloadLink === 'not_listed') return status === 'not_listed';
+    if (state.downloadLink === 'no_link') return status !== 'listed';
+    if (state.downloadLink === 'unknown') return status !== 'listed' && status !== 'not_listed';
+    return true;
+  }
+
   function matchesConditionTitle(product) {
     if (state.conditionTitle !== 'exclude') return true;
     return product.conditionRank !== 'B' && !product.condition;
@@ -306,6 +318,7 @@
       if (!matchesPriceBand(product.latestSalePrice, state.saleBand)) return false;
       if (!matchesPriceBand(product.latestBuyPrice, state.buyBand)) return false;
       if (!matchesStock(product)) return false;
+      if (!matchesDownloadLink(product)) return false;
       if (!matchesConditionTitle(product)) return false;
       return true;
     });
@@ -362,7 +375,7 @@
   }
 
   function advancedFiltersActive() {
-    return Boolean(state.brand || state.os || state.illustrator || state.scenario || state.voiceActor || state.releaseYear || state.saleBand || state.buyBand || state.stock || state.conditionTitle);
+    return Boolean(state.brand || state.os || state.illustrator || state.scenario || state.voiceActor || state.releaseYear || state.saleBand || state.buyBand || state.stock || state.downloadLink || state.conditionTitle);
   }
 
   function bindStandardPager(results) {
@@ -406,6 +419,7 @@
     state.saleBand = document.querySelector('#filter-sale-band')?.value || '';
     state.buyBand = document.querySelector('#filter-buy-band')?.value || '';
     state.stock = document.querySelector('#filter-stock')?.value || '';
+    state.downloadLink = document.querySelector('#filter-download-link')?.value || '';
     state.conditionTitle = document.querySelector('#filter-condition-title')?.value || '';
   }
 
@@ -422,6 +436,7 @@
     state.saleBand = '';
     state.buyBand = '';
     state.stock = '';
+    state.downloadLink = '';
     state.conditionTitle = '';
     state.crawlInterval = '';
     state.page = 1;
@@ -471,6 +486,7 @@
             <label class="filter-field"><span>販売価格帯</span><select class="select" id="filter-sale-band">${priceBandOptions(state.saleBand)}</select></label>
             <label class="filter-field"><span>買取価格帯</span><select class="select" id="filter-buy-band">${priceBandOptions(state.buyBand)}</select></label>
             <label class="filter-field"><span>在庫状態</span><select class="select" id="filter-stock"><option value="" ${state.stock ? '' : 'selected'}>すべて</option><option value="in_stock" ${state.stock === 'in_stock' ? 'selected' : ''}>在庫あり</option><option value="out_of_stock" ${state.stock === 'out_of_stock' ? 'selected' : ''}>在庫なし</option><option value="unknown" ${state.stock === 'unknown' ? 'selected' : ''}>在庫不明</option></select></label>
+            <label class="filter-field"><span>DL版リンク</span><select class="select" id="filter-download-link"><option value="" ${state.downloadLink ? '' : 'selected'}>すべて</option><option value="no_link" ${state.downloadLink === 'no_link' ? 'selected' : ''}>リンクなし（全件）</option><option value="not_listed" ${state.downloadLink === 'not_listed' ? 'selected' : ''}>リンクなし（照合済み）</option><option value="listed" ${state.downloadLink === 'listed' ? 'selected' : ''}>リンクあり</option><option value="unknown" ${state.downloadLink === 'unknown' ? 'selected' : ''}>未照合・判定不能</option></select><small>批評空間の登録情報・販売状況は未確認</small></label>
             <label class="filter-field"><span>タイトルの状態表記</span><select class="select" id="filter-condition-title"><option value="" ${state.conditionTitle ? '' : 'selected'}>すべて</option><option value="exclude" ${state.conditionTitle === 'exclude' ? 'selected' : ''}>「(状態：...)」付き商品を除外</option></select></label>
           </div>
         </details>
