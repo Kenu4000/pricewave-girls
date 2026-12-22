@@ -9,3 +9,7 @@ export function storefronts(row:CatalogRow):StoreLink[];
 export function buildIndex(rows:CatalogRow[]):Map<string,CatalogRow[]>;
 export function matchEdition(product:ProductIdentity,index:Map<string,CatalogRow[]>,checkedAt:string):DownloadEdition;
 export function snapshotEntry(snapshot:DownloadSnapshot|null,product:ProductIdentity):DownloadEdition|null;
+export type DownloadLinkStatus = "listed" | "not_listed" | "unknown";
+export type DownloadLinkFilter = "" | "listed" | "no_link" | "not_listed" | "unknown";
+export function downloadLinkStatus(entry:DownloadEdition|null):DownloadLinkStatus;
+export function matchesDownloadLinkFilter(status:DownloadLinkStatus,filter:DownloadLinkFilter):boolean;

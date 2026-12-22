@@ -1,6 +1,6 @@
 import { detailsWithStoredIdentifiers, storedJanCode } from "@/lib/jan-code";
 import { readDownloadSnapshot } from "@/lib/download-edition-snapshot";
-import { snapshotEntry } from "@/lib/download-editions.mjs";
+import { downloadLinkStatus, snapshotEntry } from "@/lib/download-editions.mjs";
 import { PrismaClient } from "@prisma/client";
 import { exportRelatedProductShards, buildRelatedCardShards } from "@/lib/related-products";
 import { cp, mkdir, rm, writeFile } from "node:fs/promises";
@@ -123,6 +123,7 @@ async function main() {
     }
   }
 
+  const downloadSnapshot = await readDownloadSnapshot();
   const summaries = products.map((product) => {
     const latestChange = latestChangeByProduct.get(product.id);
     return {
@@ -134,6 +135,7 @@ async function main() {
       releaseDate: product.releaseDate,
       listPrice: product.listPrice,
       janCode: storedJanCode(product),
+      downloadLinkStatus: downloadLinkStatus(snapshotEntry(downloadSnapshot, product)),
       modelNumber: product.modelNumber,
       crawlIntervalDays: product.crawlIntervalDays,
       latestSalePrice: product.latestSalePrice,
@@ -239,7 +241,6 @@ async function main() {
     }),
   ]);
 
-  const downloadSnapshot = await readDownloadSnapshot();
   for (const product of products) {
     const otherShopSnapshot = await readOtherShopSnapshotData(product.surugayaUrl);
     await writeFile(

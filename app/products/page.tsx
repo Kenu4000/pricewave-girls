@@ -1,4 +1,6 @@
 import type { Prisma } from "@prisma/client";
+import { readDownloadSnapshot } from "@/lib/download-edition-snapshot";
+import { downloadLinkStatus, matchesDownloadLinkFilter, snapshotEntry, type DownloadLinkFilter } from "@/lib/download-editions.mjs";
 import Link from "next/link";
 import { ProductGrid } from "@/components/ProductGrid";
 import { ProductListCount } from "@/components/ProductListCount";
@@ -41,6 +43,13 @@ const STOCK_OPTIONS = [
   { value: "out_of_stock", label: "在庫なし" },
   { value: "unknown", label: "在庫不明" },
 ] as const;
+const DOWNLOAD_LINK_OPTIONS = [
+  { value: "", label: "すべて" },
+  { value: "no_link", label: "リンクなし（全件）" },
+  { value: "not_listed", label: "リンクなし（照合済み）" },
+  { value: "listed", label: "リンクあり" },
+  { value: "unknown", label: "未照合・判定不能" },
+] as const;
 const CRAWL_INTERVAL_OPTIONS = [
   { value: "", label: "すべて", tone: "all" },
   { value: "1", label: "1日", tone: "one" },
@@ -70,6 +79,7 @@ type ProductFilters = {
   saleBand: string;
   buyBand: string;
   stock: StockFilter;
+  downloadLink: DownloadLinkFilter;
   crawlInterval: CrawlIntervalFilter;
   conditionTitle: ConditionTitleFilter;
   detailLabel: string;
@@ -150,6 +160,10 @@ function parseStock(value: string | undefined): StockFilter {
     : "";
 }
 
+function parseDownloadLink(value: string | undefined): DownloadLinkFilter {
+  return DOWNLOAD_LINK_OPTIONS.some((option) => option.value === value) ? value as DownloadLinkFilter : "";
+}
+
 function parseCrawlInterval(value: string | undefined): CrawlIntervalFilter {
   return CRAWL_INTERVAL_OPTIONS.some((option) => option.value === value)
     ? (value as CrawlIntervalFilter)
@@ -172,6 +186,7 @@ function parseFilters(query: Record<string, string | string[] | undefined>): Pro
     saleBand: parsePriceBand(firstValue(query.saleBand)),
     buyBand: parsePriceBand(firstValue(query.buyBand)),
     stock: parseStock(firstValue(query.stock)),
+    downloadLink: parseDownloadLink(firstValue(query.downloadLink)),
     crawlInterval: parseCrawlInterval(firstValue(query.crawlInterval)),
     conditionTitle: parseConditionTitle(firstValue(query.conditionTitle)),
     detailLabel: parseText(firstValue(query.detailLabel), 30),
@@ -207,9 +222,11 @@ function buildProductWhere(
   filters: ProductFilters,
   catalog: ProductFilterCatalog,
   conditionTitleAllowedIds: number[],
+  downloadLinkCondition: Prisma.ProductWhereInput | null,
 ): Prisma.ProductWhereInput {
   const conditions: Prisma.ProductWhereInput[] = [];
 
+  if (downloadLinkCondition) conditions.push(downloadLinkCondition);
   if (filters.name) {
     conditions.push({ title: { contains: filters.name } });
   }
@@ -437,7 +454,19 @@ export default async function ProductsPage({ searchParams }: { searchParams: Sea
   });
   const filterCatalog = buildProductFilterCatalog(filterSourceProducts);
   const conditionTitleAllowedIds = conditionUnannotatedProductIds(filterSourceProducts);
-  const where = buildProductWhere(filters, filterCatalog, conditionTitleAllowedIds);
+  let downloadLinkCondition: Prisma.ProductWhereInput | null = null;
+  if (filters.downloadLink) {
+    const snapshot = await readDownloadSnapshot();
+    // For negative searches use the complement, keeping the usual
+    // "no link" query small even when most products lack a DL link.
+    const exclude = filters.downloadLink === "no_link" || filters.downloadLink === "unknown";
+    const ids = filterSourceProducts.filter((product) => {
+      const matches = matchesDownloadLinkFilter(downloadLinkStatus(snapshotEntry(snapshot, product)), filters.downloadLink);
+      return exclude ? !matches : matches;
+    }).map((product) => product.id);
+    downloadLinkCondition = { id: exclude ? { notIn: ids } : { in: ids } };
+  }
+  const where = buildProductWhere(filters, filterCatalog, conditionTitleAllowedIds, downloadLinkCondition);
   const filtersActive = hasActiveFilters(filters);
   const totalProducts = await prisma.product.count({ where });
   const allProducts = filterSourceProducts.length;
@@ -475,6 +504,7 @@ export default async function ProductsPage({ searchParams }: { searchParams: Sea
     filters.saleBand,
     filters.buyBand,
     filters.stock,
+    filters.downloadLink,
     filters.conditionTitle,
     filters.detailLabel,
     filters.detailValue,
@@ -672,6 +702,15 @@ export default async function ProductsPage({ searchParams }: { searchParams: Sea
                   </option>
                 ))}
               </select>
+            </label>
+            <label className="filter-field">
+              <span>DL版リンク</span>
+              <select className="select" defaultValue={filters.downloadLink} name="downloadLink">
+                {DOWNLOAD_LINK_OPTIONS.map((option) => (
+                  <option key={option.value} value={option.value}>{option.label}</option>
+                ))}
+              </select>
+              <small>批評空間の登録情報・販売状況は未確認</small>
             </label>
             <label className="filter-field">
               <span>タイトルの状態表記</span>
