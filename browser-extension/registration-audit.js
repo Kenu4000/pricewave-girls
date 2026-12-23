@@ -223,9 +223,9 @@
     let keepTab = false;
     try {
       await waitForTabComplete(tab.id);
-      await sleep(2500);
       let page;
-      for (let attempt = 0; attempt < 2; attempt++) {
+      const retryDelays = [500, 1_000, 2_500];
+      for (let attempt = 0; attempt <= retryDelays.length; attempt++) {
         assertTaskContinues();
         const [injection] = await chrome.scripting.executeScript({ target: { tabId: tab.id }, func: extractPage, args: [captureLinks] });
         page = injection?.result;
@@ -234,9 +234,9 @@
         const hit = policy.parseHit(page.hit);
         const incomplete = !hit || page.cards?.length !== (hit.total ? hit.last - hit.first + 1 : 0) ||
           page.cards.some(card => !policy.productId(card.url, page.url) || !String(card.title || "").trim());
-        if (!incomplete || attempt === 1) break;
+        if (!incomplete || attempt === retryDelays.length) break;
         // Allow delayed normal DOM rendering without requesting another page.
-        await sleep(1500);
+        await sleep(retryDelays[attempt]);
       }
       return page;
     } catch (error) {

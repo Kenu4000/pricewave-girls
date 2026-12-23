@@ -21,6 +21,8 @@
           const terminalStates = new Set(["ready", "error", "not_applicable"]);
 
           while (Date.now() < deadline) {
+            if (/^(Just a moment|Attention Required|Access Denied|403 Forbidden|429 Too Many Requests)/i.test(document.title.trim()) ||
+                document.querySelector("#challenge-running, #cf-challenge-running, form#challenge-form")) return;
             const marker = document.getElementById(elementId);
             if (marker && terminalStates.has(marker.dataset.state || "")) return;
             await new Promise((resolve) => setTimeout(resolve, pollIntervalMs));
