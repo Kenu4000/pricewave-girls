@@ -31,6 +31,6 @@ test("Service Workerは待機ラッパーを既存処理より先に読み込む
     serviceWorker,
     /^importScripts\("snapshot-readiness-wrapper\.js", "fast-site-mode-wrapper\.js"\);/u,
   );
-  assert.equal(manifest.version, "0.14.2");
+  assert.equal(manifest.version, "0.14.3");
   assert.equal(manifest.background?.service_worker, "service-worker.js");
 });

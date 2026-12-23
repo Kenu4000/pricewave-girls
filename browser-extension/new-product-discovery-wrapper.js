@@ -188,6 +188,8 @@
     const containsSearchResult = (results ?? []).some(
       (result) =>
         Array.isArray(result?.result?.productUrls) &&
+        !result.result.needsReadRetry && !result.result.isAccessChallenge &&
+        !result.result.searchIncomplete &&
         Object.prototype.hasOwnProperty.call(result.result, "nextUrl"),
     );
     if (!containsSearchResult || !Number.isInteger(injection?.target?.tabId)) {
