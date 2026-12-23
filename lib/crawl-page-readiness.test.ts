@@ -25,8 +25,15 @@ function setup(initial: { text?: string; title?: string; hit?: string; links?: s
       })) : [];
     },
   };
-  const context = vm.createContext({
+  // Simulate a hidden document: no page timer may be used, since timers
+  // can be throttled. The extension worker has its own independent timer.
+  const documentContext = vm.createContext({
     document: doc, window: { location: { href: url } }, URL, Date,
+    setTimeout() { throw new Error("非表示タブ内の追加待機は禁止"); },
+  });
+  let reads = 0;
+  const context = vm.createContext({
+    URL, Date,
     setTimeout(callback: () => void, ms: number) {
       waits.push(ms);
       onPoll?.(state, waits.length);
@@ -37,12 +44,16 @@ function setup(initial: { text?: string; title?: string; hit?: string; links?: s
     chrome: {
       runtime: { onInstalled: listeners, onStartup: listeners, onMessage: listeners },
       alarms: { onAlarm: listeners },
-      scripting: { async executeScript({ func }: { func: () => unknown }) { return [{ result: await func() }]; } },
+      scripting: { async executeScript({ func, args = [] }: { func: (...args: any[]) => unknown; args?: unknown[] }) {
+        reads++;
+        const injected = vm.runInContext("(" + func.toString() + ")", documentContext);
+        return [{ result: await injected(...args) }];
+      } },
     },
   });
   vm.runInContext(source, context);
   vm.runInContext("waitForTabComplete = async () => {};", context);
-  return { waits, run: (fn: string): Promise<any> => vm.runInContext(fn + "(1)", context) };
+  return { waits, get reads() { return reads; }, run: (fn: string): Promise<any> => vm.runInContext(fn + "(1)", context) };
 }
 
 const price = "中古 1,500円 (税込) 商品詳細情報 管理番号 145000001";
@@ -54,18 +65,13 @@ test("通常の価格・在庫切れページは読込完了後の固定待機�
   }
 });
 
-test("在庫あり表示だけで価格が遅い場合は短く再確認してからHTMLを取得する", async () => {
-  const mock = setup({ text: "在庫あり 商品詳細情報 管理番号 145000001" }, (state, n) => {
-    if (n === 2) state.text = price;
-  });
-  assert.match((await mock.run("readProductPage")).html, /1,500/u);
-  assert.deepEqual(mock.waits, [250, 250]);
-});
-
-test("特殊な商品ページは最大2.5秒後に既存のHTML解析に渡す", async () => {
-  const mock = setup({ text: "特殊な商品ページ" });
-  assert.match((await mock.run("readProductPage")).html, /特殊/u);
-  assert.equal(mock.waits.reduce((a, b) => a + b, 0), 2500);
+test("価格・管理番号が未掲載の特殊な商品も追加の待機や再読込なしで既存解析に渡す", async () => {
+  for (const text of ["在庫あり 商品詳細情報 管理番号 145000001", "特殊な商品ページ"]) {
+    const mock = setup({ text });
+    assert.ok((await mock.run("readProductPage")).html.includes(text));
+    assert.deepEqual(mock.waits, []);
+    assert.equal(mock.reads, 1);
+  }
 });
 
 test("アクセス確認画面は価格を待たず停止する", async () => {
@@ -90,7 +96,8 @@ test("検索結果とページ送りが揃っていれば即時取得し、遅�
   const page = await delayed.run("readSearchPage");
   assert.deepEqual(Array.from(page.productUrls), [first, second]);
   assert.equal(page.nextUrl, next);
-  assert.deepEqual(delayed.waits, [250]);
+  assert.deepEqual(delayed.waits, [400]);
+  assert.equal(delayed.reads, 2);
 });
 
 test("検索0件の表示はすぐ終了し、未確認の空ページは0件と区別する", async () => {
@@ -99,13 +106,22 @@ test("検索0件の表示はすぐ終了し、未確認の空ページは0件と
   assert.deepEqual(empty.waits, []);
   const unknown = setup({});
   await assert.rejects(unknown.run("readSearchPage"), /読み込みが不完全/u);
-  assert.equal(unknown.waits.reduce((a, b) => a + b, 0), 2500);
+  assert.deepEqual(unknown.waits, [400]);
+  assert.equal(unknown.reads, 2);
+});
+
+test("件数表示が異なる通常の非空検索結果はそのまま即時取得する", async () => {
+  const mock = setup({ links: [first, next] });
+  assert.deepEqual(Array.from((await mock.run("readSearchPage")).productUrls), [first]);
+  assert.deepEqual(mock.waits, []);
+  assert.equal(mock.reads, 1);
 });
 
 test("登録漏れ照合と旧人気順取得にも無条件の2.5秒待機を残さず、1秒間隔を維持する", () => {
   const audit = readFileSync(new URL("../browser-extension/registration-audit.js", import.meta.url), "utf8");
   const safe = readFileSync(new URL("../browser-extension/safe-background.js", import.meta.url), "utf8");
   assert.doesNotMatch(source, /await sleep\(2_500\)/);
+  assert.doesNotMatch(source, /setTimeout\(resolve, 250\)/);
   assert.doesNotMatch(audit, /await sleep\(2500\)/);
   assert.match(audit, /if \(!incomplete \|\| attempt === retryDelays.length\) break;[\s\S]*?await sleep\(retryDelays\[attempt\]\)/);
   assert.doesNotMatch(safe, /POPULAR_PAGE_SETTLE_MS/);

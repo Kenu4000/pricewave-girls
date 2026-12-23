@@ -121,3 +121,51 @@ test("安全巡回ラッパーは商品HTML内の429では停止せず、実際�
   snapshot = { title: "503 Service Unavailable" };
   await assert.rejects(read(), /一時的なサーバーエラー.*503/);
 });
+
+test("検索の初回不足スナップショットは発売日順の集計・ページ順待機に渡さず、再確認後に一度だけ集計する", async () => {
+  const listeners: Array<(message: any) => void> = [];
+  let raw: Record<string, unknown> = {};
+  let extractionCalls = 0;
+  let decisions = 0;
+  const url = "https://www.suruga-ya.jp/product/detail/145000001";
+  const context = vm.createContext({
+    URL, Headers, Response, setTimeout, clearTimeout, Date,
+    importScripts() {},
+    fetch: async () => new Response(JSON.stringify({ products: [] }), { status: 200 }),
+    PricewaveNewProductDiscoveryPolicy: {
+      isReleaseDiscoveryUrl: () => true,
+      localDateKey: () => "2026-12-24",
+      productIdFromUrl: () => null,
+      selectReleaseDiscoveryProducts(products: any[]) {
+        decisions++;
+        return { products, skippedFuture: 0, skippedMissingDate: 0, duplicateCount: 0 };
+      },
+    },
+    chrome: {
+      runtime: { onMessage: { addListener(fn: (message: any) => void) { listeners.push(fn); } } },
+      storage: { local: { async set() {} }, onChanged: { addListener() {} } },
+      tabs: { async get() { return { url: "https://www.suruga-ya.jp/search?page=1" }; } },
+      scripting: {
+        async executeScript(injection: { func?: { name?: string } }) {
+          if (injection.func?.name === "extractReleaseOrderedProductsFromDocument") {
+            extractionCalls++;
+            return [{ result: [{ url, releaseDate: "2000-01-01" }] }];
+          }
+          return [{ result: { ...raw } }];
+        },
+      },
+    },
+  });
+  vm.runInContext(extensionSource("new-product-discovery-wrapper.js"), context);
+  listeners[0]({ type: "auto-add:start", sourceUrl: "https://www.suruga-ya.jp/search?page=1" });
+  await vm.runInContext('fetch("http://localhost:3000/api/products")', context);
+  const read = () => vm.runInContext("chrome.scripting.executeScript({ target: { tabId: 1 } })", context);
+  raw = { productUrls: [], nextUrl: null, needsReadRetry: true, searchIncomplete: true };
+  await read();
+  assert.equal(extractionCalls, 0);
+  assert.equal(decisions, 0);
+  raw = { productUrls: [url], nextUrl: null, needsReadRetry: false, searchIncomplete: false };
+  assert.deepEqual(Array.from((await read())[0].result.productUrls), [url]);
+  assert.equal(extractionCalls, 1);
+  assert.equal(decisions, 1);
+});

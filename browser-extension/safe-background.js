@@ -150,11 +150,7 @@ async function readPopularProductUrls(pageUrl) {
   let keepTab = false;
   try {
     await waitForManagedTabComplete(tab.id);
-    const [injection] = await chrome.scripting.executeScript({
-      target: { tabId: tab.id },
-      func: extractSearchPageFromDocument,
-    });
-    const page = injection?.result;
+    const page = await readSearchPageSnapshot(tab.id);
     if (page?.isAccessChallenge) throw new AccessChallengeError("人気順ページでアクセス確認を検出しました。");
     if (!page || page.searchIncomplete) throw new Error("人気順ページの検索結果を読み取れませんでした。");
     return Array.isArray(page.productUrls) ? page.productUrls : [];

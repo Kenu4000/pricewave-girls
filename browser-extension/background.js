@@ -210,43 +210,21 @@ function waitForTabComplete(tabId) {
 
 async function readProductPage(tabId) {
   await waitForTabComplete(tabId);
+  // The complete event and the existing other-shop readiness wrapper are
+  // sufficient for the normal capture. A timer inside a hidden tab can be
+  // throttled to seconds per tick, so do not poll for price/stock text here.
   const [injection] = await chrome.scripting.executeScript({
     target: { tabId },
-    // The outer HTML is still captured once, after the existing other-shop
-    // readiness wrapper has finished. Only wait for delayed product data.
-    func: async () => {
-      function isAccessChallenge() {
-        return /^(Just a moment|Attention Required|Access Denied|403 Forbidden|429 Too Many Requests)/i.test(document.title.trim()) ||
-          Boolean(document.querySelector("#challenge-running, #cf-challenge-running, form#challenge-form"));
-      }
-
-      function productReady() {
-        const heading = document.querySelector("h1, .item-detail-title, .product-title");
-        const text = (document.body?.innerText || "").replace(/\s+/gu, " ");
-        const primary = text.split("その他の状態を選ぶ", 1)[0];
-        const hasPrice = /(?:中古|新品|予約).{0,160}?[0-9０-９][0-9０-９,，]*\s*円\s*[（(]税込[）)]/u.test(primary);
-        const soldOut = /品切れ中|在庫なし|売り切れ|売切れ|販売不可|入荷待ち/u.test(primary);
-        return Boolean(heading?.textContent?.trim()) &&
-          /商品詳細情報|商品の詳細/u.test(text) && /管理番号/u.test(text) &&
-          (hasPrice || soldOut);
-      }
-
-      // Normal pages return on the first check. Keep a bounded fallback for
-      // unusual/late-rendered pages; the existing parser remains authoritative.
-      for (let attempt = 0; attempt < 10; attempt++) {
-        if (isAccessChallenge() || productReady()) break;
-        await new Promise(resolve => setTimeout(resolve, 250));
-      }
-
-      return {
-        url: window.location.href,
-        html: document.documentElement?.outerHTML || "",
-        title: document.title,
-        bodyText: (document.body?.innerText || "").slice(0, 4000),
-        headings: Array.from(document.querySelectorAll("h1")).filter(el => el.getClientRects().length > 0 && getComputedStyle(el).visibility === "visible").slice(0, 8).map(el => el.innerText || ""),
-        isAccessChallenge: isAccessChallenge(),
-      };
-    },
+    func: () => ({
+      url: window.location.href,
+      html: document.documentElement?.outerHTML || "",
+      title: document.title,
+      bodyText: (document.body?.innerText || "").slice(0, 4000),
+      headings: Array.from(document.querySelectorAll("h1")).filter(el => el.getClientRects().length > 0 && getComputedStyle(el).visibility === "visible").slice(0, 8).map(el => el.innerText || ""),
+      isAccessChallenge:
+        /^(Just a moment|Attention Required|Access Denied|403 Forbidden|429 Too Many Requests)/i.test(document.title.trim()) ||
+        Boolean(document.querySelector("#challenge-running, #cf-challenge-running, form#challenge-form")),
+    }),
   });
   const page = injection?.result;
 
@@ -288,56 +266,66 @@ function productIdFromUrl(rawUrl) {
   }
 }
 
-async function extractSearchPageFromDocument() {
-  function snapshot() {
-    const isAccessChallenge =
-      /^(Just a moment|Attention Required|Access Denied|403 Forbidden|429 Too Many Requests)/i.test(document.title.trim()) ||
-      Boolean(document.querySelector("#challenge-running, #cf-challenge-running, form#challenge-form"));
-    const productUrls = [...new Set([...document.querySelectorAll("a[href]")]
-      .map((anchor) => {
-        try {
-          const url = new URL(anchor.getAttribute("href"), window.location.href);
-          const match = url.pathname.match(/^\/product\/detail\/([0-9]+)\/?$/);
-          return match ? `https://www.suruga-ya.jp/product/detail/${match[1]}` : null;
-        } catch {
-          return null;
-        }
-      })
-      .filter(Boolean))];
-    const nextAnchor = [...document.querySelectorAll("a[href]")].find((anchor) =>
-      /次のページ/.test(anchor.textContent?.replace(/\s+/g, "") || ""),
-    );
-    const nextUrl = nextAnchor ? new URL(nextAnchor.href, window.location.href).toString() : null;
-    const bodyText = document.body?.innerText || "";
-    const hit = String(document.querySelector(".hit")?.textContent || "").normalize("NFKC").replace(/[\s,]/gu, "");
-    const range = hit.match(/該当件数[:：]?(\d+)件中(\d+)[-‐‑‒–—―〜～~](\d+)件/u);
-    const empty = /該当件数[:：]?0件/u.test(hit) ||
-      Boolean(document.querySelector("#search_result, .search_option") &&
-        /該当する商品が(?:見つかりません|ありません)|該当商品が(?:見つかりません|ありません)|検索条件に一致する商品が(?:見つかりません|ありません)/u.test(bodyText));
-    const expected = range ? Number(range[3]) - Number(range[2]) + 1 : null;
-    const expectsNext = range ? Number(range[3]) < Number(range[1]) : false;
-    const complete = empty ? productUrls.length === 0 :
-      expected !== null && expected > 0 && productUrls.length >= expected && (!expectsNext || Boolean(nextUrl));
-    return {
-      url: window.location.href,
-      title: document.title,
-      bodyText: bodyText.slice(0, 4000),
-      headings: Array.from(document.querySelectorAll("h1")).filter(el => el.getClientRects().length > 0 && getComputedStyle(el).visibility === "visible").slice(0, 8).map(el => el.innerText || ""),
-      isAccessChallenge,
-      productUrls,
-      nextUrl,
-      complete,
-      // Preserve the existing nonempty search result handling after the
-      // bounded wait (some layouts do not expose every card as a numeric link).
-      // Never treat an unconfirmed empty page as final.
-      searchIncomplete: !empty && productUrls.length === 0,
-    };
-  }
+// Synchronous capture: no timers in the background tab's document.
+function extractSearchPageFromDocument(finalAttempt = false) {
+  const isAccessChallenge =
+    /^(Just a moment|Attention Required|Access Denied|403 Forbidden|429 Too Many Requests)/i.test(document.title.trim()) ||
+    Boolean(document.querySelector("#challenge-running, #cf-challenge-running, form#challenge-form"));
+  const productUrls = [...new Set([...document.querySelectorAll("a[href]")]
+    .map((anchor) => {
+      try {
+        const url = new URL(anchor.getAttribute("href"), window.location.href);
+        const match = url.pathname.match(/^\/product\/detail\/([0-9]+)\/?$/);
+        return match ? `https://www.suruga-ya.jp/product/detail/${match[1]}` : null;
+      } catch {
+        return null;
+      }
+    })
+    .filter(Boolean))];
+  const nextAnchor = [...document.querySelectorAll("a[href]")].find((anchor) =>
+    /次のページ/.test(anchor.textContent?.replace(/\s+/g, "") || ""),
+  );
+  const nextUrl = nextAnchor ? new URL(nextAnchor.href, window.location.href).toString() : null;
+  const bodyText = document.body?.innerText || "";
+  const hit = String(document.querySelector(".hit")?.textContent || "").normalize("NFKC").replace(/[\s,]/gu, "");
+  const range = hit.match(/該当件数[:：]?(\d+)件中(\d+)[-‐‑‒–—―〜～~](\d+)件/u);
+  const empty = /該当件数[:：]?0件/u.test(hit) ||
+    Boolean(document.querySelector("#search_result, .search_option") &&
+      /該当する商品が(?:見つかりません|ありません)|該当商品が(?:見つかりません|ありません)|検索条件に一致する商品が(?:見つかりません|ありません)/u.test(bodyText));
+  const expected = range ? Number(range[3]) - Number(range[2]) + 1 : null;
+  const expectsNext = range ? Number(range[3]) < Number(range[1]) : false;
+  const needsReadRetry = !finalAttempt && !isAccessChallenge && !empty &&
+    (productUrls.length === 0 || (expected !== null &&
+      (productUrls.length < expected || (expectsNext && !nextUrl))));
+  return {
+    url: window.location.href,
+    title: document.title,
+    bodyText: bodyText.slice(0, 4000),
+    headings: Array.from(document.querySelectorAll("h1")).filter(el => el.getClientRects().length > 0 && getComputedStyle(el).visibility === "visible").slice(0, 8).map(el => el.innerText || ""),
+    isAccessChallenge,
+    productUrls,
+    nextUrl,
+    needsReadRetry,
+    // Never treat an unconfirmed empty page as final.
+    searchIncomplete: !empty && productUrls.length === 0,
+  };
+}
 
-  let page = snapshot();
-  for (let attempt = 0; attempt < 10 && !page.complete && !page.isAccessChallenge; attempt++) {
-    await new Promise(resolve => setTimeout(resolve, 250));
-    page = snapshot();
+async function readSearchPageSnapshot(tabId) {
+  const read = async (finalAttempt) => {
+    const [injection] = await chrome.scripting.executeScript({
+      target: { tabId },
+      func: extractSearchPageFromDocument,
+      args: [finalAttempt],
+    });
+    return injection?.result;
+  };
+  let page = await read(false);
+  if (page?.needsReadRetry && !page.isAccessChallenge) {
+    // At most one short wait in the extension service worker, never in the
+    // hidden document. Normal nonempty lists do not need a known hit count.
+    await sleep(400);
+    page = await read(true);
   }
   return page;
 }
@@ -345,11 +333,7 @@ async function extractSearchPageFromDocument() {
 async function readSearchPage(tabId) {
   await waitForTabComplete(tabId);
 
-  const [injection] = await chrome.scripting.executeScript({
-    target: { tabId },
-    func: extractSearchPageFromDocument,
-  });
-  const page = injection?.result;
+  const page = await readSearchPageSnapshot(tabId);
   if (page?.isAccessChallenge) {
     throw new AccessChallengeError(
       `駿河屋のアクセス確認が表示されたため、自動追加を停止しました。判定: ${page.accessChallengeReason || "アクセス確認専用のDOM要素または確認画面のタイトル"}`,
