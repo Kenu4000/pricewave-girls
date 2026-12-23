@@ -11,7 +11,6 @@ const POPULAR_SEARCH_TARGETS = [
   { category: "600", pages: 10 },
   { category: "652042222", pages: 15 },
 ];
-const POPULAR_PAGE_SETTLE_MS = 2_500;
 const POPULAR_PAGE_TIMEOUT_MS = 60_000;
 
 let taskMode = "idle";
@@ -148,48 +147,25 @@ async function readPopularProductUrls(pageUrl) {
   const tab = await chrome.tabs.create({ url: pageUrl, active: false });
   if (!tab?.id) throw new Error("人気順ページを開けませんでした。");
 
+  let keepTab = false;
   try {
     await waitForManagedTabComplete(tab.id);
-    await sleep(POPULAR_PAGE_SETTLE_MS);
     const [injection] = await chrome.scripting.executeScript({
       target: { tabId: tab.id },
-      func: () => {
-        const isAccessChallenge =
-          /^(Just a moment|Attention Required)/i.test(document.title.trim()) ||
-          Boolean(
-            document.querySelector(
-              "#challenge-running, #cf-challenge-running, form#challenge-form",
-            ),
-          );
-        const productUrls = [...document.querySelectorAll("a[href]")]
-          .map((anchor) => {
-            try {
-              const url = new URL(anchor.getAttribute("href"), window.location.href);
-              const match = url.pathname.match(/^\/product\/detail\/([0-9]+)\/?$/);
-              return match
-                ? `https://www.suruga-ya.jp/product/detail/${match[1]}`
-                : null;
-            } catch {
-              return null;
-            }
-          })
-          .filter(Boolean);
-
-        return {
-          title: document.title,
-          bodyText: document.body?.innerText || "",
-          isAccessChallenge,
-          productUrls: [...new Set(productUrls)],
-        };
-      },
+      func: extractSearchPageFromDocument,
     });
     const page = injection?.result;
-    if (!page || page.isAccessChallenge) {
-      throw new Error("人気順ページでアクセス確認を検出しました。");
-    }
+    if (page?.isAccessChallenge) throw new AccessChallengeError("人気順ページでアクセス確認を検出しました。");
+    if (!page || page.searchIncomplete) throw new Error("人気順ページの検索結果を読み取れませんでした。");
     return Array.isArray(page.productUrls) ? page.productUrls : [];
+  } catch (error) {
+    if (error instanceof AccessChallengeError) {
+      keepTab = true;
+      await keepAccessChallengeTab(tab.id, error);
+    }
+    throw error;
   } finally {
-    await chrome.tabs.remove(tab.id).catch(() => {});
+    if (!keepTab) await chrome.tabs.remove(tab.id).catch(() => {});
   }
 }
 

@@ -390,6 +390,7 @@ test("管理番号未取得はページを再試行して正常取得でき、�
   let running: Promise<void> | null = null;
   let opened = 0, reads = 0;
   const keptTabs: number[] = [];
+  const waits: number[] = [];
   let challenge = false;
   class AccessChallengeError extends Error {}
   class TaskCancelledError extends Error {}
@@ -418,7 +419,7 @@ test("管理番号未取得はページを再試行して正常取得でき、�
       } },
     },
     async getSettings() { return { parallelTabs: 1 }; },
-    async waitForTabComplete() {}, async sleep() {}, async setStatus() {},
+    async waitForTabComplete() {}, async sleep(ms: number) { waits.push(ms); }, async setStatus() {},
     async requestLocal() { return { result: { ids: [], count: 0, registrationAuditInStockOnly: true } }; },
     assertTaskContinues() {},
     startTask(fn: () => Promise<void>) {
@@ -438,6 +439,8 @@ test("管理番号未取得はページを再試行して正常取得でき、�
   assert.equal(report.partitions[0].deferred, false);
   assert.equal(report.partitions[0].rows, 0);
   assert.equal(opened, 1);
+  assert.equal(reads, 4);
+  assert.deepEqual(waits, [500, 1000, 2500]);
   const beforeTest = structuredClone(storage.registrationAuditReportV1);
   const tested = await audit.handle({ type: "registration-audit:test-page" });
   assert.equal(tested.ok, true);
@@ -453,7 +456,8 @@ test("管理番号未取得はページを再試行して正常取得でき、�
   assert.equal(report.status, "complete");
   assert.equal(report.partitions[0].rows, 1);
   assert.equal(opened, 3);
-  assert.equal(reads, 4);
+  assert.equal(reads, 6);
+  assert.deepEqual(waits, [500, 1000, 2500]);
   challenge = true;
   assert.equal((await audit.handle({ type: "registration-audit:start", ...config, toYear: 2000, confirmReplace: true })).ok, true);
   await running;
@@ -462,7 +466,8 @@ test("管理番号未取得はページを再試行して正常取得でき、�
   assert.equal(report.partitions[0].pages, 0);
   assert.equal(report.partitions[1].pages, 0);
   assert.equal(opened, 4);
-  assert.equal(reads, 5);
+  assert.equal(reads, 7);
+  assert.deepEqual(waits, [500, 1000, 2500]);
   assert.equal(tabs.size, 1);
   assert.equal(tabs.has(4), true);
   assert.deepEqual(keptTabs, [4]);
