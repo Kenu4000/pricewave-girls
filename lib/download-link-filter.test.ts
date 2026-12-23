@@ -67,7 +67,9 @@ test("一覧用のViewerデータ・ローカルの検索条件・フォーム�
   const page = readFileSync(new URL("../app/products/page.tsx", import.meta.url), "utf8");
   assert.match(page, /name="downloadLink"/);
   assert.match(page, /downloadLink: parseDownloadLink\(firstValue\(query.downloadLink\)\)/);
-  assert.match(page, /conditions.push\(downloadLinkCondition\)/);
+  assert.match(page, /groups.push\(downloadLinkAllowedIds\)/);
+  assert.match(page, /allowedIds.has\(product.id\)/);
+  assert.doesNotMatch(page, /notIn: ids/);
   assert.match(page, /filters.downloadLink,\s*filters.conditionTitle/);
   const viewer = readFileSync(new URL("../viewer/mobile-search.js", import.meta.url), "utf8");
   assert.match(viewer, /id="filter-download-link"/);

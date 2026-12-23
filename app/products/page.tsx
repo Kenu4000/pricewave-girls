@@ -12,11 +12,13 @@ import {
   type ProductFilterCatalog,
   type RankedFilterOptions,
 } from "@/lib/product-filter-options";
+import { intersectProductIdFilters, findProductCandidates } from "@/lib/product-id-filters";
 import { sortProductIdsByLatestHistory } from "@/lib/product-history-order";
 import { sortProductsByInterest } from "@/lib/product-interest-score";
 import { sortProductsByPriceSpread } from "@/lib/product-price-spread";
 import { conditionUnannotatedProductIds } from "@/lib/product-title-condition";
 import { prisma } from "@/lib/prisma";
+import { productIncludesSearchText } from "@/lib/search-text";
 import type { ProductPreview } from "@/lib/product-preview";
 import intervalStyles from "./CrawlIntervalFilter.module.css";
 
@@ -90,26 +92,32 @@ const SORT_ORDERS = {
   "sale-asc": [
     { latestSalePrice: { sort: "asc", nulls: "last" } },
     { title: "asc" },
+    { id: "asc" },
   ],
   "sale-desc": [
     { latestSalePrice: { sort: "desc", nulls: "last" } },
     { title: "asc" },
+    { id: "asc" },
   ],
   "buy-desc": [
     { latestBuyPrice: { sort: "desc", nulls: "last" } },
     { title: "asc" },
+    { id: "asc" },
   ],
   "buy-asc": [
     { latestBuyPrice: { sort: "asc", nulls: "last" } },
     { title: "asc" },
+    { id: "asc" },
   ],
   "release-desc": [
     { releaseDate: { sort: "desc", nulls: "last" } },
     { title: "asc" },
+    { id: "asc" },
   ],
   "release-asc": [
     { releaseDate: { sort: "asc", nulls: "last" } },
     { title: "asc" },
+    { id: "asc" },
   ],
 } satisfies Record<DatabaseSortKey, Prisma.ProductOrderByWithRelationInput[]>;
 
@@ -210,44 +218,37 @@ function isInterestSort(sort: SortKey): sort is InterestSortKey {
   return sort === "interesting-desc";
 }
 
-function addIndexedFilter(
-  conditions: Prisma.ProductWhereInput[],
-  value: string,
-  index: ProductFilterCatalog["brands"],
-) {
-  if (value) conditions.push({ id: { in: index.productIds.get(value) ?? [] } });
-}
-
-function buildProductWhere(
+// Catalog-backed filters can match tens of thousands of IDs. Keep these
+// intersections out of SQLite's parameter list (especially NOT IN).
+function indexedProductIds(
   filters: ProductFilters,
   catalog: ProductFilterCatalog,
   conditionTitleAllowedIds: number[],
-  downloadLinkCondition: Prisma.ProductWhereInput | null,
-): Prisma.ProductWhereInput {
-  const conditions: Prisma.ProductWhereInput[] = [];
-
-  if (downloadLinkCondition) conditions.push(downloadLinkCondition);
-  if (filters.name) {
-    conditions.push({ title: { contains: filters.name } });
-  }
-  addIndexedFilter(conditions, filters.brand, catalog.brands);
-  addIndexedFilter(conditions, filters.os, catalog.operatingSystems);
-  addIndexedFilter(conditions, filters.illustrator, catalog.illustrators);
-  addIndexedFilter(conditions, filters.scenario, catalog.scenarios);
-  addIndexedFilter(conditions, filters.voiceActor, catalog.voiceActors);
-  if (filters.conditionTitle === "exclude") {
-    conditions.push({ id: { in: conditionTitleAllowedIds } });
-  }
+  downloadLinkAllowedIds: number[] | null,
+  searchTextAllowedIds: number[] | null,
+): Set<number> | null {
+  const groups: number[][] = [];
+  const add = (value: string, index: ProductFilterCatalog["brands"]) => {
+    if (value) groups.push(index.productIds.get(value) ?? []);
+  };
+  add(filters.brand, catalog.brands);
+  add(filters.os, catalog.operatingSystems);
+  add(filters.illustrator, catalog.illustrators);
+  add(filters.scenario, catalog.scenarios);
+  add(filters.voiceActor, catalog.voiceActors);
+  if (filters.conditionTitle === "exclude") groups.push(conditionTitleAllowedIds);
   if (filters.detailLabel && filters.detailValue) {
-    conditions.push({
-      id: {
-        in:
-          catalog.detailProductIds.get(
-            detailFilterValue(filters.detailLabel, filters.detailValue),
-          ) ?? [],
-      },
-    });
+    groups.push(catalog.detailProductIds.get(
+      detailFilterValue(filters.detailLabel, filters.detailValue),
+    ) ?? []);
   }
+  if (downloadLinkAllowedIds !== null) groups.push(downloadLinkAllowedIds);
+  if (searchTextAllowedIds !== null) groups.push(searchTextAllowedIds);
+  return intersectProductIdFilters(groups);
+}
+
+function buildProductWhere(filters: ProductFilters): Prisma.ProductWhereInput {
+  const conditions: Prisma.ProductWhereInput[] = [];
   if (filters.releaseYear) {
     conditions.push({ releaseDate: { startsWith: `${filters.releaseYear}-` } });
   }
@@ -358,12 +359,15 @@ async function loadProducts(
   sort: SortKey,
   currentPage: number,
   perPage: PageSize,
+  matchingIds: number[] | null,
 ): Promise<ListedProduct[]> {
   const skip = (currentPage - 1) * perPage;
 
+  if (matchingIds?.length === 0) return [];
+
   if (isHistorySort(sort)) {
-    const candidates = await prisma.product.findMany({
-      where,
+    const candidates = await findProductCandidates(matchingIds, where, (batchWhere) => prisma.product.findMany({
+      where: batchWhere,
       select: {
         id: true,
         histories: {
@@ -372,7 +376,7 @@ async function loadProducts(
           select: { checkedAt: true },
         },
       },
-    });
+    }));
     const orderedIds = sortProductIdsByLatestHistory(
       candidates,
       sort === "updated-desc" ? "desc" : "asc",
@@ -381,8 +385,8 @@ async function loadProducts(
   }
 
   if (isInterestSort(sort)) {
-    const candidates = await prisma.product.findMany({
-      where,
+    const candidates = await findProductCandidates(matchingIds, where, (batchWhere) => prisma.product.findMany({
+      where: batchWhere,
       select: {
         id: true,
         title: true,
@@ -401,7 +405,7 @@ async function loadProducts(
           },
         },
       },
-    });
+    }));
     const orderedIds = sortProductsByInterest(candidates)
       .slice(skip, skip + perPage)
       .map((product) => product.id);
@@ -409,6 +413,10 @@ async function loadProducts(
   }
 
   if (!isSpreadSort(sort)) {
+    if (matchingIds !== null) {
+      // Already in global database sort order, not per-batch order.
+      return loadProductsByOrderedIds(matchingIds.slice(skip, skip + perPage));
+    }
     return prisma.product.findMany({
       where,
       orderBy: SORT_ORDERS[sort],
@@ -418,15 +426,15 @@ async function loadProducts(
     });
   }
 
-  const candidates = await prisma.product.findMany({
-    where,
+  const candidates = await findProductCandidates(matchingIds, where, (batchWhere) => prisma.product.findMany({
+    where: batchWhere,
     select: {
       id: true,
       title: true,
       latestSalePrice: true,
       latestBuyPrice: true,
     },
-  });
+  }));
   const orderedIds = sortProductsByPriceSpread(
     candidates,
     sort === "spread-asc" ? "asc" : "desc",
@@ -450,29 +458,43 @@ export default async function ProductsPage({ searchParams }: { searchParams: Sea
       releaseDate: true,
       category: true,
       detailsJson: true,
+      modelNumber: true,
+      janCode: true,
+      managementNumber: true,
     },
   });
   const filterCatalog = buildProductFilterCatalog(filterSourceProducts);
   const conditionTitleAllowedIds = conditionUnannotatedProductIds(filterSourceProducts);
-  let downloadLinkCondition: Prisma.ProductWhereInput | null = null;
+  let downloadLinkAllowedIds: number[] | null = null;
   if (filters.downloadLink) {
     const snapshot = await readDownloadSnapshot();
-    // For negative searches use the complement, keeping the usual
-    // "no link" query small even when most products lack a DL link.
-    const exclude = filters.downloadLink === "no_link" || filters.downloadLink === "unknown";
-    const ids = filterSourceProducts.filter((product) => {
-      const matches = matchesDownloadLinkFilter(downloadLinkStatus(snapshotEntry(snapshot, product)), filters.downloadLink);
-      return exclude ? !matches : matches;
-    }).map((product) => product.id);
-    downloadLinkCondition = { id: exclude ? { notIn: ids } : { in: ids } };
+    downloadLinkAllowedIds = filterSourceProducts.filter((product) =>
+      matchesDownloadLinkFilter(downloadLinkStatus(snapshotEntry(snapshot, product)), filters.downloadLink),
+    ).map((product) => product.id);
   }
-  const where = buildProductWhere(filters, filterCatalog, conditionTitleAllowedIds, downloadLinkCondition);
+  // Keep the same normalized, multi-field text matching as the Prisma
+  // title-search extension, without its potentially oversized IN list.
+  const searchTextAllowedIds = filters.name ? filterSourceProducts
+    .filter((product) => productIncludesSearchText(product, filters.name))
+    .map((product) => product.id) : null;
+  const allowedIds = indexedProductIds(filters, filterCatalog, conditionTitleAllowedIds, downloadLinkAllowedIds, searchTextAllowedIds);
+  const where = buildProductWhere(filters);
   const filtersActive = hasActiveFilters(filters);
-  const totalProducts = await prisma.product.count({ where });
+  // Intersect database-filtered IDs with the catalog filter in memory.
+  // For price/date sorts use the database's global ordering before pagination.
+  const matchingIds = allowedIds === null ? null : allowedIds.size === 0 ? [] :
+    (await prisma.product.findMany({
+      where,
+      select: { id: true },
+      ...(!isHistorySort(sort) && !isInterestSort(sort) && !isSpreadSort(sort)
+        ? { orderBy: SORT_ORDERS[sort] }
+        : {}),
+    })).filter((product) => allowedIds.has(product.id)).map((product) => product.id);
+  const totalProducts = matchingIds === null ? await prisma.product.count({ where }) : matchingIds.length;
   const allProducts = filterSourceProducts.length;
   const totalPages = Math.max(1, Math.ceil(totalProducts / perPage));
   const currentPage = Math.min(requestedPage, totalPages);
-  const products = await loadProducts(where, sort, currentPage, perPage);
+  const products = await loadProducts(where, sort, currentPage, perPage, matchingIds);
   const firstShown = totalProducts === 0 ? 0 : (currentPage - 1) * perPage + 1;
   const lastShown = Math.min(currentPage * perPage, totalProducts);
   const productPreviews: ProductPreview[] = products.map((product) => ({
