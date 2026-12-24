@@ -28,7 +28,7 @@ test("拡張manifestは駿河屋商品詳細で価格推移JSとCSSを読み込�
     version: string;
     content_scripts?: Array<{ js?: string[]; css?: string[] }>;
   };
-  assert.equal(manifest.version, "0.14.3");
+  assert.equal(manifest.version, "0.14.4");
   assert.ok(manifest.content_scripts?.[0]?.js?.includes("price-history-panel.js"));
   assert.ok(manifest.content_scripts?.[0]?.css?.includes("price-history-panel.css"));
 });
