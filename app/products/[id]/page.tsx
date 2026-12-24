@@ -6,6 +6,7 @@ import { RelatedProducts } from "@/components/RelatedProducts";
 import { getRelatedProductGroups } from "@/lib/related-products-server";
 import { notFound } from "next/navigation";
 import { JunkHistorySections } from "@/components/JunkHistorySections";
+import { loadDownloadPrices } from "@/lib/download-price-db";
 import { PriceChart } from "@/components/PriceChart";
 import { ProductCrawlIntervalControl } from "@/components/ProductCrawlIntervalControl";
 import { SeriesPriceChart, type SeriesPriceLine } from "@/components/SeriesPriceChart";
@@ -223,6 +224,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
   );
   const otherShopSnapshot = await readOtherShopSnapshotData(product.surugayaUrl);
   const downloadEdition = await readDownloadEdition(product);
+  const downloadPrices = downloadEdition?.sourceId ? (await loadDownloadPrices(prisma,[downloadEdition.sourceId])).get(downloadEdition.sourceId) ?? [] : [];
 
   const productSeries = findProductSeries(product.title);
   let seriesPriceLines: SeriesPriceLine[] = [];
@@ -353,7 +355,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
 
         <section className="detail-chart-panel">
           <h2>価格推移</h2>
-          <PriceChart histories={histories} />
+          <PriceChart histories={histories} downloadPrices={downloadPrices} />
           {productSeries ? (
             <SeriesPriceChart
               definedTitleCount={productSeries.titles.length}

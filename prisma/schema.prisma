@@ -123,3 +123,24 @@ model CrawlRun {
   @@index([startedAt])
   @@index([status, startedAt])
 }
+
+/// ErogeScape campaign metadata, independent of physical-product IDs.
+model DownloadCampaign {
+  id        Int      @id
+  store     String
+  name      String
+  startAt   String?
+  endAt     String?
+  syncedAt  DateTime
+  games     DownloadCampaignGame[]
+}
+
+model DownloadCampaignGame {
+  campaignId Int
+  gameId     Int
+  contents   String
+  campaign   DownloadCampaign @relation(fields: [campaignId], references: [id], onDelete: Cascade)
+
+  @@id([campaignId, gameId])
+  @@index([gameId])
+}

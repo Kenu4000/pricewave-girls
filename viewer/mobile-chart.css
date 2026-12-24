@@ -356,3 +356,18 @@
     display: none !important;
   }
 }
+
+.viewer-chart-legend .dl-fanza::before,
+.viewer-chart-tooltip-marker.dl-fanza,
+.viewer-chart-readout-item.dl-fanza .viewer-chart-readout-marker { background: #9333ea; }
+.viewer-chart-series.dl-fanza { color: #9333ea; }
+
+.viewer-chart-legend .dl-dlsite::before,
+.viewer-chart-tooltip-marker.dl-dlsite,
+.viewer-chart-readout-item.dl-dlsite .viewer-chart-readout-marker { background: #0891b2; }
+.viewer-chart-series.dl-dlsite { color: #0891b2; }
+
+.viewer-chart-legend .dl-steam::before,
+.viewer-chart-tooltip-marker.dl-steam,
+.viewer-chart-readout-item.dl-steam .viewer-chart-readout-marker { background: #ea580c; }
+.viewer-chart-series.dl-steam { color: #ea580c; }

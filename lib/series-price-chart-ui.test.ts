@@ -10,7 +10,7 @@ async function text(path: string) {
 
 test("商品詳細の既存価格グラフ直下にシリーズ表示を追加する", async () => {
   const page = await text("app/products/[id]/page.tsx");
-  const priceChart = page.indexOf("<PriceChart histories={histories} />");
+  const priceChart = page.indexOf("<PriceChart histories={histories} downloadPrices={downloadPrices} />");
   const seriesChart = page.indexOf("<SeriesPriceChart");
 
   assert.ok(priceChart >= 0);

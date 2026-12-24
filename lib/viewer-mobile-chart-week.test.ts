@@ -72,7 +72,7 @@ test("触れている取得点の価格をグラフ上部の固定欄へ表示�
   assert.match(script, /class="viewer-chart-readout"/u);
   assert.match(script, /viewerChartReadout\(initialPoint\)/u);
   assert.match(script, /const updateReadout = \(point\) =>/u);
-  assert.match(script, /value\.textContent = viewerChartYen\(point\[series\.key\]\)/u);
+  assert.match(script, /value\.textContent = viewerChartValueLabel\(point,series\.key\)/u);
   assert.match(css, /\.viewer-chart-readout\s*\{[\s\S]*?min-height:\s*54px/u);
 });
 

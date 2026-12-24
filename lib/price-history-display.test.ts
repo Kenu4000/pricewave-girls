@@ -74,5 +74,5 @@ test("ローカル価格履歴は最新5件のプレビューを展開すると�
   assert.match(page, /renderHistoryTable\(displayedHistories\)/u);
   assert.match(page, /renderHistoryTable\(displayedHistories\.slice\(0, 5\)\)/u);
   assert.match(css, /\.historyDetails\[open\] \+ \.historyPreview\s*\{\s*display: none/u);
-  assert.match(page, /<PriceChart histories=\{histories\} \/>/u);
+  assert.match(page, /<PriceChart histories=\{histories\} downloadPrices=\{downloadPrices\} \/>/u);
 });

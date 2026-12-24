@@ -3,10 +3,11 @@
 import { useMemo, useState } from "react";
 import {
   aggregatePriceChartData,
-  type AggregatedPriceChartPoint,
   type PriceChartHistory,
   type PriceChartMode,
 } from "@/lib/price-chart-data";
+import { mergeDownloadPrices, type CombinedPriceChartPoint } from "@/lib/download-price-chart";
+import { DOWNLOAD_SERIES, downloadOfferLabel, type DownloadPricePoint } from "@/lib/download-prices";
 import styles from "./PriceChart.module.css";
 
 const PERIOD_OPTIONS: Array<{ value: PriceChartMode; label: string }> = [
@@ -20,6 +21,7 @@ const SERIES = [
   { key: "buyPrice", name: "買取価格", color: "#3b82f6" },
   { key: "rankBPrice", name: "ランクB", color: "#16a34a" },
   { key: "timeSalePrice", name: "タイムセール", color: "#eab308" },
+  ...DOWNLOAD_SERIES.map(s => ({key:s.key,name:s.store+" DL",color:s.color})),
 ] as const;
 
 type SeriesKey = (typeof SERIES)[number]["key"];
@@ -47,12 +49,12 @@ function compactYen(value: number): string {
   return String(Math.round(value));
 }
 
-function seriesValue(point: AggregatedPriceChartPoint, key: SeriesKey): number | null {
-  return point[key];
+function seriesValue(point: CombinedPriceChartPoint, key: SeriesKey): number | null {
+  return point[key] ?? null;
 }
 
 function linePath(
-  data: AggregatedPriceChartPoint[],
+  data: CombinedPriceChartPoint[],
   key: SeriesKey,
   xAt: (index: number) => number,
   yAt: (value: number) => number,
@@ -77,10 +79,11 @@ function tickIndices(length: number, maximum = 6): number[] {
   return [...result].sort((left, right) => left - right);
 }
 
-export function PriceChart({ histories }: { histories: PriceChartHistory[] }) {
+export function PriceChart({ histories, downloadPrices = [] }: { histories: PriceChartHistory[]; downloadPrices?: DownloadPricePoint[] }) {
   const [mode, setMode] = useState<PriceChartMode>("day");
   const [selectedKey, setSelectedKey] = useState<string | null>(null);
-  const data = useMemo(() => aggregatePriceChartData(histories, mode), [histories, mode]);
+  const data = useMemo(() => mergeDownloadPrices(aggregatePriceChartData(histories, mode), downloadPrices, mode), [histories, downloadPrices, mode]);
+  const seriesList = SERIES.filter(s => !s.key.startsWith("dl") || downloadPrices.some(p => DOWNLOAD_SERIES.some(d => d.key === s.key && d.store === p.store)));
 
   const selectedIndex = selectedKey
     ? data.findIndex((point) => point.key === selectedKey)
@@ -94,9 +97,10 @@ export function PriceChart({ histories }: { histories: PriceChartHistory[] }) {
     point.rankBPrice,
     point.timeSalePrice,
     point.timeSaleBasePrice,
+    point.dlFanza, point.dlDlsite, point.dlSteam,
   ]).filter((value): value is number => typeof value === "number" && Number.isFinite(value));
 
-  if (histories.length === 0 || data.length === 0 || values.length === 0) {
+  if (data.length === 0 || values.length === 0) {
     return <p className="muted">まだ価格履歴がありません。</p>;
   }
 
@@ -114,7 +118,7 @@ export function PriceChart({ histories }: { histories: PriceChartHistory[] }) {
   const yTicks = Array.from({ length: 5 }, (_, index) => minValue + ((maxValue - minValue) * index) / 4);
   const xTicks = tickIndices(data.length);
 
-  const selectPoint = (point: AggregatedPriceChartPoint) => setSelectedKey(point.key);
+  const selectPoint = (point: CombinedPriceChartPoint) => setSelectedKey(point.key);
 
   return (
     <div className={styles.root}>
@@ -146,10 +150,10 @@ export function PriceChart({ histories }: { histories: PriceChartHistory[] }) {
         <div aria-live="polite" className={styles.readout}>
           <strong>{selectedPoint.label}</strong>
           <div className={styles.readoutValues}>
-            {SERIES.map((series) => (
+            {seriesList.map((series) => (
               <span key={series.key}>
                 <i aria-hidden="true" style={{ backgroundColor: series.color }} />
-                {series.name}: {yen(seriesValue(selectedPoint, series.key))}
+                {series.name}: {series.key.startsWith("dl") && selectedPoint.downloadOffers?.[series.key as keyof NonNullable<CombinedPriceChartPoint["downloadOffers"]>] ? downloadOfferLabel(selectedPoint.downloadOffers[series.key as keyof NonNullable<CombinedPriceChartPoint["downloadOffers"]>]!) : yen(seriesValue(selectedPoint, series.key))}
               </span>
             ))}
           </div>
@@ -186,7 +190,7 @@ export function PriceChart({ histories }: { histories: PriceChartHistory[] }) {
             </text>
           ))}
 
-          {SERIES.filter((series) => series.key !== "timeSalePrice").map((series) => {
+          {seriesList.filter((series) => series.key !== "timeSalePrice").map((series) => {
             const path = linePath(data, series.key, xAt, yAt);
             return path ? (
               <path
@@ -212,7 +216,7 @@ export function PriceChart({ histories }: { histories: PriceChartHistory[] }) {
             );
           })}
 
-          {SERIES.map((series) =>
+          {seriesList.map((series) =>
             data.map((point, index) => {
               const value = seriesValue(point, series.key);
               if (value == null) return null;
@@ -256,8 +260,12 @@ export function PriceChart({ histories }: { histories: PriceChartHistory[] }) {
         </svg>
       </div>
 
+      {downloadPrices.length > 0 && <div className={styles.note}>
+        DL版 過去最安（取得できたセール価格）: {downloadOfferLabel(downloadPrices.reduce((a,b)=>a.price<=b.price?a:b))}
+        {" ・ "}批評空間のセール開始日を記録。通常価格やセール終了後の価格は未確認。まとめ買いは1本あたり。
+      </div>}
       <div className={styles.legend} aria-label="価格系列">
-        {SERIES.map((series) => (
+        {seriesList.map((series) => (
           <span key={series.key}><i aria-hidden="true" style={{ backgroundColor: series.color }} />{series.name}</span>
         ))}
       </div>
