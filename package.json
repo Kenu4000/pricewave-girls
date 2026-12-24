@@ -25,6 +25,7 @@
     "prisma:generate": "prisma generate",
     "prisma:migrate": "prisma migrate dev && prisma generate",
     "postinstall": "prisma generate",
+    "predownload:sync": "prisma migrate deploy && prisma generate",
     "download:sync": "node --import tsx scripts/sync-download-editions.ts"
   },
   "dependencies": {

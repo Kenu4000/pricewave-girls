@@ -6,6 +6,8 @@ import { buildIndex, matchEdition } from "../lib/download-editions.mjs";
 import type { CatalogRow, DownloadSnapshot } from "../lib/download-editions.mjs";
 import { DOWNLOAD_SNAPSHOT } from "../lib/download-edition-snapshot";
 
+import { liveCampaignQuery, syncDownloadPrices } from "../lib/download-price-sync";
+
 const FORM="https://erogamescape.org/~ap2/ero/toukei_kaiseki/sql_for_erogamer_form.php";
 const LIMIT=1000;
 const prisma=new PrismaClient();
@@ -71,5 +73,7 @@ async function main(){
   await rename(temp,DOWNLOAD_SNAPSHOT);
   console.log("DL版照合結果",counts);
   console.log("保存先: "+DOWNLOAD_SNAPSHOT);
+  // Offline catalog fixtures must never trigger live SQL requests.
+  if (!arg && !process.argv.includes("--links-only")) await syncDownloadPrices(prisma, liveCampaignQuery(), process.argv.includes("--prices-full"));
 }
 main().catch(e=>{console.error(e);process.exitCode=1;}).finally(()=>prisma.$disconnect());

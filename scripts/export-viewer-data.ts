@@ -1,4 +1,5 @@
 import { detailsWithStoredIdentifiers, storedJanCode } from "@/lib/jan-code";
+import { loadDownloadPrices } from "@/lib/download-price-db";
 import { readDownloadSnapshot } from "@/lib/download-edition-snapshot";
 import { downloadLinkStatus, snapshotEntry } from "@/lib/download-editions.mjs";
 import { PrismaClient } from "@prisma/client";
@@ -124,6 +125,11 @@ async function main() {
   }
 
   const downloadSnapshot = await readDownloadSnapshot();
+  const matchedIds = products.map(p=>snapshotEntry(downloadSnapshot,p)?.sourceId).filter((id):id is number=>typeof id==="number");
+  const downloadPrices = await loadDownloadPrices(prisma,matchedIds);
+  const downloadPriceDir=path.join(OUTPUT_DIR,"data","download-prices");
+  await mkdir(downloadPriceDir,{recursive:true});
+  for (const [id,points] of downloadPrices) await writeFile(path.join(downloadPriceDir,`${id}.json`),JSON.stringify(points),"utf8");
   const summaries = products.map((product) => {
     const latestChange = latestChangeByProduct.get(product.id);
     return {
@@ -274,6 +280,7 @@ async function main() {
           histories: product.histories,
           junkHistories: product.junkHistories,
           downloadEdition: snapshotEntry(downloadSnapshot, product),
+          downloadPricePath: (()=>{ const id=snapshotEntry(downloadSnapshot,product)?.sourceId; return id && downloadPrices.has(id) ? `data/download-prices/${id}.json` : null; })(),
           otherShopSnapshot: otherShopSnapshot
             ? {
                 ...otherShopSnapshot,

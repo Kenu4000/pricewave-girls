@@ -7,13 +7,13 @@ const chart = readFileSync(
   "utf8",
 );
 
-test("価格推移の選択点詳細は系列数が変わっても4系列固定にする", () => {
+test("価格推移の選択点詳細は既存4系列と取得済みDL系列を維持する", () => {
   assert.match(chart, /const SERIES = \[/u);
   assert.match(chart, /name: "販売価格"/u);
   assert.match(chart, /name: "買取価格"/u);
   assert.match(chart, /name: "ランクB"/u);
   assert.match(chart, /name: "タイムセール"/u);
-  assert.match(chart, /SERIES\.map\(\(series\)/u);
+  assert.match(chart, /seriesList\.map\(\(series\)/u);
   assert.match(chart, /yen\(seriesValue\(selectedPoint, series\.key\)\)/u);
   assert.match(chart, /aria-live="polite"/u);
 });

@@ -1,5 +1,6 @@
 let viewerChartMode = 'day';
 let viewerChartSourceHistories = [];
+let viewerChartDownloadPrices = [];
 
 const VIEWER_CHART_PERIODS = [
   { value: 'day', label: '日（全期間）' },
@@ -12,8 +13,58 @@ const VIEWER_CHART_SERIES = [
   { key: 'buyPrice', label: '買取価格', className: 'buy', connectNulls: true },
   { key: 'rankBPrice', label: 'ランクB', className: 'rankb', connectNulls: true },
   { key: 'timeSalePrice', label: 'タイムセール', className: 'timesale', connectNulls: false },
+  { key: 'dlFanza', store:'FANZA', label:'FANZA DL', className:'dl-fanza', connectNulls:true },
+  { key: 'dlDlsite', store:'DLsite', label:'DLsite DL', className:'dl-dlsite', connectNulls:true },
+  { key: 'dlSteam', store:'Steam', label:'Steam DL', className:'dl-steam', connectNulls:true },
 ];
 
+function viewerVisibleChartSeries() {
+  return VIEWER_CHART_SERIES.filter(s=>!s.store || viewerChartDownloadPrices.some(p=>p.store===s.store));
+}
+
+function viewerDownloadBucket(date,mode) {
+  if(mode==='day') return 'dl-'+date;
+  if(mode==='month') return date.slice(0,7);
+  const d=new Date(date+'T00:00:00Z');
+  d.setUTCDate(d.getUTCDate()-(d.getUTCDay()||7)+1);
+  return d.toISOString().slice(0,10);
+}
+function viewerMergeDownloadPrices(physical,offers,mode) {
+  if(!offers.length) return physical;
+  const map=new Map();
+  for(const p of physical) {
+    const date=new Date(Date.parse(p.checkedAt)+9*3600000).toISOString().slice(0,10);
+    map.set(p.key,{...p,label:mode==='day'?date+' '+p.label:mode==='week'?p.key+'週':p.key});
+  }
+  for(const offer of offers) {
+    const series=VIEWER_CHART_SERIES.find(s=>s.store===offer.store);
+    if(!series||!Number.isFinite(offer.price)||!/^\d{4}-\d{2}-\d{2}$/.test(offer.date))continue;
+    const key=viewerDownloadBucket(offer.date,mode);
+    const p=map.get(key)||{key,label:mode==='week'?key+'週':mode==='day'?offer.date:key,checkedAt:offer.date+'T00:00:00+09:00',salePrice:null,buyPrice:null,rankBPrice:null,timeSalePrice:null,timeSaleBasePrice:null};
+    const chosen=p.downloadOffers?.[series.key];
+    if(!chosen||offer.date>chosen.date||(offer.date===chosen.date&&(offer.price<chosen.price||(offer.price===chosen.price&&!offer.quantity&&chosen.quantity)))) {
+      p[series.key]=offer.price;
+      p.downloadOffers={...p.downloadOffers,[series.key]:offer};
+    }
+    map.set(key,p);
+  }
+  return [...map.values()].sort((a,b)=>mode==='day'?Date.parse(a.checkedAt)-Date.parse(b.checkedAt):a.key.localeCompare(b.key));
+}
+function viewerChartMergedData(histories,mode) {
+  return viewerMergeDownloadPrices(viewerAggregatePriceChartData(histories,mode),viewerChartDownloadPrices,mode);
+}
+function viewerDownloadOfferLabel(p) {
+  return (p.estimated?'約':'')+viewerChartYen(p.price)+(p.quantity?'（'+p.quantity+'本で'+viewerChartYen(p.total)+'）':'');
+}
+function viewerChartValueLabel(point,key) {
+  const offer=point.downloadOffers?.[key];
+  return offer?viewerDownloadOfferLabel(offer):viewerChartYen(point[key]);
+}
+function viewerDownloadMin() {
+  if(!viewerChartDownloadPrices.length)return '';
+  const best=viewerChartDownloadPrices.reduce((a,b)=>a.price<=b.price?a:b);
+  return '<p class="viewer-chart-note">DL版 過去最安（取得できたセール価格）: '+esc(viewerDownloadOfferLabel(best))+' ・ 批評空間のセール開始日を記録。通常価格やセール終了後の価格は未確認。まとめ買いは1本あたり。</p>';
+}
 function viewerChartPad(value) {
   return String(value).padStart(2, '0');
 }
@@ -153,7 +204,7 @@ function viewerChartControls() {
 }
 
 function viewerChartLegend() {
-  return `<div class="viewer-chart-legend" aria-label="価格系列">${VIEWER_CHART_SERIES.map(
+  return `<div class="viewer-chart-legend" aria-label="価格系列">${viewerVisibleChartSeries().map(
     (series) => `<span class="${series.className}">${series.label}</span>`,
   ).join('')}</div>`;
 }
@@ -162,8 +213,8 @@ function viewerChartReadout(point) {
   const current = point || {};
   return `<div class="viewer-chart-readout" aria-live="polite">
     <div class="viewer-chart-readout-label">${esc(current.label || '取得点を選択')}</div>
-    <div class="viewer-chart-readout-values">${VIEWER_CHART_SERIES.map(
-      (series) => `<span class="viewer-chart-readout-item ${series.className}"><span class="viewer-chart-readout-marker"></span><span>${series.label}</span><strong>${esc(viewerChartYen(current[series.key]))}</strong></span>`,
+    <div class="viewer-chart-readout-values">${viewerVisibleChartSeries().map(
+      (series) => `<span class="viewer-chart-readout-item ${series.className}"><span class="viewer-chart-readout-marker"></span><span>${series.label}</span><strong>${esc(viewerChartValueLabel(current,series.key))}</strong></span>`,
     ).join('')}</div>
   </div>`;
 }
@@ -184,6 +235,7 @@ function viewerChartSeparatedPaths(data, key, x, y) {
   let current = [];
   data.forEach((point, index) => {
     if (point[key] == null) {
+      if (point.key.startsWith("dl-")) return;
       if (current.length) segments.push(current);
       current = [];
       return;
@@ -211,10 +263,11 @@ function viewerChartTickIndexes(length, compact) {
   return [...indexes].sort((left, right) => left - right);
 }
 
-renderChart = function renderMainBasedViewerChart(histories) {
+renderChart = function renderMainBasedViewerChart(histories,downloadPrices=[]) {
   if (viewerChartSourceHistories !== histories) viewerChartMode = 'day';
   viewerChartSourceHistories = histories;
-  const data = viewerAggregatePriceChartData(histories, viewerChartMode);
+  viewerChartDownloadPrices = downloadPrices;
+  const data = viewerChartMergedData(histories, viewerChartMode);
   if (!data.length) return '<div class="panel empty">価格履歴がありません。</div>';
 
   const values = data
@@ -224,6 +277,7 @@ renderChart = function renderMainBasedViewerChart(histories) {
       point.rankBPrice,
       point.timeSalePrice,
       point.timeSaleBasePrice,
+      point.dlFanza,point.dlDlsite,point.dlSteam,
     ])
     .filter((value) => value != null && Number.isFinite(Number(value)))
     .map(Number);
@@ -279,7 +333,7 @@ renderChart = function renderMainBasedViewerChart(histories) {
     )
     .join('');
 
-  const seriesMarkup = VIEWER_CHART_SERIES.map((series) => {
+  const seriesMarkup = viewerVisibleChartSeries().map((series) => {
     const paths = series.connectNulls
       ? [viewerChartConnectedPath(data, series.key, x, y)].filter(Boolean)
       : viewerChartSeparatedPaths(data, series.key, x, y);
@@ -303,7 +357,7 @@ renderChart = function renderMainBasedViewerChart(histories) {
 
   const initialPoint = data[data.length - 1];
   const note = viewerChartNote(viewerChartMode);
-  return `<div class="viewer-price-chart">${viewerChartControls()}${note ? `<p class="viewer-chart-note">${esc(note)}</p>` : ''}${viewerChartLegend()}${viewerChartReadout(initialPoint)}<div class="viewer-chart-wrap"><svg class="viewer-chart" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="価格推移グラフ">${yTicks}${xTicks}${branches}${seriesMarkup}<line class="viewer-chart-crosshair" x1="${x(data.length - 1)}" x2="${x(data.length - 1)}" y1="${TOP}" y2="${plotBottom}"></line></svg><div class="viewer-chart-tooltip" hidden></div></div></div>`;
+  return `<div class="viewer-price-chart">${viewerChartControls()}${note ? `<p class="viewer-chart-note">${esc(note)}</p>` : ''}${viewerDownloadMin()}${viewerChartLegend()}${viewerChartReadout(initialPoint)}<div class="viewer-chart-wrap"><svg class="viewer-chart" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="価格推移グラフ">${yTicks}${xTicks}${branches}${seriesMarkup}<line class="viewer-chart-crosshair" x1="${x(data.length - 1)}" x2="${x(data.length - 1)}" y1="${TOP}" y2="${plotBottom}"></line></svg><div class="viewer-chart-tooltip" hidden></div></div></div>`;
 };
 
 bindChartTooltips = function bindMainBasedViewerChart() {
@@ -315,7 +369,7 @@ bindChartTooltips = function bindMainBasedViewerChart() {
   const readout = root?.querySelector('.viewer-chart-readout');
   if (!root || !wrap || !svg || !tooltip || !crosshair || !readout) return;
 
-  const data = viewerAggregatePriceChartData(viewerChartSourceHistories, viewerChartMode);
+  const data = viewerChartMergedData(viewerChartSourceHistories, viewerChartMode);
   const compact = matchMedia('(max-width: 760px)').matches;
   const W = compact ? 720 : 1000;
   const LEFT = compact ? 64 : 84;
@@ -367,9 +421,9 @@ bindChartTooltips = function bindMainBasedViewerChart() {
     const label = readout.querySelector('.viewer-chart-readout-label');
     if (label) label.textContent = point.label || '取得点を選択';
     readout.querySelectorAll('.viewer-chart-readout-item').forEach((item, index) => {
-      const series = VIEWER_CHART_SERIES[index];
+      const series = viewerVisibleChartSeries()[index];
       const value = item.querySelector('strong');
-      if (series && value) value.textContent = viewerChartYen(point[series.key]);
+      if (series && value) value.textContent = viewerChartValueLabel(point,series.key);
     });
   };
 
@@ -388,9 +442,9 @@ bindChartTooltips = function bindMainBasedViewerChart() {
       return;
     }
 
-    const rows = VIEWER_CHART_SERIES.map(
+    const rows = viewerVisibleChartSeries().map(
       (series) =>
-        `<div class="viewer-chart-tooltip-row"><span class="viewer-chart-tooltip-marker ${series.className}"></span><span>${series.label}</span><strong>${esc(viewerChartYen(point[series.key]))}</strong></div>`,
+        `<div class="viewer-chart-tooltip-row"><span class="viewer-chart-tooltip-marker ${series.className}"></span><span>${series.label}</span><strong>${esc(viewerChartValueLabel(point,series.key))}</strong></div>`,
     ).join('');
     tooltip.innerHTML = `<div class="viewer-chart-tooltip-label">${esc(point.label)}</div><div class="viewer-chart-tooltip-rows">${rows}</div>`;
     tooltip.hidden = false;
@@ -413,7 +467,7 @@ bindChartTooltips = function bindMainBasedViewerChart() {
       const nextMode = button.dataset.viewerChartMode;
       if (!['day', 'week', 'month'].includes(nextMode) || nextMode === viewerChartMode) return;
       viewerChartMode = nextMode;
-      root.outerHTML = renderChart(viewerChartSourceHistories);
+      root.outerHTML = renderChart(viewerChartSourceHistories,viewerChartDownloadPrices);
       bindChartTooltips();
     });
   });
