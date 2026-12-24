@@ -519,7 +519,9 @@ async function recordJanCrawlOutcome(product, diagnostic) {
   await janCrawlStatsWrite;
 }
 
-async function updateOneProduct(product, sessionId = null, forceMissingJan = false) {
+// Only the remote capture owns the temporary tab. Persist the captured
+// snapshots afterwards, without keeping the browser tab open during DB work.
+async function captureProductForImport(product, forceMissingJan) {
   const tab = await chrome.tabs.create({ url: product.url, active: false });
   if (!tab.id) {
     throw new Error("自動更新用のタブを作成できませんでした。");
@@ -536,21 +538,7 @@ async function updateOneProduct(product, sessionId = null, forceMissingJan = fal
     }
     const checkedAt = new Date().toISOString();
     const lookup = await readBuyPageForJan(tab.id, product, false, forceMissingJan);
-    const buyPageHtml = lookup?.buyPageHtml ?? null;
-    const response = await requestLocal("/api/import", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ url: page.url, html: page.html, buyPageHtml, janLookupState: lookup?.janLookupState, janLookupHttpStatus: lookup?.httpStatus, checkedAt, sessionId,
-        ...(product.auditExpectedId ? { registrationAuditInStockOnly: true } : {}),
-      }),
-      ...(product.auditExpectedId ? { signal: AbortSignal.timeout(120_000) } : {}),
-    });
-    if (sessionId) await recordJanCrawlOutcome(product, response?.result?.jan);
-    if (product.auditExpectedId) {
-      if (response?.result?.skipped === "out_of_stock") return { skipped: "out_of_stock" };
-      if (response?.result?.skipped === "excluded_title") return { skipped: "excluded_title", keyword: response.result.keyword };
-      if (!Number.isInteger(response?.result?.id)) throw new Error("登録結果を確認できませんでした。");
-    }
+    return { page, checkedAt, lookup };
   } catch (error) {
     if (error instanceof AccessChallengeError) {
       keepTab = true;
@@ -559,6 +547,26 @@ async function updateOneProduct(product, sessionId = null, forceMissingJan = fal
     throw error;
   } finally {
     if (!keepTab) await chrome.tabs.remove(tab.id).catch(() => {});
+  }
+}
+
+async function updateOneProduct(product, sessionId = null, forceMissingJan = false) {
+  // The finally above has already closed the tab before this local request.
+  const { page, checkedAt, lookup } = await captureProductForImport(product, forceMissingJan);
+  const buyPageHtml = lookup?.buyPageHtml ?? null;
+  const response = await requestLocal("/api/import", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ url: page.url, html: page.html, buyPageHtml, janLookupState: lookup?.janLookupState, janLookupHttpStatus: lookup?.httpStatus, checkedAt, sessionId,
+      ...(product.auditExpectedId ? { registrationAuditInStockOnly: true } : {}),
+    }),
+    ...(product.auditExpectedId ? { signal: AbortSignal.timeout(120_000) } : {}),
+  });
+  if (sessionId) await recordJanCrawlOutcome(product, response?.result?.jan);
+  if (product.auditExpectedId) {
+    if (response?.result?.skipped === "out_of_stock") return { skipped: "out_of_stock" };
+    if (response?.result?.skipped === "excluded_title") return { skipped: "excluded_title", keyword: response.result.keyword };
+    if (!Number.isInteger(response?.result?.id)) throw new Error("登録結果を確認できませんでした。");
   }
 }
 

@@ -5,9 +5,11 @@ import vm from "node:vm";
 
 const source = readFileSync(new URL("../browser-extension/background.js", import.meta.url), "utf8");
 
-function background(options: { janOnSale?: string; status?: number; reject?: boolean; buyHtml?: string; auditResult?: Record<string, unknown> } = {}) {
+function background(options: { janOnSale?: string; status?: number; reject?: boolean; buyHtml?: string; auditResult?: Record<string, unknown>; onImport?: () => void | Promise<void> } = {}) {
   const requests: string[] = [];
   const imports: Record<string, unknown>[] = [];
+  const events: string[] = [];
+  let tabOpen = false;
   const listener = { addListener() {}, removeListener() {} };
   const origin = "https://www.suruga-ya.jp";
   const pathname = "/product/detail/145031109";
@@ -21,7 +23,10 @@ function background(options: { janOnSale?: string; status?: number; reject?: boo
     chrome: {
       runtime: { onInstalled: listener, onStartup: listener, onMessage: listener },
       alarms: { onAlarm: listener },
-      tabs: { async create() { return { id: 1 }; }, async remove() {} },
+      tabs: {
+        async create() { tabOpen = true; events.push("open"); return { id: 1 }; },
+        async remove() { assert.equal(tabOpen, true); tabOpen = false; events.push("close"); },
+      },
       scripting: {
         async executeScript({ func, args = [] }: { func: (...args: any[]) => Promise<unknown>; args?: unknown[] }) {
           return [{ result: await func(...args) }];
@@ -29,6 +34,8 @@ function background(options: { janOnSale?: string; status?: number; reject?: boo
       },
     },
     fetch: async (rawUrl: URL) => {
+      assert.equal(tabOpen, true, "JAN取得が終わるまでタブを保持する");
+      events.push("jan");
       requests.push(rawUrl.toString());
       if (options.reject) throw new Error("network unavailable");
       const status = options.status ?? 200;
@@ -39,7 +46,13 @@ function background(options: { janOnSale?: string; status?: number; reject?: boo
       };
     },
     PricewaveRegistrationAuditPolicy: { productId: () => "145031109" },
-    recordImport(body: string) { imports.push(JSON.parse(body)); return { result: options.auditResult }; },
+    async recordImport(body: string) {
+      assert.equal(tabOpen, false, "DB保存を始める前に巡回タブを閉じる");
+      events.push("import");
+      imports.push(JSON.parse(body));
+      await options.onImport?.();
+      return { result: options.auditResult };
+    },
   });
   vm.runInContext(source, context);
   vm.runInContext(`
@@ -47,7 +60,7 @@ function background(options: { janOnSale?: string; status?: number; reject?: boo
     requestLocal = async (path, options) => recordImport(options.body);
   `, context);
   return {
-    requests, imports,
+    requests, imports, events, get tabOpen() { return tabOpen; },
     audit: () => vm.runInContext('updateOneProduct({ url: "https://www.suruga-ya.jp/product/detail/145031109", auditExpectedId: "145031109" })', context),
     update: (needsJanLookup: boolean, options: { stored?: boolean; force?: boolean } = {}) => vm.runInContext(
       `updateOneProduct({ url: "https://www.suruga-ya.jp/product/detail/145031109", needsJanLookup: ${needsJanLookup}, hasStoredJanCode: ${options.stored} }, "session", ${Boolean(options.force)})`,
@@ -55,6 +68,31 @@ function background(options: { janOnSale?: string; status?: number; reject?: boo
     ) as Promise<void>,
   };
 }
+
+test("HTML・JANの読取後はDB保存が長引いても巡回タブを残さない", async () => {
+  let releaseImport!: () => void;
+  const gate = new Promise<void>(resolve => { releaseImport = resolve; });
+  let importStarted!: () => void;
+  const started = new Promise<void>(resolve => { importStarted = resolve; });
+  const worker = background({ onImport() { importStarted(); return gate; } });
+  const pending = worker.update(true);
+  await started;
+  try {
+    assert.equal(worker.tabOpen, false);
+    assert.deepEqual(worker.events, ["open", "jan", "close", "import"]);
+    assert.match(String(worker.imports[0].buyPageHtml), /4560100333591/);
+  } finally {
+    releaseImport();
+    await pending;
+  }
+});
+
+test("DB保存失敗でも取得済みタブは閉じたままにする", async () => {
+  const worker = background({ onImport() { throw new Error("保存失敗"); } });
+  await assert.rejects(worker.update(false, { stored: true }), /保存失敗/);
+  assert.deepEqual(worker.events, ["open", "close", "import"]);
+  assert.equal(worker.tabOpen, false);
+});
 
 test("巡回では未取得商品の買取詳細を追加し、既存の取込APIに渡す", async () => {
   const worker = background();
