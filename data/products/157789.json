@@ -1,0 +1,129 @@
+{
+  "product": {
+    "id": 157789,
+    "title": "加奈 ～いもうと～ メモリアルセレクションAIS014.",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145005298",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145005298.jpg",
+    "manufacturer": null,
+    "releaseDate": "2001-06-15",
+    "listPrice": 4180,
+    "modelNumber": null,
+    "janCode": "4988703014417",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145005298001",
+      "発売日": "2001/06/15",
+      "定価": "4,180円",
+      "原画": "米倉けんご",
+      "シナリオ": "山田一",
+      "音楽": "ミリオンバンブー",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "680",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4988703014417"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 600,
+    "latestRegularSalePrice": 680,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:11:41.606Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:11:26.494Z"
+  },
+  "histories": [
+    {
+      "id": 157803,
+      "productId": 157789,
+      "salePrice": 600,
+      "regularSalePrice": 680,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:11:26.494Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496079,
+      "productId": 157789,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（トールケース）",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:11:41.000Z"
+    },
+    {
+      "id": 496078,
+      "productId": 157789,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:11:41.000Z"
+    },
+    {
+      "id": 496077,
+      "productId": 157789,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 600,
+      "checkedAt": "2026-12-20T04:11:41.000Z"
+    },
+    {
+      "id": 496076,
+      "productId": 157789,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/通常",
+      "price": 580,
+      "checkedAt": "2026-12-20T04:11:41.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "加奈 ～いもうと～ メモリアルセレクションAIS014.",
+    "manufacturer": null,
+    "releaseDate": "2001-06-15",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145005298",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145005298",
+    "capturedAt": "2026-12-20T04:11:26.494Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/通常",
+        "price": 580
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 600
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（トールケース）",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145005298.json"
+  }
+}

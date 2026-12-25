@@ -1,0 +1,113 @@
+{
+  "product": {
+    "id": 165784,
+    "title": "PERFECT BLUE",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004730",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004730.jpg",
+    "manufacturer": null,
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004730001",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveCondition": "箱・ジャケット・ケース不備（中）",
+      "__pricewaveConditionRank": "B",
+      "__pricewaveRegularSalePrice": "1410",
+      "__pricewaveTimeSale": "true",
+      "__pricewaveCrawlSourceUrl": "https://www.suruga-ya.jp/product/detail/155004730?branch_number=0003"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1120,
+    "latestRegularSalePrice": 1410,
+    "latestBuyPrice": 1100,
+    "stockStatus": "in_stock",
+    "condition": "箱・ジャケット・ケース不備（中）",
+    "conditionRank": "B",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:44:25.836Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:44:24.908Z"
+  },
+  "histories": [
+    {
+      "id": 165798,
+      "productId": 165784,
+      "salePrice": 1120,
+      "regularSalePrice": 1410,
+      "buyPrice": 1100,
+      "stockStatus": "in_stock",
+      "condition": "箱・ジャケット・ケース不備（中）",
+      "conditionRank": "B",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:44:24.908Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499806,
+      "productId": 165784,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2150,
+      "checkedAt": "2026-12-20T05:44:25.000Z"
+    },
+    {
+      "id": 499805,
+      "productId": 165784,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1490,
+      "checkedAt": "2026-12-20T05:44:25.000Z"
+    },
+    {
+      "id": 499804,
+      "productId": 165784,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・ジャケット・ケース不備（中）",
+      "price": 1120,
+      "checkedAt": "2026-12-20T05:44:25.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "PERFECT BLUE",
+    "manufacturer": null,
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004730",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004730",
+    "capturedAt": "2026-12-20T05:44:24.908Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・ジャケット・ケース不備（中）",
+        "price": 1120
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1490
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2150
+      }
+    ],
+    "path": "data/other-shops/155004730.json"
+  }
+}

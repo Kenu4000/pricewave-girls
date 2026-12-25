@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 156174,
+    "title": "ナチュラル ～身も心も～ [初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145000766",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145000766.jpg",
+    "manufacturer": null,
+    "releaseDate": "1998-02-06",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4988715005175",
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145000766001",
+      "発売日": "1998/02/06",
+      "定価": "8,580円",
+      "原画": "たもりただぢ",
+      "シナリオ": "石弓達也",
+      "声優": "近藤夢大\n歌織\n長崎みなみ\n鳩野比奈\n美都いずみ\n児玉さとみ\n夏野蛍",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveRegularSalePrice": "380",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4988715005175"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 360,
+    "latestRegularSalePrice": 380,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:22:52.516Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:22:38.869Z"
+  },
+  "histories": [
+    {
+      "id": 156188,
+      "productId": 156174,
+      "salePrice": 360,
+      "regularSalePrice": 380,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:22:38.869Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495337,
+      "productId": 156174,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古発送遅延中 展示品のため外箱を中心に色あせや痛み有り",
+      "price": 650,
+      "checkedAt": "2026-12-20T03:22:52.000Z"
+    },
+    {
+      "id": 495336,
+      "productId": 156174,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 360,
+      "checkedAt": "2026-12-20T03:22:52.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ナチュラル ～身も心も～ [初回版]",
+    "manufacturer": null,
+    "releaseDate": "1998-02-06",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145000766",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145000766",
+    "capturedAt": "2026-12-20T03:22:38.869Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 360
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古発送遅延中 展示品のため外箱を中心に色あせや痛み有り",
+        "price": 650
+      }
+    ],
+    "path": "data/other-shops/145000766.json"
+  }
+}

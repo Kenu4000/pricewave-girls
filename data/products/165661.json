@@ -1,0 +1,120 @@
+{
+  "product": {
+    "id": 165661,
+    "title": "ROND(ロンド)[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004373",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004373.jpg",
+    "manufacturer": "フロンティア",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004373001",
+      "メーカー": "フロンティア",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "1200",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1040,
+    "latestRegularSalePrice": 1200,
+    "latestBuyPrice": 400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:43:03.902Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:43:02.543Z"
+  },
+  "histories": [
+    {
+      "id": 165675,
+      "productId": 165661,
+      "salePrice": 1040,
+      "regularSalePrice": 1200,
+      "buyPrice": 400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:43:02.543Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499673,
+      "productId": 165661,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1720,
+      "checkedAt": "2026-12-20T05:43:03.000Z"
+    },
+    {
+      "id": 499672,
+      "productId": 165661,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1040,
+      "checkedAt": "2026-12-20T05:43:03.000Z"
+    },
+    {
+      "id": 499671,
+      "productId": 165661,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 660,
+      "checkedAt": "2026-12-20T05:43:03.000Z"
+    },
+    {
+      "id": 499670,
+      "productId": 165661,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ランクB",
+      "price": 660,
+      "checkedAt": "2026-12-20T05:43:03.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ROND(ロンド)[3.5インチ版]",
+    "manufacturer": "フロンティア",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004373",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004373",
+    "capturedAt": "2026-12-20T05:43:02.543Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB",
+        "price": 660
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1040
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1720
+      }
+    ],
+    "path": "data/other-shops/155004373.json"
+  }
+}

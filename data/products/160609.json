@@ -1,0 +1,115 @@
+{
+  "product": {
+    "id": 160609,
+    "title": "はじめてのおるすばん りにゅーある",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145013563",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145013563.jpg",
+    "manufacturer": "ZERO",
+    "releaseDate": "2005-10-07",
+    "listPrice": 3080,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145013563001",
+      "メーカー": "ZERO",
+      "発売日": "2005/10/07",
+      "定価": "3,080円",
+      "シナリオ": "ひらいでらく",
+      "音楽": "Little Wing",
+      "声優": "あさり☆\nもっち",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "3750",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3550,
+    "latestRegularSalePrice": 3750,
+    "latestBuyPrice": 1800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:47:48.693Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:47:47.714Z"
+  },
+  "histories": [
+    {
+      "id": 160623,
+      "productId": 160609,
+      "salePrice": 3550,
+      "regularSalePrice": 3750,
+      "buyPrice": 1800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:47:47.714Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497928,
+      "productId": 160609,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3611,
+      "checkedAt": "2026-12-20T04:47:48.000Z"
+    },
+    {
+      "id": 497927,
+      "productId": 160609,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3550,
+      "checkedAt": "2026-12-20T04:47:48.000Z"
+    },
+    {
+      "id": 497926,
+      "productId": 160609,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2011,
+      "checkedAt": "2026-12-20T04:47:48.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "はじめてのおるすばん りにゅーある",
+    "manufacturer": "ZERO",
+    "releaseDate": "2005-10-07",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145013563",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145013563",
+    "capturedAt": "2026-12-20T04:47:47.714Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3550
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3611
+      }
+    ],
+    "path": "data/other-shops/145013563.json"
+  }
+}

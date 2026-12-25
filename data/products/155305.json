@@ -1,0 +1,145 @@
+{
+  "product": {
+    "id": 155305,
+    "title": "国立機動戦隊 RIPS V(リップス ファイブ)[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004048",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004048.jpg",
+    "manufacturer": "グレイト",
+    "releaseDate": "1992-09-12",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4958725259738",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004048001",
+      "メーカー": "グレイト",
+      "発売日": "1992/09/12",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "18200",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4958725259738"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 15400,
+    "latestRegularSalePrice": 18200,
+    "latestBuyPrice": 9200,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:45:01.022Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:44:51.069Z"
+  },
+  "histories": [
+    {
+      "id": 155319,
+      "productId": 155305,
+      "salePrice": 15400,
+      "regularSalePrice": 18200,
+      "buyPrice": 9200,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:44:51.069Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494745,
+      "productId": 155305,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 15430,
+      "checkedAt": "2026-12-20T02:45:01.000Z"
+    },
+    {
+      "id": 494744,
+      "productId": 155305,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 15400,
+      "checkedAt": "2026-12-20T02:45:01.000Z"
+    },
+    {
+      "id": 494743,
+      "productId": 155305,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古説明書欠け",
+      "price": 6830,
+      "checkedAt": "2026-12-20T02:45:01.000Z"
+    },
+    {
+      "id": 494742,
+      "productId": 155305,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ディスク不備",
+      "price": 5720,
+      "checkedAt": "2026-12-20T02:45:01.000Z"
+    },
+    {
+      "id": 494741,
+      "productId": 155305,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ディスク不備",
+      "price": 5720,
+      "checkedAt": "2026-12-20T02:45:01.000Z"
+    },
+    {
+      "id": 494740,
+      "productId": 155305,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 説明書欠け",
+      "price": 6830,
+      "checkedAt": "2026-12-20T02:45:01.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "国立機動戦隊 RIPS V(リップス ファイブ)[3.5インチ版]",
+    "manufacturer": "グレイト",
+    "releaseDate": "1992-09-12",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004048",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004048",
+    "capturedAt": "2026-12-20T02:44:51.069Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ディスク不備",
+        "price": 5720
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古説明書欠け",
+        "price": 6830
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 15400
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 15430
+      }
+    ],
+    "path": "data/other-shops/155004048.json"
+  }
+}

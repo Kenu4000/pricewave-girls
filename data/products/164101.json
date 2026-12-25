@@ -1,0 +1,111 @@
+{
+  "product": {
+    "id": 164101,
+    "title": "Little Witch Fan Disk (TECH GIAN 2006年4月号付録)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145033068",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145033068.jpg",
+    "manufacturer": "リトルウィッチ",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "DC6A31-5",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145033068001",
+      "メーカー": "リトルウィッチ",
+      "型番": "DC6A31-5",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "300",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 290,
+    "latestRegularSalePrice": 300,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:26:11.532Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:26:11.030Z"
+  },
+  "histories": [
+    {
+      "id": 164115,
+      "productId": 164101,
+      "salePrice": 290,
+      "regularSalePrice": 300,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:26:11.030Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499270,
+      "productId": 164101,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ディスクのみになります。",
+      "price": 350,
+      "checkedAt": "2026-12-20T05:26:11.000Z"
+    },
+    {
+      "id": 499269,
+      "productId": 164101,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古(ディスクのみ)",
+      "price": 300,
+      "checkedAt": "2026-12-20T05:26:11.000Z"
+    },
+    {
+      "id": 499268,
+      "productId": 164101,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 290,
+      "checkedAt": "2026-12-20T05:26:11.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Little Witch Fan Disk (TECH GIAN 2006年4月号付録)",
+    "manufacturer": "リトルウィッチ",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145033068",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145033068",
+    "capturedAt": "2026-12-20T05:26:11.030Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 290
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古(ディスクのみ)",
+        "price": 300
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ディスクのみになります。",
+        "price": 350
+      }
+    ],
+    "path": "data/other-shops/145033068.json"
+  }
+}

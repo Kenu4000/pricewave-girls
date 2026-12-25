@@ -1,0 +1,102 @@
+{
+  "product": {
+    "id": 160260,
+    "title": "南国ドミニオン",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012383",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012383.jpg",
+    "manufacturer": "ソフトハウスキャラ",
+    "releaseDate": "2005-02-18",
+    "listPrice": 9680,
+    "modelNumber": "CARA-50218",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012383001",
+      "メーカー": "ソフトハウスキャラ",
+      "発売日": "2005/02/18",
+      "定価": "9,680円",
+      "型番": "CARA-50218",
+      "原画": "綾風柳晶",
+      "シナリオ": "内藤騎之介",
+      "声優": "金松由花\n春日アン\nダイナマイト亜美\n神崎ちひろ\n紫苑みやび\n大波こなみ\n宇佐美桃香\n植木亨\n笹沼晃\n原田友貴\n西田こむぎ",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "4200",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 4050,
+    "latestRegularSalePrice": 4200,
+    "latestBuyPrice": 3200,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:43:50.120Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:43:49.224Z"
+  },
+  "histories": [
+    {
+      "id": 160274,
+      "productId": 160260,
+      "salePrice": 4050,
+      "regularSalePrice": 4200,
+      "buyPrice": 3200,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:43:49.224Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497550,
+      "productId": 160260,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（外箱付き）",
+      "price": 6800,
+      "checkedAt": "2026-12-20T04:43:50.000Z"
+    },
+    {
+      "id": 497549,
+      "productId": 160260,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4050,
+      "checkedAt": "2026-12-20T04:43:50.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "南国ドミニオン",
+    "manufacturer": "ソフトハウスキャラ",
+    "releaseDate": "2005-02-18",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012383",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012383",
+    "capturedAt": "2026-12-20T04:43:49.224Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4050
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（外箱付き）",
+        "price": 6800
+      }
+    ],
+    "path": "data/other-shops/145012383.json"
+  }
+}

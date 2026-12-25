@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 163398,
+    "title": "PARA-SOLオリジナルデスクトップアクセサリー[購入特典]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145024807",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145024807.jpg",
+    "manufacturer": "ROOT",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "SKR-1458",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145024807001",
+      "メーカー": "ROOT",
+      "型番": "SKR-1458",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveRegularSalePrice": "320",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 290,
+    "latestRegularSalePrice": 320,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:18:18.379Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:18:17.528Z"
+  },
+  "histories": [
+    {
+      "id": 163412,
+      "productId": 163398,
+      "salePrice": 290,
+      "regularSalePrice": 320,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:18:17.528Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499044,
+      "productId": 163398,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:18:18.000Z"
+    },
+    {
+      "id": 499043,
+      "productId": 163398,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 290,
+      "checkedAt": "2026-12-20T05:18:18.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "PARA-SOLオリジナルデスクトップアクセサリー[購入特典]",
+    "manufacturer": "ROOT",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145024807",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145024807",
+    "capturedAt": "2026-12-20T05:18:17.528Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 290
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145024807.json"
+  }
+}

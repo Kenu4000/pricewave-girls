@@ -1,0 +1,79 @@
+{
+  "product": {
+    "id": 157817,
+    "title": "憑き",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145005514",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145005514.jpg",
+    "manufacturer": null,
+    "releaseDate": "2001-11-02",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4946570012813",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "145005514",
+      "発売日": "2001/11/02",
+      "定価": "9,680円",
+      "原画": "せんどりくん",
+      "声優": "木下充\n原島瑠璃子\n橘紗枝\n春日恵美\n結城みづほ\n鈴美巴\n佐原琢磨\n高村幸治",
+      "シナリオ": "村上早紀",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4946570012813"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": null,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:12:11.680Z"
+  },
+  "histories": [
+    {
+      "id": 157831,
+      "productId": 157817,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": null,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:12:11.680Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "憑き",
+    "manufacturer": null,
+    "releaseDate": "2001-11-02",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1709,
+    "sourceTitle": "憑き",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001309.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=cdb_0244/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/1709.json",
+  "otherShopSnapshot": {
+    "productCode": "145005514",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145005514",
+    "capturedAt": "2026-12-20T04:12:11.680Z",
+    "items": [],
+    "path": "data/other-shops/145005514.json"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 162184,
+    "title": "大空寺危機一髪 !",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009489",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009489.jpg",
+    "manufacturer": "アージュ",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009489001",
+      "メーカー": "アージュ",
+      "キャラクターデザイン": "バカ王子ペルシャ",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 260,
+    "latestRegularSalePrice": 260,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:05:02.798Z"
+  },
+  "histories": [
+    {
+      "id": 162198,
+      "productId": 162184,
+      "salePrice": 260,
+      "regularSalePrice": 260,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:05:02.798Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498633,
+      "productId": 162184,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:05:03.000Z"
+    },
+    {
+      "id": 498632,
+      "productId": 162184,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 260,
+      "checkedAt": "2026-12-20T05:05:03.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "大空寺危機一髪 !",
+    "manufacturer": "アージュ",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145009489",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009489",
+    "capturedAt": "2026-12-20T05:05:02.798Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 260
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145009489.json"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "product": {
+    "id": 157534,
+    "title": "瞳裸III ～傀儡哀～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004589",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004589.jpg",
+    "manufacturer": "すたじお実験室",
+    "releaseDate": "2001-03-23",
+    "listPrice": 9680,
+    "modelNumber": "CNG-1320",
+    "janCode": "4526457101320",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145004589001",
+      "メーカー": "すたじお実験室",
+      "発売日": "2001/03/23",
+      "定価": "9,680円",
+      "型番": "CNG-1320",
+      "原画": "のら猫長屋",
+      "シナリオ": "一本馬場南山",
+      "声優": "須本綾奈\n北都南\n海原エレナ",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "450",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4526457101320"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 430,
+    "latestRegularSalePrice": 450,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:03:46.016Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:03:33.016Z"
+  },
+  "histories": [
+    {
+      "id": 157548,
+      "productId": 157534,
+      "salePrice": 430,
+      "regularSalePrice": 450,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:03:33.016Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495895,
+      "productId": 157534,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 430,
+      "checkedAt": "2026-12-20T04:03:46.000Z"
+    },
+    {
+      "id": 495894,
+      "productId": 157534,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外・内箱難有",
+      "price": 180,
+      "checkedAt": "2026-12-20T04:03:46.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "瞳裸III ～傀儡哀～",
+    "manufacturer": "すたじお実験室",
+    "releaseDate": "2001-03-23",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145004589",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004589",
+    "capturedAt": "2026-12-20T04:03:33.016Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外・内箱難有",
+        "price": 180
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 430
+      }
+    ],
+    "path": "data/other-shops/145004589.json"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "product": {
+    "id": 155814,
+    "title": "Only You ～世紀末のジュリエットたち～[CD-ROM初回版](アンソロジーコミック無し)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145058328",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145058328.jpg",
+    "manufacturer": "ALICESOFT",
+    "releaseDate": "1996-01-01",
+    "listPrice": 7150,
+    "modelNumber": "ACD-W95B",
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145058328001",
+      "メーカー": "ALICESOFT",
+      "発売日": "1996/01/01",
+      "定価": "7,150円",
+      "型番": "ACD-W95B",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveRegularSalePrice": "4750",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 4280,
+    "latestRegularSalePrice": 4750,
+    "latestBuyPrice": 2800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:14:02.282Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:13:49.184Z"
+  },
+  "histories": [
+    {
+      "id": 155828,
+      "productId": 155814,
+      "salePrice": 4280,
+      "regularSalePrice": 4750,
+      "buyPrice": 2800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:13:49.184Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495114,
+      "productId": 155814,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4280,
+      "checkedAt": "2026-12-20T03:14:02.000Z"
+    },
+    {
+      "id": 495113,
+      "productId": 155814,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4011,
+      "checkedAt": "2026-12-20T03:14:02.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Only You ～世紀末のジュリエットたち～[CD-ROM初回版](アンソロジーコミック無し)",
+    "manufacturer": "ALICESOFT",
+    "releaseDate": "1996-01-01",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145058328",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145058328",
+    "capturedAt": "2026-12-20T03:13:49.184Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4280
+      }
+    ],
+    "path": "data/other-shops/145058328.json"
+  }
+}

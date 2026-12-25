@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 159932,
+    "title": "おしかけ☆はーれむ ハードパーティ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145011776",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145011776.jpg",
+    "manufacturer": "セキララ",
+    "releaseDate": "2004-08-27",
+    "listPrice": 9680,
+    "modelNumber": "SEK-00125",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145011776001",
+      "メーカー": "セキララ",
+      "発売日": "2004/08/27",
+      "定価": "9,680円",
+      "型番": "SEK-00125",
+      "原画": "和馬村政",
+      "声優": "美崎ゆうか\n大花どん\n桜杏子\n榊原ゆい",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "900",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 850,
+    "latestRegularSalePrice": 900,
+    "latestBuyPrice": 350,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:40:10.820Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:40:10.035Z"
+  },
+  "histories": [
+    {
+      "id": 159946,
+      "productId": 159932,
+      "salePrice": 850,
+      "regularSalePrice": 900,
+      "buyPrice": 350,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:40:10.035Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497374,
+      "productId": 159932,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/内箱難有",
+      "price": 1480,
+      "checkedAt": "2026-12-20T04:40:10.000Z"
+    },
+    {
+      "id": 497373,
+      "productId": 159932,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 850,
+      "checkedAt": "2026-12-20T04:40:10.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "おしかけ☆はーれむ ハードパーティ",
+    "manufacturer": "セキララ",
+    "releaseDate": "2004-08-27",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145011776",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145011776",
+    "capturedAt": "2026-12-20T04:40:10.035Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 850
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/内箱難有",
+        "price": 1480
+      }
+    ],
+    "path": "data/other-shops/145011776.json"
+  }
+}

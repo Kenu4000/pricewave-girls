@@ -1,0 +1,98 @@
+{
+  "product": {
+    "id": 163203,
+    "title": "たまゆら-霊響-[デモCD]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145023315",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145023315.jpg",
+    "manufacturer": "studioAir",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "TAMA-DEMO",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145023315001",
+      "メーカー": "studioAir",
+      "型番": "TAMA-DEMO",
+      "原画": "天祥輝",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveRegularSalePrice": "410",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 390,
+    "latestRegularSalePrice": 410,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:16:12.483Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:16:11.894Z"
+  },
+  "histories": [
+    {
+      "id": 163217,
+      "productId": 163203,
+      "salePrice": 390,
+      "regularSalePrice": 410,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:16:11.894Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499000,
+      "productId": 163203,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古 ディスクのみ。ジャケット無し。",
+      "price": 400,
+      "checkedAt": "2026-12-20T05:16:12.000Z"
+    },
+    {
+      "id": 498999,
+      "productId": 163203,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 390,
+      "checkedAt": "2026-12-20T05:16:12.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "たまゆら-霊響-[デモCD]",
+    "manufacturer": "studioAir",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145023315",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145023315",
+    "capturedAt": "2026-12-20T05:16:11.894Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 390
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古 ディスクのみ。ジャケット無し。",
+        "price": 400
+      }
+    ],
+    "path": "data/other-shops/145023315.json"
+  }
+}

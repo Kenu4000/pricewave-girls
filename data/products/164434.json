@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 164434,
+    "title": "さくらむすび (TECH GIAN 2005年9月号付録)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145037458",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145037458.jpg",
+    "manufacturer": "エンターブレイン",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "DC5F22-4",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145037458001",
+      "メーカー": "エンターブレイン",
+      "型番": "DC5F22-4",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 550,
+    "latestRegularSalePrice": 550,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:29:45.995Z"
+  },
+  "histories": [
+    {
+      "id": 164448,
+      "productId": 164434,
+      "salePrice": 550,
+      "regularSalePrice": 550,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:29:45.995Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499359,
+      "productId": 164434,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古(ディスクのみ)",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:29:46.000Z"
+    },
+    {
+      "id": 499358,
+      "productId": 164434,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 550,
+      "checkedAt": "2026-12-20T05:29:46.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "さくらむすび (TECH GIAN 2005年9月号付録)",
+    "manufacturer": "エンターブレイン",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145037458",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145037458",
+    "capturedAt": "2026-12-20T05:29:45.995Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 550
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古(ディスクのみ)",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145037458.json"
+  }
+}

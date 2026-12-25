@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 165993,
+    "title": "雀JAKA雀 ジャンジャカジャン(ソフ倫シールVer)[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155006229",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155006229.jpg",
+    "manufacturer": "エルフ",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155006229001",
+      "メーカー": "エルフ",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "2470",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2090,
+    "latestRegularSalePrice": 2470,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:46:48.530Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:46:47.707Z"
+  },
+  "histories": [
+    {
+      "id": 166007,
+      "productId": 165993,
+      "salePrice": 2090,
+      "regularSalePrice": 2470,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:46:47.707Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499971,
+      "productId": 165993,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2411,
+      "checkedAt": "2026-12-20T05:46:48.000Z"
+    },
+    {
+      "id": 499970,
+      "productId": 165993,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2090,
+      "checkedAt": "2026-12-20T05:46:48.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "雀JAKA雀 ジャンジャカジャン(ソフ倫シールVer)[3.5インチ版]",
+    "manufacturer": "エルフ",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155006229",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155006229",
+    "capturedAt": "2026-12-20T05:46:47.707Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2090
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2411
+      }
+    ],
+    "path": "data/other-shops/155006229.json"
+  }
+}

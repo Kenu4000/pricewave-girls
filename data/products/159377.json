@@ -1,0 +1,110 @@
+{
+  "product": {
+    "id": 159377,
+    "title": "特命教師 瞳 DVDフルボイス",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009989",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009989.jpg",
+    "manufacturer": "colors",
+    "releaseDate": "2003-12-26",
+    "listPrice": 5280,
+    "modelNumber": "COL-007",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009989001",
+      "メーカー": "colors",
+      "発売日": "2003/12/26",
+      "定価": "5,280円",
+      "型番": "COL-007",
+      "原画": "ケンスケ\n黒木雅弘",
+      "シナリオ": "黒瀧糸由",
+      "声優": "乃嶋架菜\n阿谷ほのか\n鈴美巴\n風華\n笠原准\n北都南\n白井綾乃\n野神奈々\n岬友美",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2280,
+    "latestRegularSalePrice": 2280,
+    "latestBuyPrice": 800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:34:02.537Z"
+  },
+  "histories": [
+    {
+      "id": 159391,
+      "productId": 159377,
+      "salePrice": 2280,
+      "regularSalePrice": 2280,
+      "buyPrice": 800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:34:02.537Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496997,
+      "productId": 159377,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古【箱不備（小）（汚れ等イタミ有り）】",
+      "price": 2465,
+      "checkedAt": "2026-12-20T04:34:03.000Z"
+    },
+    {
+      "id": 496996,
+      "productId": 159377,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2280,
+      "checkedAt": "2026-12-20T04:34:03.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "特命教師 瞳 DVDフルボイス",
+    "manufacturer": "colors",
+    "releaseDate": "2003-12-26",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3227,
+    "sourceTitle": "特命教師 瞳 DVDフルボイス",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ002302.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=hobe_0063/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145009989",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009989",
+    "capturedAt": "2026-12-20T04:34:02.537Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2280
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古【箱不備（小）（汚れ等イタミ有り）】",
+        "price": 2465
+      }
+    ],
+    "path": "data/other-shops/145009989.json"
+  }
+}

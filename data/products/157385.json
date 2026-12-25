@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 157385,
+    "title": "20世紀アリス[初回限定生産](メーカー通販特典ステッカー付)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145017068",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145017068.jpg",
+    "manufacturer": "ALICESOFT",
+    "releaseDate": "2000-12-07",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145017068001",
+      "メーカー": "ALICESOFT",
+      "発売日": "2000/12/07",
+      "定価": "9,680円",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2050,
+    "latestRegularSalePrice": 2050,
+    "latestBuyPrice": 1000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:59:58.820Z"
+  },
+  "histories": [
+    {
+      "id": 157399,
+      "productId": 157385,
+      "salePrice": 2050,
+      "regularSalePrice": 2050,
+      "buyPrice": 1000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:59:58.820Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495838,
+      "productId": 157385,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2050,
+      "checkedAt": "2026-12-20T04:00:12.000Z"
+    },
+    {
+      "id": 495837,
+      "productId": 157385,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1180,
+      "checkedAt": "2026-12-20T04:00:12.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "20世紀アリス[初回限定生産](メーカー通販特典ステッカー付)",
+    "manufacturer": "ALICESOFT",
+    "releaseDate": "2000-12-07",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145017068",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145017068",
+    "capturedAt": "2026-12-20T03:59:58.820Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1180
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2050
+      }
+    ],
+    "path": "data/other-shops/145017068.json"
+  }
+}

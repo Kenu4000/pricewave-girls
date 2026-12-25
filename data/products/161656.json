@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 161656,
+    "title": "極楽麻雀 SM調教編",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145000958",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145000958.jpg",
+    "manufacturer": "Z・KILL",
+    "releaseDate": null,
+    "listPrice": 6380,
+    "modelNumber": "ZKC-0010",
+    "janCode": null,
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145000958001",
+      "メーカー": "Z・KILL",
+      "定価": "6,380円",
+      "型番": "ZKC-0010",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 7400,
+    "latestRegularSalePrice": 7400,
+    "latestBuyPrice": 3500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:59:18.979Z"
+  },
+  "histories": [
+    {
+      "id": 161670,
+      "productId": 161656,
+      "salePrice": 7400,
+      "regularSalePrice": 7400,
+      "buyPrice": 3500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:59:18.979Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498493,
+      "productId": 161656,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 7400,
+      "checkedAt": "2026-12-20T04:59:19.000Z"
+    },
+    {
+      "id": 498492,
+      "productId": 161656,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4911,
+      "checkedAt": "2026-12-20T04:59:19.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "極楽麻雀 SM調教編",
+    "manufacturer": "Z・KILL",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 32629,
+    "sourceTitle": "極楽麻雀 ～SM調教編～",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145000958",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145000958",
+    "capturedAt": "2026-12-20T04:59:18.979Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4911
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 7400
+      }
+    ],
+    "path": "data/other-shops/145000958.json"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "product": {
+    "id": 159618,
+    "title": "王立ネコミミ学園 ～あなたのための発情期♪～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145010247",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145010247.jpg",
+    "manufacturer": "Dressドレス",
+    "releaseDate": "2004-01-30",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145010247001",
+      "メーカー": "Dressドレス",
+      "発売日": "2004/01/30",
+      "定価": "9,680円",
+      "原画": "りとる",
+      "シナリオ": "神代いづみ",
+      "声優": "佐々木あかり\n涼森ちさと\n櫻レオナ\n田中美智\n南菜実",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3250,
+    "latestRegularSalePrice": 3250,
+    "latestBuyPrice": 1800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:36:37.321Z"
+  },
+  "histories": [
+    {
+      "id": 159632,
+      "productId": 159618,
+      "salePrice": 3250,
+      "regularSalePrice": 3250,
+      "buyPrice": 1800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:36:37.321Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497118,
+      "productId": 159618,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3250,
+      "checkedAt": "2026-12-20T04:36:38.000Z"
+    },
+    {
+      "id": 497117,
+      "productId": 159618,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（ゲームディスクのみ）",
+      "price": 1800,
+      "checkedAt": "2026-12-20T04:36:38.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "王立ネコミミ学園 ～あなたのための発情期♪～",
+    "manufacturer": "Dressドレス",
+    "releaseDate": "2004-01-30",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145010247",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145010247",
+    "capturedAt": "2026-12-20T04:36:37.321Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（ゲームディスクのみ）",
+        "price": 1800
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3250
+      }
+    ],
+    "path": "data/other-shops/145010247.json"
+  }
+}

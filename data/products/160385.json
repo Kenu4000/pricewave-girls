@@ -1,0 +1,110 @@
+{
+  "product": {
+    "id": 160385,
+    "title": "クリーク・クリーク ～先生、私も戦います!～ [初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012837",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012837.jpg",
+    "manufacturer": "サイク",
+    "releaseDate": "2005-08-19",
+    "listPrice": 9680,
+    "modelNumber": "CYC-6346",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "145012837",
+      "メーカー": "サイク",
+      "発売日": "2005/08/19",
+      "定価": "9,680円",
+      "型番": "CYC-6346",
+      "原画": "古野将士",
+      "声優": "ひかり\nみすみ\n木村あやか\n金田めい\n相模真\n望月ひかり\n鉄滝次\n柴田蕗\n黒崎猫\n咲良さく\n森藍子\n亞桜八重\n長月あげは\nまりもりん\n阿倉優",
+      "シナリオ": "がの",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": null,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:45:21.597Z"
+  },
+  "histories": [
+    {
+      "id": 160399,
+      "productId": 160385,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": null,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:45:21.597Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497688,
+      "productId": 160385,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ゲームディスク・特典ディスクのみ（その他欠品）",
+      "price": 1380,
+      "checkedAt": "2026-12-20T04:45:21.000Z"
+    },
+    {
+      "id": 497687,
+      "productId": 160385,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（ゲームディスクのみ）",
+      "price": 1111,
+      "checkedAt": "2026-12-20T04:45:21.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "クリーク・クリーク ～先生、私も戦います!～ [初回版]",
+    "manufacturer": "サイク",
+    "releaseDate": "2005-08-19",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 4921,
+    "sourceTitle": "クリーク・クリーク ～先生、私も戦います!～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ005520.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=ggs_0528/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012837",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012837",
+    "capturedAt": "2026-12-20T04:45:21.597Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（ゲームディスクのみ）",
+        "price": 1111
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ゲームディスク・特典ディスクのみ（その他欠品）",
+        "price": 1380
+      }
+    ],
+    "path": "data/other-shops/145012837.json"
+  }
+}

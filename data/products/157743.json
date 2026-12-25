@@ -1,0 +1,143 @@
+{
+  "product": {
+    "id": 157743,
+    "title": "王子さまLV1 -BL追加ディスク-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145005073",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145005073.jpg",
+    "manufacturer": "Alice Blue",
+    "releaseDate": "2001-06-22",
+    "listPrice": 2750,
+    "modelNumber": "ALB-003",
+    "janCode": "4988650200031",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145005073001",
+      "メーカー": "Alice Blue",
+      "発売日": "2001/06/22",
+      "定価": "2,750円",
+      "型番": "ALB-003",
+      "原画": "ひさと",
+      "シナリオ": "ふみゃ",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4988650200031"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1750,
+    "latestRegularSalePrice": 1750,
+    "latestBuyPrice": 800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:10:18.937Z"
+  },
+  "histories": [
+    {
+      "id": 157757,
+      "productId": 157743,
+      "salePrice": 1750,
+      "regularSalePrice": 1750,
+      "buyPrice": 800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:10:18.937Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496049,
+      "productId": 157743,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1750,
+      "checkedAt": "2026-12-20T04:10:31.000Z"
+    },
+    {
+      "id": 496048,
+      "productId": 157743,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1711,
+      "checkedAt": "2026-12-20T04:10:31.000Z"
+    },
+    {
+      "id": 496047,
+      "productId": 157743,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1500,
+      "checkedAt": "2026-12-20T04:10:31.000Z"
+    },
+    {
+      "id": 496046,
+      "productId": 157743,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:10:31.000Z"
+    },
+    {
+      "id": 496045,
+      "productId": 157743,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 911,
+      "checkedAt": "2026-12-20T04:10:31.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "王子さまLV1 -BL追加ディスク-",
+    "manufacturer": "Alice Blue",
+    "releaseDate": "2001-06-22",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145005073",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145005073",
+    "capturedAt": "2026-12-20T04:10:18.937Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 911
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1711
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1750
+      }
+    ],
+    "path": "data/other-shops/145005073.json"
+  }
+}

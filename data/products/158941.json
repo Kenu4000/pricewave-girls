@@ -1,0 +1,77 @@
+{
+  "product": {
+    "id": 158941,
+    "title": "VIPER-V6-R",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145008618",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145008618.jpg",
+    "manufacturer": "ソニア",
+    "releaseDate": "2003-03-20",
+    "listPrice": 6380,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "145008618",
+      "メーカー": "ソニア",
+      "発売日": "2003/03/20",
+      "定価": "6,380円",
+      "キャラクターデザイン": "ハマザキケンイチ",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 2000,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:29:07.791Z"
+  },
+  "histories": [
+    {
+      "id": 158955,
+      "productId": 158941,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 2000,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:29:07.791Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "VIPER-V6-R",
+    "manufacturer": "ソニア",
+    "releaseDate": "2003-03-20",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2690,
+    "sourceTitle": "VIPER-V6R",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001748.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=hobc_0019/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2690.json",
+  "otherShopSnapshot": {
+    "productCode": "145008618",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145008618",
+    "capturedAt": "2026-12-20T04:29:07.791Z",
+    "items": [],
+    "path": "data/other-shops/145008618.json"
+  }
+}

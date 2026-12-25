@@ -1,0 +1,69 @@
+{
+  "product": {
+    "id": 156214,
+    "title": "くすり指の教科書Duet(1＆2)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001036",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001036.jpg",
+    "manufacturer": "アクティブ",
+    "releaseDate": "1998-03-27",
+    "listPrice": 12980,
+    "modelNumber": "WIC-5980",
+    "janCode": "4988672106212",
+    "category": "アダルト Windows Windows 7",
+    "details": {
+      "管理番号": "145001036",
+      "メーカー": "アクティブ",
+      "発売日": "1998/03/27",
+      "定価": "12,980円",
+      "型番": "WIC-5980",
+      "カテゴリ": "アダルト Windows Windows 7",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4988672106212"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 1500,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:23:46.336Z"
+  },
+  "histories": [
+    {
+      "id": 156228,
+      "productId": 156214,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 1500,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:23:46.336Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "くすり指の教科書Duet(1＆2)",
+    "manufacturer": "アクティブ",
+    "releaseDate": "1998-03-27",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145001036",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001036",
+    "capturedAt": "2026-12-20T03:23:46.336Z",
+    "items": [],
+    "path": "data/other-shops/145001036.json"
+  }
+}

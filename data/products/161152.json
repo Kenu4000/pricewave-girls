@@ -1,0 +1,71 @@
+{
+  "product": {
+    "id": 161152,
+    "title": "ギディ[5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/125000368",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/125000368.jpg",
+    "manufacturer": "ハート電子",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：125000368001",
+      "メーカー": "ハート電子",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "5370",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 5150,
+    "latestRegularSalePrice": 5370,
+    "latestBuyPrice": 2600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:53:54.239Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:53:53.664Z"
+  },
+  "histories": [
+    {
+      "id": 161166,
+      "productId": 161152,
+      "salePrice": 5150,
+      "regularSalePrice": 5370,
+      "buyPrice": 2600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:53:53.664Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498254,
+      "productId": 161152,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 外箱欠品",
+      "price": 1410,
+      "checkedAt": "2026-12-20T04:53:54.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ギディ[5インチ版]",
+    "manufacturer": "ハート電子",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": null
+}

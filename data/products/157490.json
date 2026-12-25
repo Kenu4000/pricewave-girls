@@ -1,0 +1,109 @@
+{
+  "product": {
+    "id": 157490,
+    "title": "義母 [通常版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004456",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004456.jpg",
+    "manufacturer": null,
+    "releaseDate": "2001-02-09",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4517451000511",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145004456001",
+      "発売日": "2001/02/09",
+      "定価": "9,680円",
+      "原画": "犬・よしき",
+      "シナリオ": "大御神剣",
+      "声優": "AKIRA\n北都南\n白井綾乃",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4517451000511"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1450,
+    "latestRegularSalePrice": 1450,
+    "latestBuyPrice": 600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:02:28.689Z"
+  },
+  "histories": [
+    {
+      "id": 157504,
+      "productId": 157490,
+      "salePrice": 1450,
+      "regularSalePrice": 1450,
+      "buyPrice": 600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:02:28.689Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495870,
+      "productId": 157490,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1450,
+      "checkedAt": "2026-12-20T04:02:42.000Z"
+    },
+    {
+      "id": 495869,
+      "productId": 157490,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/内箱難（大）・ディスクキズ有",
+      "price": 880,
+      "checkedAt": "2026-12-20T04:02:42.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "義母 [通常版]",
+    "manufacturer": null,
+    "releaseDate": "2001-02-09",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1167,
+    "sourceTitle": "義母",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001644.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=will_0015/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/1167.json",
+  "otherShopSnapshot": {
+    "productCode": "145004456",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004456",
+    "capturedAt": "2026-12-20T04:02:28.689Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/内箱難（大）・ディスクキズ有",
+        "price": 880
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1450
+      }
+    ],
+    "path": "data/other-shops/145004456.json"
+  }
+}

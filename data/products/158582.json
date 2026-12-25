@@ -1,0 +1,79 @@
+{
+  "product": {
+    "id": 158582,
+    "title": "せ・ん・せ・い3",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145007354",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145007354.jpg",
+    "manufacturer": "ディーオー",
+    "releaseDate": "2002-11-01",
+    "listPrice": 9680,
+    "modelNumber": "DCD-00551",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "145007354",
+      "メーカー": "ディーオー",
+      "発売日": "2002/11/01",
+      "定価": "9,680円",
+      "型番": "DCD-00551",
+      "原画": "藤真拓哉\n宮太一郎",
+      "シナリオ": "希(まれに)\n水無神知宏\n加納京太",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 700,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:25:08.907Z"
+  },
+  "histories": [
+    {
+      "id": 158596,
+      "productId": 158582,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 700,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:25:08.907Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "せ・ん・せ・い3",
+    "manufacturer": "ディーオー",
+    "releaseDate": "2002-11-01",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2350,
+    "sourceTitle": "せ・ん・せ・い3",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001322.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=cdb_0134/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2350.json",
+  "otherShopSnapshot": {
+    "productCode": "145007354",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145007354",
+    "capturedAt": "2026-12-20T04:25:08.907Z",
+    "items": [],
+    "path": "data/other-shops/145007354.json"
+  }
+}

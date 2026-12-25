@@ -1,0 +1,120 @@
+{
+  "product": {
+    "id": 161189,
+    "title": "しぇいく!しぇいく!2[5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/125000472",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/125000472.jpg",
+    "manufacturer": "ソフトハウス ボンびいボン",
+    "releaseDate": null,
+    "listPrice": 10780,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：125000472001",
+      "メーカー": "ソフトハウス ボンびいボン",
+      "定価": "10,780円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "4050",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3800,
+    "latestRegularSalePrice": 4050,
+    "latestBuyPrice": 2000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:54:15.697Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:54:15.283Z"
+  },
+  "histories": [
+    {
+      "id": 161203,
+      "productId": 161189,
+      "salePrice": 3800,
+      "regularSalePrice": 4050,
+      "buyPrice": 2000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:54:15.283Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498281,
+      "productId": 161189,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3848,
+      "checkedAt": "2026-12-20T04:54:16.000Z"
+    },
+    {
+      "id": 498280,
+      "productId": 161189,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3800,
+      "checkedAt": "2026-12-20T04:54:16.000Z"
+    },
+    {
+      "id": 498279,
+      "productId": 161189,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・ジャケット・ケース不備（中）",
+      "price": 1860,
+      "checkedAt": "2026-12-20T04:54:16.000Z"
+    },
+    {
+      "id": 498278,
+      "productId": 161189,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 箱・ジャケット・ケース不備（中）",
+      "price": 1860,
+      "checkedAt": "2026-12-20T04:54:16.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "しぇいく!しぇいく!2[5インチ版]",
+    "manufacturer": "ソフトハウス ボンびいボン",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "125000472",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/125000472",
+    "capturedAt": "2026-12-20T04:54:15.283Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・ジャケット・ケース不備（中）",
+        "price": 1860
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3800
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3848
+      }
+    ],
+    "path": "data/other-shops/125000472.json"
+  }
+}

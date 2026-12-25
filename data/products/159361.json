@@ -1,0 +1,115 @@
+{
+  "product": {
+    "id": 159361,
+    "title": "野々村病院の人々＆河原崎家の一族 マルチパック",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009899",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009899.jpg",
+    "manufacturer": "エルフ",
+    "releaseDate": "2003-10-24",
+    "listPrice": 9680,
+    "modelNumber": "ELFC057",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009899001",
+      "メーカー": "エルフ",
+      "発売日": "2003/10/24",
+      "定価": "9,680円",
+      "型番": "ELFC057",
+      "原画": "りんしん\n横田守",
+      "シナリオ": "蛭田昌人",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "14500",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 13000,
+    "latestRegularSalePrice": 14500,
+    "latestBuyPrice": 8000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:33:53.114Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:33:51.838Z"
+  },
+  "histories": [
+    {
+      "id": 159375,
+      "productId": 159361,
+      "salePrice": 13000,
+      "regularSalePrice": 14500,
+      "buyPrice": 8000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:33:51.838Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496985,
+      "productId": 159361,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 15311,
+      "checkedAt": "2026-12-20T04:33:53.000Z"
+    },
+    {
+      "id": 496984,
+      "productId": 159361,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外箱難有・ディスクキズ有",
+      "price": 13800,
+      "checkedAt": "2026-12-20T04:33:53.000Z"
+    },
+    {
+      "id": 496983,
+      "productId": 159361,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 13000,
+      "checkedAt": "2026-12-20T04:33:53.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "野々村病院の人々＆河原崎家の一族 マルチパック",
+    "manufacturer": "エルフ",
+    "releaseDate": "2003-10-24",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3576,
+    "sourceTitle": "野々村病院の人々・河原崎家の一族 マルチパック",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145009899",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009899",
+    "capturedAt": "2026-12-20T04:33:51.838Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 13000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外箱難有・ディスクキズ有",
+        "price": 13800
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 15311
+      }
+    ],
+    "path": "data/other-shops/145009899.json"
+  }
+}

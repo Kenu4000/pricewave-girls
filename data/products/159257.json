@@ -1,0 +1,125 @@
+{
+  "product": {
+    "id": 159257,
+    "title": "F＆Cファンディスク in 2003年夏祭り",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009634",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009634.jpg",
+    "manufacturer": "F＆C",
+    "releaseDate": "2003-09-26",
+    "listPrice": 3080,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009634001",
+      "メーカー": "F＆C",
+      "発売日": "2003/09/26",
+      "定価": "3,080円",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 450,
+    "latestRegularSalePrice": 450,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:32:40.127Z"
+  },
+  "histories": [
+    {
+      "id": 159271,
+      "productId": 159257,
+      "salePrice": 450,
+      "regularSalePrice": 450,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:32:40.127Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496892,
+      "productId": 159257,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古通常",
+      "price": 1100,
+      "checkedAt": "2026-12-20T04:32:41.000Z"
+    },
+    {
+      "id": 496891,
+      "productId": 159257,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:32:41.000Z"
+    },
+    {
+      "id": 496890,
+      "productId": 159257,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:32:41.000Z"
+    },
+    {
+      "id": 496889,
+      "productId": 159257,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 450,
+      "checkedAt": "2026-12-20T04:32:41.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "F＆Cファンディスク in 2003年夏祭り",
+    "manufacturer": "F＆C",
+    "releaseDate": "2003-09-26",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2936,
+    "sourceTitle": "F&Cファンディスク in 2003年夏祭り",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145009634",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009634",
+    "capturedAt": "2026-12-20T04:32:40.127Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 450
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古通常",
+        "price": 1100
+      }
+    ],
+    "path": "data/other-shops/145009634.json"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 163053,
+    "title": "ひまわりヶ丘総合病院へようこそ[体験版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145022444",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145022444.jpg",
+    "manufacturer": "BLACK PACKAGE",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "BP0040TK",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145022444001",
+      "メーカー": "BLACK PACKAGE",
+      "型番": "BP0040TK",
+      "原画": "大越秀武",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 260,
+    "latestRegularSalePrice": 260,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:14:35.555Z"
+  },
+  "histories": [
+    {
+      "id": 163067,
+      "productId": 163053,
+      "salePrice": 260,
+      "regularSalePrice": 260,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:14:35.555Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498957,
+      "productId": 163053,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:14:36.000Z"
+    },
+    {
+      "id": 498956,
+      "productId": 163053,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 260,
+      "checkedAt": "2026-12-20T05:14:36.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ひまわりヶ丘総合病院へようこそ[体験版]",
+    "manufacturer": "BLACK PACKAGE",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145022444",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145022444",
+    "capturedAt": "2026-12-20T05:14:35.555Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 260
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145022444.json"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "product": {
+    "id": 155593,
+    "title": "真奈美",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004477",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004477.jpg",
+    "manufacturer": "RED-ZONE",
+    "releaseDate": "1995-10-06",
+    "listPrice": 5280,
+    "modelNumber": "IDES-0077",
+    "janCode": "4988715004963",
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "145004477",
+      "メーカー": "RED-ZONE",
+      "発売日": "1995/10/06",
+      "定価": "5,280円",
+      "型番": "IDES-0077",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4988715004963"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 1300,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:54:03.996Z"
+  },
+  "histories": [
+    {
+      "id": 155607,
+      "productId": 155593,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 1300,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:54:03.996Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "真奈美",
+    "manufacturer": "RED-ZONE",
+    "releaseDate": "1995-10-06",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 7905,
+    "sourceTitle": "真奈美 ～愛と交換の日々～",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145004477",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004477",
+    "capturedAt": "2026-12-20T02:54:03.996Z",
+    "items": [],
+    "path": "data/other-shops/145004477.json"
+  }
+}

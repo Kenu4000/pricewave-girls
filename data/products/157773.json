@@ -1,0 +1,122 @@
+{
+  "product": {
+    "id": 157773,
+    "title": "どきどきPrincess",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145005165",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145005165.jpg",
+    "manufacturer": null,
+    "releaseDate": "2001-10-19",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4525221110285",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145005165001",
+      "発売日": "2001/10/19",
+      "定価": "9,680円",
+      "原画": "緋色雪\n葵羽鳥",
+      "シナリオ": "祝坂太一",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4525221110285"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 750,
+    "latestRegularSalePrice": 750,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:11:00.574Z"
+  },
+  "histories": [
+    {
+      "id": 157787,
+      "productId": 157773,
+      "salePrice": 750,
+      "regularSalePrice": 750,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:11:00.574Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496065,
+      "productId": 157773,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:11:18.000Z"
+    },
+    {
+      "id": 496064,
+      "productId": 157773,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 750,
+      "checkedAt": "2026-12-20T04:11:18.000Z"
+    },
+    {
+      "id": 496063,
+      "productId": 157773,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外箱難有・外箱日焼け有・マニュアル傷み有",
+      "price": 580,
+      "checkedAt": "2026-12-20T04:11:18.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "どきどきPrincess",
+    "manufacturer": null,
+    "releaseDate": "2001-10-19",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1651,
+    "sourceTitle": "どきどきPrincess",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ007142.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=ridd_0016/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/1651.json",
+  "otherShopSnapshot": {
+    "productCode": "145005165",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145005165",
+    "capturedAt": "2026-12-20T04:11:00.574Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外箱難有・外箱日焼け有・マニュアル傷み有",
+        "price": 580
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 750
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145005165.json"
+  }
+}

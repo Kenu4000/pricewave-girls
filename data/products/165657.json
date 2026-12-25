@@ -1,0 +1,143 @@
+{
+  "product": {
+    "id": 165657,
+    "title": "トワイライト[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004367",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004367.jpg",
+    "manufacturer": "スタジオ・トゥインクル",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004367001",
+      "メーカー": "スタジオ・トゥインクル",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "1170",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 930,
+    "latestRegularSalePrice": 1170,
+    "latestBuyPrice": 400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:43:03.567Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:43:02.513Z"
+  },
+  "histories": [
+    {
+      "id": 165671,
+      "productId": 165657,
+      "salePrice": 930,
+      "regularSalePrice": 1170,
+      "buyPrice": 400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:43:02.513Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499661,
+      "productId": 165657,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 930,
+      "checkedAt": "2026-12-20T05:43:03.000Z"
+    },
+    {
+      "id": 499660,
+      "productId": 165657,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古説明書欠け",
+      "price": 880,
+      "checkedAt": "2026-12-20T05:43:03.000Z"
+    },
+    {
+      "id": 499659,
+      "productId": 165657,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 660,
+      "checkedAt": "2026-12-20T05:43:03.000Z"
+    },
+    {
+      "id": 499658,
+      "productId": 165657,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 650,
+      "checkedAt": "2026-12-20T05:43:03.000Z"
+    },
+    {
+      "id": 499657,
+      "productId": 165657,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ランクB",
+      "price": 660,
+      "checkedAt": "2026-12-20T05:43:03.000Z"
+    },
+    {
+      "id": 499656,
+      "productId": 165657,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 説明書欠け",
+      "price": 880,
+      "checkedAt": "2026-12-20T05:43:03.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "トワイライト[3.5インチ版]",
+    "manufacturer": "スタジオ・トゥインクル",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004367",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004367",
+    "capturedAt": "2026-12-20T05:43:02.513Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 650
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB",
+        "price": 660
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古説明書欠け",
+        "price": 880
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 930
+      }
+    ],
+    "path": "data/other-shops/155004367.json"
+  }
+}

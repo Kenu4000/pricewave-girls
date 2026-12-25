@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 159244,
+    "title": "ゆかちゃん あ・そ・ぼ [特別価格版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009568",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009568.jpg",
+    "manufacturer": "スタジオねこ",
+    "releaseDate": "2003-06-27",
+    "listPrice": 4180,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009568001",
+      "メーカー": "スタジオねこ",
+      "発売日": "2003/06/27",
+      "定価": "4,180円",
+      "原画": "沙亭☆杏",
+      "シナリオ": "逆神紅夜",
+      "声優": "浅海譲\n桜川みどり\n大庭奈々\n宮川麻紀",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "2380",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2250,
+    "latestRegularSalePrice": 2380,
+    "latestBuyPrice": 1100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:32:30.798Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:32:29.878Z"
+  },
+  "histories": [
+    {
+      "id": 159258,
+      "productId": 159244,
+      "salePrice": 2250,
+      "regularSalePrice": 2380,
+      "buyPrice": 1100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:32:29.878Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496884,
+      "productId": 159244,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（トールケース）",
+      "price": 3980,
+      "checkedAt": "2026-12-20T04:32:30.000Z"
+    },
+    {
+      "id": 496883,
+      "productId": 159244,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2250,
+      "checkedAt": "2026-12-20T04:32:30.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ゆかちゃん あ・そ・ぼ [特別価格版]",
+    "manufacturer": "スタジオねこ",
+    "releaseDate": "2003-06-27",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145009568",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009568",
+    "capturedAt": "2026-12-20T04:32:29.878Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2250
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（トールケース）",
+        "price": 3980
+      }
+    ],
+    "path": "data/other-shops/145009568.json"
+  }
+}

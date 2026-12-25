@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 165859,
+    "title": "ハードスペシャルセレクション 塊[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155005038",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155005038.jpg",
+    "manufacturer": "HARD(ハード)",
+    "releaseDate": null,
+    "listPrice": 6380,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155005038001",
+      "メーカー": "HARD(ハード)",
+      "定価": "6,380円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "5520",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 4690,
+    "latestRegularSalePrice": 5520,
+    "latestBuyPrice": 2700,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:45:17.552Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:45:16.593Z"
+  },
+  "histories": [
+    {
+      "id": 165873,
+      "productId": 165859,
+      "salePrice": 4690,
+      "regularSalePrice": 5520,
+      "buyPrice": 2700,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:45:16.593Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499881,
+      "productId": 165859,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4690,
+      "checkedAt": "2026-12-20T05:45:17.000Z"
+    },
+    {
+      "id": 499880,
+      "productId": 165859,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4000,
+      "checkedAt": "2026-12-20T05:45:17.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ハードスペシャルセレクション 塊[3.5インチ版]",
+    "manufacturer": "HARD(ハード)",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155005038",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155005038",
+    "capturedAt": "2026-12-20T05:45:16.593Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4690
+      }
+    ],
+    "path": "data/other-shops/155005038.json"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "product": {
+    "id": 158883,
+    "title": "カスタム隷奴II [初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145008491",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145008491.jpg",
+    "manufacturer": "Kiss",
+    "releaseDate": "2003-02-07",
+    "listPrice": 9900,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145008491001",
+      "メーカー": "Kiss",
+      "発売日": "2003/02/07",
+      "定価": "9,900円",
+      "原画": "弥舞秀人",
+      "シナリオ": "名波まこと\n小原誠",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 750,
+    "latestRegularSalePrice": 750,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:28:27.204Z"
+  },
+  "histories": [
+    {
+      "id": 158897,
+      "productId": 158883,
+      "salePrice": 750,
+      "regularSalePrice": 750,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:28:27.204Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496656,
+      "productId": 158883,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 750,
+      "checkedAt": "2026-12-20T04:28:28.000Z"
+    },
+    {
+      "id": 496655,
+      "productId": 158883,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/通常",
+      "price": 580,
+      "checkedAt": "2026-12-20T04:28:28.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "カスタム隷奴II [初回版]",
+    "manufacturer": "Kiss",
+    "releaseDate": "2003-02-07",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2573,
+    "sourceTitle": "カスタム隷奴II",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001041.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=shall_0004/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2573.json",
+  "otherShopSnapshot": {
+    "productCode": "145008491",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145008491",
+    "capturedAt": "2026-12-20T04:28:27.204Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/通常",
+        "price": 580
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 750
+      }
+    ],
+    "path": "data/other-shops/145008491.json"
+  }
+}

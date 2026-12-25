@@ -1,0 +1,115 @@
+{
+  "product": {
+    "id": 158899,
+    "title": "月雀～つきじゃん～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145008542",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145008542.jpg",
+    "manufacturer": "フェアリーテール",
+    "releaseDate": "2003-02-14",
+    "listPrice": 5500,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145008542001",
+      "メーカー": "フェアリーテール",
+      "発売日": "2003/02/14",
+      "定価": "5,500円",
+      "原画": "GEO2\n満月○\n森永ちよこ\nnini\n水瀬凛\nオダワラハコネ\n草壁レイ\n吉野恵子\nほっけうるふ\nNiki\n姫野裕紀\n神奈江淳\n神無月ねむ\n桐屋杏介\n大天狗庵\n瑞姫\n来世乃\nすいでんげつ\nカゲロウ\nNagi",
+      "シナリオ": "七瀬夕奈\n双葉晶",
+      "声優": "鵜乃瀬朱香\n夏木琵琶\n金田まひる\n榎津まお\n児玉さとみ\n赤威林檎\n鳩野比奈\n楠鈴音\n中瀬ひな",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "480",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 460,
+    "latestRegularSalePrice": 480,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:28:38.457Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:28:37.528Z"
+  },
+  "histories": [
+    {
+      "id": 158913,
+      "productId": 158899,
+      "salePrice": 460,
+      "regularSalePrice": 480,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:28:37.528Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496672,
+      "productId": 158899,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:28:38.000Z"
+    },
+    {
+      "id": 496671,
+      "productId": 158899,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:28:38.000Z"
+    },
+    {
+      "id": 496670,
+      "productId": 158899,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 460,
+      "checkedAt": "2026-12-20T04:28:38.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "月雀～つきじゃん～",
+    "manufacturer": "フェアリーテール",
+    "releaseDate": "2003-02-14",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145008542",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145008542",
+    "capturedAt": "2026-12-20T04:28:37.528Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 460
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145008542.json"
+  }
+}

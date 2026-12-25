@@ -1,0 +1,120 @@
+{
+  "product": {
+    "id": 161074,
+    "title": "人形使い[5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/125000067",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/125000067.jpg",
+    "manufacturer": "フォレスト",
+    "releaseDate": null,
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：125000067001",
+      "メーカー": "フォレスト",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "3990",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3750,
+    "latestRegularSalePrice": 3990,
+    "latestBuyPrice": 1900,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:52:55.222Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:52:54.006Z"
+  },
+  "histories": [
+    {
+      "id": 161088,
+      "productId": 161074,
+      "salePrice": 3750,
+      "regularSalePrice": 3990,
+      "buyPrice": 1900,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:52:54.006Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498205,
+      "productId": 161074,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3911,
+      "checkedAt": "2026-12-20T04:52:55.000Z"
+    },
+    {
+      "id": 498204,
+      "productId": 161074,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3750,
+      "checkedAt": "2026-12-20T04:52:55.000Z"
+    },
+    {
+      "id": 498203,
+      "productId": 161074,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古説明書欠け",
+      "price": 1320,
+      "checkedAt": "2026-12-20T04:52:55.000Z"
+    },
+    {
+      "id": 498202,
+      "productId": 161074,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 説明書欠け",
+      "price": 1320,
+      "checkedAt": "2026-12-20T04:52:55.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "人形使い[5インチ版]",
+    "manufacturer": "フォレスト",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "125000067",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/125000067",
+    "capturedAt": "2026-12-20T04:52:54.006Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古説明書欠け",
+        "price": 1320
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3750
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3911
+      }
+    ],
+    "path": "data/other-shops/125000067.json"
+  }
+}

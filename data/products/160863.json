@@ -1,0 +1,98 @@
+{
+  "product": {
+    "id": 160863,
+    "title": "お嬢様組曲 ドキドキ まふまふ お嬢様恋愛AVG アップデートDisc Ver.1.02",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145037115",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145037115.jpg",
+    "manufacturer": "Symphony",
+    "releaseDate": "2005-08-20",
+    "listPrice": null,
+    "modelNumber": "SS-0508102F",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145037115001",
+      "メーカー": "Symphony",
+      "発売日": "2005/08/20",
+      "型番": "SS-0508102F",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveRegularSalePrice": "280",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 270,
+    "latestRegularSalePrice": 280,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:50:36.362Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:50:35.281Z"
+  },
+  "histories": [
+    {
+      "id": 160877,
+      "productId": 160863,
+      "salePrice": 270,
+      "regularSalePrice": 280,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:50:35.281Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498072,
+      "productId": 160863,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 270,
+      "checkedAt": "2026-12-20T04:50:36.000Z"
+    },
+    {
+      "id": 498071,
+      "productId": 160863,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 249,
+      "checkedAt": "2026-12-20T04:50:36.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "お嬢様組曲 ドキドキ まふまふ お嬢様恋愛AVG アップデートDisc Ver.1.02",
+    "manufacturer": "Symphony",
+    "releaseDate": "2005-08-20",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145037115",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145037115",
+    "capturedAt": "2026-12-20T04:50:35.281Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 249
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 270
+      }
+    ],
+    "path": "data/other-shops/145037115.json"
+  }
+}

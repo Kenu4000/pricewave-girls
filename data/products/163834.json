@@ -1,0 +1,111 @@
+{
+  "product": {
+    "id": 163834,
+    "title": "IZUMO2 -学園狂想曲- オリジナルサウンドトラック",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145030421",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145030421.jpg",
+    "manufacturer": "Studio e・go!",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "STEG-06007",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145030421001",
+      "メーカー": "Studio e・go!",
+      "型番": "STEG-06007",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveRegularSalePrice": "17500",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 16500,
+    "latestRegularSalePrice": 17500,
+    "latestBuyPrice": 2000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:23:14.418Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:23:13.336Z"
+  },
+  "histories": [
+    {
+      "id": 163848,
+      "productId": 163834,
+      "salePrice": 16500,
+      "regularSalePrice": 17500,
+      "buyPrice": 2000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:23:13.336Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499192,
+      "productId": 163834,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 16500,
+      "checkedAt": "2026-12-20T05:23:14.000Z"
+    },
+    {
+      "id": 499191,
+      "productId": 163834,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 15811,
+      "checkedAt": "2026-12-20T05:23:14.000Z"
+    },
+    {
+      "id": 499190,
+      "productId": 163834,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 14301,
+      "checkedAt": "2026-12-20T05:23:14.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "IZUMO2 -学園狂想曲- オリジナルサウンドトラック",
+    "manufacturer": "Studio e・go!",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145030421",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145030421",
+    "capturedAt": "2026-12-20T05:23:13.336Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 14301
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 15811
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 16500
+      }
+    ],
+    "path": "data/other-shops/145030421.json"
+  }
+}

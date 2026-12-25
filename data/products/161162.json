@@ -1,0 +1,114 @@
+{
+  "product": {
+    "id": 161162,
+    "title": "華麗なる人生 みなさんのおかげです[5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/125000380",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/125000380.jpg",
+    "manufacturer": "フェアリーテール",
+    "releaseDate": null,
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：125000380001",
+      "メーカー": "フェアリーテール",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveCondition": "本体不備（大）",
+      "__pricewaveConditionRank": "B",
+      "__pricewaveRegularSalePrice": "1130",
+      "__pricewaveTimeSale": "true",
+      "__pricewaveCrawlSourceUrl": "https://www.suruga-ya.jp/product/detail/125000380?branch_number=0006"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 960,
+    "latestRegularSalePrice": 1130,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": "本体不備（大）",
+    "conditionRank": "B",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:53:55.790Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:53:54.406Z"
+  },
+  "histories": [
+    {
+      "id": 161176,
+      "productId": 161162,
+      "salePrice": 960,
+      "regularSalePrice": 1130,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": "本体不備（大）",
+      "conditionRank": "B",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:53:54.406Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498257,
+      "productId": 161162,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3212,
+      "checkedAt": "2026-12-20T04:53:55.000Z"
+    },
+    {
+      "id": 498256,
+      "productId": 161162,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1600,
+      "checkedAt": "2026-12-20T04:53:55.000Z"
+    },
+    {
+      "id": 498255,
+      "productId": 161162,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古本体不備（大）",
+      "price": 960,
+      "checkedAt": "2026-12-20T04:53:55.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "華麗なる人生 みなさんのおかげです[5インチ版]",
+    "manufacturer": "フェアリーテール",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "125000380",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/125000380",
+    "capturedAt": "2026-12-20T04:53:54.406Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古本体不備（大）",
+        "price": 960
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1600
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3212
+      }
+    ],
+    "path": "data/other-shops/125000380.json"
+  }
+}

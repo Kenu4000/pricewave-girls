@@ -1,0 +1,99 @@
+{
+  "product": {
+    "id": 156068,
+    "title": "うきうきアイランド",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001362",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001362.jpg",
+    "manufacturer": "フェアリーダスト",
+    "releaseDate": "1997-04-11",
+    "listPrice": 9680,
+    "modelNumber": "FDC-102",
+    "janCode": "4988166881809",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "145001362",
+      "メーカー": "フェアリーダスト",
+      "発売日": "1997/04/11",
+      "定価": "9,680円",
+      "型番": "FDC-102",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4988166881809"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 1200,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:20:05.128Z"
+  },
+  "histories": [
+    {
+      "id": 156082,
+      "productId": 156068,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 1200,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:20:05.128Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495298,
+      "productId": 156068,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2900,
+      "checkedAt": "2026-12-20T03:20:17.000Z"
+    },
+    {
+      "id": 495297,
+      "productId": 156068,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・ジャケット・ケース不備（中）",
+      "price": 1330,
+      "checkedAt": "2026-12-20T03:20:17.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "うきうきアイランド",
+    "manufacturer": "フェアリーダスト",
+    "releaseDate": "1997-04-11",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145001362",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001362",
+    "capturedAt": "2026-12-20T03:20:05.128Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・ジャケット・ケース不備（中）",
+        "price": 1330
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2900
+      }
+    ],
+    "path": "data/other-shops/145001362.json"
+  }
+}

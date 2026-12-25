@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 160158,
+    "title": "Virgin SNOW 予約キャンペーンDISK",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145022331",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145022331.jpg",
+    "manufacturer": "るんるんそふと",
+    "releaseDate": "2004-10-15",
+    "listPrice": null,
+    "modelNumber": "RUN-041015",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145022331001",
+      "メーカー": "るんるんそふと",
+      "発売日": "2004/10/15",
+      "型番": "RUN-041015",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3400,
+    "latestRegularSalePrice": 3400,
+    "latestBuyPrice": 1600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:42:41.452Z"
+  },
+  "histories": [
+    {
+      "id": 160172,
+      "productId": 160158,
+      "salePrice": 3400,
+      "regularSalePrice": 3400,
+      "buyPrice": 1600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:42:41.452Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497533,
+      "productId": 160158,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 10900,
+      "checkedAt": "2026-12-20T04:42:41.000Z"
+    },
+    {
+      "id": 497532,
+      "productId": 160158,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3400,
+      "checkedAt": "2026-12-20T04:42:41.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Virgin SNOW 予約キャンペーンDISK",
+    "manufacturer": "るんるんそふと",
+    "releaseDate": "2004-10-15",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145022331",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145022331",
+    "capturedAt": "2026-12-20T04:42:41.452Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3400
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 10900
+      }
+    ],
+    "path": "data/other-shops/145022331.json"
+  }
+}

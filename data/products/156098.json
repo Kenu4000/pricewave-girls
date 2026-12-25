@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 156098,
+    "title": "YBMAX.2",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145006030",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145006030.jpg",
+    "manufacturer": null,
+    "releaseDate": "1997-01-01",
+    "listPrice": 6490,
+    "modelNumber": null,
+    "janCode": "4945977197345",
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145006030001",
+      "発売日": "1997/01/01",
+      "定価": "6,490円",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4945977197345"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 330,
+    "latestRegularSalePrice": 330,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:20:48.951Z"
+  },
+  "histories": [
+    {
+      "id": 156112,
+      "productId": 156098,
+      "salePrice": 330,
+      "regularSalePrice": 330,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:20:48.951Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495304,
+      "productId": 156098,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ケース傷みあり",
+      "price": 1980,
+      "checkedAt": "2026-12-20T03:21:01.000Z"
+    },
+    {
+      "id": 495303,
+      "productId": 156098,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 330,
+      "checkedAt": "2026-12-20T03:21:01.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "YBMAX.2",
+    "manufacturer": null,
+    "releaseDate": "1997-01-01",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145006030",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145006030",
+    "capturedAt": "2026-12-20T03:20:48.951Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 330
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ケース傷みあり",
+        "price": 1980
+      }
+    ],
+    "path": "data/other-shops/145006030.json"
+  }
+}

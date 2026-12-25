@@ -1,0 +1,71 @@
+{
+  "product": {
+    "id": 161549,
+    "title": "麻雀エレガンス",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/127000445",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/127000445.jpg",
+    "manufacturer": "C-CLASS",
+    "releaseDate": null,
+    "listPrice": 6380,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト FM-TOWNS",
+    "details": {
+      "管理番号": "中古 ：127000445001",
+      "メーカー": "C-CLASS",
+      "定価": "6,380円",
+      "カテゴリ": "パソコンソフト アダルト FM-TOWNS",
+      "__pricewaveRegularSalePrice": "5400",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 5180,
+    "latestRegularSalePrice": 5400,
+    "latestBuyPrice": 2600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:58:09.340Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:58:08.437Z"
+  },
+  "histories": [
+    {
+      "id": 161563,
+      "productId": 161549,
+      "salePrice": 5180,
+      "regularSalePrice": 5400,
+      "buyPrice": 2600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:58:08.437Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498435,
+      "productId": 161549,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ランクB",
+      "price": 4690,
+      "checkedAt": "2026-12-20T04:58:09.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "麻雀エレガンス",
+    "manufacturer": "C-CLASS",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 32146,
+    "sourceTitle": "麻雀エレガンス",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": null
+}

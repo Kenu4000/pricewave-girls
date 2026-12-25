@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 155471,
+    "title": "ドラゴンナイト4[3.5インチFD版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004089",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004089.jpg",
+    "manufacturer": "エルフ",
+    "releaseDate": "1994-02-25",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4988720891275",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004089001",
+      "メーカー": "エルフ",
+      "発売日": "1994/02/25",
+      "定価": "9,680円",
+      "キャラクターデザイン": "竹井正樹",
+      "シナリオ": "蛭田昌人",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "1870",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4988720891275"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1680,
+    "latestRegularSalePrice": 1870,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:49:27.883Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:49:14.431Z"
+  },
+  "histories": [
+    {
+      "id": 155485,
+      "productId": 155471,
+      "salePrice": 1680,
+      "regularSalePrice": 1870,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:49:14.431Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494876,
+      "productId": 155471,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1680,
+      "checkedAt": "2026-12-20T02:49:27.000Z"
+    },
+    {
+      "id": 494875,
+      "productId": 155471,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1670,
+      "checkedAt": "2026-12-20T02:49:27.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ドラゴンナイト4[3.5インチFD版]",
+    "manufacturer": "エルフ",
+    "releaseDate": "1994-02-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004089",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004089",
+    "capturedAt": "2026-12-20T02:49:14.431Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1670
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1680
+      }
+    ],
+    "path": "data/other-shops/155004089.json"
+  }
+}

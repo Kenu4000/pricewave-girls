@@ -1,0 +1,70 @@
+{
+  "product": {
+    "id": 157113,
+    "title": "リベラル",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145003805",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145003805.jpg",
+    "manufacturer": null,
+    "releaseDate": "2000-07-20",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4542172000014",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "145003805",
+      "発売日": "2000/07/20",
+      "定価": "8,580円",
+      "原画": "我妻たけひこ",
+      "シナリオ": "中山祐樹",
+      "声優": "はにわ\n綾川りの\nもりかわゆい\nカンザキカナリ\n成瀬未亜",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4542172000014"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": null,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:48:56.448Z"
+  },
+  "histories": [
+    {
+      "id": 157127,
+      "productId": 157113,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": null,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:48:56.448Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "リベラル",
+    "manufacturer": null,
+    "releaseDate": "2000-07-20",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145003805",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145003805",
+    "capturedAt": "2026-12-20T03:48:56.448Z",
+    "items": [],
+    "path": "data/other-shops/145003805.json"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "product": {
+    "id": 158612,
+    "title": "てんあく ～Angel and Devil～ [キャンペーン版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145007973",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145007973.jpg",
+    "manufacturer": "スタジオe・go",
+    "releaseDate": "2002-10-25",
+    "listPrice": 4180,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145007973001",
+      "メーカー": "スタジオe・go",
+      "発売日": "2002/10/25",
+      "定価": "4,180円",
+      "原画": "山本和枝",
+      "シナリオ": "寺岡健治",
+      "声優": "氷室省吾\nカンザキカナリ\n神崎ちひろ\n宇佐美桃香",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 330,
+    "latestRegularSalePrice": 330,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:25:28.994Z"
+  },
+  "histories": [
+    {
+      "id": 158626,
+      "productId": 158612,
+      "salePrice": 330,
+      "regularSalePrice": 330,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:25:28.994Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496529,
+      "productId": 158612,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:25:29.000Z"
+    },
+    {
+      "id": 496528,
+      "productId": 158612,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 411,
+      "checkedAt": "2026-12-20T04:25:29.000Z"
+    },
+    {
+      "id": 496527,
+      "productId": 158612,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 330,
+      "checkedAt": "2026-12-20T04:25:29.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "てんあく ～Angel and Devil～ [キャンペーン版]",
+    "manufacturer": "スタジオe・go",
+    "releaseDate": "2002-10-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145007973",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145007973",
+    "capturedAt": "2026-12-20T04:25:28.994Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 330
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 411
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145007973.json"
+  }
+}

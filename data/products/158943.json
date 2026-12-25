@@ -1,0 +1,135 @@
+{
+  "product": {
+    "id": 158943,
+    "title": "DBVR [CD-ROM版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145008630",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145008630.jpg",
+    "manufacturer": "ILLUSION",
+    "releaseDate": "2003-03-28",
+    "listPrice": 10120,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145008630001",
+      "メーカー": "ILLUSION",
+      "発売日": "2003/03/28",
+      "定価": "10,120円",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "2150",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1950,
+    "latestRegularSalePrice": 2150,
+    "latestBuyPrice": 1000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:29:08.999Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:29:08.235Z"
+  },
+  "histories": [
+    {
+      "id": 158957,
+      "productId": 158943,
+      "salePrice": 1950,
+      "regularSalePrice": 2150,
+      "buyPrice": 1000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:29:08.235Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496686,
+      "productId": 158943,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2111,
+      "checkedAt": "2026-12-20T04:29:09.000Z"
+    },
+    {
+      "id": 496685,
+      "productId": 158943,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1950,
+      "checkedAt": "2026-12-20T04:29:09.000Z"
+    },
+    {
+      "id": 496684,
+      "productId": 158943,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1700,
+      "checkedAt": "2026-12-20T04:29:09.000Z"
+    },
+    {
+      "id": 496683,
+      "productId": 158943,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 1030,
+      "checkedAt": "2026-12-20T04:29:09.000Z"
+    },
+    {
+      "id": 496682,
+      "productId": 158943,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ランクB",
+      "price": 1030,
+      "checkedAt": "2026-12-20T04:29:09.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "DBVR [CD-ROM版]",
+    "manufacturer": "ILLUSION",
+    "releaseDate": "2003-03-28",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2659,
+    "sourceTitle": "DBVR",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145008630",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145008630",
+    "capturedAt": "2026-12-20T04:29:08.235Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB",
+        "price": 1030
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1700
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1950
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2111
+      }
+    ],
+    "path": "data/other-shops/145008630.json"
+  }
+}

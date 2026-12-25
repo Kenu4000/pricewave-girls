@@ -1,0 +1,115 @@
+{
+  "product": {
+    "id": 157843,
+    "title": "ぷちチェリー～あなたといる季節～[限定版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145005648",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145005648.jpg",
+    "manufacturer": "戯画",
+    "releaseDate": "2001-10-25",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4935066504734",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145005648001",
+      "メーカー": "戯画",
+      "発売日": "2001/10/25",
+      "定価": "9,680円",
+      "原画": "木場智士\n魚",
+      "シナリオ": "水野滝",
+      "声優": "有園司\n神村ひな\n天神有海\n相田葵\n三浦七緒子",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4935066504734"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 950,
+    "latestRegularSalePrice": 950,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:13:03.752Z"
+  },
+  "histories": [
+    {
+      "id": 157857,
+      "productId": 157843,
+      "salePrice": 950,
+      "regularSalePrice": 950,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:13:03.752Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496096,
+      "productId": 157843,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:13:12.000Z"
+    },
+    {
+      "id": 496095,
+      "productId": 157843,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:13:12.000Z"
+    },
+    {
+      "id": 496094,
+      "productId": 157843,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 950,
+      "checkedAt": "2026-12-20T04:13:12.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ぷちチェリー～あなたといる季節～[限定版]",
+    "manufacturer": "戯画",
+    "releaseDate": "2001-10-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145005648",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145005648",
+    "capturedAt": "2026-12-20T04:13:03.752Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 950
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145005648.json"
+  }
+}

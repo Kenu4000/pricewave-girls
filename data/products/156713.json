@@ -1,0 +1,114 @@
+{
+  "product": {
+    "id": 156713,
+    "title": "転任教師",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145002782",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145002782.jpg",
+    "manufacturer": "レッドゾーン",
+    "releaseDate": "1999-11-26",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145002782001",
+      "メーカー": "レッドゾーン",
+      "発売日": "1999/11/26",
+      "定価": "8,580円",
+      "原画": "THE SEIJI",
+      "声優": "長崎みなみ\n永瀬江美弥\n児玉さとみ",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveRegularSalePrice": "2150",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2050,
+    "latestRegularSalePrice": 2150,
+    "latestBuyPrice": 1200,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:33:04.563Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:32:59.207Z"
+  },
+  "histories": [
+    {
+      "id": 156727,
+      "productId": 156713,
+      "salePrice": 2050,
+      "regularSalePrice": 2150,
+      "buyPrice": 1200,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:32:59.207Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495610,
+      "productId": 156713,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2050,
+      "checkedAt": "2026-12-20T03:33:04.000Z"
+    },
+    {
+      "id": 495609,
+      "productId": 156713,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古【箱不備（小）（汚れ等イタミ有り）】",
+      "price": 1072,
+      "checkedAt": "2026-12-20T03:33:04.000Z"
+    },
+    {
+      "id": 495608,
+      "productId": 156713,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・ジャケット・ケース不備（中）",
+      "price": 1061,
+      "checkedAt": "2026-12-20T03:33:04.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "転任教師",
+    "manufacturer": "レッドゾーン",
+    "releaseDate": "1999-11-26",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1182,
+    "sourceTitle": "転任教師",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145002782",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145002782",
+    "capturedAt": "2026-12-20T03:32:59.207Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・ジャケット・ケース不備（中）",
+        "price": 1061
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古【箱不備（小）（汚れ等イタミ有り）】",
+        "price": 1072
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2050
+      }
+    ],
+    "path": "data/other-shops/145002782.json"
+  }
+}

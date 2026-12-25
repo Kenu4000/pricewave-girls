@@ -1,0 +1,100 @@
+{
+  "product": {
+    "id": 159241,
+    "title": "ANGELS BLUE",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009609",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009609.jpg",
+    "manufacturer": "LiLiM DARK",
+    "releaseDate": "2003-09-12",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009609001",
+      "メーカー": "LiLiM DARK",
+      "発売日": "2003/09/12",
+      "定価": "9,680円",
+      "原画": "豆戦車\nほんまむつき",
+      "声優": "あかつき\nダイナマイト亜美\n長崎みなみ\n杉沢結華\nひのもと一\nいがらしすず\n藤崎まゆら\n三重野亜未",
+      "シナリオ": "鳥山仁",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 850,
+    "latestRegularSalePrice": 850,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:32:29.825Z"
+  },
+  "histories": [
+    {
+      "id": 159255,
+      "productId": 159241,
+      "salePrice": 850,
+      "regularSalePrice": 850,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:32:29.825Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496877,
+      "productId": 159241,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古発送遅延中 展示品のため外箱を中心に色あせや痛み有り",
+      "price": 884,
+      "checkedAt": "2026-12-20T04:32:30.000Z"
+    },
+    {
+      "id": 496876,
+      "productId": 159241,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 850,
+      "checkedAt": "2026-12-20T04:32:30.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ANGELS BLUE",
+    "manufacturer": "LiLiM DARK",
+    "releaseDate": "2003-09-12",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145009609",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009609",
+    "capturedAt": "2026-12-20T04:32:29.825Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 850
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古発送遅延中 展示品のため外箱を中心に色あせや痛み有り",
+        "price": 884
+      }
+    ],
+    "path": "data/other-shops/145009609.json"
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "product": {
+    "id": 159632,
+    "title": "帝国千戦記 ～千夜の夢～ [18禁追加ディスク]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145010285",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145010285.jpg",
+    "manufacturer": "郎猫儿(ランマ",
+    "releaseDate": "2004-04-23",
+    "listPrice": 4950,
+    "modelNumber": "WILL-103",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145010285001",
+      "メーカー": "郎猫儿(ランマ",
+      "発売日": "2004/04/23",
+      "定価": "4,950円",
+      "型番": "WILL-103",
+      "原画": "由良",
+      "シナリオ": "ゆうま",
+      "声優": "岡崎雅紘\n石井一貴\n鈴木千尋\n緑川光\n白石稔\n佐藤史郎\n村上和也\n藤原満\n高城元気\n下野紘\n那須めぐみ\n小野徳己\n羽吹梨里\n高橋享\n金子亮太\n古賀寛之\n高橋あきお\n小岩井学\n高崎拓郎\n堂本あかり\n早川隆之\n間島淳司",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1350,
+    "latestRegularSalePrice": 1350,
+    "latestBuyPrice": 600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:36:47.769Z"
+  },
+  "histories": [
+    {
+      "id": 159646,
+      "productId": 159632,
+      "salePrice": 1350,
+      "regularSalePrice": 1350,
+      "buyPrice": 600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:36:47.769Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497127,
+      "productId": 159632,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1350,
+      "checkedAt": "2026-12-20T04:36:48.000Z"
+    },
+    {
+      "id": 497126,
+      "productId": 159632,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1311,
+      "checkedAt": "2026-12-20T04:36:48.000Z"
+    },
+    {
+      "id": 497125,
+      "productId": 159632,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1111,
+      "checkedAt": "2026-12-20T04:36:48.000Z"
+    },
+    {
+      "id": 497124,
+      "productId": 159632,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ドラマCD欠品",
+      "price": 920,
+      "checkedAt": "2026-12-20T04:36:48.000Z"
+    },
+    {
+      "id": 497123,
+      "productId": 159632,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ドラマCD欠品",
+      "price": 920,
+      "checkedAt": "2026-12-20T04:36:48.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "帝国千戦記 ～千夜の夢～ [18禁追加ディスク]",
+    "manufacturer": "郎猫儿(ランマ",
+    "releaseDate": "2004-04-23",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145010285",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145010285",
+    "capturedAt": "2026-12-20T04:36:47.769Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ドラマCD欠品",
+        "price": 920
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1111
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1311
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1350
+      }
+    ],
+    "path": "data/other-shops/145010285.json"
+  }
+}

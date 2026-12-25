@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 161569,
+    "title": "拘束 淫爛授業 解かれたリボン",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145000059",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145000059.jpg",
+    "manufacturer": "バーサーカー",
+    "releaseDate": null,
+    "listPrice": 7480,
+    "modelNumber": "PSCD-9606",
+    "janCode": null,
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145000059001",
+      "メーカー": "バーサーカー",
+      "定価": "7,480円",
+      "型番": "PSCD-9606",
+      "原画": "横瀬淳一\n雷神ふぃるむ\n早川ナオミ",
+      "シナリオ": "小池蛍光色\n倉田竜次",
+      "声優": "藤村マキ\n葉山麻実\n須本綾奈\n鈴木菜穂\n山田よしこ",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveRegularSalePrice": "500",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 450,
+    "latestRegularSalePrice": 500,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:58:19.550Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:58:18.625Z"
+  },
+  "histories": [
+    {
+      "id": 161583,
+      "productId": 161569,
+      "salePrice": 450,
+      "regularSalePrice": 500,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:58:18.625Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498441,
+      "productId": 161569,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古通常",
+      "price": 1500,
+      "checkedAt": "2026-12-20T04:58:19.000Z"
+    },
+    {
+      "id": 498440,
+      "productId": 161569,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 450,
+      "checkedAt": "2026-12-20T04:58:19.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "拘束 淫爛授業 解かれたリボン",
+    "manufacturer": "バーサーカー",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145000059",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145000059",
+    "capturedAt": "2026-12-20T04:58:18.625Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 450
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古通常",
+        "price": 1500
+      }
+    ],
+    "path": "data/other-shops/145000059.json"
+  }
+}

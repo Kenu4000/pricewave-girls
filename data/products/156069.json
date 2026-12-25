@@ -1,0 +1,126 @@
+{
+  "product": {
+    "id": 156069,
+    "title": "VIPER デジタルイラストレーションズ1",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001311",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001311.jpg",
+    "manufacturer": "ソニア",
+    "releaseDate": "1997-05-23",
+    "listPrice": 4180,
+    "modelNumber": null,
+    "janCode": "4937101213151",
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145001311001",
+      "メーカー": "ソニア",
+      "発売日": "1997/05/23",
+      "定価": "4,180円",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4937101213151"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 700,
+    "latestRegularSalePrice": 700,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:20:05.202Z"
+  },
+  "histories": [
+    {
+      "id": 156083,
+      "productId": 156069,
+      "salePrice": 700,
+      "regularSalePrice": 700,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:20:05.202Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495302,
+      "productId": 156069,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T03:20:19.000Z"
+    },
+    {
+      "id": 495301,
+      "productId": 156069,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB）説明書イタミ有り",
+      "price": 1000,
+      "checkedAt": "2026-12-20T03:20:19.000Z"
+    },
+    {
+      "id": 495300,
+      "productId": 156069,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 911,
+      "checkedAt": "2026-12-20T03:20:19.000Z"
+    },
+    {
+      "id": 495299,
+      "productId": 156069,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 700,
+      "checkedAt": "2026-12-20T03:20:19.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "VIPER デジタルイラストレーションズ1",
+    "manufacturer": "ソニア",
+    "releaseDate": "1997-05-23",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145001311",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001311",
+    "capturedAt": "2026-12-20T03:20:05.202Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 700
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 911
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB）説明書イタミ有り",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145001311.json"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "product": {
+    "id": 165702,
+    "title": "ポッキー[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004497",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004497.jpg",
+    "manufacturer": "ポニーテール・ソフト",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004497001",
+      "メーカー": "ポニーテール・ソフト",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "11900",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 10100,
+    "latestRegularSalePrice": 11900,
+    "latestBuyPrice": 5900,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:43:34.027Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:43:32.951Z"
+  },
+  "histories": [
+    {
+      "id": 165716,
+      "productId": 165702,
+      "salePrice": 10100,
+      "regularSalePrice": 11900,
+      "buyPrice": 5900,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:43:32.951Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499716,
+      "productId": 165702,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 外箱欠品",
+      "price": 5080,
+      "checkedAt": "2026-12-20T05:43:34.000Z"
+    },
+    {
+      "id": 499715,
+      "productId": 165702,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 箱・ジャケット・ケース不備（大）",
+      "price": 5560,
+      "checkedAt": "2026-12-20T05:43:34.000Z"
+    },
+    {
+      "id": 499714,
+      "productId": 165702,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 箱・説明書欠け",
+      "price": 5560,
+      "checkedAt": "2026-12-20T05:43:34.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ポッキー[3.5インチ版]",
+    "manufacturer": "ポニーテール・ソフト",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": null
+}

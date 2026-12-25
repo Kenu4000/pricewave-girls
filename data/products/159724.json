@@ -1,0 +1,163 @@
+{
+  "product": {
+    "id": 159724,
+    "title": "くろふぁん 1GHz",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145010892",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145010892.jpg",
+    "manufacturer": "CLOCKUP",
+    "releaseDate": "2004-03-19",
+    "listPrice": 2750,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145010892001",
+      "メーカー": "CLOCKUP",
+      "発売日": "2004/03/19",
+      "定価": "2,750円",
+      "原画": "しのづかあつと\n騎士二千",
+      "シナリオ": "ORU\n巽ヒロヲ",
+      "主題歌/声優": "吉川華生",
+      "声優": "涼森ちさと\n乃田あす実",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "680",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 600,
+    "latestRegularSalePrice": 680,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:37:49.091Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:37:47.860Z"
+  },
+  "histories": [
+    {
+      "id": 159738,
+      "productId": 159724,
+      "salePrice": 600,
+      "regularSalePrice": 680,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:37:47.860Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497212,
+      "productId": 159724,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:37:49.000Z"
+    },
+    {
+      "id": 497211,
+      "productId": 159724,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:37:49.000Z"
+    },
+    {
+      "id": 497210,
+      "productId": 159724,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 711,
+      "checkedAt": "2026-12-20T04:37:49.000Z"
+    },
+    {
+      "id": 497209,
+      "productId": 159724,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 600,
+      "checkedAt": "2026-12-20T04:37:49.000Z"
+    },
+    {
+      "id": 497208,
+      "productId": 159724,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 580,
+      "checkedAt": "2026-12-20T04:37:49.000Z"
+    },
+    {
+      "id": 497207,
+      "productId": 159724,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古：状態の良い中古商品です♪【2日以内にスピード発送！】",
+      "price": 550,
+      "checkedAt": "2026-12-20T04:37:49.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "くろふぁん 1GHz",
+    "manufacturer": "CLOCKUP",
+    "releaseDate": "2004-03-19",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3395,
+    "sourceTitle": "くろふぁん1GHz",
+    "links": [
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=hobe_0438/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/3395.json",
+  "otherShopSnapshot": {
+    "productCode": "145010892",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145010892",
+    "capturedAt": "2026-12-20T04:37:47.860Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古：状態の良い中古商品です♪【2日以内にスピード発送！】",
+        "price": 550
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 580
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 600
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 711
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145010892.json"
+  }
+}

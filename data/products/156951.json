@@ -1,0 +1,79 @@
+{
+  "product": {
+    "id": 156951,
+    "title": "GUN GRAVE(ガングレイブ)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145003253",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145003253.jpg",
+    "manufacturer": "まんほーる",
+    "releaseDate": "2000-02-25",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4528909000014",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "145003253",
+      "メーカー": "まんほーる",
+      "発売日": "2000/02/25",
+      "定価": "9,680円",
+      "原画": "佐野一馬\n橘セブン",
+      "声優": "谷口さと\n立田恵美\nTetsu\n大曽根徹\n如月なな○\n松島環\n浜野奈津子\n藤井雅樹\n大庭奈々\n青木そら\n神田野弥\n山川智子\n水城チカ\n高橋大輔(声優)",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4528909000014"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 450,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:38:41.400Z"
+  },
+  "histories": [
+    {
+      "id": 156965,
+      "productId": 156951,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 450,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:38:41.400Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "GUN GRAVE(ガングレイブ)",
+    "manufacturer": "まんほーる",
+    "releaseDate": "2000-02-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 930,
+    "sourceTitle": "GUN GRAVE",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ002646.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=over_0014/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/930.json",
+  "otherShopSnapshot": {
+    "productCode": "145003253",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145003253",
+    "capturedAt": "2026-12-20T03:38:41.400Z",
+    "items": [],
+    "path": "data/other-shops/145003253.json"
+  }
+}

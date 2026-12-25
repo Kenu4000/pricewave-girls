@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 165349,
+    "title": "レッドゾーン プレミアムコレクション",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/150000224",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/150000224.jpg",
+    "manufacturer": "フェアリーテイル RED-ZONE",
+    "releaseDate": null,
+    "listPrice": 13750,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト Mac",
+    "details": {
+      "管理番号": "中古 ：150000224001",
+      "メーカー": "フェアリーテイル RED-ZONE",
+      "定価": "13,750円",
+      "カテゴリ": "パソコンソフト アダルト Mac",
+      "__pricewaveRegularSalePrice": "2960",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2070,
+    "latestRegularSalePrice": 2960,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:39:38.029Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:39:37.257Z"
+  },
+  "histories": [
+    {
+      "id": 165363,
+      "productId": 165349,
+      "salePrice": 2070,
+      "regularSalePrice": 2960,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:39:37.257Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499522,
+      "productId": 165349,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ケース傷みあり",
+      "price": 59800,
+      "checkedAt": "2026-12-20T05:39:38.000Z"
+    },
+    {
+      "id": 499521,
+      "productId": 165349,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2070,
+      "checkedAt": "2026-12-20T05:39:38.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "レッドゾーン プレミアムコレクション",
+    "manufacturer": "フェアリーテイル RED-ZONE",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "150000224",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/150000224",
+    "capturedAt": "2026-12-20T05:39:37.257Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2070
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ケース傷みあり",
+        "price": 59800
+      }
+    ],
+    "path": "data/other-shops/150000224.json"
+  }
+}

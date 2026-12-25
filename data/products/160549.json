@@ -1,0 +1,144 @@
+{
+  "product": {
+    "id": 160549,
+    "title": "思春期 [初回限定版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145013313",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145013313.jpg",
+    "manufacturer": "ルーン RUNE",
+    "releaseDate": "2005-09-29",
+    "listPrice": 9680,
+    "modelNumber": "RUNE-018R",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145013313001",
+      "メーカー": "ルーン RUNE",
+      "発売日": "2005/09/29",
+      "定価": "9,680円",
+      "型番": "RUNE-018R",
+      "原画": "野々原幹",
+      "シナリオ": "尾之上咲太\n姫ノ木あく",
+      "声優": "まきいづみ\n清水香\n草柳順子\n九条信乃\n青山ゆかり\n長田早苗\n紫月澄人\n高岡政人",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "2100",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2000,
+    "latestRegularSalePrice": 2100,
+    "latestBuyPrice": 1200,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:47:06.905Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:47:05.559Z"
+  },
+  "histories": [
+    {
+      "id": 160563,
+      "productId": 160549,
+      "salePrice": 2000,
+      "regularSalePrice": 2100,
+      "buyPrice": 1200,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:47:05.559Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497853,
+      "productId": 160549,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2011,
+      "checkedAt": "2026-12-20T04:47:06.000Z"
+    },
+    {
+      "id": 497852,
+      "productId": 160549,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2000,
+      "checkedAt": "2026-12-20T04:47:06.000Z"
+    },
+    {
+      "id": 497851,
+      "productId": 160549,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（ゲームディスクのみ）",
+      "price": 1980,
+      "checkedAt": "2026-12-20T04:47:06.000Z"
+    },
+    {
+      "id": 497850,
+      "productId": 160549,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1601,
+      "checkedAt": "2026-12-20T04:47:06.000Z"
+    },
+    {
+      "id": 497849,
+      "productId": 160549,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 960,
+      "checkedAt": "2026-12-20T04:47:06.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "思春期 [初回限定版]",
+    "manufacturer": "ルーン RUNE",
+    "releaseDate": "2005-09-29",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145013313",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145013313",
+    "capturedAt": "2026-12-20T04:47:05.559Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 960
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1601
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（ゲームディスクのみ）",
+        "price": 1980
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2011
+      }
+    ],
+    "path": "data/other-shops/145013313.json"
+  }
+}

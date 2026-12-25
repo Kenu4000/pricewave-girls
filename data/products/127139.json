@@ -1,0 +1,100 @@
+{
+  "product": {
+    "id": 127139,
+    "title": "付喪女・あおゑ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145045392",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145045392.jpg",
+    "manufacturer": "アストロノーツ・コメット",
+    "releaseDate": "2014-10-24",
+    "listPrice": 4378,
+    "modelNumber": "AS-008",
+    "janCode": null,
+    "category": "アダルト Windows Windows 8/8.1",
+    "details": {
+      "管理番号": "145045392",
+      "メーカー": "アストロノーツ・コメット",
+      "発売日": "2014/10/24",
+      "定価": "4,378円",
+      "型番": "AS-008",
+      "原画": "国産もやし",
+      "シナリオ": "すまっしゅぱんだ",
+      "声優": "佐倉もも花",
+      "カテゴリ": "アダルト Windows Windows 8/8.1",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 300,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-18T01:11:04.323Z"
+  },
+  "histories": [
+    {
+      "id": 127153,
+      "productId": 127139,
+      "salePrice": 850,
+      "regularSalePrice": 850,
+      "buyPrice": 350,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-11-07T16:03:46.501Z"
+    },
+    {
+      "id": 140414,
+      "productId": 127139,
+      "salePrice": 780,
+      "regularSalePrice": 850,
+      "buyPrice": 350,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-02T11:18:15.294Z"
+    },
+    {
+      "id": 153253,
+      "productId": 127139,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 300,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-18T01:11:04.323Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "付喪女・あおゑ",
+    "manufacturer": "アストロノーツ・コメット",
+    "releaseDate": "2014-10-24",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 20855,
+    "sourceTitle": "付喪女・あおゑ",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ008886.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=kaguya_0092/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/20855.json",
+  "otherShopSnapshot": null
+}

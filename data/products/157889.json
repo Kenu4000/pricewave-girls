@@ -1,0 +1,69 @@
+{
+  "product": {
+    "id": 157889,
+    "title": "アルキルフォス",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145005850",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145005850.jpg",
+    "manufacturer": null,
+    "releaseDate": "2001-01-01",
+    "listPrice": 5280,
+    "modelNumber": null,
+    "janCode": "4988703011249",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "145005850",
+      "発売日": "2001/01/01",
+      "定価": "5,280円",
+      "原画": "稲葉よしき\n九我竜馬",
+      "シナリオ": "江島みなみ",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4988703011249"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 2400,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:14:13.542Z"
+  },
+  "histories": [
+    {
+      "id": 157903,
+      "productId": 157889,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 2400,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:14:13.542Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "アルキルフォス",
+    "manufacturer": null,
+    "releaseDate": "2001-01-01",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145005850",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145005850",
+    "capturedAt": "2026-12-20T04:14:13.542Z",
+    "items": [],
+    "path": "data/other-shops/145005850.json"
+  }
+}

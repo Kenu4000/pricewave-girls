@@ -1,0 +1,111 @@
+{
+  "product": {
+    "id": 160354,
+    "title": "バージニア ～真実の未来～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012679",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012679.jpg",
+    "manufacturer": "unicorn-a",
+    "releaseDate": "2005-03-25",
+    "listPrice": 9680,
+    "modelNumber": "UNA-0002",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012679001",
+      "メーカー": "unicorn-a",
+      "発売日": "2005/03/25",
+      "定価": "9,680円",
+      "型番": "UNA-0002",
+      "原画": "ヨネ",
+      "シナリオ": "金巻ともこ\n江村光\n長井知佳",
+      "声優": "紫苑みやび\n韮井叶\n金松由花\n山咲真紀\n一色ヒカル\n南見ちはる",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "450",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 430,
+    "latestRegularSalePrice": 450,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:44:52.212Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:44:51.516Z"
+  },
+  "histories": [
+    {
+      "id": 160368,
+      "productId": 160354,
+      "salePrice": 430,
+      "regularSalePrice": 450,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:44:51.516Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497640,
+      "productId": 160354,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（ゲームディスクのみ）",
+      "price": 1111,
+      "checkedAt": "2026-12-20T04:44:52.000Z"
+    },
+    {
+      "id": 497639,
+      "productId": 160354,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 430,
+      "checkedAt": "2026-12-20T04:44:52.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "バージニア ～真実の未来～",
+    "manufacturer": "unicorn-a",
+    "releaseDate": "2005-03-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 4352,
+    "sourceTitle": "バージニア ～真実の未来～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ002062.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=sysa_0003/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/4352.json",
+  "otherShopSnapshot": {
+    "productCode": "145012679",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012679",
+    "capturedAt": "2026-12-20T04:44:51.516Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 430
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（ゲームディスクのみ）",
+        "price": 1111
+      }
+    ],
+    "path": "data/other-shops/145012679.json"
+  }
+}

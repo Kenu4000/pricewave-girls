@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 163817,
+    "title": "ハイパー・レズビアン写真集 VOL.2",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145030072",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145030072.jpg",
+    "manufacturer": "デジタルシステム",
+    "releaseDate": null,
+    "listPrice": 14080,
+    "modelNumber": "DSI-1002",
+    "janCode": null,
+    "category": "アダルト Windows Windows 7",
+    "details": {
+      "管理番号": "中古 ：145030072001",
+      "メーカー": "デジタルシステム",
+      "定価": "14,080円",
+      "型番": "DSI-1002",
+      "カテゴリ": "アダルト Windows Windows 7",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 260,
+    "latestRegularSalePrice": 260,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:23:03.733Z"
+  },
+  "histories": [
+    {
+      "id": 163831,
+      "productId": 163817,
+      "salePrice": 260,
+      "regularSalePrice": 260,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:23:03.733Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499182,
+      "productId": 163817,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "新品帯あり",
+      "price": 980,
+      "checkedAt": "2026-12-20T05:23:04.000Z"
+    },
+    {
+      "id": 499181,
+      "productId": 163817,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 260,
+      "checkedAt": "2026-12-20T05:23:04.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ハイパー・レズビアン写真集 VOL.2",
+    "manufacturer": "デジタルシステム",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145030072",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145030072",
+    "capturedAt": "2026-12-20T05:23:03.733Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 260
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "新品帯あり",
+        "price": 980
+      }
+    ],
+    "path": "data/other-shops/145030072.json"
+  }
+}

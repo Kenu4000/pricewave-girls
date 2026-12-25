@@ -1,0 +1,109 @@
+{
+  "product": {
+    "id": 157128,
+    "title": "fifth ～TWIN～ [初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145003847",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145003847.jpg",
+    "manufacturer": null,
+    "releaseDate": "2000-08-25",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4535144104001",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145003847001",
+      "発売日": "2000/08/25",
+      "定価": "9,680円",
+      "原画": "野々原幹",
+      "シナリオ": "猫舌あち",
+      "声優": "まきいづみ",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4535144104001"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 430,
+    "latestRegularSalePrice": 430,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:49:18.813Z"
+  },
+  "histories": [
+    {
+      "id": 157142,
+      "productId": 157128,
+      "salePrice": 430,
+      "regularSalePrice": 430,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:49:18.813Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495729,
+      "productId": 157128,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T03:49:29.000Z"
+    },
+    {
+      "id": 495728,
+      "productId": 157128,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 430,
+      "checkedAt": "2026-12-20T03:49:29.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "fifth ～TWIN～ [初回版]",
+    "manufacturer": null,
+    "releaseDate": "2000-08-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 636,
+    "sourceTitle": "Fifth ～TWIN～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ002390.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=ggs_0398/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/636.json",
+  "otherShopSnapshot": {
+    "productCode": "145003847",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145003847",
+    "capturedAt": "2026-12-20T03:49:18.813Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 430
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145003847.json"
+  }
+}

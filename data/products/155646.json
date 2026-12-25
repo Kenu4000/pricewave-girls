@@ -1,0 +1,68 @@
+{
+  "product": {
+    "id": 155646,
+    "title": "ヴァルキリー [3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004535",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004535.jpg",
+    "manufacturer": "ディスカバリー",
+    "releaseDate": "1995-02-28",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4935066103180",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "155004535",
+      "メーカー": "ディスカバリー",
+      "発売日": "1995/02/28",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4935066103180"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 5000,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:58:25.959Z"
+  },
+  "histories": [
+    {
+      "id": 155660,
+      "productId": 155646,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 5000,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:58:25.959Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "ヴァルキリー [3.5インチ版]",
+    "manufacturer": "ディスカバリー",
+    "releaseDate": "1995-02-28",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004535",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004535",
+    "capturedAt": "2026-12-20T02:58:25.959Z",
+    "items": [],
+    "path": "data/other-shops/155004535.json"
+  }
+}

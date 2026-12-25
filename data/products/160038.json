@@ -1,0 +1,129 @@
+{
+  "product": {
+    "id": 160038,
+    "title": "アリスの館7",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012185",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012185.jpg",
+    "manufacturer": "ALICESOFT",
+    "releaseDate": "2004-12-17",
+    "listPrice": 9350,
+    "modelNumber": "ALS-0056",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012185001",
+      "メーカー": "ALICESOFT",
+      "発売日": "2004/12/17",
+      "定価": "9,350円",
+      "型番": "ALS-0056",
+      "原画": "黒田晶見\nむつみまさと\nMIN-NARAKEN\n織音",
+      "シナリオ": "はちまん\n永沢壱朗\nイマーム",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "950",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 900,
+    "latestRegularSalePrice": 950,
+    "latestBuyPrice": 300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:41:21.224Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:41:20.416Z"
+  },
+  "histories": [
+    {
+      "id": 160052,
+      "productId": 160038,
+      "salePrice": 900,
+      "regularSalePrice": 950,
+      "buyPrice": 300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:41:20.416Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497443,
+      "productId": 160038,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1100,
+      "checkedAt": "2026-12-20T04:41:21.000Z"
+    },
+    {
+      "id": 497442,
+      "productId": 160038,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:41:21.000Z"
+    },
+    {
+      "id": 497441,
+      "productId": 160038,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 900,
+      "checkedAt": "2026-12-20T04:41:21.000Z"
+    },
+    {
+      "id": 497440,
+      "productId": 160038,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古汚れ等イタミ有り（併売品等理由で品切れの場合あり）",
+      "price": 409,
+      "checkedAt": "2026-12-20T04:41:21.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "アリスの館7",
+    "manufacturer": "ALICESOFT",
+    "releaseDate": "2004-12-17",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012185",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012185",
+    "capturedAt": "2026-12-20T04:41:20.416Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古汚れ等イタミ有り（併売品等理由で品切れの場合あり）",
+        "price": 409
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 900
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1100
+      }
+    ],
+    "path": "data/other-shops/145012185.json"
+  }
+}

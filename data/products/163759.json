@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 163759,
+    "title": "TWO WORLDS EPIC EDITION [北米版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145029770",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145029770.jpg",
+    "manufacturer": "SOUTHPEAK",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "HJ57601",
+    "janCode": null,
+    "category": "アダルト Windows Windows Vista",
+    "details": {
+      "管理番号": "中古 ：145029770001",
+      "メーカー": "SOUTHPEAK",
+      "型番": "HJ57601",
+      "カテゴリ": "アダルト Windows Windows Vista",
+      "__pricewaveRegularSalePrice": "300",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 290,
+    "latestRegularSalePrice": 300,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:22:24.223Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:22:23.378Z"
+  },
+  "histories": [
+    {
+      "id": 163773,
+      "productId": 163759,
+      "salePrice": 290,
+      "regularSalePrice": 300,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:22:23.378Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499146,
+      "productId": 163759,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:22:24.000Z"
+    },
+    {
+      "id": 499145,
+      "productId": 163759,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 290,
+      "checkedAt": "2026-12-20T05:22:24.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "TWO WORLDS EPIC EDITION [北米版]",
+    "manufacturer": "SOUTHPEAK",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145029770",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145029770",
+    "capturedAt": "2026-12-20T05:22:23.378Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 290
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145029770.json"
+  }
+}

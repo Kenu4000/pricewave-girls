@@ -1,0 +1,113 @@
+{
+  "product": {
+    "id": 156758,
+    "title": "イザヨイ ～姫巫女選歌～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145002904",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145002904.jpg",
+    "manufacturer": "Force",
+    "releaseDate": "1999-11-05",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4526296411024",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145002904001",
+      "メーカー": "Force",
+      "発売日": "1999/11/05",
+      "定価": "9,680円",
+      "原画": "蒼月裕忠",
+      "シナリオ": "深沢豊",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4526296411024"
+    },
+    "crawlIntervalDays": 7,
+    "latestSalePrice": 160000,
+    "latestRegularSalePrice": 160000,
+    "latestBuyPrice": 75000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-24T16:12:13.357Z"
+  },
+  "histories": [
+    {
+      "id": 156772,
+      "productId": 156758,
+      "salePrice": 165000,
+      "regularSalePrice": 165000,
+      "buyPrice": 75000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:33:35.309Z"
+    },
+    {
+      "id": 177426,
+      "productId": 156758,
+      "salePrice": 160000,
+      "regularSalePrice": 160000,
+      "buyPrice": 75000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-24T16:12:13.357Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495623,
+      "productId": 156758,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 165011,
+      "checkedAt": "2026-12-20T03:33:39.000Z"
+    },
+    {
+      "id": 495622,
+      "productId": 156758,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 165000,
+      "checkedAt": "2026-12-20T03:33:39.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "イザヨイ ～姫巫女選歌～",
+    "manufacturer": "Force",
+    "releaseDate": "1999-11-05",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1234,
+    "sourceTitle": "イザヨイ ～姫巫女選歌～",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145002904",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145002904",
+    "capturedAt": "2026-12-20T03:33:35.309Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 165000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 165011
+      }
+    ],
+    "path": "data/other-shops/145002904.json"
+  }
+}

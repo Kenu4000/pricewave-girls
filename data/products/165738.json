@@ -1,0 +1,111 @@
+{
+  "product": {
+    "id": 165738,
+    "title": "ANGEL[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004620",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004620.jpg",
+    "manufacturer": "カクテル・ソフト",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004620001",
+      "メーカー": "カクテル・ソフト",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "11000",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 9300,
+    "latestRegularSalePrice": 11000,
+    "latestBuyPrice": 4800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:43:54.974Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:43:54.109Z"
+  },
+  "histories": [
+    {
+      "id": 165752,
+      "productId": 165738,
+      "salePrice": 9300,
+      "regularSalePrice": 11000,
+      "buyPrice": 4800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:43:54.109Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499756,
+      "productId": 165738,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 9300,
+      "checkedAt": "2026-12-20T05:43:54.000Z"
+    },
+    {
+      "id": 499755,
+      "productId": 165738,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 8000,
+      "checkedAt": "2026-12-20T05:43:54.000Z"
+    },
+    {
+      "id": 499754,
+      "productId": 165738,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 7780,
+      "checkedAt": "2026-12-20T05:43:54.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ANGEL[3.5インチ版]",
+    "manufacturer": "カクテル・ソフト",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004620",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004620",
+    "capturedAt": "2026-12-20T05:43:54.109Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 7780
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 8000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 9300
+      }
+    ],
+    "path": "data/other-shops/155004620.json"
+  }
+}

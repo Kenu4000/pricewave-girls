@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 162948,
+    "title": "春の姦祭り スペシャルコンテンツディスク 麗辱の館 大阪CRISUS",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145021789",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145021789.jpg",
+    "manufacturer": "つるみく",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "SKR-158",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145021789001",
+      "メーカー": "つるみく",
+      "型番": "SKR-158",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveRegularSalePrice": "1200",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1080,
+    "latestRegularSalePrice": 1200,
+    "latestBuyPrice": 500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:13:28.924Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:13:28.143Z"
+  },
+  "histories": [
+    {
+      "id": 162962,
+      "productId": 162948,
+      "salePrice": 1080,
+      "regularSalePrice": 1200,
+      "buyPrice": 500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:13:28.143Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498937,
+      "productId": 162948,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1111,
+      "checkedAt": "2026-12-20T05:13:28.000Z"
+    },
+    {
+      "id": 498936,
+      "productId": 162948,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1080,
+      "checkedAt": "2026-12-20T05:13:28.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "春の姦祭り スペシャルコンテンツディスク 麗辱の館 大阪CRISUS",
+    "manufacturer": "つるみく",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145021789",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145021789",
+    "capturedAt": "2026-12-20T05:13:28.143Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1080
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1111
+      }
+    ],
+    "path": "data/other-shops/145021789.json"
+  }
+}

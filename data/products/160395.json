@@ -1,0 +1,115 @@
+{
+  "product": {
+    "id": 160395,
+    "title": "脅迫2 ～傷に咲く花 鮮血の紅～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012842",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012842.jpg",
+    "manufacturer": "アイル【チーム・Riva】",
+    "releaseDate": "2005-04-28",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012842001",
+      "メーカー": "アイル【チーム・Riva】",
+      "発売日": "2005/04/28",
+      "定価": "9,680円",
+      "原画/シナリオ": "リバ原あき",
+      "声優": "葉月ミカ\n北都南\n井村屋ほのか\n水野江麻\n野神奈々\n紫苑みやび",
+      "シナリオ": "ソンヨシミ\n樋口和真\nりうのすけ",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "原画": "/",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 5400,
+    "latestRegularSalePrice": 5400,
+    "latestBuyPrice": 3200,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:45:22.922Z"
+  },
+  "histories": [
+    {
+      "id": 160409,
+      "productId": 160395,
+      "salePrice": 5400,
+      "regularSalePrice": 5400,
+      "buyPrice": 3200,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:45:22.922Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497693,
+      "productId": 160395,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5400,
+      "checkedAt": "2026-12-20T04:45:24.000Z"
+    },
+    {
+      "id": 497692,
+      "productId": 160395,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5311,
+      "checkedAt": "2026-12-20T04:45:24.000Z"
+    },
+    {
+      "id": 497691,
+      "productId": 160395,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4211,
+      "checkedAt": "2026-12-20T04:45:24.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "脅迫2 ～傷に咲く花 鮮血の紅～",
+    "manufacturer": "アイル【チーム・Riva】",
+    "releaseDate": "2005-04-28",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012842",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012842",
+    "capturedAt": "2026-12-20T04:45:22.922Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4211
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5311
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5400
+      }
+    ],
+    "path": "data/other-shops/145012842.json"
+  }
+}

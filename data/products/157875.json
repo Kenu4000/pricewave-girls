@@ -1,0 +1,122 @@
+{
+  "product": {
+    "id": 157875,
+    "title": "Virgin Bride ～堕ちた花嫁～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145005803",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145005803.jpg",
+    "manufacturer": null,
+    "releaseDate": "2001-11-22",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4525221110315",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145005803001",
+      "発売日": "2001/11/22",
+      "定価": "8,580円",
+      "原画": "タカーキ",
+      "シナリオ": "下部渡玲",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4525221110315"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1880,
+    "latestRegularSalePrice": 1880,
+    "latestBuyPrice": 900,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:13:49.444Z"
+  },
+  "histories": [
+    {
+      "id": 157889,
+      "productId": 157875,
+      "salePrice": 1880,
+      "regularSalePrice": 1880,
+      "buyPrice": 900,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:13:49.444Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496113,
+      "productId": 157875,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1880,
+      "checkedAt": "2026-12-20T04:14:01.000Z"
+    },
+    {
+      "id": 496112,
+      "productId": 157875,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1610,
+      "checkedAt": "2026-12-20T04:14:01.000Z"
+    },
+    {
+      "id": 496111,
+      "productId": 157875,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古・ディスクのみ(パッケージ等無し)",
+      "price": 1499,
+      "checkedAt": "2026-12-20T04:14:01.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Virgin Bride ～堕ちた花嫁～",
+    "manufacturer": null,
+    "releaseDate": "2001-11-22",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1762,
+    "sourceTitle": "Virgin Bride ～堕ちた花嫁～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ006027.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=ridd_0009/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/1762.json",
+  "otherShopSnapshot": {
+    "productCode": "145005803",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145005803",
+    "capturedAt": "2026-12-20T04:13:49.444Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古・ディスクのみ(パッケージ等無し)",
+        "price": 1499
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1610
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1880
+      }
+    ],
+    "path": "data/other-shops/145005803.json"
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "product": {
+    "id": 158490,
+    "title": "マージ ～MARGINAL～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145007001",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145007001.jpg",
+    "manufacturer": "アクトレス",
+    "releaseDate": "2002-09-27",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145007001001",
+      "メーカー": "アクトレス",
+      "発売日": "2002/09/27",
+      "定価": "9,680円",
+      "原画": "Phonon",
+      "シナリオ": "小林且典",
+      "声優": "飯田空\n桜川美亜\n一姜香\n井村屋ほのか\n海乃ほたる\n蝶野ポプラ\n内村みるく",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "1900",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1700,
+    "latestRegularSalePrice": 1900,
+    "latestBuyPrice": 600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:24:09.508Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:24:08.390Z"
+  },
+  "histories": [
+    {
+      "id": 158504,
+      "productId": 158490,
+      "salePrice": 1700,
+      "regularSalePrice": 1900,
+      "buyPrice": 600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:24:08.390Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496447,
+      "productId": 158490,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・ジャケット・ケース不備（中）",
+      "price": 1999,
+      "checkedAt": "2026-12-20T04:24:09.000Z"
+    },
+    {
+      "id": 496446,
+      "productId": 158490,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（ゲームディスクのみ）",
+      "price": 1980,
+      "checkedAt": "2026-12-20T04:24:09.000Z"
+    },
+    {
+      "id": 496445,
+      "productId": 158490,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1811,
+      "checkedAt": "2026-12-20T04:24:09.000Z"
+    },
+    {
+      "id": 496444,
+      "productId": 158490,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1700,
+      "checkedAt": "2026-12-20T04:24:09.000Z"
+    },
+    {
+      "id": 496443,
+      "productId": 158490,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1650,
+      "checkedAt": "2026-12-20T04:24:09.000Z"
+    },
+    {
+      "id": 496442,
+      "productId": 158490,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 1160,
+      "checkedAt": "2026-12-20T04:24:09.000Z"
+    },
+    {
+      "id": 496441,
+      "productId": 158490,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ランクB",
+      "price": 1160,
+      "checkedAt": "2026-12-20T04:24:09.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "マージ ～MARGINAL～",
+    "manufacturer": "アクトレス",
+    "releaseDate": "2002-09-27",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145007001",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145007001",
+    "capturedAt": "2026-12-20T04:24:08.390Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB",
+        "price": 1160
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1650
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1700
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1811
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（ゲームディスクのみ）",
+        "price": 1980
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・ジャケット・ケース不備（中）",
+        "price": 1999
+      }
+    ],
+    "path": "data/other-shops/145007001.json"
+  }
+}

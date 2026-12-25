@@ -1,0 +1,114 @@
+{
+  "product": {
+    "id": 158584,
+    "title": "ASSAULT ARMOROID Angelio [完全版](修正版)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145007343",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145007343.jpg",
+    "manufacturer": "アウトグロウ",
+    "releaseDate": "2002-10-28",
+    "listPrice": 3520,
+    "modelNumber": "OUTG-0001",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145007343001",
+      "メーカー": "アウトグロウ",
+      "発売日": "2002/10/28",
+      "定価": "3,520円",
+      "型番": "OUTG-0001",
+      "原画": "うえつきけい",
+      "シナリオ": "爆裂工房",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 20800,
+    "latestRegularSalePrice": 20800,
+    "latestBuyPrice": 8500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:25:09.247Z"
+  },
+  "histories": [
+    {
+      "id": 158598,
+      "productId": 158584,
+      "salePrice": 20800,
+      "regularSalePrice": 20800,
+      "buyPrice": 8500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:25:09.247Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496513,
+      "productId": 158584,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 20800,
+      "checkedAt": "2026-12-20T04:25:09.000Z"
+    },
+    {
+      "id": 496512,
+      "productId": 158584,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 18801,
+      "checkedAt": "2026-12-20T04:25:09.000Z"
+    },
+    {
+      "id": 496511,
+      "productId": 158584,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 18011,
+      "checkedAt": "2026-12-20T04:25:09.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ASSAULT ARMOROID Angelio [完全版](修正版)",
+    "manufacturer": "アウトグロウ",
+    "releaseDate": "2002-10-28",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145007343",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145007343",
+    "capturedAt": "2026-12-20T04:25:09.247Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 18011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 18801
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 20800
+      }
+    ],
+    "path": "data/other-shops/145007343.json"
+  }
+}

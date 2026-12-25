@@ -1,0 +1,148 @@
+{
+  "product": {
+    "id": 155141,
+    "title": "お嬢様の半分は恋愛で出来ています!",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145056067",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145056067.jpg",
+    "manufacturer": "Luxury Tiara",
+    "releaseDate": "2017-05-26",
+    "listPrice": 8580,
+    "modelNumber": "LUX008",
+    "janCode": null,
+    "category": "アダルト Windows Windows 10",
+    "details": {
+      "管理番号": "中古 ：145056067001",
+      "メーカー": "Luxury Tiara",
+      "発売日": "2017/05/26",
+      "定価": "8,580円",
+      "型番": "LUX008",
+      "原画": "夏彦\nカグユヅ",
+      "シナリオ": "たにかわたかみ",
+      "声優": "中島裕美子\n萌花ちょこ\n秋野花\n春山色葉\n北見六花\n蓬かすみ\n風音",
+      "カテゴリ": "アダルト Windows Windows 10",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": 1150,
+    "latestRegularSalePrice": 1150,
+    "latestBuyPrice": 400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-18T17:45:04.759Z"
+  },
+  "histories": [
+    {
+      "id": 155155,
+      "productId": 155141,
+      "salePrice": 1150,
+      "regularSalePrice": 1150,
+      "buyPrice": 400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-18T17:45:04.759Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494614,
+      "productId": 155141,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/通常",
+      "price": 1380,
+      "checkedAt": "2026-12-18T17:45:05.000Z"
+    },
+    {
+      "id": 494613,
+      "productId": 155141,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1150,
+      "checkedAt": "2026-12-18T17:45:05.000Z"
+    },
+    {
+      "id": 494612,
+      "productId": 155141,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-18T17:45:05.000Z"
+    },
+    {
+      "id": 494611,
+      "productId": 155141,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 960,
+      "checkedAt": "2026-12-18T17:45:05.000Z"
+    },
+    {
+      "id": 494610,
+      "productId": 155141,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古【箱不備（小）（汚れ等イタミ有り）】",
+      "price": 940,
+      "checkedAt": "2026-12-18T17:45:05.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "お嬢様の半分は恋愛で出来ています!",
+    "manufacturer": "Luxury Tiara",
+    "releaseDate": "2017-05-26",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 23053,
+    "sourceTitle": "お嬢様の半分は恋愛で出来ています!",
+    "links": [
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=next_0229/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/23053.json",
+  "otherShopSnapshot": {
+    "productCode": "145056067",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145056067",
+    "capturedAt": "2026-12-18T17:45:04.759Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古【箱不備（小）（汚れ等イタミ有り）】",
+        "price": 940
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 960
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1150
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/通常",
+        "price": 1380
+      }
+    ],
+    "path": "data/other-shops/145056067.json"
+  }
+}

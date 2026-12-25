@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 163877,
+    "title": "バルド・ビジュアルクロニクル",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145030798",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145030798.jpg",
+    "manufacturer": "戯画",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "GIGA-070428",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145030798001",
+      "メーカー": "戯画",
+      "型番": "GIGA-070428",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 260,
+    "latestRegularSalePrice": 260,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:23:42.798Z"
+  },
+  "histories": [
+    {
+      "id": 163891,
+      "productId": 163877,
+      "salePrice": 260,
+      "regularSalePrice": 260,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:23:42.798Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499198,
+      "productId": 163877,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ﾔｹや傷・痛み・経年劣化・ｼﾐ・折れ・汚れ等がある場合有",
+      "price": 682,
+      "checkedAt": "2026-12-20T05:23:43.000Z"
+    },
+    {
+      "id": 499197,
+      "productId": 163877,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 260,
+      "checkedAt": "2026-12-20T05:23:43.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "バルド・ビジュアルクロニクル",
+    "manufacturer": "戯画",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145030798",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145030798",
+    "capturedAt": "2026-12-20T05:23:42.798Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 260
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ﾔｹや傷・痛み・経年劣化・ｼﾐ・折れ・汚れ等がある場合有",
+        "price": 682
+      }
+    ],
+    "path": "data/other-shops/145030798.json"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 162603,
+    "title": "桜華 オフィシャル通販特典ディスク",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145019564",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145019564.jpg",
+    "manufacturer": "キャリエール",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "CARR006-SP",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145019564001",
+      "メーカー": "キャリエール",
+      "型番": "CARR006-SP",
+      "原画": "麺帝マブ\nここのか",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 300,
+    "latestRegularSalePrice": 300,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:09:43.139Z"
+  },
+  "histories": [
+    {
+      "id": 162617,
+      "productId": 162603,
+      "salePrice": 300,
+      "regularSalePrice": 300,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:09:43.139Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498831,
+      "productId": 162603,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 390,
+      "checkedAt": "2026-12-20T05:09:44.000Z"
+    },
+    {
+      "id": 498830,
+      "productId": 162603,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 300,
+      "checkedAt": "2026-12-20T05:09:44.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "桜華 オフィシャル通販特典ディスク",
+    "manufacturer": "キャリエール",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145019564",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145019564",
+    "capturedAt": "2026-12-20T05:09:43.139Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 300
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 390
+      }
+    ],
+    "path": "data/other-shops/145019564.json"
+  }
+}

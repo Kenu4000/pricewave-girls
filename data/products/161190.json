@@ -1,0 +1,111 @@
+{
+  "product": {
+    "id": 161190,
+    "title": "復活祭 アスティカーヤの魔女[5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/125000473",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/125000473.jpg",
+    "manufacturer": "Grocer",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：125000473001",
+      "メーカー": "Grocer",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "3060",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2440,
+    "latestRegularSalePrice": 3060,
+    "latestBuyPrice": 1100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:54:16.544Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:54:15.356Z"
+  },
+  "histories": [
+    {
+      "id": 161204,
+      "productId": 161190,
+      "salePrice": 2440,
+      "regularSalePrice": 3060,
+      "buyPrice": 1100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:54:15.356Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498284,
+      "productId": 161190,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3060,
+      "checkedAt": "2026-12-20T04:54:16.000Z"
+    },
+    {
+      "id": 498283,
+      "productId": 161190,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2660,
+      "checkedAt": "2026-12-20T04:54:16.000Z"
+    },
+    {
+      "id": 498282,
+      "productId": 161190,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2440,
+      "checkedAt": "2026-12-20T04:54:16.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "復活祭 アスティカーヤの魔女[5インチ版]",
+    "manufacturer": "Grocer",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "125000473",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/125000473",
+    "capturedAt": "2026-12-20T04:54:15.356Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2440
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2660
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3060
+      }
+    ],
+    "path": "data/other-shops/125000473.json"
+  }
+}

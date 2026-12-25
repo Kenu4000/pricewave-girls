@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 165153,
+    "title": "WLO世界恋愛機構 ～未来のために、いま恋しよう～[体験版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145077624",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145077624.jpg",
+    "manufacturer": "あかべぇそふとつぅ",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "AKA-0022",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145077624001",
+      "メーカー": "あかべぇそふとつぅ",
+      "型番": "AKA-0022",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 260,
+    "latestRegularSalePrice": 260,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:37:30.491Z"
+  },
+  "histories": [
+    {
+      "id": 165167,
+      "productId": 165153,
+      "salePrice": 260,
+      "regularSalePrice": 260,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:37:30.491Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499489,
+      "productId": 165153,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 260,
+      "checkedAt": "2026-12-20T05:37:31.000Z"
+    },
+    {
+      "id": 499488,
+      "productId": 165153,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ディスクのみになります。",
+      "price": 250,
+      "checkedAt": "2026-12-20T05:37:31.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "WLO世界恋愛機構 ～未来のために、いま恋しよう～[体験版]",
+    "manufacturer": "あかべぇそふとつぅ",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145077624",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145077624",
+    "capturedAt": "2026-12-20T05:37:30.491Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ディスクのみになります。",
+        "price": 250
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 260
+      }
+    ],
+    "path": "data/other-shops/145077624.json"
+  }
+}

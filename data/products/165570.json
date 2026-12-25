@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 165570,
+    "title": "グロリア",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004104",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004104.jpg",
+    "manufacturer": "シーズウェア",
+    "releaseDate": null,
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004104001",
+      "メーカー": "シーズウェア",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "950",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 800,
+    "latestRegularSalePrice": 950,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:42:00.525Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:42:00.078Z"
+  },
+  "histories": [
+    {
+      "id": 165584,
+      "productId": 165570,
+      "salePrice": 800,
+      "regularSalePrice": 950,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:42:00.078Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499553,
+      "productId": 165570,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:42:00.000Z"
+    },
+    {
+      "id": 499552,
+      "productId": 165570,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 800,
+      "checkedAt": "2026-12-20T05:42:00.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "グロリア",
+    "manufacturer": "シーズウェア",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004104",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004104",
+    "capturedAt": "2026-12-20T05:42:00.078Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 800
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/155004104.json"
+  }
+}

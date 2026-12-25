@@ -1,0 +1,111 @@
+{
+  "product": {
+    "id": 159122,
+    "title": "Sexyビーチ2 [CD-ROM版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009250",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009250.jpg",
+    "manufacturer": "ILLUSION",
+    "releaseDate": "2003-07-11",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009250001",
+      "メーカー": "ILLUSION",
+      "発売日": "2003/07/11",
+      "定価": "9,680円",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2350,
+    "latestRegularSalePrice": 2350,
+    "latestBuyPrice": 1200,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:31:09.323Z"
+  },
+  "histories": [
+    {
+      "id": 159136,
+      "productId": 159122,
+      "salePrice": 2350,
+      "regularSalePrice": 2350,
+      "buyPrice": 1200,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:31:09.323Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496808,
+      "productId": 159122,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2411,
+      "checkedAt": "2026-12-20T04:31:10.000Z"
+    },
+    {
+      "id": 496807,
+      "productId": 159122,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2350,
+      "checkedAt": "2026-12-20T04:31:10.000Z"
+    },
+    {
+      "id": 496806,
+      "productId": 159122,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1300,
+      "checkedAt": "2026-12-20T04:31:10.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Sexyビーチ2 [CD-ROM版]",
+    "manufacturer": "ILLUSION",
+    "releaseDate": "2003-07-11",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2857,
+    "sourceTitle": "Sexyビーチ2",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145009250",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009250",
+    "capturedAt": "2026-12-20T04:31:09.323Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1300
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2350
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2411
+      }
+    ],
+    "path": "data/other-shops/145009250.json"
+  }
+}

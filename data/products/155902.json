@@ -1,0 +1,113 @@
+{
+  "product": {
+    "id": 155902,
+    "title": "VIPER V12",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145000122",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145000122.jpg",
+    "manufacturer": "ソニア",
+    "releaseDate": "1997-02-27",
+    "listPrice": 9680,
+    "modelNumber": "SGN-9509",
+    "janCode": "4937101213052",
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145000122001",
+      "メーカー": "ソニア",
+      "発売日": "1997/02/27",
+      "定価": "9,680円",
+      "型番": "SGN-9509",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4937101213052"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 700,
+    "latestRegularSalePrice": 700,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:15:55.986Z"
+  },
+  "histories": [
+    {
+      "id": 155916,
+      "productId": 155902,
+      "salePrice": 700,
+      "regularSalePrice": 700,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:15:55.986Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495177,
+      "productId": 155902,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 711,
+      "checkedAt": "2026-12-20T03:16:06.000Z"
+    },
+    {
+      "id": 495176,
+      "productId": 155902,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 700,
+      "checkedAt": "2026-12-20T03:16:06.000Z"
+    },
+    {
+      "id": 495175,
+      "productId": 155902,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古通常（通販対応のみ）",
+      "price": 500,
+      "checkedAt": "2026-12-20T03:16:06.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "VIPER V12",
+    "manufacturer": "ソニア",
+    "releaseDate": "1997-02-27",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145000122",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145000122",
+    "capturedAt": "2026-12-20T03:15:55.986Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古通常（通販対応のみ）",
+        "price": 500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 700
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 711
+      }
+    ],
+    "path": "data/other-shops/145000122.json"
+  }
+}

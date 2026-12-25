@@ -1,0 +1,111 @@
+{
+  "product": {
+    "id": 164133,
+    "title": "Hello good-bye (TECH GIAN 2010年1月号付録)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145033232",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145033232.jpg",
+    "manufacturer": "Lump of Suger",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "TECH-G2011011D",
+    "janCode": null,
+    "category": "アダルト Windows Windows Vista",
+    "details": {
+      "管理番号": "中古 ：145033232001",
+      "メーカー": "Lump of Suger",
+      "型番": "TECH-G2011011D",
+      "カテゴリ": "アダルト Windows Windows Vista",
+      "__pricewaveRegularSalePrice": "300",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 290,
+    "latestRegularSalePrice": 300,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:26:31.969Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:26:30.923Z"
+  },
+  "histories": [
+    {
+      "id": 164147,
+      "productId": 164133,
+      "salePrice": 290,
+      "regularSalePrice": 300,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:26:30.923Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499287,
+      "productId": 164133,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:26:31.000Z"
+    },
+    {
+      "id": 499286,
+      "productId": 164133,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:26:31.000Z"
+    },
+    {
+      "id": 499285,
+      "productId": 164133,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 290,
+      "checkedAt": "2026-12-20T05:26:31.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Hello good-bye (TECH GIAN 2010年1月号付録)",
+    "manufacturer": "Lump of Suger",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145033232",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145033232",
+    "capturedAt": "2026-12-20T05:26:30.923Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 290
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145033232.json"
+  }
+}

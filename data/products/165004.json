@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 165004,
+    "title": "日経コンピュータ CD-ROM縮刷版 2001.4-2002.3",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145067452",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145067452.jpg",
+    "manufacturer": "㈱ 日経ビ－ピ－出版",
+    "releaseDate": null,
+    "listPrice": 18857,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145067452001",
+      "メーカー": "㈱ 日経ビ－ピ－出版",
+      "定価": "18,857円",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 500,
+    "latestRegularSalePrice": 500,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:35:53.511Z"
+  },
+  "histories": [
+    {
+      "id": 165018,
+      "productId": 165004,
+      "salePrice": 500,
+      "regularSalePrice": 500,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:35:53.511Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499472,
+      "productId": 165004,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:35:54.000Z"
+    },
+    {
+      "id": 499471,
+      "productId": 165004,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 500,
+      "checkedAt": "2026-12-20T05:35:54.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "日経コンピュータ CD-ROM縮刷版 2001.4-2002.3",
+    "manufacturer": "㈱ 日経ビ－ピ－出版",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145067452",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145067452",
+    "capturedAt": "2026-12-20T05:35:53.511Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145067452.json"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 157309,
+    "title": "Choir ～クァイア～ [初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004400",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004400.jpg",
+    "manufacturer": null,
+    "releaseDate": "2000-12-29",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4529904000085",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145004400001",
+      "発売日": "2000/12/29",
+      "定価": "9,680円",
+      "原画": "くすくす",
+      "シナリオ": "堀川はるゆき",
+      "声優": "平本昌央\n草柳順子\n金田まひる\n長崎みなみ\n歌織\n高宮美桃\n室井あづさ\n本山友美\n倖月美和\n児玉さとみ\nさかもとみずき\n和田カヨ\n長谷川将睦",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "500",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4529904000085"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 450,
+    "latestRegularSalePrice": 500,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:58:19.959Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:58:05.976Z"
+  },
+  "histories": [
+    {
+      "id": 157323,
+      "productId": 157309,
+      "salePrice": 450,
+      "regularSalePrice": 500,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:58:05.976Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495824,
+      "productId": 157309,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T03:58:19.000Z"
+    },
+    {
+      "id": 495823,
+      "productId": 157309,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 450,
+      "checkedAt": "2026-12-20T03:58:19.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Choir ～クァイア～ [初回版]",
+    "manufacturer": null,
+    "releaseDate": "2000-12-29",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145004400",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004400",
+    "capturedAt": "2026-12-20T03:58:05.976Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 450
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145004400.json"
+  }
+}

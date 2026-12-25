@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 161659,
+    "title": "いけないかつみ先生",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145000884",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145000884.jpg",
+    "manufacturer": null,
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145000884001",
+      "原画": "カズマ・G-VERSION",
+      "シナリオ": "とり",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveRegularSalePrice": "460",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 440,
+    "latestRegularSalePrice": 460,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:59:19.738Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:59:19.075Z"
+  },
+  "histories": [
+    {
+      "id": 161673,
+      "productId": 161659,
+      "salePrice": 440,
+      "regularSalePrice": 460,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:59:19.075Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498500,
+      "productId": 161659,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:59:19.000Z"
+    },
+    {
+      "id": 498499,
+      "productId": 161659,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 440,
+      "checkedAt": "2026-12-20T04:59:19.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "いけないかつみ先生",
+    "manufacturer": null,
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145000884",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145000884",
+    "capturedAt": "2026-12-20T04:59:19.075Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 440
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145000884.json"
+  }
+}

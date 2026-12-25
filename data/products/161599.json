@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 161599,
+    "title": "亜紀子 プレミアムバージョン",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145000227",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145000227.jpg",
+    "manufacturer": null,
+    "releaseDate": null,
+    "listPrice": 5280,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 3.1",
+    "details": {
+      "管理番号": "中古 ：145000227001",
+      "定価": "5,280円",
+      "声優": "紫苑みやび",
+      "カテゴリ": "アダルト Windows Windows 3.1",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2950,
+    "latestRegularSalePrice": 2950,
+    "latestBuyPrice": 1400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:58:38.821Z"
+  },
+  "histories": [
+    {
+      "id": 161613,
+      "productId": 161599,
+      "salePrice": 2950,
+      "regularSalePrice": 2950,
+      "buyPrice": 1400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:58:38.821Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498463,
+      "productId": 161599,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3750,
+      "checkedAt": "2026-12-20T04:58:39.000Z"
+    },
+    {
+      "id": 498462,
+      "productId": 161599,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2950,
+      "checkedAt": "2026-12-20T04:58:39.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "亜紀子 プレミアムバージョン",
+    "manufacturer": null,
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145000227",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145000227",
+    "capturedAt": "2026-12-20T04:58:38.821Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2950
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3750
+      }
+    ],
+    "path": "data/other-shops/145000227.json"
+  }
+}

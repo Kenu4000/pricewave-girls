@@ -1,0 +1,148 @@
+{
+  "product": {
+    "id": 160368,
+    "title": "学園2 ～淫虐の図式～ [DVD-ROM版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012735",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012735.jpg",
+    "manufacturer": "BISHOP",
+    "releaseDate": "2005-04-28",
+    "listPrice": 9680,
+    "modelNumber": "BSP-011",
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145012735001",
+      "メーカー": "BISHOP",
+      "発売日": "2005/04/28",
+      "定価": "9,680円",
+      "型番": "BSP-011",
+      "原画": "水島・多也",
+      "声優": "古林めぐる\nYUKI\n緒田マリ\n深井晴花\n岩泉まい\n草柳順子\n紫苑みやび\n白井綾乃",
+      "シナリオ": "紫楼巧\n酒巻雨竜\n庵乃音人\n麿",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveRegularSalePrice": "2200",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1980,
+    "latestRegularSalePrice": 2200,
+    "latestBuyPrice": 1200,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:45:02.743Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:45:01.617Z"
+  },
+  "histories": [
+    {
+      "id": 160382,
+      "productId": 160368,
+      "salePrice": 1980,
+      "regularSalePrice": 2200,
+      "buyPrice": 1200,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:45:01.617Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497662,
+      "productId": 160368,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古 良い",
+      "price": 8800,
+      "checkedAt": "2026-12-20T04:45:02.000Z"
+    },
+    {
+      "id": 497661,
+      "productId": 160368,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2111,
+      "checkedAt": "2026-12-20T04:45:02.000Z"
+    },
+    {
+      "id": 497660,
+      "productId": 160368,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1980,
+      "checkedAt": "2026-12-20T04:45:02.000Z"
+    },
+    {
+      "id": 497659,
+      "productId": 160368,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 1560,
+      "checkedAt": "2026-12-20T04:45:02.000Z"
+    },
+    {
+      "id": 497658,
+      "productId": 160368,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ランクB",
+      "price": 1560,
+      "checkedAt": "2026-12-20T04:45:02.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "学園2 ～淫虐の図式～ [DVD-ROM版]",
+    "manufacturer": "BISHOP",
+    "releaseDate": "2005-04-28",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 4675,
+    "sourceTitle": "学園2 ～淫虐の図式～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ012252.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=bishop_0047/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012735",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012735",
+    "capturedAt": "2026-12-20T04:45:01.617Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB",
+        "price": 1560
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1980
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2111
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古 良い",
+        "price": 8800
+      }
+    ],
+    "path": "data/other-shops/145012735.json"
+  }
+}

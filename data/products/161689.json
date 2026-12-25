@@ -1,0 +1,95 @@
+{
+  "product": {
+    "id": 161689,
+    "title": "アイスクリーム 全国○特ナンパ情報ゲーム(渋谷編)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001171",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001171.jpg",
+    "manufacturer": null,
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145001171001",
+      "定価": "8,580円",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 5680,
+    "latestRegularSalePrice": 5680,
+    "latestBuyPrice": 1500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:59:38.421Z"
+  },
+  "histories": [
+    {
+      "id": 161703,
+      "productId": 161689,
+      "salePrice": 5680,
+      "regularSalePrice": 5680,
+      "buyPrice": 1500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:59:38.421Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498506,
+      "productId": 161689,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5680,
+      "checkedAt": "2026-12-20T04:59:39.000Z"
+    },
+    {
+      "id": 498505,
+      "productId": 161689,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5611,
+      "checkedAt": "2026-12-20T04:59:39.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "アイスクリーム 全国○特ナンパ情報ゲーム(渋谷編)",
+    "manufacturer": null,
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145001171",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001171",
+    "capturedAt": "2026-12-20T04:59:38.421Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5611
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5680
+      }
+    ],
+    "path": "data/other-shops/145001171.json"
+  }
+}

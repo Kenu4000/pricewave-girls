@@ -1,0 +1,70 @@
+{
+  "product": {
+    "id": 159091,
+    "title": "雨 ～The Rain～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009149",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009149.jpg",
+    "manufacturer": "デジアニ",
+    "releaseDate": "2003-08-29",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "145009149",
+      "メーカー": "デジアニ",
+      "発売日": "2003/08/29",
+      "定価": "9,680円",
+      "原画": "すぎやま現象",
+      "シナリオ": "美駒",
+      "声優": "岩泉まい\n紫苑みやび",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": null,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:30:48.890Z"
+  },
+  "histories": [
+    {
+      "id": 159105,
+      "productId": 159091,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": null,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:30:48.890Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "雨 ～The Rain～",
+    "manufacturer": "デジアニ",
+    "releaseDate": "2003-08-29",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145009149",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009149",
+    "capturedAt": "2026-12-20T04:30:48.890Z",
+    "items": [],
+    "path": "data/other-shops/145009149.json"
+  }
+}

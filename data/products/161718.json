@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 161718,
+    "title": "リバース (Gloria)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001386",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001386.jpg",
+    "manufacturer": null,
+    "releaseDate": null,
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145001386001",
+      "定価": "9,680円",
+      "原画": "さあぺんと",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 700,
+    "latestRegularSalePrice": 700,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:59:58.443Z"
+  },
+  "histories": [
+    {
+      "id": 161732,
+      "productId": 161718,
+      "salePrice": 700,
+      "regularSalePrice": 700,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:59:58.443Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498514,
+      "productId": 161718,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:59:59.000Z"
+    },
+    {
+      "id": 498513,
+      "productId": 161718,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 700,
+      "checkedAt": "2026-12-20T04:59:59.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "リバース (Gloria)",
+    "manufacturer": null,
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145001386",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001386",
+    "capturedAt": "2026-12-20T04:59:58.443Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 700
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145001386.json"
+  }
+}

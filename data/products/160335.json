@@ -1,0 +1,130 @@
+{
+  "product": {
+    "id": 160335,
+    "title": "姉☆孕みっくす ～姉＆死神お姉さんと一週間～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012652",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012652.jpg",
+    "manufacturer": "LiLiTH",
+    "releaseDate": "2005-02-28",
+    "listPrice": 2200,
+    "modelNumber": "LBL-00007",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012652001",
+      "メーカー": "LiLiTH",
+      "発売日": "2005/02/28",
+      "定価": "2,200円",
+      "型番": "LBL-00007",
+      "原画": "奈塚Q弥",
+      "シナリオ": "松本竜",
+      "声優": "西田こむぎ\n吉沢悠亜",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "330",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 300,
+    "latestRegularSalePrice": 330,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:44:41.739Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:44:41.027Z"
+  },
+  "histories": [
+    {
+      "id": 160349,
+      "productId": 160335,
+      "salePrice": 300,
+      "regularSalePrice": 330,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:44:41.027Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497618,
+      "productId": 160335,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:44:41.000Z"
+    },
+    {
+      "id": 497617,
+      "productId": 160335,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:44:41.000Z"
+    },
+    {
+      "id": 497616,
+      "productId": 160335,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 511,
+      "checkedAt": "2026-12-20T04:44:41.000Z"
+    },
+    {
+      "id": 497615,
+      "productId": 160335,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 300,
+      "checkedAt": "2026-12-20T04:44:41.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "姉☆孕みっくす ～姉＆死神お姉さんと一週間～",
+    "manufacturer": "LiLiTH",
+    "releaseDate": "2005-02-28",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012652",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012652",
+    "capturedAt": "2026-12-20T04:44:41.027Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 300
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 511
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145012652.json"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "product": {
+    "id": 156185,
+    "title": "臭作[CD-ROM版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145000908",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145000908.jpg",
+    "manufacturer": "エルフ",
+    "releaseDate": "1998-03-27",
+    "listPrice": 9680,
+    "modelNumber": "WIC-5987",
+    "janCode": "4988720891596",
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145000908001",
+      "メーカー": "エルフ",
+      "発売日": "1998/03/27",
+      "定価": "9,680円",
+      "型番": "WIC-5987",
+      "原画": "堀部秀郎",
+      "シナリオ": "蛭田昌人",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveRegularSalePrice": "4080",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4988720891596"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3880,
+    "latestRegularSalePrice": 4080,
+    "latestBuyPrice": 1700,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:23:10.924Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:23:00.364Z"
+  },
+  "histories": [
+    {
+      "id": 156199,
+      "productId": 156185,
+      "salePrice": 3880,
+      "regularSalePrice": 4080,
+      "buyPrice": 1700,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:23:00.364Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495344,
+      "productId": 156185,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4011,
+      "checkedAt": "2026-12-20T03:23:10.000Z"
+    },
+    {
+      "id": 495343,
+      "productId": 156185,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3880,
+      "checkedAt": "2026-12-20T03:23:10.000Z"
+    },
+    {
+      "id": 495342,
+      "productId": 156185,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2150,
+      "checkedAt": "2026-12-20T03:23:10.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "臭作[CD-ROM版]",
+    "manufacturer": "エルフ",
+    "releaseDate": "1998-03-27",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 334,
+    "sourceTitle": "臭作",
+    "links": [
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=elf_0031/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/334.json",
+  "otherShopSnapshot": {
+    "productCode": "145000908",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145000908",
+    "capturedAt": "2026-12-20T03:23:00.364Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2150
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3880
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4011
+      }
+    ],
+    "path": "data/other-shops/145000908.json"
+  }
+}

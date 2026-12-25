@@ -1,0 +1,141 @@
+{
+  "product": {
+    "id": 155503,
+    "title": "亜美・風立ちぬ[3.5インチFD版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004774",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004774.jpg",
+    "manufacturer": "フェアリーダスト",
+    "releaseDate": "1994-06-24",
+    "listPrice": 10780,
+    "modelNumber": null,
+    "janCode": "4988166980274",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004774001",
+      "メーカー": "フェアリーダスト",
+      "発売日": "1994/06/24",
+      "定価": "10,780円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "2410",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4988166980274"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2200,
+    "latestRegularSalePrice": 2410,
+    "latestBuyPrice": 1100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:50:16.701Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:50:01.350Z"
+  },
+  "histories": [
+    {
+      "id": 155517,
+      "productId": 155503,
+      "salePrice": 2200,
+      "regularSalePrice": 2410,
+      "buyPrice": 1100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:50:01.350Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494943,
+      "productId": 155503,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4140,
+      "checkedAt": "2026-12-20T02:50:16.000Z"
+    },
+    {
+      "id": 494942,
+      "productId": 155503,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3320,
+      "checkedAt": "2026-12-20T02:50:16.000Z"
+    },
+    {
+      "id": 494941,
+      "productId": 155503,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2200,
+      "checkedAt": "2026-12-20T02:50:16.000Z"
+    },
+    {
+      "id": 494940,
+      "productId": 155503,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・ジャケット・ケース不備（中）",
+      "price": 2140,
+      "checkedAt": "2026-12-20T02:50:16.000Z"
+    },
+    {
+      "id": 494939,
+      "productId": 155503,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古説明書不備",
+      "price": 1969,
+      "checkedAt": "2026-12-20T02:50:16.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "亜美・風立ちぬ[3.5インチFD版]",
+    "manufacturer": "フェアリーダスト",
+    "releaseDate": "1994-06-24",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004774",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004774",
+    "capturedAt": "2026-12-20T02:50:01.350Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古説明書不備",
+        "price": 1969
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・ジャケット・ケース不備（中）",
+        "price": 2140
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2200
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3320
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4140
+      }
+    ],
+    "path": "data/other-shops/155004774.json"
+  }
+}

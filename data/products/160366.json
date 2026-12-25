@@ -1,0 +1,156 @@
+{
+  "product": {
+    "id": 160366,
+    "title": "Tears to Tiara ～ティアーズ・トゥ・ティアラ～ [初回限定版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012742",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012742.jpg",
+    "manufacturer": "Leaf",
+    "releaseDate": "2005-04-28",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012742001",
+      "メーカー": "Leaf",
+      "発売日": "2005/04/28",
+      "定価": "9,680円",
+      "原画": "古寺成",
+      "シナリオ": "まるいたけし\n枕流\n三宅章介",
+      "声優": "こがたなまん\n籐野らん\n西島古都夫\n富永理恵\n小次郎\nほくとゆりあ\n秋月まい\n今井かおる\n高奈ゆか\n岬ゆうか\n木村あやか\n巌蝉秋\n安芸怜須ケン\nくじらよしかず\n鷹取玲\nおくりした",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1350,
+    "latestRegularSalePrice": 1350,
+    "latestBuyPrice": 300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:45:01.614Z"
+  },
+  "histories": [
+    {
+      "id": 160380,
+      "productId": 160366,
+      "salePrice": 1350,
+      "regularSalePrice": 1350,
+      "buyPrice": 300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:45:01.614Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497652,
+      "productId": 160366,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1350,
+      "checkedAt": "2026-12-20T04:45:02.000Z"
+    },
+    {
+      "id": 497651,
+      "productId": 160366,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1311,
+      "checkedAt": "2026-12-20T04:45:02.000Z"
+    },
+    {
+      "id": 497650,
+      "productId": 160366,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古汚れ等イタミ有り（併売品等理由で品切れの場合あり）",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:45:02.000Z"
+    },
+    {
+      "id": 497649,
+      "productId": 160366,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:45:02.000Z"
+    },
+    {
+      "id": 497648,
+      "productId": 160366,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 911,
+      "checkedAt": "2026-12-20T04:45:02.000Z"
+    },
+    {
+      "id": 497647,
+      "productId": 160366,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 880,
+      "checkedAt": "2026-12-20T04:45:02.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Tears to Tiara ～ティアーズ・トゥ・ティアラ～ [初回限定版]",
+    "manufacturer": "Leaf",
+    "releaseDate": "2005-04-28",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 4519,
+    "sourceTitle": "Tears to Tiara",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012742",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012742",
+    "capturedAt": "2026-12-20T04:45:01.614Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 880
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 911
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古汚れ等イタミ有り（併売品等理由で品切れの場合あり）",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1311
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1350
+      }
+    ],
+    "path": "data/other-shops/145012742.json"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 162529,
+    "title": "VIPER GTB -RISE AFTER- (デモCD-ROM)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145018635",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145018635.jpg",
+    "manufacturer": "ソニア",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145018635001",
+      "メーカー": "ソニア",
+      "キャラクターデザイン": "すがわらあわじ",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveRegularSalePrice": "360",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 340,
+    "latestRegularSalePrice": 360,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:08:54.044Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:08:53.166Z"
+  },
+  "histories": [
+    {
+      "id": 162543,
+      "productId": 162529,
+      "salePrice": 340,
+      "regularSalePrice": 360,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:08:53.166Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498794,
+      "productId": 162529,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:08:54.000Z"
+    },
+    {
+      "id": 498793,
+      "productId": 162529,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 340,
+      "checkedAt": "2026-12-20T05:08:54.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "VIPER GTB -RISE AFTER- (デモCD-ROM)",
+    "manufacturer": "ソニア",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145018635",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145018635",
+    "capturedAt": "2026-12-20T05:08:53.166Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 340
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145018635.json"
+  }
+}

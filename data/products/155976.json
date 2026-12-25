@@ -1,0 +1,115 @@
+{
+  "product": {
+    "id": 155976,
+    "title": "学園KING -日出彦 学校をつくる-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145000525",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145000525.jpg",
+    "manufacturer": "ALICESOFT",
+    "releaseDate": "1997-11-01",
+    "listPrice": 8250,
+    "modelNumber": "ALS-0021",
+    "janCode": "4988650600107",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145000525001",
+      "メーカー": "ALICESOFT",
+      "発売日": "1997/11/01",
+      "定価": "8,250円",
+      "型番": "ALS-0021",
+      "原画": "黒田晶見",
+      "シナリオ": "ふみゃ",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4988650600107"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 680,
+    "latestRegularSalePrice": 680,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:17:48.753Z"
+  },
+  "histories": [
+    {
+      "id": 155990,
+      "productId": 155976,
+      "salePrice": 680,
+      "regularSalePrice": 680,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:17:48.753Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495235,
+      "productId": 155976,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T03:18:06.000Z"
+    },
+    {
+      "id": 495234,
+      "productId": 155976,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 680,
+      "checkedAt": "2026-12-20T03:18:06.000Z"
+    },
+    {
+      "id": 495233,
+      "productId": 155976,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 611,
+      "checkedAt": "2026-12-20T03:18:06.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "学園KING -日出彦 学校をつくる-",
+    "manufacturer": "ALICESOFT",
+    "releaseDate": "1997-11-01",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145000525",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145000525",
+    "capturedAt": "2026-12-20T03:17:48.753Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 611
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 680
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145000525.json"
+  }
+}

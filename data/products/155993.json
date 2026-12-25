@@ -1,0 +1,114 @@
+{
+  "product": {
+    "id": 155993,
+    "title": "涙～流星のサドル",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145000569",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145000569.jpg",
+    "manufacturer": "ZERO",
+    "releaseDate": "1997-11-27",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4933032000938",
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145000569001",
+      "メーカー": "ZERO",
+      "発売日": "1997/11/27",
+      "定価": "9,680円",
+      "原画": "深井雅",
+      "声優": "田中美智\n武島あや\n春野萌\n櫻レオナ\n菊池いほり\n夏木琵琶\nもっち\n佐々木あかり",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4933032000938"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2850,
+    "latestRegularSalePrice": 2850,
+    "latestBuyPrice": 1400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:18:14.025Z"
+  },
+  "histories": [
+    {
+      "id": 156007,
+      "productId": 155993,
+      "salePrice": 2850,
+      "regularSalePrice": 2850,
+      "buyPrice": 1400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:18:14.025Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495268,
+      "productId": 155993,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2850,
+      "checkedAt": "2026-12-20T03:18:26.000Z"
+    },
+    {
+      "id": 495267,
+      "productId": 155993,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2511,
+      "checkedAt": "2026-12-20T03:18:26.000Z"
+    },
+    {
+      "id": 495266,
+      "productId": 155993,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2300,
+      "checkedAt": "2026-12-20T03:18:26.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "涙～流星のサドル",
+    "manufacturer": "ZERO",
+    "releaseDate": "1997-11-27",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145000569",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145000569",
+    "capturedAt": "2026-12-20T03:18:14.025Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2300
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2511
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2850
+      }
+    ],
+    "path": "data/other-shops/145000569.json"
+  }
+}

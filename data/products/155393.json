@@ -1,0 +1,122 @@
+{
+  "product": {
+    "id": 155393,
+    "title": "分裂守護神トゥインクルスター",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004615",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004615.jpg",
+    "manufacturer": "スタジオ・トゥインクル",
+    "releaseDate": "1993-07-29",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4959087230069",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004615001",
+      "メーカー": "スタジオ・トゥインクル",
+      "発売日": "1993/07/29",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "3750",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4959087230069"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3220,
+    "latestRegularSalePrice": 3750,
+    "latestBuyPrice": 1700,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:47:25.503Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:47:16.875Z"
+  },
+  "histories": [
+    {
+      "id": 155407,
+      "productId": 155393,
+      "salePrice": 3220,
+      "regularSalePrice": 3750,
+      "buyPrice": 1700,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:47:16.875Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494807,
+      "productId": 155393,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3440,
+      "checkedAt": "2026-12-20T02:47:25.000Z"
+    },
+    {
+      "id": 494806,
+      "productId": 155393,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3220,
+      "checkedAt": "2026-12-20T02:47:25.000Z"
+    },
+    {
+      "id": 494805,
+      "productId": 155393,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 1720,
+      "checkedAt": "2026-12-20T02:47:25.000Z"
+    },
+    {
+      "id": 494804,
+      "productId": 155393,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ランクB",
+      "price": 1720,
+      "checkedAt": "2026-12-20T02:47:25.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "分裂守護神トゥインクルスター",
+    "manufacturer": "スタジオ・トゥインクル",
+    "releaseDate": "1993-07-29",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004615",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004615",
+    "capturedAt": "2026-12-20T02:47:16.875Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB",
+        "price": 1720
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3220
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3440
+      }
+    ],
+    "path": "data/other-shops/155004615.json"
+  }
+}

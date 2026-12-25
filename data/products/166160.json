@@ -1,0 +1,71 @@
+{
+  "product": {
+    "id": 166160,
+    "title": "彼方の森",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145003481",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145003481.jpg",
+    "manufacturer": null,
+    "releaseDate": "2000-04-27",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145003481001",
+      "発売日": "2000/04/27",
+      "定価": "9,680円",
+      "原画": "藤本大輔",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 480,
+    "latestRegularSalePrice": 480,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:48:44.923Z"
+  },
+  "histories": [
+    {
+      "id": 166174,
+      "productId": 166160,
+      "salePrice": 480,
+      "regularSalePrice": 480,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:48:44.923Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 500003,
+      "productId": 166160,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ディスクのみ",
+      "price": 260,
+      "checkedAt": "2026-12-20T05:48:45.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "彼方の森",
+    "manufacturer": null,
+    "releaseDate": "2000-04-27",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": null
+}

@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 165615,
+    "title": "チャクラ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004225",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004225.jpg",
+    "manufacturer": null,
+    "releaseDate": null,
+    "listPrice": 7480,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004225001",
+      "定価": "7,480円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "3040",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2430,
+    "latestRegularSalePrice": 3040,
+    "latestBuyPrice": 1400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:42:31.679Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:42:31.019Z"
+  },
+  "histories": [
+    {
+      "id": 165629,
+      "productId": 165615,
+      "salePrice": 2430,
+      "regularSalePrice": 3040,
+      "buyPrice": 1400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:42:31.019Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499611,
+      "productId": 165615,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2430,
+      "checkedAt": "2026-12-20T05:42:31.000Z"
+    },
+    {
+      "id": 499610,
+      "productId": 165615,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1720,
+      "checkedAt": "2026-12-20T05:42:31.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "チャクラ",
+    "manufacturer": null,
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004225",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004225",
+    "capturedAt": "2026-12-20T05:42:31.019Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1720
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2430
+      }
+    ],
+    "path": "data/other-shops/155004225.json"
+  }
+}

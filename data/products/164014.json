@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 164014,
+    "title": "カラフルハート 12コのきゅるるん♪ Promotion CD",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145032507",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145032507.jpg",
+    "manufacturer": "戯画",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "GIGA-031205",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145032507001",
+      "メーカー": "戯画",
+      "型番": "GIGA-031205",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveRegularSalePrice": "280",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 270,
+    "latestRegularSalePrice": 280,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:25:11.794Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:25:11.005Z"
+  },
+  "histories": [
+    {
+      "id": 164028,
+      "productId": 164014,
+      "salePrice": 270,
+      "regularSalePrice": 280,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:25:11.005Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499236,
+      "productId": 164014,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:25:11.000Z"
+    },
+    {
+      "id": 499235,
+      "productId": 164014,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 270,
+      "checkedAt": "2026-12-20T05:25:11.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "カラフルハート 12コのきゅるるん♪ Promotion CD",
+    "manufacturer": "戯画",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145032507",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145032507",
+    "capturedAt": "2026-12-20T05:25:11.005Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 270
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145032507.json"
+  }
+}

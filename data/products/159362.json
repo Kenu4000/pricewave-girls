@@ -1,0 +1,115 @@
+{
+  "product": {
+    "id": 159362,
+    "title": "PIZZICATO POLKA -彗星幻夜- [特別パッケージ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009954",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009954.jpg",
+    "manufacturer": "ぱじゃまソフト",
+    "releaseDate": "2003-12-12",
+    "listPrice": 10780,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009954001",
+      "メーカー": "ぱじゃまソフト",
+      "発売日": "2003/12/12",
+      "定価": "10,780円",
+      "原画": "娘太丸",
+      "シナリオ": "こいずみわたる",
+      "声優": "滑川菊太郎\n赤白杏奈\n矢沢泉\n神村ひな\n成瀬未亜\n相沢正輝\n鎌田千歳\n葉月ミカ\n鷹月さくら\n鈴美巴\n岬友美",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "450",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 430,
+    "latestRegularSalePrice": 450,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:33:53.114Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:33:51.948Z"
+  },
+  "histories": [
+    {
+      "id": 159376,
+      "productId": 159362,
+      "salePrice": 430,
+      "regularSalePrice": 450,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:33:51.948Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496988,
+      "productId": 159362,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:33:53.000Z"
+    },
+    {
+      "id": 496987,
+      "productId": 159362,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/通常",
+      "price": 580,
+      "checkedAt": "2026-12-20T04:33:53.000Z"
+    },
+    {
+      "id": 496986,
+      "productId": 159362,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 430,
+      "checkedAt": "2026-12-20T04:33:53.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "PIZZICATO POLKA -彗星幻夜- [特別パッケージ版]",
+    "manufacturer": "ぱじゃまソフト",
+    "releaseDate": "2003-12-12",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145009954",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009954",
+    "capturedAt": "2026-12-20T04:33:51.948Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 430
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/通常",
+        "price": 580
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145009954.json"
+  }
+}

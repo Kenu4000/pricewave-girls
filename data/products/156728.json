@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 156728,
+    "title": "Innocent(イノセント)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145002793",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145002793.jpg",
+    "manufacturer": "ドラコニウム",
+    "releaseDate": "1999-11-25",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145002793001",
+      "メーカー": "ドラコニウム",
+      "発売日": "1999/11/25",
+      "定価": "9,680円",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 6100,
+    "latestRegularSalePrice": 6100,
+    "latestBuyPrice": 2700,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:33:12.359Z"
+  },
+  "histories": [
+    {
+      "id": 156742,
+      "productId": 156728,
+      "salePrice": 6100,
+      "regularSalePrice": 6100,
+      "buyPrice": 2700,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:33:12.359Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495619,
+      "productId": 156728,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6100,
+      "checkedAt": "2026-12-20T03:33:15.000Z"
+    },
+    {
+      "id": 495618,
+      "productId": 156728,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6011,
+      "checkedAt": "2026-12-20T03:33:15.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Innocent(イノセント)",
+    "manufacturer": "ドラコニウム",
+    "releaseDate": "1999-11-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145002793",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145002793",
+    "capturedAt": "2026-12-20T03:33:12.359Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6100
+      }
+    ],
+    "path": "data/other-shops/145002793.json"
+  }
+}

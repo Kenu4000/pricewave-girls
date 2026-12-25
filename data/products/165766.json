@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 165766,
+    "title": "バンパイアはいすくーる[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004664",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004664.jpg",
+    "manufacturer": "インターハート",
+    "releaseDate": null,
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "155004664",
+      "メーカー": "インターハート",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 3400,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:44:14.466Z"
+  },
+  "histories": [
+    {
+      "id": 165780,
+      "productId": 165766,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 3400,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:44:14.466Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499779,
+      "productId": 165766,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2980,
+      "checkedAt": "2026-12-20T05:44:15.000Z"
+    },
+    {
+      "id": 499778,
+      "productId": 165766,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 2040,
+      "checkedAt": "2026-12-20T05:44:15.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "バンパイアはいすくーる[3.5インチ版]",
+    "manufacturer": "インターハート",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004664",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004664",
+    "capturedAt": "2026-12-20T05:44:14.466Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB",
+        "price": 2040
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2980
+      }
+    ],
+    "path": "data/other-shops/155004664.json"
+  }
+}

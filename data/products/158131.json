@@ -1,0 +1,81 @@
+{
+  "product": {
+    "id": 158131,
+    "title": "めもりある。",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145005942",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145005942.jpg",
+    "manufacturer": "BELL-DA",
+    "releaseDate": "2002-02-08",
+    "listPrice": 9680,
+    "modelNumber": "SKM876",
+    "janCode": "4935907700325",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "145005942",
+      "メーカー": "BELL-DA",
+      "発売日": "2002/02/08",
+      "定価": "9,680円",
+      "型番": "SKM876",
+      "原画": "鳴瀬ひろふみ",
+      "シナリオ": "実験機八号",
+      "声優": "伊東亜記\n美並さやか\n夏野向日葵\n藤澤暁\n姫川阿子\n宮本千鶴",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4935907700325"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": null,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:19:56.309Z"
+  },
+  "histories": [
+    {
+      "id": 158145,
+      "productId": 158131,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": null,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:19:56.309Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "めもりある。",
+    "manufacturer": "BELL-DA",
+    "releaseDate": "2002-02-08",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1882,
+    "sourceTitle": "めもりある。",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001406.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=ggs_0049/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/1882.json",
+  "otherShopSnapshot": {
+    "productCode": "145005942",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145005942",
+    "capturedAt": "2026-12-20T04:19:56.309Z",
+    "items": [],
+    "path": "data/other-shops/145005942.json"
+  }
+}

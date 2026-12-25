@@ -1,0 +1,136 @@
+{
+  "product": {
+    "id": 161749,
+    "title": "MAID in HEAVEN -愛という名の欲望- [通常版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001823",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001823.jpg",
+    "manufacturer": "PIL",
+    "releaseDate": null,
+    "listPrice": 9350,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145001823001",
+      "メーカー": "PIL",
+      "定価": "9,350円",
+      "原画": "キリヤマ太一",
+      "シナリオ": "丸谷秀人",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveRegularSalePrice": "1380",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1300,
+    "latestRegularSalePrice": 1380,
+    "latestBuyPrice": 700,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:00:19.338Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:00:18.374Z"
+  },
+  "histories": [
+    {
+      "id": 161763,
+      "productId": 161749,
+      "salePrice": 1300,
+      "regularSalePrice": 1380,
+      "buyPrice": 700,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:00:18.374Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498525,
+      "productId": 161749,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1300,
+      "checkedAt": "2026-12-20T05:00:19.000Z"
+    },
+    {
+      "id": 498524,
+      "productId": 161749,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1211,
+      "checkedAt": "2026-12-20T05:00:19.000Z"
+    },
+    {
+      "id": 498523,
+      "productId": 161749,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古未開封",
+      "price": 780,
+      "checkedAt": "2026-12-20T05:00:19.000Z"
+    },
+    {
+      "id": 498522,
+      "productId": 161749,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古通常",
+      "price": 750,
+      "checkedAt": "2026-12-20T05:00:19.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "MAID in HEAVEN -愛という名の欲望- [通常版]",
+    "manufacturer": "PIL",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 766,
+    "sourceTitle": "MAID iN HEAVEN ～愛という名の欲望～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ004178.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=stone_0001/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/766.json",
+  "otherShopSnapshot": {
+    "productCode": "145001823",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001823",
+    "capturedAt": "2026-12-20T05:00:18.374Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古通常",
+        "price": 750
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古未開封",
+        "price": 780
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1211
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1300
+      }
+    ],
+    "path": "data/other-shops/145001823.json"
+  }
+}

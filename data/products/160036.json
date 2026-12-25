@@ -1,0 +1,107 @@
+{
+  "product": {
+    "id": 160036,
+    "title": "ぬいぐるまー [初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012163",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012163.jpg",
+    "manufacturer": "light",
+    "releaseDate": "2004-12-24",
+    "listPrice": 9219,
+    "modelNumber": "GRWOC48",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012163001",
+      "メーカー": "light",
+      "発売日": "2004/12/24",
+      "定価": "9,219円",
+      "型番": "GRWOC48",
+      "原画": "刀神真咲",
+      "シナリオ": "岩清水新一",
+      "声優": "緒田マリ\n金田まひる\n西田こむぎ",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "950",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 900,
+    "latestRegularSalePrice": 950,
+    "latestBuyPrice": 350,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:41:21.083Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:41:20.354Z"
+  },
+  "histories": [
+    {
+      "id": 160050,
+      "productId": 160036,
+      "salePrice": 900,
+      "regularSalePrice": 950,
+      "buyPrice": 350,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:41:20.354Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497436,
+      "productId": 160036,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1230,
+      "checkedAt": "2026-12-20T04:41:21.000Z"
+    },
+    {
+      "id": 497435,
+      "productId": 160036,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 900,
+      "checkedAt": "2026-12-20T04:41:21.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ぬいぐるまー [初回版]",
+    "manufacturer": "light",
+    "releaseDate": "2004-12-24",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 4222,
+    "sourceTitle": "ぬいぐるまー",
+    "links": [
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=views_0352/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/4222.json",
+  "otherShopSnapshot": {
+    "productCode": "145012163",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012163",
+    "capturedAt": "2026-12-20T04:41:20.354Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 900
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1230
+      }
+    ],
+    "path": "data/other-shops/145012163.json"
+  }
+}

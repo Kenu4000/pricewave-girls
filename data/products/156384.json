@@ -1,0 +1,99 @@
+{
+  "product": {
+    "id": 156384,
+    "title": "ヴィンテージ美貌(Kaikan2)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001763",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001763.jpg",
+    "manufacturer": "ハイパースペース",
+    "releaseDate": "1998-12-15",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4932961100092",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145001763001",
+      "メーカー": "ハイパースペース",
+      "発売日": "1998/12/15",
+      "定価": "9,680円",
+      "原画": "横瀬淳一\n早川ナオミ",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4932961100092"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 17500,
+    "latestRegularSalePrice": 17500,
+    "latestBuyPrice": 8500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:27:55.774Z"
+  },
+  "histories": [
+    {
+      "id": 156398,
+      "productId": 156384,
+      "salePrice": 17500,
+      "regularSalePrice": 17500,
+      "buyPrice": 8500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:27:55.774Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495460,
+      "productId": 156384,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 17811,
+      "checkedAt": "2026-12-20T03:28:10.000Z"
+    },
+    {
+      "id": 495459,
+      "productId": 156384,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 17500,
+      "checkedAt": "2026-12-20T03:28:10.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ヴィンテージ美貌(Kaikan2)",
+    "manufacturer": "ハイパースペース",
+    "releaseDate": "1998-12-15",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145001763",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001763",
+    "capturedAt": "2026-12-20T03:27:55.774Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 17500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 17811
+      }
+    ],
+    "path": "data/other-shops/145001763.json"
+  }
+}

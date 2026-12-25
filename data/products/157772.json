@@ -1,0 +1,111 @@
+{
+  "product": {
+    "id": 157772,
+    "title": "逸脱 [初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145005212",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145005212.jpg",
+    "manufacturer": "SOLEIL",
+    "releaseDate": "2001-11-22",
+    "listPrice": 9680,
+    "modelNumber": "JSO-006",
+    "janCode": "4521868300089",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145005212001",
+      "メーカー": "SOLEIL",
+      "発売日": "2001/11/22",
+      "定価": "9,680円",
+      "型番": "JSO-006",
+      "原画": "ルゴシエラ",
+      "シナリオ": "嘘屋佐々木酒人",
+      "声優": "体田肉男\n岩田由貴\nつるた陽美\n北都南\n海原エレナ\n須本綾奈\n南雲涼\n夏木静夫",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4521868300089"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2600,
+    "latestRegularSalePrice": 2600,
+    "latestBuyPrice": 1500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:11:00.521Z"
+  },
+  "histories": [
+    {
+      "id": 157786,
+      "productId": 157772,
+      "salePrice": 2600,
+      "regularSalePrice": 2600,
+      "buyPrice": 1500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:11:00.521Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496062,
+      "productId": 157772,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2600,
+      "checkedAt": "2026-12-20T04:11:18.000Z"
+    },
+    {
+      "id": 496061,
+      "productId": 157772,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2101,
+      "checkedAt": "2026-12-20T04:11:18.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "逸脱 [初回版]",
+    "manufacturer": "SOLEIL",
+    "releaseDate": "2001-11-22",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1761,
+    "sourceTitle": "逸脱",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001224.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=spacep_0003/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/1761.json",
+  "otherShopSnapshot": {
+    "productCode": "145005212",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145005212",
+    "capturedAt": "2026-12-20T04:11:00.521Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2101
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2600
+      }
+    ],
+    "path": "data/other-shops/145005212.json"
+  }
+}

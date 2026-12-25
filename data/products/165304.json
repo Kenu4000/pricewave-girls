@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 165304,
+    "title": "裏JUSTICE 2nd SEASON BEST2+1 EPISODE0 デジタル写真集(オフィシャル通販購入特典CD-R単品)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145085037",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145085037.jpg",
+    "manufacturer": "ジャスティスコーポレーション",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145085037001",
+      "メーカー": "ジャスティスコーポレーション",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveRegularSalePrice": "420",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 400,
+    "latestRegularSalePrice": 420,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:39:09.505Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:39:08.744Z"
+  },
+  "histories": [
+    {
+      "id": 165318,
+      "productId": 165304,
+      "salePrice": 400,
+      "regularSalePrice": 420,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:39:08.744Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499518,
+      "productId": 165304,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:39:09.000Z"
+    },
+    {
+      "id": 499517,
+      "productId": 165304,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 400,
+      "checkedAt": "2026-12-20T05:39:09.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "裏JUSTICE 2nd SEASON BEST2+1 EPISODE0 デジタル写真集(オフィシャル通販購入特典CD-R単品)",
+    "manufacturer": "ジャスティスコーポレーション",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145085037",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145085037",
+    "capturedAt": "2026-12-20T05:39:08.744Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 400
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145085037.json"
+  }
+}

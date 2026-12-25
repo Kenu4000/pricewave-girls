@@ -1,0 +1,111 @@
+{
+  "product": {
+    "id": 164059,
+    "title": "ホチキス・マテリアルブレイブ コスチュームチェンジパッチ Extra Episode 総集編 +1",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145032844",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145032844.jpg",
+    "manufacturer": "戯画",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "GIGA-120506",
+    "janCode": null,
+    "category": "アダルト Windows Windows 7",
+    "details": {
+      "管理番号": "中古 ：145032844001",
+      "メーカー": "戯画",
+      "型番": "GIGA-120506",
+      "カテゴリ": "アダルト Windows Windows 7",
+      "__pricewaveRegularSalePrice": "750",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 680,
+    "latestRegularSalePrice": 750,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:25:41.734Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:25:40.860Z"
+  },
+  "histories": [
+    {
+      "id": 164073,
+      "productId": 164059,
+      "salePrice": 680,
+      "regularSalePrice": 750,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:25:40.860Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499254,
+      "productId": 164059,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:25:41.000Z"
+    },
+    {
+      "id": 499253,
+      "productId": 164059,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 680,
+      "checkedAt": "2026-12-20T05:25:41.000Z"
+    },
+    {
+      "id": 499252,
+      "productId": 164059,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 511,
+      "checkedAt": "2026-12-20T05:25:41.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ホチキス・マテリアルブレイブ コスチュームチェンジパッチ Extra Episode 総集編 +1",
+    "manufacturer": "戯画",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145032844",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145032844",
+    "capturedAt": "2026-12-20T05:25:40.860Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 511
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 680
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145032844.json"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "product": {
+    "id": 162435,
+    "title": "続・凌辱荘 Special Disc",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145016692",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145016692.jpg",
+    "manufacturer": "INTERHEART",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows Vista",
+    "details": {
+      "管理番号": "中古 ：145016692001",
+      "メーカー": "INTERHEART",
+      "原画": "牧田良信",
+      "カテゴリ": "アダルト Windows Windows Vista",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 850,
+    "latestRegularSalePrice": 850,
+    "latestBuyPrice": 300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:07:52.228Z"
+  },
+  "histories": [
+    {
+      "id": 162449,
+      "productId": 162435,
+      "salePrice": 850,
+      "regularSalePrice": 850,
+      "buyPrice": 300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:07:52.228Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498730,
+      "productId": 162435,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:07:53.000Z"
+    },
+    {
+      "id": 498729,
+      "productId": 162435,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 850,
+      "checkedAt": "2026-12-20T05:07:53.000Z"
+    },
+    {
+      "id": 498728,
+      "productId": 162435,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 811,
+      "checkedAt": "2026-12-20T05:07:53.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "続・凌辱荘 Special Disc",
+    "manufacturer": "INTERHEART",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145016692",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145016692",
+    "capturedAt": "2026-12-20T05:07:52.228Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 811
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 850
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145016692.json"
+  }
+}

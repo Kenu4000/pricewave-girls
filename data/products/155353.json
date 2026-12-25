@@ -1,0 +1,99 @@
+{
+  "product": {
+    "id": 155353,
+    "title": "アニバーサリー 夏休みの思い出",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/125000729",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/125000729.jpg",
+    "manufacturer": "ジャニス",
+    "releaseDate": "1993-12-03",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4943338000112",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：125000729001",
+      "メーカー": "ジャニス",
+      "発売日": "1993/12/03",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "1160",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4943338000112"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1000,
+    "latestRegularSalePrice": 1160,
+    "latestBuyPrice": 400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:46:17.638Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:46:01.610Z"
+  },
+  "histories": [
+    {
+      "id": 155367,
+      "productId": 155353,
+      "salePrice": 1000,
+      "regularSalePrice": 1160,
+      "buyPrice": 400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:46:01.610Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494780,
+      "productId": 155353,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1111,
+      "checkedAt": "2026-12-20T02:46:17.000Z"
+    },
+    {
+      "id": 494779,
+      "productId": 155353,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T02:46:17.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "アニバーサリー 夏休みの思い出",
+    "manufacturer": "ジャニス",
+    "releaseDate": "1993-12-03",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "125000729",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/125000729",
+    "capturedAt": "2026-12-20T02:46:01.610Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1111
+      }
+    ],
+    "path": "data/other-shops/125000729.json"
+  }
+}

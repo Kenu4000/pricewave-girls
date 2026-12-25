@@ -1,0 +1,114 @@
+{
+  "product": {
+    "id": 160068,
+    "title": "夜勤病棟・参 [通常版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012232",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012232.jpg",
+    "manufacturer": "エム・ヴァイオレット",
+    "releaseDate": "2004-12-10",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012232001",
+      "メーカー": "エム・ヴァイオレット",
+      "発売日": "2004/12/10",
+      "定価": "9,680円",
+      "声優": "芳幸末\n木村あやか\n倉沢はるか\n高倉美流\n柏倉れん\n緒田マリ\n三園あすか\n生稲誓子\n細田なな\nKOHIRO",
+      "原画": "森田和明",
+      "シナリオ": "メリケン",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2780,
+    "latestRegularSalePrice": 2780,
+    "latestBuyPrice": 1200,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:41:40.413Z"
+  },
+  "histories": [
+    {
+      "id": 160082,
+      "productId": 160068,
+      "salePrice": 2780,
+      "regularSalePrice": 2780,
+      "buyPrice": 1200,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:41:40.413Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497453,
+      "productId": 160068,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2780,
+      "checkedAt": "2026-12-20T04:41:40.000Z"
+    },
+    {
+      "id": 497452,
+      "productId": 160068,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2400,
+      "checkedAt": "2026-12-20T04:41:40.000Z"
+    },
+    {
+      "id": 497451,
+      "productId": 160068,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1711,
+      "checkedAt": "2026-12-20T04:41:40.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "夜勤病棟・参 [通常版]",
+    "manufacturer": "エム・ヴァイオレット",
+    "releaseDate": "2004-12-10",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012232",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012232",
+    "capturedAt": "2026-12-20T04:41:40.413Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1711
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2400
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2780
+      }
+    ],
+    "path": "data/other-shops/145012232.json"
+  }
+}

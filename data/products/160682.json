@@ -1,0 +1,137 @@
+{
+  "product": {
+    "id": 160682,
+    "title": "魔法少女沙枝 Vol.1",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145013737",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145013737.jpg",
+    "manufacturer": "ミルフィーユ",
+    "releaseDate": "2005-11-25",
+    "listPrice": 2619,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145013737001",
+      "メーカー": "ミルフィーユ",
+      "発売日": "2005/11/25",
+      "定価": "2,619円",
+      "原画": "ひぐちいさみ",
+      "シナリオ": "高萩いおり",
+      "声優": "本山美奈\n野神奈々\n乃嶋架菜\n岬友美\n鈴美巴",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 750,
+    "latestRegularSalePrice": 750,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:48:38.842Z"
+  },
+  "histories": [
+    {
+      "id": 160696,
+      "productId": 160682,
+      "salePrice": 750,
+      "regularSalePrice": 750,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:48:38.842Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497984,
+      "productId": 160682,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:48:39.000Z"
+    },
+    {
+      "id": 497983,
+      "productId": 160682,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 750,
+      "checkedAt": "2026-12-20T04:48:39.000Z"
+    },
+    {
+      "id": 497982,
+      "productId": 160682,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 711,
+      "checkedAt": "2026-12-20T04:48:39.000Z"
+    },
+    {
+      "id": 497981,
+      "productId": 160682,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/通常",
+      "price": 480,
+      "checkedAt": "2026-12-20T04:48:39.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "魔法少女沙枝 Vol.1",
+    "manufacturer": "ミルフィーユ",
+    "releaseDate": "2005-11-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 6159,
+    "sourceTitle": "魔法少女沙枝 Vol.1",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ019219.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=milu_0001/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/6159.json",
+  "otherShopSnapshot": {
+    "productCode": "145013737",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145013737",
+    "capturedAt": "2026-12-20T04:48:38.842Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/通常",
+        "price": 480
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 711
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 750
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145013737.json"
+  }
+}

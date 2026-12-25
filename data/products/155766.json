@@ -1,0 +1,69 @@
+{
+  "product": {
+    "id": 155766,
+    "title": "PETいんが～★",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145003099",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145003099.jpg",
+    "manufacturer": "PUMPIE",
+    "releaseDate": "1996-12-13",
+    "listPrice": 8580,
+    "modelNumber": "PUM-001",
+    "janCode": "4948782030029",
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "145003099",
+      "メーカー": "PUMPIE",
+      "発売日": "1996/12/13",
+      "定価": "8,580円",
+      "型番": "PUM-001",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4948782030029"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 30000,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:12:45.143Z"
+  },
+  "histories": [
+    {
+      "id": 155780,
+      "productId": 155766,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 30000,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:12:45.143Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "PETいんが～★",
+    "manufacturer": "PUMPIE",
+    "releaseDate": "1996-12-13",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145003099",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145003099",
+    "capturedAt": "2026-12-20T03:12:45.143Z",
+    "items": [],
+    "path": "data/other-shops/145003099.json"
+  }
+}

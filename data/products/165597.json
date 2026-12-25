@@ -1,0 +1,79 @@
+{
+  "product": {
+    "id": 165597,
+    "title": "RE-NO",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004196",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004196.jpg",
+    "manufacturer": null,
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004196001",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "3320",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2820,
+    "latestRegularSalePrice": 3320,
+    "latestBuyPrice": 1600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:42:20.601Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:42:19.785Z"
+  },
+  "histories": [
+    {
+      "id": 165611,
+      "productId": 165597,
+      "salePrice": 2820,
+      "regularSalePrice": 3320,
+      "buyPrice": 1600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:42:19.785Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499591,
+      "productId": 165597,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 箱、説明書状態難",
+      "price": 1210,
+      "checkedAt": "2026-12-20T05:42:20.000Z"
+    },
+    {
+      "id": 499590,
+      "productId": 165597,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 本体不備（中）",
+      "price": 2120,
+      "checkedAt": "2026-12-20T05:42:20.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "RE-NO",
+    "manufacturer": null,
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": null
+}

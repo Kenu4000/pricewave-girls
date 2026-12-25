@@ -1,0 +1,128 @@
+{
+  "product": {
+    "id": 155707,
+    "title": "CAT’S PART-1",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145000233",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145000233.jpg",
+    "manufacturer": "CAT’S PRO",
+    "releaseDate": "1996-12-01",
+    "listPrice": 7480,
+    "modelNumber": "PAND 003",
+    "janCode": "4949519000063",
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145000233001",
+      "メーカー": "CAT’S PRO",
+      "発売日": "1996/12/01",
+      "定価": "7,480円",
+      "型番": "PAND 003",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveRegularSalePrice": "6700",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4949519000063"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 6380,
+    "latestRegularSalePrice": 6700,
+    "latestBuyPrice": 4100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:11:31.919Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:11:19.700Z"
+  },
+  "histories": [
+    {
+      "id": 155721,
+      "productId": 155707,
+      "salePrice": 6380,
+      "regularSalePrice": 6700,
+      "buyPrice": 4100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:11:19.700Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495082,
+      "productId": 155707,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6611,
+      "checkedAt": "2026-12-20T03:11:31.000Z"
+    },
+    {
+      "id": 495081,
+      "productId": 155707,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6380,
+      "checkedAt": "2026-12-20T03:11:31.000Z"
+    },
+    {
+      "id": 495080,
+      "productId": 155707,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5611,
+      "checkedAt": "2026-12-20T03:11:31.000Z"
+    },
+    {
+      "id": 495079,
+      "productId": 155707,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4100,
+      "checkedAt": "2026-12-20T03:11:31.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "CAT’S PART-1",
+    "manufacturer": "CAT’S PRO",
+    "releaseDate": "1996-12-01",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145000233",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145000233",
+    "capturedAt": "2026-12-20T03:11:19.700Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4100
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5611
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6380
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6611
+      }
+    ],
+    "path": "data/other-shops/145000233.json"
+  }
+}

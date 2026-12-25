@@ -1,0 +1,98 @@
+{
+  "product": {
+    "id": 159994,
+    "title": "ヒットマン -コントラクト- [日本語版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012018",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012018.jpg",
+    "manufacturer": "Eidos",
+    "releaseDate": "2004-10-14",
+    "listPrice": null,
+    "modelNumber": "EW-1006",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012018001",
+      "メーカー": "Eidos",
+      "発売日": "2004/10/14",
+      "型番": "EW-1006",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "2700",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2580,
+    "latestRegularSalePrice": 2700,
+    "latestBuyPrice": 1600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:40:50.866Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:40:50.207Z"
+  },
+  "histories": [
+    {
+      "id": 160008,
+      "productId": 159994,
+      "salePrice": 2580,
+      "regularSalePrice": 2700,
+      "buyPrice": 1600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:40:50.207Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497418,
+      "productId": 159994,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2611,
+      "checkedAt": "2026-12-20T04:40:50.000Z"
+    },
+    {
+      "id": 497417,
+      "productId": 159994,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2580,
+      "checkedAt": "2026-12-20T04:40:50.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ヒットマン -コントラクト- [日本語版]",
+    "manufacturer": "Eidos",
+    "releaseDate": "2004-10-14",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012018",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012018",
+    "capturedAt": "2026-12-20T04:40:50.207Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2580
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2611
+      }
+    ],
+    "path": "data/other-shops/145012018.json"
+  }
+}

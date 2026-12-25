@@ -1,0 +1,139 @@
+{
+  "product": {
+    "id": 164043,
+    "title": "この大空に、翼をひろげて Sweet Love Append Disc 予約キャンペーン特典 シーン追加パッチ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145032747",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145032747.jpg",
+    "manufacturer": "PULLTOP",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "WILL-282YO",
+    "janCode": null,
+    "category": "アダルト Windows Windows 7",
+    "details": {
+      "管理番号": "中古 ：145032747001",
+      "メーカー": "PULLTOP",
+      "型番": "WILL-282YO",
+      "カテゴリ": "アダルト Windows Windows 7",
+      "__pricewaveRegularSalePrice": "450",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 270,
+    "latestRegularSalePrice": 450,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:25:31.885Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:25:31.034Z"
+  },
+  "histories": [
+    {
+      "id": 164057,
+      "productId": 164043,
+      "salePrice": 270,
+      "regularSalePrice": 450,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:25:31.034Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499247,
+      "productId": 164043,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:25:31.000Z"
+    },
+    {
+      "id": 499246,
+      "productId": 164043,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム・ディスクのみ",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:25:31.000Z"
+    },
+    {
+      "id": 499245,
+      "productId": 164043,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:25:31.000Z"
+    },
+    {
+      "id": 499244,
+      "productId": 164043,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 411,
+      "checkedAt": "2026-12-20T05:25:31.000Z"
+    },
+    {
+      "id": 499243,
+      "productId": 164043,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 270,
+      "checkedAt": "2026-12-20T05:25:31.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "この大空に、翼をひろげて Sweet Love Append Disc 予約キャンペーン特典 シーン追加パッチ",
+    "manufacturer": "PULLTOP",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145032747",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145032747",
+    "capturedAt": "2026-12-20T05:25:31.034Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 270
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 411
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム・ディスクのみ",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145032747.json"
+  }
+}

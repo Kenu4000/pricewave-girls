@@ -1,0 +1,99 @@
+{
+  "product": {
+    "id": 155647,
+    "title": "Libido7 IMPACT リビドー7インパクト",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004537",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004537.jpg",
+    "manufacturer": "Libido",
+    "releaseDate": "1995-09-20",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4909861195091",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004537001",
+      "メーカー": "Libido",
+      "発売日": "1995/09/20",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "2340",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4909861195091"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2140,
+    "latestRegularSalePrice": 2340,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:58:33.708Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:58:26.327Z"
+  },
+  "histories": [
+    {
+      "id": 155661,
+      "productId": 155647,
+      "salePrice": 2140,
+      "regularSalePrice": 2340,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:58:26.327Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495032,
+      "productId": 155647,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2211,
+      "checkedAt": "2026-12-20T02:58:33.000Z"
+    },
+    {
+      "id": 495031,
+      "productId": 155647,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2140,
+      "checkedAt": "2026-12-20T02:58:33.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Libido7 IMPACT リビドー7インパクト",
+    "manufacturer": "Libido",
+    "releaseDate": "1995-09-20",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004537",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004537",
+    "capturedAt": "2026-12-20T02:58:26.327Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2140
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2211
+      }
+    ],
+    "path": "data/other-shops/155004537.json"
+  }
+}

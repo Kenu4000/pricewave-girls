@@ -1,0 +1,100 @@
+{
+  "product": {
+    "id": 161209,
+    "title": "トワイライトゾーン4 特別編[5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/125000523",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/125000523.jpg",
+    "manufacturer": "グレイト",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：125000523001",
+      "メーカー": "グレイト",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveCondition": "説明書不備",
+      "__pricewaveConditionRank": "B",
+      "__pricewaveRegularSalePrice": "19000",
+      "__pricewaveTimeSale": "true",
+      "__pricewaveCrawlSourceUrl": "https://www.suruga-ya.jp/product/detail/125000523?branch_number=0015"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 11400,
+    "latestRegularSalePrice": 19000,
+    "latestBuyPrice": 7800,
+    "stockStatus": "in_stock",
+    "condition": "説明書不備",
+    "conditionRank": "B",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:54:26.259Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:54:25.538Z"
+  },
+  "histories": [
+    {
+      "id": 161223,
+      "productId": 161209,
+      "salePrice": 11400,
+      "regularSalePrice": 19000,
+      "buyPrice": 7800,
+      "stockStatus": "in_stock",
+      "condition": "説明書不備",
+      "conditionRank": "B",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:54:25.538Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498303,
+      "productId": 161209,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 30890,
+      "checkedAt": "2026-12-20T04:54:26.000Z"
+    },
+    {
+      "id": 498302,
+      "productId": 161209,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古説明書不備",
+      "price": 11400,
+      "checkedAt": "2026-12-20T04:54:26.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "トワイライトゾーン4 特別編[5インチ版]",
+    "manufacturer": "グレイト",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "125000523",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/125000523",
+    "capturedAt": "2026-12-20T04:54:25.538Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古説明書不備",
+        "price": 11400
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 30890
+      }
+    ],
+    "path": "data/other-shops/125000523.json"
+  }
+}

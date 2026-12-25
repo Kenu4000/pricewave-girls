@@ -1,0 +1,159 @@
+{
+  "product": {
+    "id": 159409,
+    "title": "テリぷらDVD [リニューアルパッケージ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145010067",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145010067.jpg",
+    "manufacturer": null,
+    "releaseDate": "2003-12-26",
+    "listPrice": 3080,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145010067001",
+      "発売日": "2003/12/26",
+      "定価": "3,080円",
+      "原画": "横田守",
+      "シナリオ": "藤木隻",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 780,
+    "latestRegularSalePrice": 780,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:34:22.436Z"
+  },
+  "histories": [
+    {
+      "id": 159423,
+      "productId": 159409,
+      "salePrice": 780,
+      "regularSalePrice": 780,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:34:22.436Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497026,
+      "productId": 159409,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/状態:未開封",
+      "price": 2200,
+      "checkedAt": "2026-12-20T04:34:23.000Z"
+    },
+    {
+      "id": 497025,
+      "productId": 159409,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:34:23.000Z"
+    },
+    {
+      "id": 497024,
+      "productId": 159409,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 780,
+      "checkedAt": "2026-12-20T04:34:23.000Z"
+    },
+    {
+      "id": 497023,
+      "productId": 159409,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 511,
+      "checkedAt": "2026-12-20T04:34:23.000Z"
+    },
+    {
+      "id": 497022,
+      "productId": 159409,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/通常",
+      "price": 380,
+      "checkedAt": "2026-12-20T04:34:23.000Z"
+    },
+    {
+      "id": 497021,
+      "productId": 159409,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古：不備あり(使用自体に問題なし)【2日以内発送】",
+      "price": 330,
+      "checkedAt": "2026-12-20T04:34:23.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "テリぷらDVD [リニューアルパッケージ版]",
+    "manufacturer": null,
+    "releaseDate": "2003-12-26",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3201,
+    "sourceTitle": "テリぷらDVDリニューアルパッケージ版",
+    "links": [
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=views_0235/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/3201.json",
+  "otherShopSnapshot": {
+    "productCode": "145010067",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145010067",
+    "capturedAt": "2026-12-20T04:34:22.436Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古：不備あり(使用自体に問題なし)【2日以内発送】",
+        "price": 330
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/通常",
+        "price": 380
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 511
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 780
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/状態:未開封",
+        "price": 2200
+      }
+    ],
+    "path": "data/other-shops/145010067.json"
+  }
+}

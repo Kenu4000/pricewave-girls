@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 162814,
+    "title": "3Dカスタム少女 通販特典ディスク",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145020892",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145020892.jpg",
+    "manufacturer": "TechArts3D",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "TOKUTEN-3D01",
+    "janCode": null,
+    "category": "アダルト Windows Windows Vista",
+    "details": {
+      "管理番号": "中古 ：145020892001",
+      "メーカー": "TechArts3D",
+      "型番": "TOKUTEN-3D01",
+      "カテゴリ": "アダルト Windows Windows Vista",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 480,
+    "latestRegularSalePrice": 480,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:12:00.779Z"
+  },
+  "histories": [
+    {
+      "id": 162828,
+      "productId": 162814,
+      "salePrice": 480,
+      "regularSalePrice": 480,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:12:00.779Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498914,
+      "productId": 162814,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:12:01.000Z"
+    },
+    {
+      "id": 498913,
+      "productId": 162814,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 480,
+      "checkedAt": "2026-12-20T05:12:01.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "3Dカスタム少女 通販特典ディスク",
+    "manufacturer": "TechArts3D",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145020892",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145020892",
+    "capturedAt": "2026-12-20T05:12:00.779Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 480
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145020892.json"
+  }
+}

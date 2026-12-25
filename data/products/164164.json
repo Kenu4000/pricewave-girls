@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 164164,
+    "title": "暁の護衛 -罪深き終末論- [体験版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145033325",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145033325.jpg",
+    "manufacturer": "しゃんぐりら",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "SYA-0005",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145033325001",
+      "メーカー": "しゃんぐりら",
+      "型番": "SYA-0005",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 260,
+    "latestRegularSalePrice": 260,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:26:51.085Z"
+  },
+  "histories": [
+    {
+      "id": 164178,
+      "productId": 164164,
+      "salePrice": 260,
+      "regularSalePrice": 260,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:26:51.085Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499303,
+      "productId": 164164,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:26:51.000Z"
+    },
+    {
+      "id": 499302,
+      "productId": 164164,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 260,
+      "checkedAt": "2026-12-20T05:26:51.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "暁の護衛 -罪深き終末論- [体験版]",
+    "manufacturer": "しゃんぐりら",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145033325",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145033325",
+    "capturedAt": "2026-12-20T05:26:51.085Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 260
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145033325.json"
+  }
+}

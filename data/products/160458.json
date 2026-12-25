@@ -1,0 +1,111 @@
+{
+  "product": {
+    "id": 160458,
+    "title": "けがれた英雄邪淫聖女狩 CLOCKUP Colleciton3",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145013047",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145013047.jpg",
+    "manufacturer": null,
+    "releaseDate": "2005-06-24",
+    "listPrice": 4180,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145013047001",
+      "発売日": "2005/06/24",
+      "定価": "4,180円",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "300",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 290,
+    "latestRegularSalePrice": 300,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:46:05.218Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:46:04.464Z"
+  },
+  "histories": [
+    {
+      "id": 160472,
+      "productId": 160458,
+      "salePrice": 290,
+      "regularSalePrice": 300,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:46:04.464Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497765,
+      "productId": 160458,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 299,
+      "checkedAt": "2026-12-20T04:46:05.000Z"
+    },
+    {
+      "id": 497764,
+      "productId": 160458,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 290,
+      "checkedAt": "2026-12-20T04:46:05.000Z"
+    },
+    {
+      "id": 497763,
+      "productId": 160458,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 190,
+      "checkedAt": "2026-12-20T04:46:05.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "けがれた英雄邪淫聖女狩 CLOCKUP Colleciton3",
+    "manufacturer": null,
+    "releaseDate": "2005-06-24",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145013047",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145013047",
+    "capturedAt": "2026-12-20T04:46:04.464Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 190
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 290
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 299
+      }
+    ],
+    "path": "data/other-shops/145013047.json"
+  }
+}

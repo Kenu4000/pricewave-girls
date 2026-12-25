@@ -1,0 +1,98 @@
+{
+  "product": {
+    "id": 161763,
+    "title": "パラダイスコール～ParadiseCall～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001839",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001839.jpg",
+    "manufacturer": "メイファーソフト",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": "WIC-5139",
+    "janCode": null,
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145001839001",
+      "メーカー": "メイファーソフト",
+      "定価": "8,580円",
+      "型番": "WIC-5139",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveRegularSalePrice": "19000",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 17000,
+    "latestRegularSalePrice": 19000,
+    "latestBuyPrice": 9000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:00:29.375Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:00:28.428Z"
+  },
+  "histories": [
+    {
+      "id": 161777,
+      "productId": 161763,
+      "salePrice": 17000,
+      "regularSalePrice": 19000,
+      "buyPrice": 9000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:00:28.428Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498527,
+      "productId": 161763,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 20000,
+      "checkedAt": "2026-12-20T05:00:29.000Z"
+    },
+    {
+      "id": 498526,
+      "productId": 161763,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 17000,
+      "checkedAt": "2026-12-20T05:00:29.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "パラダイスコール～ParadiseCall～",
+    "manufacturer": "メイファーソフト",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145001839",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001839",
+    "capturedAt": "2026-12-20T05:00:28.428Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 17000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 20000
+      }
+    ],
+    "path": "data/other-shops/145001839.json"
+  }
+}

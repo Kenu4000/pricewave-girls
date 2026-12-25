@@ -1,0 +1,109 @@
+{
+  "product": {
+    "id": 160443,
+    "title": "学園処女狩り",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012953",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012953.jpg",
+    "manufacturer": "BLACK PACKAGE",
+    "releaseDate": "2005-06-10",
+    "listPrice": 6380,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012953001",
+      "メーカー": "BLACK PACKAGE",
+      "発売日": "2005/06/10",
+      "定価": "6,380円",
+      "原画": "藤原秋久",
+      "声優": "成瀬未亜\nこのかなみ\n柏倉れん\n紫苑みやび\n野々瀬ミオ",
+      "シナリオ": "春日晶\n永沢壱朗\nなかぢ",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2550,
+    "latestRegularSalePrice": 2550,
+    "latestBuyPrice": 1200,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:45:54.350Z"
+  },
+  "histories": [
+    {
+      "id": 160457,
+      "productId": 160443,
+      "salePrice": 2550,
+      "regularSalePrice": 2550,
+      "buyPrice": 1200,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:45:54.350Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497754,
+      "productId": 160443,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2550,
+      "checkedAt": "2026-12-20T04:45:55.000Z"
+    },
+    {
+      "id": 497753,
+      "productId": 160443,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2511,
+      "checkedAt": "2026-12-20T04:45:55.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "学園処女狩り",
+    "manufacturer": "BLACK PACKAGE",
+    "releaseDate": "2005-06-10",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 4939,
+    "sourceTitle": "学園処女狩り",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ002235.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=hobc_0317/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012953",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012953",
+    "capturedAt": "2026-12-20T04:45:54.350Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2511
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2550
+      }
+    ],
+    "path": "data/other-shops/145012953.json"
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "product": {
+    "id": 141261,
+    "title": "ぜったいマジイキ!? イチャずらハプニング! -変形!変態!?手に入れた能力でエロメロパワーを収集せよ!-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145032413",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145032413.jpg",
+    "manufacturer": "TinkerBell",
+    "releaseDate": "2012-07-20",
+    "listPrice": 9680,
+    "modelNumber": "TB-052",
+    "janCode": null,
+    "category": "アダルト Windows Windows 7",
+    "details": {
+      "管理番号": "中古 ：145032413001",
+      "メーカー": "TinkerBell",
+      "発売日": "2012/07/20",
+      "定価": "9,680円",
+      "型番": "TB-052",
+      "原画": "あおじる",
+      "シナリオ": "小峰久生",
+      "声優": "南沙耶\n御苑生メイ\n橘まお\n唯香\n鈴原千明\nヒマリ",
+      "カテゴリ": "アダルト Windows Windows 7",
+      "__pricewaveRegularSalePrice": "3280",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": 3200,
+    "latestRegularSalePrice": 3280,
+    "latestBuyPrice": 1800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-18T16:46:50.297Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-18T16:46:49.835Z"
+  },
+  "histories": [
+    {
+      "id": 141275,
+      "productId": 141261,
+      "salePrice": 2550,
+      "regularSalePrice": 2550,
+      "buyPrice": 1400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-02T11:36:18.109Z"
+    },
+    {
+      "id": 154548,
+      "productId": 141261,
+      "salePrice": 3200,
+      "regularSalePrice": 3280,
+      "buyPrice": 1800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-18T16:46:49.835Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 493397,
+      "productId": 141261,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "新品未開封品/店舗併売",
+      "price": 5000,
+      "checkedAt": "2026-12-18T16:46:50.000Z"
+    },
+    {
+      "id": 493396,
+      "productId": 141261,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3200,
+      "checkedAt": "2026-12-18T16:46:50.000Z"
+    },
+    {
+      "id": 453853,
+      "productId": 141261,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2550,
+      "checkedAt": "2026-12-02T11:36:18.000Z"
+    },
+    {
+      "id": 453852,
+      "productId": 141261,
+      "sourceType": "other_shop",
+      "storeName": "夢創庫 岸和田店",
+      "condition": "新品未開封品/店舗併売",
+      "price": 5000,
+      "checkedAt": "2026-12-02T11:36:18.000Z"
+    },
+    {
+      "id": 453851,
+      "productId": 141261,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋ＭＥＧＡドン・キホーテ ラパーク宇都宮店",
+      "condition": "中古",
+      "price": 2411,
+      "checkedAt": "2026-12-02T11:36:18.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ぜったいマジイキ!? イチャずらハプニング! -変形!変態!?手に入れた能力でエロメロパワーを収集せよ!-",
+    "manufacturer": "TinkerBell",
+    "releaseDate": "2012-07-20",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 17092,
+    "sourceTitle": "ぜったいマジイキ!? イチャずらハプニング!",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ007683.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=cyber_0082/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/17092.json",
+  "otherShopSnapshot": {
+    "productCode": "145032413",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145032413",
+    "capturedAt": "2026-12-18T16:46:49.835Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3200
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "新品未開封品/店舗併売",
+        "price": 5000
+      }
+    ],
+    "path": "data/other-shops/145032413.json"
+  }
+}

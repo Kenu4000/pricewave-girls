@@ -1,0 +1,114 @@
+{
+  "product": {
+    "id": 157547,
+    "title": "KA・SU・MI",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004627",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004627.jpg",
+    "manufacturer": null,
+    "releaseDate": "2001-04-13",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4514631000316",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145004627001",
+      "発売日": "2001/04/13",
+      "定価": "9,680円",
+      "原画": "南誠",
+      "シナリオ": "垣ノ木啄茂\n東八千代",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "750",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4514631000316"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 700,
+    "latestRegularSalePrice": 750,
+    "latestBuyPrice": 300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:04:05.487Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:03:54.731Z"
+  },
+  "histories": [
+    {
+      "id": 157561,
+      "productId": 157547,
+      "salePrice": 700,
+      "regularSalePrice": 750,
+      "buyPrice": 300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:03:54.731Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495910,
+      "productId": 157547,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:04:05.000Z"
+    },
+    {
+      "id": 495909,
+      "productId": 157547,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 750,
+      "checkedAt": "2026-12-20T04:04:05.000Z"
+    },
+    {
+      "id": 495908,
+      "productId": 157547,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 700,
+      "checkedAt": "2026-12-20T04:04:05.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "KA・SU・MI",
+    "manufacturer": null,
+    "releaseDate": "2001-04-13",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145004627",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004627",
+    "capturedAt": "2026-12-20T04:03:54.731Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 700
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 750
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145004627.json"
+  }
+}

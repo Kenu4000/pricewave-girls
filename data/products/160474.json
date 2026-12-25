@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 160474,
+    "title": "ぼくの人妻お姉さん～Mな人妻×Sな未亡人～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145013078",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145013078.jpg",
+    "manufacturer": null,
+    "releaseDate": "2005-07-01",
+    "listPrice": 2200,
+    "modelNumber": "LBL-00009",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145013078001",
+      "発売日": "2005/07/01",
+      "定価": "2,200円",
+      "型番": "LBL-00009",
+      "原画": "みどり葵",
+      "シナリオ": "春日森\nそのだまさき\n安斎兵梧",
+      "声優": "紫苑みやび\n春日アン",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "380",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 360,
+    "latestRegularSalePrice": 380,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:46:15.633Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:46:14.671Z"
+  },
+  "histories": [
+    {
+      "id": 160488,
+      "productId": 160474,
+      "salePrice": 360,
+      "regularSalePrice": 380,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:46:14.671Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497781,
+      "productId": 160474,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:46:15.000Z"
+    },
+    {
+      "id": 497780,
+      "productId": 160474,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 360,
+      "checkedAt": "2026-12-20T04:46:15.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ぼくの人妻お姉さん～Mな人妻×Sな未亡人～",
+    "manufacturer": null,
+    "releaseDate": "2005-07-01",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145013078",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145013078",
+    "capturedAt": "2026-12-20T04:46:14.671Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 360
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145013078.json"
+  }
+}

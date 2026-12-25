@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 157520,
+    "title": "コ・コ・ロ… [Voice版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004534",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004534.jpg",
+    "manufacturer": "r.",
+    "releaseDate": "2001-03-23",
+    "listPrice": 6380,
+    "modelNumber": null,
+    "janCode": "4518147040088",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145004534001",
+      "メーカー": "r.",
+      "発売日": "2001/03/23",
+      "定価": "6,380円",
+      "声優": "関和美\n岩田由貴\n南雲涼\n児玉さとみ\n海原エレナ",
+      "原画": "市川小紗",
+      "シナリオ": "美汐優",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4518147040088"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1980,
+    "latestRegularSalePrice": 1980,
+    "latestBuyPrice": 900,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:03:12.357Z"
+  },
+  "histories": [
+    {
+      "id": 157534,
+      "productId": 157520,
+      "salePrice": 1980,
+      "regularSalePrice": 1980,
+      "buyPrice": 900,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:03:12.357Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495893,
+      "productId": 157520,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1980,
+      "checkedAt": "2026-12-20T04:03:25.000Z"
+    },
+    {
+      "id": 495892,
+      "productId": 157520,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1911,
+      "checkedAt": "2026-12-20T04:03:25.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "コ・コ・ロ… [Voice版]",
+    "manufacturer": "r.",
+    "releaseDate": "2001-03-23",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145004534",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004534",
+    "capturedAt": "2026-12-20T04:03:12.357Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1911
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1980
+      }
+    ],
+    "path": "data/other-shops/145004534.json"
+  }
+}

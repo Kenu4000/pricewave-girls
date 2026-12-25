@@ -1,0 +1,114 @@
+{
+  "product": {
+    "id": 156501,
+    "title": "アクティブ 恋愛方程式",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001950",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001950.jpg",
+    "manufacturer": "アクティブ",
+    "releaseDate": "1999-02-21",
+    "listPrice": 6380,
+    "modelNumber": "WIC-6349",
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145001950001",
+      "メーカー": "アクティブ",
+      "発売日": "1999/02/21",
+      "定価": "6,380円",
+      "型番": "WIC-6349",
+      "原画": "風上旬",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveRegularSalePrice": "780",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 700,
+    "latestRegularSalePrice": 780,
+    "latestBuyPrice": 300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:30:13.179Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:30:11.407Z"
+  },
+  "histories": [
+    {
+      "id": 156515,
+      "productId": 156501,
+      "salePrice": 700,
+      "regularSalePrice": 780,
+      "buyPrice": 300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:30:11.407Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495483,
+      "productId": 156501,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T03:30:13.000Z"
+    },
+    {
+      "id": 495482,
+      "productId": 156501,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T03:30:13.000Z"
+    },
+    {
+      "id": 495481,
+      "productId": 156501,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 700,
+      "checkedAt": "2026-12-20T03:30:13.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "アクティブ 恋愛方程式",
+    "manufacturer": "アクティブ",
+    "releaseDate": "1999-02-21",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145001950",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001950",
+    "capturedAt": "2026-12-20T03:30:11.407Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 700
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145001950.json"
+  }
+}

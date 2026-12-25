@@ -1,0 +1,112 @@
+{
+  "product": {
+    "id": 159826,
+    "title": "巫女さん細腕繁盛記 [初回限定版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145011254",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145011254.jpg",
+    "manufacturer": "すたじお緑茶",
+    "releaseDate": "2004-06-25",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145011254001",
+      "メーカー": "すたじお緑茶",
+      "発売日": "2004/06/25",
+      "定価": "9,680円",
+      "原画": "美弥月いつか",
+      "シナリオ": "時野つばき\n氷雨こうじ",
+      "声優": "星野みる\n北都南\n佐本二厘\n金田まひる\n鷹月さくら\n楠鈴音\nみる\n秋田邦彦\n木野花さわ\n春乃いちご\n鈴木ロウ\n盛啓介",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveCondition": "箱・ジャケット・ケース不備（中）",
+      "__pricewaveConditionRank": "B",
+      "__pricewaveTimeSale": "false",
+      "__pricewaveCrawlSourceUrl": "https://www.suruga-ya.jp/product/detail/145011254?branch_number=0003"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2590,
+    "latestRegularSalePrice": 2590,
+    "latestBuyPrice": 2000,
+    "stockStatus": "in_stock",
+    "condition": "箱・ジャケット・ケース不備（中）",
+    "conditionRank": "B",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:38:59.163Z"
+  },
+  "histories": [
+    {
+      "id": 159840,
+      "productId": 159826,
+      "salePrice": 2590,
+      "regularSalePrice": 2590,
+      "buyPrice": 2000,
+      "stockStatus": "in_stock",
+      "condition": "箱・ジャケット・ケース不備（中）",
+      "conditionRank": "B",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:38:59.163Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497287,
+      "productId": 159826,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外箱難有",
+      "price": 4280,
+      "checkedAt": "2026-12-20T04:39:00.000Z"
+    },
+    {
+      "id": 497286,
+      "productId": 159826,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・ジャケット・ケース不備（中）",
+      "price": 2590,
+      "checkedAt": "2026-12-20T04:39:00.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "巫女さん細腕繁盛記 [初回限定版]",
+    "manufacturer": "すたじお緑茶",
+    "releaseDate": "2004-06-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3703,
+    "sourceTitle": "巫女さん細腕繁盛記",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ003510.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=green_0002/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145011254",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145011254",
+    "capturedAt": "2026-12-20T04:38:59.163Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・ジャケット・ケース不備（中）",
+        "price": 2590
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外箱難有",
+        "price": 4280
+      }
+    ],
+    "path": "data/other-shops/145011254.json"
+  }
+}

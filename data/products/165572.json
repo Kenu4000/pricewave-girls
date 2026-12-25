@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 165572,
+    "title": "殻の中の小鳥[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004115",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004115.jpg",
+    "manufacturer": "ブラックパッケージ",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004115001",
+      "メーカー": "ブラックパッケージ",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "1170",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1010,
+    "latestRegularSalePrice": 1170,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:42:01.184Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:42:00.180Z"
+  },
+  "histories": [
+    {
+      "id": 165586,
+      "productId": 165572,
+      "salePrice": 1010,
+      "regularSalePrice": 1170,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:42:00.180Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499562,
+      "productId": 165572,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古説明書不備",
+      "price": 1130,
+      "checkedAt": "2026-12-20T05:42:01.000Z"
+    },
+    {
+      "id": 499561,
+      "productId": 165572,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1010,
+      "checkedAt": "2026-12-20T05:42:01.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "殻の中の小鳥[3.5インチ版]",
+    "manufacturer": "ブラックパッケージ",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004115",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004115",
+    "capturedAt": "2026-12-20T05:42:00.180Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1010
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古説明書不備",
+        "price": 1130
+      }
+    ],
+    "path": "data/other-shops/155004115.json"
+  }
+}

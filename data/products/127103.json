@@ -1,0 +1,106 @@
+{
+  "product": {
+    "id": 127103,
+    "title": "JINKI RESURRECTION(テックジャイアン 2020年4月号付録)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145068787",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145068787.jpg",
+    "manufacturer": "エンターブレイン",
+    "releaseDate": "2020-02-21",
+    "listPrice": null,
+    "modelNumber": "TECH-G202004",
+    "janCode": null,
+    "category": "アダルト Windows Windows 7",
+    "details": {
+      "管理番号": "145068787",
+      "メーカー": "エンターブレイン",
+      "発売日": "2020/02/21",
+      "型番": "TECH-G202004",
+      "カテゴリ": "アダルト Windows Windows 7",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 300,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-18T16:46:23.480Z"
+  },
+  "histories": [
+    {
+      "id": 127117,
+      "productId": 127103,
+      "salePrice": 950,
+      "regularSalePrice": 950,
+      "buyPrice": 300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-11-07T16:03:31.140Z"
+    },
+    {
+      "id": 128211,
+      "productId": 127103,
+      "salePrice": 950,
+      "regularSalePrice": 950,
+      "buyPrice": 300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-11-08T16:07:00.761Z"
+    },
+    {
+      "id": 140915,
+      "productId": 127103,
+      "salePrice": 780,
+      "regularSalePrice": 850,
+      "buyPrice": 300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-02T11:21:22.371Z"
+    },
+    {
+      "id": 154481,
+      "productId": 127103,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 300,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-18T16:46:23.480Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "JINKI RESURRECTION(テックジャイアン 2020年4月号付録)",
+    "manufacturer": "エンターブレイン",
+    "releaseDate": "2020-02-21",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145068787",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145068787",
+    "capturedAt": "2026-12-18T16:46:23.480Z",
+    "items": [],
+    "path": "data/other-shops/145068787.json"
+  }
+}

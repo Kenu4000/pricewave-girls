@@ -1,0 +1,152 @@
+{
+  "product": {
+    "id": 159154,
+    "title": "真・兄嫁 [DVD-ROM版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009313",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009313.jpg",
+    "manufacturer": "SELEN ADVANCE",
+    "releaseDate": "2003-08-08",
+    "listPrice": 7480,
+    "modelNumber": "SAPR-004DV",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009313001",
+      "メーカー": "SELEN ADVANCE",
+      "発売日": "2003/08/08",
+      "定価": "7,480円",
+      "型番": "SAPR-004DV",
+      "原画": "タカツキノボル",
+      "シナリオ": "矢獲\n緒莉",
+      "声優": "富士爆発\n北都南\n岩田由貴\n南雲涼",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 5080,
+    "latestRegularSalePrice": 5080,
+    "latestBuyPrice": 3100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:31:29.905Z"
+  },
+  "histories": [
+    {
+      "id": 159168,
+      "productId": 159154,
+      "salePrice": 5080,
+      "regularSalePrice": 5080,
+      "buyPrice": 3100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:31:29.905Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496849,
+      "productId": 159154,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5080,
+      "checkedAt": "2026-12-20T04:31:30.000Z"
+    },
+    {
+      "id": 496848,
+      "productId": 159154,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4001,
+      "checkedAt": "2026-12-20T04:31:30.000Z"
+    },
+    {
+      "id": 496847,
+      "productId": 159154,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・ジャケット・ケース不備（中）",
+      "price": 3710,
+      "checkedAt": "2026-12-20T04:31:30.000Z"
+    },
+    {
+      "id": 496846,
+      "productId": 159154,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古通常",
+      "price": 3500,
+      "checkedAt": "2026-12-20T04:31:30.000Z"
+    },
+    {
+      "id": 496845,
+      "productId": 159154,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・ジャケット・ケース不備（大）",
+      "price": 3080,
+      "checkedAt": "2026-12-20T04:31:30.000Z"
+    },
+    {
+      "id": 496844,
+      "productId": 159154,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 箱・ジャケット・ケース不備（中）",
+      "price": 3710,
+      "checkedAt": "2026-12-20T04:31:30.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "真・兄嫁 [DVD-ROM版]",
+    "manufacturer": "SELEN ADVANCE",
+    "releaseDate": "2003-08-08",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145009313",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009313",
+    "capturedAt": "2026-12-20T04:31:29.905Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・ジャケット・ケース不備（大）",
+        "price": 3080
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古通常",
+        "price": 3500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・ジャケット・ケース不備（中）",
+        "price": 3710
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4001
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5080
+      }
+    ],
+    "path": "data/other-shops/145009313.json"
+  }
+}

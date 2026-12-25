@@ -1,0 +1,122 @@
+{
+  "product": {
+    "id": 155413,
+    "title": "NUT BERRY ナッツベリー[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155005363",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155005363.jpg",
+    "manufacturer": "ドット企画",
+    "releaseDate": "1993-07-14",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4959087001058",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155005363001",
+      "メーカー": "ドット企画",
+      "発売日": "1993/07/14",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "4800",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4959087001058"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 4560,
+    "latestRegularSalePrice": 4800,
+    "latestBuyPrice": 2400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:47:56.304Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:47:42.064Z"
+  },
+  "histories": [
+    {
+      "id": 155427,
+      "productId": 155413,
+      "salePrice": 4560,
+      "regularSalePrice": 4800,
+      "buyPrice": 2400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:47:42.064Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494841,
+      "productId": 155413,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4711,
+      "checkedAt": "2026-12-20T02:47:56.000Z"
+    },
+    {
+      "id": 494840,
+      "productId": 155413,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4560,
+      "checkedAt": "2026-12-20T02:47:56.000Z"
+    },
+    {
+      "id": 494839,
+      "productId": 155413,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古説明書欠け",
+      "price": 2160,
+      "checkedAt": "2026-12-20T02:47:56.000Z"
+    },
+    {
+      "id": 494838,
+      "productId": 155413,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 説明書欠け",
+      "price": 2160,
+      "checkedAt": "2026-12-20T02:47:56.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "NUT BERRY ナッツベリー[3.5インチ版]",
+    "manufacturer": "ドット企画",
+    "releaseDate": "1993-07-14",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155005363",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155005363",
+    "capturedAt": "2026-12-20T02:47:42.064Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古説明書欠け",
+        "price": 2160
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4560
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4711
+      }
+    ],
+    "path": "data/other-shops/155005363.json"
+  }
+}

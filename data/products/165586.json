@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 165586,
+    "title": "ぺろぺろCandy 陽の章",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004135",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004135.jpg",
+    "manufacturer": "ミンク",
+    "releaseDate": null,
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004135001",
+      "メーカー": "ミンク",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "700",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 590,
+    "latestRegularSalePrice": 700,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:42:10.867Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:42:10.318Z"
+  },
+  "histories": [
+    {
+      "id": 165600,
+      "productId": 165586,
+      "salePrice": 590,
+      "regularSalePrice": 700,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:42:10.318Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499579,
+      "productId": 165586,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 670,
+      "checkedAt": "2026-12-20T05:42:10.000Z"
+    },
+    {
+      "id": 499578,
+      "productId": 165586,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 590,
+      "checkedAt": "2026-12-20T05:42:10.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ぺろぺろCandy 陽の章",
+    "manufacturer": "ミンク",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004135",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004135",
+    "capturedAt": "2026-12-20T05:42:10.318Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 590
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 670
+      }
+    ],
+    "path": "data/other-shops/155004135.json"
+  }
+}

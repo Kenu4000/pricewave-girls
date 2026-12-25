@@ -1,0 +1,99 @@
+{
+  "product": {
+    "id": 155232,
+    "title": "BEAST ～淫獣の館～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/125000086",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/125000086.jpg",
+    "manufacturer": "バーディーソフト",
+    "releaseDate": "1991-09-21",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4959087200253",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：125000086001",
+      "メーカー": "バーディーソフト",
+      "発売日": "1991/09/21",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "1600",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4959087200253"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1360,
+    "latestRegularSalePrice": 1600,
+    "latestBuyPrice": 750,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:43:15.139Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:43:02.399Z"
+  },
+  "histories": [
+    {
+      "id": 155246,
+      "productId": 155232,
+      "salePrice": 1360,
+      "regularSalePrice": 1600,
+      "buyPrice": 750,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:43:02.399Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494706,
+      "productId": 155232,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1520,
+      "checkedAt": "2026-12-20T02:43:15.000Z"
+    },
+    {
+      "id": 494705,
+      "productId": 155232,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1360,
+      "checkedAt": "2026-12-20T02:43:15.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "BEAST ～淫獣の館～",
+    "manufacturer": "バーディーソフト",
+    "releaseDate": "1991-09-21",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "125000086",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/125000086",
+    "capturedAt": "2026-12-20T02:43:02.399Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1360
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1520
+      }
+    ],
+    "path": "data/other-shops/125000086.json"
+  }
+}

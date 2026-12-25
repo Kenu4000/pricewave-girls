@@ -1,0 +1,72 @@
+{
+  "product": {
+    "id": 157155,
+    "title": "Collection ～蒐集された悪夢～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145003966",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145003966.jpg",
+    "manufacturer": null,
+    "releaseDate": "2000-09-29",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4542253414020",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "145003966",
+      "発売日": "2000/09/29",
+      "定価": "9,680円",
+      "原画": "まめ",
+      "シナリオ": "若狭将仁\n日高真一",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4542253414020"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 350,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:50:02.605Z"
+  },
+  "histories": [
+    {
+      "id": 157169,
+      "productId": 157155,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 350,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:50:02.605Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "Collection ～蒐集された悪夢～",
+    "manufacturer": null,
+    "releaseDate": "2000-09-29",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1156,
+    "sourceTitle": "Collection ～蒐集された悪夢～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001428.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=hobe_0008/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/1156.json",
+  "otherShopSnapshot": null
+}

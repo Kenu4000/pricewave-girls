@@ -1,0 +1,156 @@
+{
+  "product": {
+    "id": 155578,
+    "title": "V ZONE",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001633",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001633.jpg",
+    "manufacturer": "ドールハウス",
+    "releaseDate": "1995-02-01",
+    "listPrice": 8580,
+    "modelNumber": "DOL-001",
+    "janCode": null,
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145001633001",
+      "メーカー": "ドールハウス",
+      "発売日": "1995/02/01",
+      "定価": "8,580円",
+      "型番": "DOL-001",
+      "原画": "卓太郎",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveRegularSalePrice": "7080",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 6700,
+    "latestRegularSalePrice": 7080,
+    "latestBuyPrice": 1400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:52:04.037Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:51:52.524Z"
+  },
+  "histories": [
+    {
+      "id": 155592,
+      "productId": 155578,
+      "salePrice": 6700,
+      "regularSalePrice": 7080,
+      "buyPrice": 1400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:51:52.524Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494972,
+      "productId": 155578,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 8000,
+      "checkedAt": "2026-12-20T02:52:04.000Z"
+    },
+    {
+      "id": 494971,
+      "productId": 155578,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6711,
+      "checkedAt": "2026-12-20T02:52:04.000Z"
+    },
+    {
+      "id": 494970,
+      "productId": 155578,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6700,
+      "checkedAt": "2026-12-20T02:52:04.000Z"
+    },
+    {
+      "id": 494969,
+      "productId": 155578,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6411,
+      "checkedAt": "2026-12-20T02:52:04.000Z"
+    },
+    {
+      "id": 494968,
+      "productId": 155578,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6300,
+      "checkedAt": "2026-12-20T02:52:04.000Z"
+    },
+    {
+      "id": 494967,
+      "productId": 155578,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5801,
+      "checkedAt": "2026-12-20T02:52:04.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "V ZONE",
+    "manufacturer": "ドールハウス",
+    "releaseDate": "1995-02-01",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145001633",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001633",
+    "capturedAt": "2026-12-20T02:51:52.524Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5801
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6300
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6411
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6700
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6711
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 8000
+      }
+    ],
+    "path": "data/other-shops/145001633.json"
+  }
+}

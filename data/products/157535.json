@@ -1,0 +1,130 @@
+{
+  "product": {
+    "id": 157535,
+    "title": "蒼ざめた月の光",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004582",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004582.jpg",
+    "manufacturer": "Studio e・go!",
+    "releaseDate": "2001-04-20",
+    "listPrice": 9680,
+    "modelNumber": "COMASU-0017",
+    "janCode": "4525221110223",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145004582001",
+      "メーカー": "Studio e・go!",
+      "発売日": "2001/04/20",
+      "定価": "9,680円",
+      "型番": "COMASU-0017",
+      "原画": "山本和枝",
+      "シナリオ": "西出明久",
+      "声優": "岡田未央\n坂口亜梨子\n北都南\n永瀬江美弥\n飯田空\n彩世ゆう\n天音凛",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4525221110223"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1880,
+    "latestRegularSalePrice": 1880,
+    "latestBuyPrice": 900,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:03:33.049Z"
+  },
+  "histories": [
+    {
+      "id": 157549,
+      "productId": 157535,
+      "salePrice": 1880,
+      "regularSalePrice": 1880,
+      "buyPrice": 900,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:03:33.049Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495899,
+      "productId": 157535,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1880,
+      "checkedAt": "2026-12-20T04:03:46.000Z"
+    },
+    {
+      "id": 495898,
+      "productId": 157535,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1420,
+      "checkedAt": "2026-12-20T04:03:46.000Z"
+    },
+    {
+      "id": 495897,
+      "productId": 157535,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1411,
+      "checkedAt": "2026-12-20T04:03:46.000Z"
+    },
+    {
+      "id": 495896,
+      "productId": 157535,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外箱難（中）・内箱難有",
+      "price": 1080,
+      "checkedAt": "2026-12-20T04:03:46.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "蒼ざめた月の光",
+    "manufacturer": "Studio e・go!",
+    "releaseDate": "2001-04-20",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1371,
+    "sourceTitle": "蒼ざめた月の光",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145004582",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004582",
+    "capturedAt": "2026-12-20T04:03:33.049Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外箱難（中）・内箱難有",
+        "price": 1080
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1411
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1420
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1880
+      }
+    ],
+    "path": "data/other-shops/145004582.json"
+  }
+}

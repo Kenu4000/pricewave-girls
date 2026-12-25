@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 165648,
+    "title": "学園戦記 恐怖のパペット計画[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004338",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004338.jpg",
+    "manufacturer": "フォーサイト",
+    "releaseDate": null,
+    "listPrice": 9020,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004338001",
+      "メーカー": "フォーサイト",
+      "定価": "9,020円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "8640",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 8290,
+    "latestRegularSalePrice": 8640,
+    "latestBuyPrice": 4200,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:42:52.767Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:42:51.798Z"
+  },
+  "histories": [
+    {
+      "id": 165662,
+      "productId": 165648,
+      "salePrice": 8290,
+      "regularSalePrice": 8640,
+      "buyPrice": 4200,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:42:51.798Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499649,
+      "productId": 165648,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（正規ケース）",
+      "price": 12000,
+      "checkedAt": "2026-12-20T05:42:52.000Z"
+    },
+    {
+      "id": 499648,
+      "productId": 165648,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 8290,
+      "checkedAt": "2026-12-20T05:42:52.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "学園戦記 恐怖のパペット計画[3.5インチ版]",
+    "manufacturer": "フォーサイト",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004338",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004338",
+    "capturedAt": "2026-12-20T05:42:51.798Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 8290
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（正規ケース）",
+        "price": 12000
+      }
+    ],
+    "path": "data/other-shops/155004338.json"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "product": {
+    "id": 159168,
+    "title": "天巫女姫",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009328",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009328.jpg",
+    "manufacturer": "Grooming",
+    "releaseDate": "2003-07-18",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009328001",
+      "メーカー": "Grooming",
+      "発売日": "2003/07/18",
+      "定価": "9,680円",
+      "原画": "しかとみよ",
+      "シナリオ": "永里しの\n小沢伝七",
+      "声優": "木村あやか\n柘翁\n手塚まき\n細田なな\n川瀬ゆづき",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 6480,
+    "latestRegularSalePrice": 6480,
+    "latestBuyPrice": 3100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:31:39.827Z"
+  },
+  "histories": [
+    {
+      "id": 159182,
+      "productId": 159168,
+      "salePrice": 6480,
+      "regularSalePrice": 6480,
+      "buyPrice": 3100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:31:39.827Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496852,
+      "productId": 159168,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6900,
+      "checkedAt": "2026-12-20T04:31:40.000Z"
+    },
+    {
+      "id": 496851,
+      "productId": 159168,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6480,
+      "checkedAt": "2026-12-20T04:31:40.000Z"
+    },
+    {
+      "id": 496850,
+      "productId": 159168,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6411,
+      "checkedAt": "2026-12-20T04:31:40.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "天巫女姫",
+    "manufacturer": "Grooming",
+    "releaseDate": "2003-07-18",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2875,
+    "sourceTitle": "天巫女姫",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ004410.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=actress_0006/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2875.json",
+  "otherShopSnapshot": {
+    "productCode": "145009328",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009328",
+    "capturedAt": "2026-12-20T04:31:39.827Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6411
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6480
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6900
+      }
+    ],
+    "path": "data/other-shops/145009328.json"
+  }
+}

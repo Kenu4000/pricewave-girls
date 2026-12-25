@@ -1,0 +1,115 @@
+{
+  "product": {
+    "id": 155903,
+    "title": "狂拳伝説 CRAZY KNUKLE",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145000123",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145000123.jpg",
+    "manufacturer": null,
+    "releaseDate": "1997-04-25",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4946570011311",
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145000123001",
+      "発売日": "1997/04/25",
+      "定価": "9,680円",
+      "原画": "むとうけいじ",
+      "声優": "速水陽子",
+      "シナリオ": "朝凪軽",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveRegularSalePrice": "310",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4946570011311"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 290,
+    "latestRegularSalePrice": 310,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:16:07.757Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:15:56.002Z"
+  },
+  "histories": [
+    {
+      "id": 155917,
+      "productId": 155903,
+      "salePrice": 290,
+      "regularSalePrice": 310,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:15:56.002Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495180,
+      "productId": 155903,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T03:16:07.000Z"
+    },
+    {
+      "id": 495179,
+      "productId": 155903,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T03:16:07.000Z"
+    },
+    {
+      "id": 495178,
+      "productId": 155903,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 290,
+      "checkedAt": "2026-12-20T03:16:07.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "狂拳伝説 CRAZY KNUKLE",
+    "manufacturer": null,
+    "releaseDate": "1997-04-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145000123",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145000123",
+    "capturedAt": "2026-12-20T03:15:56.002Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 290
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145000123.json"
+  }
+}

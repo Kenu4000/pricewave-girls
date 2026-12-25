@@ -1,0 +1,153 @@
+{
+  "product": {
+    "id": 159184,
+    "title": "胸キュン! はぁと de 恋シ・テ・ル ～お兄ちゃんもっと大好き～ [初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009371",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009371.jpg",
+    "manufacturer": "ユニゾンシフト",
+    "releaseDate": "2003-07-25",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009371001",
+      "メーカー": "ユニゾンシフト",
+      "発売日": "2003/07/25",
+      "定価": "9,680円",
+      "原画": "織澤あきふみ",
+      "シナリオ": "渡部好範",
+      "アーティスト": "Little Wing",
+      "声優": "山貴みず\nカスミ\n春野かえる",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "850",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 800,
+    "latestRegularSalePrice": 850,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:31:50.910Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:31:50.037Z"
+  },
+  "histories": [
+    {
+      "id": 159198,
+      "productId": 159184,
+      "salePrice": 800,
+      "regularSalePrice": 850,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:31:50.037Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496861,
+      "productId": 159184,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "新品未開封",
+      "price": 4700,
+      "checkedAt": "2026-12-20T04:31:50.000Z"
+    },
+    {
+      "id": 496860,
+      "productId": 159184,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:31:50.000Z"
+    },
+    {
+      "id": 496859,
+      "productId": 159184,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 800,
+      "checkedAt": "2026-12-20T04:31:50.000Z"
+    },
+    {
+      "id": 496858,
+      "productId": 159184,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 700,
+      "checkedAt": "2026-12-20T04:31:50.000Z"
+    },
+    {
+      "id": 496857,
+      "productId": 159184,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/通常",
+      "price": 680,
+      "checkedAt": "2026-12-20T04:31:50.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "胸キュン! はぁと de 恋シ・テ・ル ～お兄ちゃんもっと大好き～ [初回版]",
+    "manufacturer": "ユニゾンシフト",
+    "releaseDate": "2003-07-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2893,
+    "sourceTitle": "胸キュン! はぁとde恋シ・テ・ル ～お兄ちゃんもっと大好き～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ005993.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=spal_0028/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2893.json",
+  "otherShopSnapshot": {
+    "productCode": "145009371",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009371",
+    "capturedAt": "2026-12-20T04:31:50.037Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/通常",
+        "price": 680
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 700
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 800
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "新品未開封",
+        "price": 4700
+      }
+    ],
+    "path": "data/other-shops/145009371.json"
+  }
+}

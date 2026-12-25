@@ -1,0 +1,143 @@
+{
+  "product": {
+    "id": 165841,
+    "title": "監獄カントリークラブ[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004907",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004907.jpg",
+    "manufacturer": "ドールハウス",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004907001",
+      "メーカー": "ドールハウス",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "17000",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 14400,
+    "latestRegularSalePrice": 17000,
+    "latestBuyPrice": 8600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:45:07.395Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:45:06.215Z"
+  },
+  "histories": [
+    {
+      "id": 165855,
+      "productId": 165841,
+      "salePrice": 14400,
+      "regularSalePrice": 17000,
+      "buyPrice": 8600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:45:06.215Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499858,
+      "productId": 165841,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 17000,
+      "checkedAt": "2026-12-20T05:45:07.000Z"
+    },
+    {
+      "id": 499857,
+      "productId": 165841,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 14400,
+      "checkedAt": "2026-12-20T05:45:07.000Z"
+    },
+    {
+      "id": 499856,
+      "productId": 165841,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 9000,
+      "checkedAt": "2026-12-20T05:45:07.000Z"
+    },
+    {
+      "id": 499855,
+      "productId": 165841,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ディスクA+B＋説明書のみ",
+      "price": 1830,
+      "checkedAt": "2026-12-20T05:45:07.000Z"
+    },
+    {
+      "id": 499854,
+      "productId": 165841,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ディスクA+B＋説明書のみ",
+      "price": 1830,
+      "checkedAt": "2026-12-20T05:45:07.000Z"
+    },
+    {
+      "id": 499853,
+      "productId": 165841,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ランクB",
+      "price": 9000,
+      "checkedAt": "2026-12-20T05:45:07.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "監獄カントリークラブ[3.5インチ版]",
+    "manufacturer": "ドールハウス",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004907",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004907",
+    "capturedAt": "2026-12-20T05:45:06.215Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ディスクA+B＋説明書のみ",
+        "price": 1830
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB",
+        "price": 9000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 14400
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 17000
+      }
+    ],
+    "path": "data/other-shops/155004907.json"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "product": {
+    "id": 155990,
+    "title": "初音のないしょ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145000571",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145000571.jpg",
+    "manufacturer": "Leaf",
+    "releaseDate": "1997-11-28",
+    "listPrice": 2750,
+    "modelNumber": null,
+    "janCode": "4996802971111",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145000571001",
+      "メーカー": "Leaf",
+      "発売日": "1997/11/28",
+      "定価": "2,750円",
+      "原画": "水無月徹",
+      "シナリオ": "高橋龍也",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4996802971111"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 750,
+    "latestRegularSalePrice": 750,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:18:13.974Z"
+  },
+  "histories": [
+    {
+      "id": 156004,
+      "productId": 155990,
+      "salePrice": 750,
+      "regularSalePrice": 750,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:18:13.974Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495260,
+      "productId": 155990,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T03:18:22.000Z"
+    },
+    {
+      "id": 495259,
+      "productId": 155990,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T03:18:22.000Z"
+    },
+    {
+      "id": 495258,
+      "productId": 155990,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 750,
+      "checkedAt": "2026-12-20T03:18:22.000Z"
+    },
+    {
+      "id": 495257,
+      "productId": 155990,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 411,
+      "checkedAt": "2026-12-20T03:18:22.000Z"
+    },
+    {
+      "id": 495256,
+      "productId": 155990,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 410,
+      "checkedAt": "2026-12-20T03:18:22.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "初音のないしょ",
+    "manufacturer": "Leaf",
+    "releaseDate": "1997-11-28",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 580,
+    "sourceTitle": "初音のないしょ!!",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145000571",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145000571",
+    "capturedAt": "2026-12-20T03:18:13.974Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 410
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 411
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 750
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145000571.json"
+  }
+}

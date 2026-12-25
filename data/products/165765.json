@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 165765,
+    "title": "GAOGAO! 3rd ワイルドフォース[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004680",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004680.jpg",
+    "manufacturer": "フォア・ナイン",
+    "releaseDate": null,
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004680001",
+      "メーカー": "フォア・ナイン",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "22800",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 19300,
+    "latestRegularSalePrice": 22800,
+    "latestBuyPrice": 10000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:44:15.379Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:44:14.507Z"
+  },
+  "histories": [
+    {
+      "id": 165779,
+      "productId": 165765,
+      "salePrice": 19300,
+      "regularSalePrice": 22800,
+      "buyPrice": 10000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:44:14.507Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499777,
+      "productId": 165765,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 22500,
+      "checkedAt": "2026-12-20T05:44:15.000Z"
+    },
+    {
+      "id": 499776,
+      "productId": 165765,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 19300,
+      "checkedAt": "2026-12-20T05:44:15.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "GAOGAO! 3rd ワイルドフォース[3.5インチ版]",
+    "manufacturer": "フォア・ナイン",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004680",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004680",
+    "capturedAt": "2026-12-20T05:44:14.507Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 19300
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 22500
+      }
+    ],
+    "path": "data/other-shops/155004680.json"
+  }
+}

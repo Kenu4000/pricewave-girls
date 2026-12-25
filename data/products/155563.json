@@ -1,0 +1,115 @@
+{
+  "product": {
+    "id": 155563,
+    "title": "夢幻泡影",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145000183",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145000183.jpg",
+    "manufacturer": "ALICESOFT",
+    "releaseDate": "1995-07-07",
+    "listPrice": 8250,
+    "modelNumber": "ALS-0013",
+    "janCode": "4988650600046",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145000183001",
+      "メーカー": "ALICESOFT",
+      "発売日": "1995/07/07",
+      "定価": "8,250円",
+      "型番": "ALS-0013",
+      "原画": "YUKIMI",
+      "シナリオ": "とり",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4988650600046"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 350,
+    "latestRegularSalePrice": 350,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:51:30.506Z"
+  },
+  "histories": [
+    {
+      "id": 155577,
+      "productId": 155563,
+      "salePrice": 350,
+      "regularSalePrice": 350,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:51:30.506Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494966,
+      "productId": 155563,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T02:51:44.000Z"
+    },
+    {
+      "id": 494965,
+      "productId": 155563,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 511,
+      "checkedAt": "2026-12-20T02:51:44.000Z"
+    },
+    {
+      "id": 494964,
+      "productId": 155563,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 350,
+      "checkedAt": "2026-12-20T02:51:44.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "夢幻泡影",
+    "manufacturer": "ALICESOFT",
+    "releaseDate": "1995-07-07",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1245,
+    "sourceTitle": "夢幻泡影",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145000183",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145000183",
+    "capturedAt": "2026-12-20T02:51:30.506Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 350
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 511
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145000183.json"
+  }
+}

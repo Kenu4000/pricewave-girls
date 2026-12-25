@@ -1,0 +1,95 @@
+{
+  "product": {
+    "id": 164582,
+    "title": "おいしい魔法のとなえかた。[体験版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145041287",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145041287.jpg",
+    "manufacturer": "C：drive.",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145041287001",
+      "メーカー": "C：drive.",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 260,
+    "latestRegularSalePrice": 260,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:31:23.353Z"
+  },
+  "histories": [
+    {
+      "id": 164596,
+      "productId": 164582,
+      "salePrice": 260,
+      "regularSalePrice": 260,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:31:23.353Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499389,
+      "productId": 164582,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 260,
+      "checkedAt": "2026-12-20T05:31:24.000Z"
+    },
+    {
+      "id": 499388,
+      "productId": 164582,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ディスクのみになります。",
+      "price": 250,
+      "checkedAt": "2026-12-20T05:31:24.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "おいしい魔法のとなえかた。[体験版]",
+    "manufacturer": "C：drive.",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145041287",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145041287",
+    "capturedAt": "2026-12-20T05:31:23.353Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ディスクのみになります。",
+        "price": 250
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 260
+      }
+    ],
+    "path": "data/other-shops/145041287.json"
+  }
+}

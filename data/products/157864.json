@@ -1,0 +1,114 @@
+{
+  "product": {
+    "id": 157864,
+    "title": "よくできました。",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145005725",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145005725.jpg",
+    "manufacturer": null,
+    "releaseDate": "2001-11-02",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4543586000058",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145005725001",
+      "発売日": "2001/11/02",
+      "定価": "9,680円",
+      "原画": "斎藤なつき",
+      "シナリオ": "島村ひろし",
+      "声優": "AKIRA\n飯田空\nおぼれ谷リアス",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4543586000058"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1050,
+    "latestRegularSalePrice": 1050,
+    "latestBuyPrice": 400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:13:27.035Z"
+  },
+  "histories": [
+    {
+      "id": 157878,
+      "productId": 157864,
+      "salePrice": 1050,
+      "regularSalePrice": 1050,
+      "buyPrice": 400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:13:27.035Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496109,
+      "productId": 157864,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/未開封品",
+      "price": 1480,
+      "checkedAt": "2026-12-20T04:13:42.000Z"
+    },
+    {
+      "id": 496108,
+      "productId": 157864,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1050,
+      "checkedAt": "2026-12-20T04:13:42.000Z"
+    },
+    {
+      "id": 496107,
+      "productId": 157864,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:13:42.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "よくできました。",
+    "manufacturer": null,
+    "releaseDate": "2001-11-02",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1723,
+    "sourceTitle": "よくできました。",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145005725",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145005725",
+    "capturedAt": "2026-12-20T04:13:27.035Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1050
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/未開封品",
+        "price": 1480
+      }
+    ],
+    "path": "data/other-shops/145005725.json"
+  }
+}

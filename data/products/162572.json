@@ -1,0 +1,100 @@
+{
+  "product": {
+    "id": 162572,
+    "title": "きみはぐ (OPマキシシングル + 体験版)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145019189",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145019189.jpg",
+    "manufacturer": "フロントウイング",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145019189001",
+      "メーカー": "フロントウイング",
+      "原画": "INO",
+      "シナリオ": "ヤマグチノボル",
+      "アーティスト": "MOSAIC.WAV",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "OS": "AIC.WAV",
+      "__pricewaveRegularSalePrice": "300",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 270,
+    "latestRegularSalePrice": 300,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:09:24.103Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:09:23.102Z"
+  },
+  "histories": [
+    {
+      "id": 162586,
+      "productId": 162572,
+      "salePrice": 270,
+      "regularSalePrice": 300,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:09:23.102Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498815,
+      "productId": 162572,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:09:24.000Z"
+    },
+    {
+      "id": 498814,
+      "productId": 162572,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 270,
+      "checkedAt": "2026-12-20T05:09:24.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "きみはぐ (OPマキシシングル + 体験版)",
+    "manufacturer": "フロントウイング",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145019189",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145019189",
+    "capturedAt": "2026-12-20T05:09:23.102Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 270
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145019189.json"
+  }
+}

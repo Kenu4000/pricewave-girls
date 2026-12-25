@@ -1,0 +1,99 @@
+{
+  "product": {
+    "id": 159469,
+    "title": "PIZZICATO POLKA -彗星幻夜- ピチカートポルカプロモーションCD",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145016023",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145016023.jpg",
+    "manufacturer": "ぱじゃまソフト",
+    "releaseDate": "2003-12-12",
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145016023001",
+      "メーカー": "ぱじゃまソフト",
+      "発売日": "2003/12/12",
+      "原画": "娘太丸",
+      "シナリオ": "こいずみわたる",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "300",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 290,
+    "latestRegularSalePrice": 300,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:35:02.572Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:35:02.050Z"
+  },
+  "histories": [
+    {
+      "id": 159483,
+      "productId": 159469,
+      "salePrice": 290,
+      "regularSalePrice": 300,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:35:02.050Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497067,
+      "productId": 159469,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:35:02.000Z"
+    },
+    {
+      "id": 497066,
+      "productId": 159469,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 290,
+      "checkedAt": "2026-12-20T04:35:02.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "PIZZICATO POLKA -彗星幻夜- ピチカートポルカプロモーションCD",
+    "manufacturer": "ぱじゃまソフト",
+    "releaseDate": "2003-12-12",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145016023",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145016023",
+    "capturedAt": "2026-12-20T04:35:02.050Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 290
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145016023.json"
+  }
+}

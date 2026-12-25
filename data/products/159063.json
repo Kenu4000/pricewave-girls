@@ -1,0 +1,102 @@
+{
+  "product": {
+    "id": 159063,
+    "title": "CANDY TOYS",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009092",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009092.jpg",
+    "manufacturer": "ジャニス",
+    "releaseDate": "2003-06-06",
+    "listPrice": 9680,
+    "modelNumber": "JJN-027",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009092001",
+      "メーカー": "ジャニス",
+      "発売日": "2003/06/06",
+      "定価": "9,680円",
+      "型番": "JJN-027",
+      "原画": "上杉涼",
+      "シナリオ": "嘘屋佐々木酒人",
+      "声優": "萌木唯\n日向裕羅\n北都南",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "1380",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1300,
+    "latestRegularSalePrice": 1380,
+    "latestBuyPrice": 600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:30:29.375Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:30:28.644Z"
+  },
+  "histories": [
+    {
+      "id": 159077,
+      "productId": 159063,
+      "salePrice": 1300,
+      "regularSalePrice": 1380,
+      "buyPrice": 600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:30:28.644Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496764,
+      "productId": 159063,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1300,
+      "checkedAt": "2026-12-20T04:30:29.000Z"
+    },
+    {
+      "id": 496763,
+      "productId": 159063,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1180,
+      "checkedAt": "2026-12-20T04:30:29.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "CANDY TOYS",
+    "manufacturer": "ジャニス",
+    "releaseDate": "2003-06-06",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2789,
+    "sourceTitle": "CANDY TOYS",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145009092",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009092",
+    "capturedAt": "2026-12-20T04:30:28.644Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1180
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1300
+      }
+    ],
+    "path": "data/other-shops/145009092.json"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "product": {
+    "id": 156960,
+    "title": "家元",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145003259",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145003259.jpg",
+    "manufacturer": "ZERO",
+    "releaseDate": "2000-02-04",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4933032001539",
+    "category": "アダルト Windows Windows 2000",
+    "details": {
+      "管理番号": "145003259",
+      "メーカー": "ZERO",
+      "発売日": "2000/02/04",
+      "定価": "9,680円",
+      "原画": "とよますたかひろ",
+      "声優": "佐伯ゆりこ\n菊池いほり\nあさり☆\n佐々木あかり\n涼森ちさと\n天天",
+      "カテゴリ": "アダルト Windows Windows 2000",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4933032001539"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 2300,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:39:18.478Z"
+  },
+  "histories": [
+    {
+      "id": 156974,
+      "productId": 156960,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 2300,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:39:18.478Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "家元",
+    "manufacturer": "ZERO",
+    "releaseDate": "2000-02-04",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 40,
+    "sourceTitle": "家元",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ003876.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=vsat_0061/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/40.json",
+  "otherShopSnapshot": null
+}

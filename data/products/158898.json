@@ -1,0 +1,142 @@
+{
+  "product": {
+    "id": 158898,
+    "title": "楽園行",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145008527",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145008527.jpg",
+    "manufacturer": "Alice Blue",
+    "releaseDate": "2003-03-07",
+    "listPrice": 3080,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145008527001",
+      "メーカー": "Alice Blue",
+      "発売日": "2003/03/07",
+      "定価": "3,080円",
+      "原画": "スズケン",
+      "シナリオ": "トム",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "8650",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 8200,
+    "latestRegularSalePrice": 8650,
+    "latestBuyPrice": 4700,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:28:38.310Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:28:37.449Z"
+  },
+  "histories": [
+    {
+      "id": 158912,
+      "productId": 158898,
+      "salePrice": 8200,
+      "regularSalePrice": 8650,
+      "buyPrice": 4700,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:28:37.449Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496669,
+      "productId": 158898,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外箱難有",
+      "price": 11800,
+      "checkedAt": "2026-12-20T04:28:38.000Z"
+    },
+    {
+      "id": 496668,
+      "productId": 158898,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 10000,
+      "checkedAt": "2026-12-20T04:28:38.000Z"
+    },
+    {
+      "id": 496667,
+      "productId": 158898,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 9011,
+      "checkedAt": "2026-12-20T04:28:38.000Z"
+    },
+    {
+      "id": 496666,
+      "productId": 158898,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 8711,
+      "checkedAt": "2026-12-20T04:28:38.000Z"
+    },
+    {
+      "id": 496665,
+      "productId": 158898,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 8200,
+      "checkedAt": "2026-12-20T04:28:38.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "楽園行",
+    "manufacturer": "Alice Blue",
+    "releaseDate": "2003-03-07",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2617,
+    "sourceTitle": "楽園行",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145008527",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145008527",
+    "capturedAt": "2026-12-20T04:28:37.449Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 8200
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 8711
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 9011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 10000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外箱難有",
+        "price": 11800
+      }
+    ],
+    "path": "data/other-shops/145008527.json"
+  }
+}

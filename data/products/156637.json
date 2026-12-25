@@ -1,0 +1,100 @@
+{
+  "product": {
+    "id": 156637,
+    "title": "メイド狩り[初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145002470",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145002470.jpg",
+    "manufacturer": "エボリューション",
+    "releaseDate": "1999-06-25",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145002470001",
+      "メーカー": "エボリューション",
+      "発売日": "1999/06/25",
+      "定価": "9,680円",
+      "原画": "村上水軍",
+      "シナリオ": "林保成",
+      "声優": "クンクン\n比未子\n菊池いほり\nもっち",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 600,
+    "latestRegularSalePrice": 600,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:32:01.365Z"
+  },
+  "histories": [
+    {
+      "id": 156651,
+      "productId": 156637,
+      "salePrice": 600,
+      "regularSalePrice": 600,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:32:01.365Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495580,
+      "productId": 156637,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T03:32:03.000Z"
+    },
+    {
+      "id": 495579,
+      "productId": 156637,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 600,
+      "checkedAt": "2026-12-20T03:32:03.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "メイド狩り[初回版]",
+    "manufacturer": "エボリューション",
+    "releaseDate": "1999-06-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145002470",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145002470",
+    "capturedAt": "2026-12-20T03:32:01.365Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 600
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145002470.json"
+  }
+}

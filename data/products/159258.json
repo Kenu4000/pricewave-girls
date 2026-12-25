@@ -1,0 +1,137 @@
+{
+  "product": {
+    "id": 159258,
+    "title": "ぷにつま ～奥さんはあなた色～ [初回特典版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009641",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009641.jpg",
+    "manufacturer": "プチパジャマ",
+    "releaseDate": "2003-08-29",
+    "listPrice": 4378,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009641001",
+      "メーカー": "プチパジャマ",
+      "発売日": "2003/08/29",
+      "定価": "4,378円",
+      "原画": "東雲一彦",
+      "シナリオ": "鏡裕之(和泉時彦)",
+      "声優": "北都南\n本山美奈",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 980,
+    "latestRegularSalePrice": 980,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:32:40.128Z"
+  },
+  "histories": [
+    {
+      "id": 159272,
+      "productId": 159258,
+      "salePrice": 980,
+      "regularSalePrice": 980,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:32:40.128Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496896,
+      "productId": 159258,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古通常",
+      "price": 1100,
+      "checkedAt": "2026-12-20T04:32:41.000Z"
+    },
+    {
+      "id": 496895,
+      "productId": 159258,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 980,
+      "checkedAt": "2026-12-20T04:32:41.000Z"
+    },
+    {
+      "id": 496894,
+      "productId": 159258,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 711,
+      "checkedAt": "2026-12-20T04:32:41.000Z"
+    },
+    {
+      "id": 496893,
+      "productId": 159258,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 490,
+      "checkedAt": "2026-12-20T04:32:41.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ぷにつま ～奥さんはあなた色～ [初回特典版]",
+    "manufacturer": "プチパジャマ",
+    "releaseDate": "2003-08-29",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2940,
+    "sourceTitle": "ぷにつま ～奥さんはあなた色～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ004821.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=ggs_0344/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2940.json",
+  "otherShopSnapshot": {
+    "productCode": "145009641",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009641",
+    "capturedAt": "2026-12-20T04:32:40.128Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 490
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 711
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 980
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古通常",
+        "price": 1100
+      }
+    ],
+    "path": "data/other-shops/145009641.json"
+  }
+}

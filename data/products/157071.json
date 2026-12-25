@@ -1,0 +1,114 @@
+{
+  "product": {
+    "id": 157071,
+    "title": "NIE3 (贄3)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145003695",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145003695.jpg",
+    "manufacturer": null,
+    "releaseDate": "2000-06-23",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4932961100399",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145003695001",
+      "発売日": "2000/06/23",
+      "定価": "9,680円",
+      "原画": "岬ゆきひろ",
+      "シナリオ": "烏丸りあ",
+      "声優": "氷山瑠果\n稲葉みこ\n葉崎みなと",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4932961100399"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 9900,
+    "latestRegularSalePrice": 9900,
+    "latestBuyPrice": 5600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:46:23.605Z"
+  },
+  "histories": [
+    {
+      "id": 157085,
+      "productId": 157071,
+      "salePrice": 9900,
+      "regularSalePrice": 9900,
+      "buyPrice": 5600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:46:23.605Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495708,
+      "productId": 157071,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 9900,
+      "checkedAt": "2026-12-20T03:46:37.000Z"
+    },
+    {
+      "id": 495707,
+      "productId": 157071,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・ジャケット・ケース不備（大）",
+      "price": 7800,
+      "checkedAt": "2026-12-20T03:46:37.000Z"
+    },
+    {
+      "id": 495706,
+      "productId": 157071,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ディスクのみ",
+      "price": 2400,
+      "checkedAt": "2026-12-20T03:46:37.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "NIE3 (贄3)",
+    "manufacturer": null,
+    "releaseDate": "2000-06-23",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145003695",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145003695",
+    "capturedAt": "2026-12-20T03:46:23.605Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ディスクのみ",
+        "price": 2400
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・ジャケット・ケース不備（大）",
+        "price": 7800
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 9900
+      }
+    ],
+    "path": "data/other-shops/145003695.json"
+  }
+}

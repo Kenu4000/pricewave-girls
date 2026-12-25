@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 168172,
+    "title": "涼風のメルト WEB体験版-1",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145027048",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145027048.jpg",
+    "manufacturer": "Whirlpool",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "WP-106T",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145027048001",
+      "メーカー": "Whirlpool",
+      "型番": "WP-106T",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 260,
+    "latestRegularSalePrice": 260,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T11:47:08.264Z"
+  },
+  "histories": [
+    {
+      "id": 168186,
+      "productId": 168172,
+      "salePrice": 260,
+      "regularSalePrice": 260,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T11:47:08.264Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 500056,
+      "productId": 168172,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 260,
+      "checkedAt": "2026-12-20T11:47:08.000Z"
+    },
+    {
+      "id": 500055,
+      "productId": 168172,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 249,
+      "checkedAt": "2026-12-20T11:47:08.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "涼風のメルト WEB体験版-1",
+    "manufacturer": "Whirlpool",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145027048",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145027048",
+    "capturedAt": "2026-12-20T11:47:08.264Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 249
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 260
+      }
+    ],
+    "path": "data/other-shops/145027048.json"
+  }
+}

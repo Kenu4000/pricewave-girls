@@ -1,0 +1,98 @@
+{
+  "product": {
+    "id": 159454,
+    "title": "デミっ娘MUSIC STORY",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145010792",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145010792.jpg",
+    "manufacturer": null,
+    "releaseDate": "2003-12-17",
+    "listPrice": 3080,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145010792001",
+      "発売日": "2003/12/17",
+      "定価": "3,080円",
+      "原画": "神奈月昇",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveRegularSalePrice": "480",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 460,
+    "latestRegularSalePrice": 480,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:34:53.097Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:34:52.242Z"
+  },
+  "histories": [
+    {
+      "id": 159468,
+      "productId": 159454,
+      "salePrice": 460,
+      "regularSalePrice": 480,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:34:52.242Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497060,
+      "productId": 159454,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム・ディスクのみ",
+      "price": 1111,
+      "checkedAt": "2026-12-20T04:34:53.000Z"
+    },
+    {
+      "id": 497059,
+      "productId": 159454,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 460,
+      "checkedAt": "2026-12-20T04:34:53.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "デミっ娘MUSIC STORY",
+    "manufacturer": null,
+    "releaseDate": "2003-12-17",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145010792",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145010792",
+    "capturedAt": "2026-12-20T04:34:52.242Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 460
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム・ディスクのみ",
+        "price": 1111
+      }
+    ],
+    "path": "data/other-shops/145010792.json"
+  }
+}

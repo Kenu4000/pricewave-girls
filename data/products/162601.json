@@ -1,0 +1,115 @@
+{
+  "product": {
+    "id": 162601,
+    "title": "冷徹冷静しかして×××!! 予約当選ディスク",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145019562",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145019562.jpg",
+    "manufacturer": "Chien(シアン)",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "CHXXX-0802S",
+    "janCode": null,
+    "category": "アダルト Windows Windows Vista",
+    "details": {
+      "管理番号": "中古 ：145019562001",
+      "メーカー": "Chien(シアン)",
+      "型番": "CHXXX-0802S",
+      "原画": "柳木悠一郎\n甲斐",
+      "シナリオ": "神無月如月",
+      "アーティスト": "真理絵",
+      "声優": "松田理沙\n一色ヒカル",
+      "カテゴリ": "アダルト Windows Windows Vista",
+      "__pricewaveRegularSalePrice": "300",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 290,
+    "latestRegularSalePrice": 300,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:09:43.841Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:09:43.137Z"
+  },
+  "histories": [
+    {
+      "id": 162615,
+      "productId": 162601,
+      "salePrice": 290,
+      "regularSalePrice": 300,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:09:43.137Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498827,
+      "productId": 162601,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:09:43.000Z"
+    },
+    {
+      "id": 498826,
+      "productId": 162601,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:09:43.000Z"
+    },
+    {
+      "id": 498825,
+      "productId": 162601,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 290,
+      "checkedAt": "2026-12-20T05:09:43.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "冷徹冷静しかして×××!! 予約当選ディスク",
+    "manufacturer": "Chien(シアン)",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145019562",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145019562",
+    "capturedAt": "2026-12-20T05:09:43.137Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 290
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145019562.json"
+  }
+}

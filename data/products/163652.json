@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 163652,
+    "title": "Nonfiction -題名のないラブストーリー-[Demo Disc]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145028781",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145028781.jpg",
+    "manufacturer": "Ripe",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "TDE-2470",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145028781001",
+      "メーカー": "Ripe",
+      "型番": "TDE-2470",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "300",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 290,
+    "latestRegularSalePrice": 300,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:21:13.922Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:21:13.046Z"
+  },
+  "histories": [
+    {
+      "id": 163666,
+      "productId": 163652,
+      "salePrice": 290,
+      "regularSalePrice": 300,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:21:13.046Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499097,
+      "productId": 163652,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古未開封品です。シュリンク袋のスレはご容赦下さい 。",
+      "price": 500,
+      "checkedAt": "2026-12-20T05:21:13.000Z"
+    },
+    {
+      "id": 499096,
+      "productId": 163652,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 290,
+      "checkedAt": "2026-12-20T05:21:13.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Nonfiction -題名のないラブストーリー-[Demo Disc]",
+    "manufacturer": "Ripe",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145028781",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145028781",
+    "capturedAt": "2026-12-20T05:21:13.046Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 290
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古未開封品です。シュリンク袋のスレはご容赦下さい 。",
+        "price": 500
+      }
+    ],
+    "path": "data/other-shops/145028781.json"
+  }
+}

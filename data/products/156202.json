@@ -1,0 +1,99 @@
+{
+  "product": {
+    "id": 156202,
+    "title": "恋のフローティングマイン 通常版",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145000982",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145000982.jpg",
+    "manufacturer": null,
+    "releaseDate": "1998-06-05",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4988672107240",
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "145000982",
+      "発売日": "1998/06/05",
+      "定価": "8,580円",
+      "原画": "風上旬",
+      "シナリオ": "hachibei",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4988672107240"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": null,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:23:22.688Z"
+  },
+  "histories": [
+    {
+      "id": 156216,
+      "productId": 156202,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": null,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:23:22.688Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495361,
+      "productId": 156202,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古 使用感あり",
+      "price": 280,
+      "checkedAt": "2026-12-20T03:23:35.000Z"
+    },
+    {
+      "id": 495360,
+      "productId": 156202,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古 ディスクのみ。ジャケット無し。",
+      "price": 280,
+      "checkedAt": "2026-12-20T03:23:35.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "恋のフローティングマイン 通常版",
+    "manufacturer": null,
+    "releaseDate": "1998-06-05",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145000982",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145000982",
+    "capturedAt": "2026-12-20T03:23:22.688Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古 ディスクのみ。ジャケット無し。",
+        "price": 280
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古 使用感あり",
+        "price": 280
+      }
+    ],
+    "path": "data/other-shops/145000982.json"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "product": {
+    "id": 159031,
+    "title": "淫内感染～終らぬ宴のナースコール～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145008998",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145008998.jpg",
+    "manufacturer": null,
+    "releaseDate": "2003-04-25",
+    "listPrice": 9680,
+    "modelNumber": "ZYX-00351",
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145008998001",
+      "発売日": "2003/04/25",
+      "定価": "9,680円",
+      "型番": "ZYX-00351",
+      "原画": "むとうけいじ",
+      "声優": "菱勝\n西田こむぎ\n一色ヒカル\n野神奈々\n岬友美\n島香麗子\n瀬野恭司\n安雲美代\nMIWAKO\n川村みどり\n矢沢泉\n反町那奈\n原由菓\n葉月ミカ",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveRegularSalePrice": "750",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 700,
+    "latestRegularSalePrice": 750,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:30:09.514Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:30:08.180Z"
+  },
+  "histories": [
+    {
+      "id": 159045,
+      "productId": 159031,
+      "salePrice": 700,
+      "regularSalePrice": 750,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:30:08.180Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496735,
+      "productId": 159031,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム・ディスクのみ",
+      "price": 1100,
+      "checkedAt": "2026-12-20T04:30:09.000Z"
+    },
+    {
+      "id": 496734,
+      "productId": 159031,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:30:09.000Z"
+    },
+    {
+      "id": 496733,
+      "productId": 159031,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 700,
+      "checkedAt": "2026-12-20T04:30:09.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "淫内感染～終らぬ宴のナースコール～",
+    "manufacturer": null,
+    "releaseDate": "2003-04-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145008998",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145008998",
+    "capturedAt": "2026-12-20T04:30:08.180Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 700
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム・ディスクのみ",
+        "price": 1100
+      }
+    ],
+    "path": "data/other-shops/145008998.json"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "product": {
+    "id": 160607,
+    "title": "LOVE☆でゅーす!～姉×お嬢様の誘惑テニス合宿～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145013561",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145013561.jpg",
+    "manufacturer": "リリス",
+    "releaseDate": "2005-09-30",
+    "listPrice": 2200,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145013561001",
+      "メーカー": "リリス",
+      "発売日": "2005/09/30",
+      "定価": "2,200円",
+      "原画": "茶臼",
+      "シナリオ": "栗栖",
+      "声優": "渋谷ひめ\n紫苑みやび\n榎津まお",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 650,
+    "latestRegularSalePrice": 650,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:47:47.655Z"
+  },
+  "histories": [
+    {
+      "id": 160621,
+      "productId": 160607,
+      "salePrice": 650,
+      "regularSalePrice": 650,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:47:47.655Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497922,
+      "productId": 160607,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（ゲームディスクのみ）",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:47:48.000Z"
+    },
+    {
+      "id": 497921,
+      "productId": 160607,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:47:48.000Z"
+    },
+    {
+      "id": 497920,
+      "productId": 160607,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 650,
+      "checkedAt": "2026-12-20T04:47:48.000Z"
+    },
+    {
+      "id": 497919,
+      "productId": 160607,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古汚れ等イタミ有り（併売品等理由で品切れの場合あり）",
+      "price": 135,
+      "checkedAt": "2026-12-20T04:47:48.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "LOVE☆でゅーす!～姉×お嬢様の誘惑テニス合宿～",
+    "manufacturer": "リリス",
+    "releaseDate": "2005-09-30",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145013561",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145013561",
+    "capturedAt": "2026-12-20T04:47:47.655Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古汚れ等イタミ有り（併売品等理由で品切れの場合あり）",
+        "price": 135
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 650
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（ゲームディスクのみ）",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145013561.json"
+  }
+}

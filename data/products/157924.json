@@ -1,0 +1,110 @@
+{
+  "product": {
+    "id": 157924,
+    "title": "TWILIGHT DUAL [初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145005894",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145005894.jpg",
+    "manufacturer": null,
+    "releaseDate": "2001-12-28",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4935066300497",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145005894001",
+      "発売日": "2001/12/28",
+      "定価": "9,680円",
+      "原画": "スミスミ",
+      "声優": "比未子\n天天\n紬叶慧",
+      "シナリオ": "ぷろれた☆りあ\n高橋直樹\nヒロカン",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "800",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4935066300497"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 750,
+    "latestRegularSalePrice": 800,
+    "latestBuyPrice": 300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:15:12.563Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:14:58.344Z"
+  },
+  "histories": [
+    {
+      "id": 157938,
+      "productId": 157924,
+      "salePrice": 750,
+      "regularSalePrice": 800,
+      "buyPrice": 300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:14:58.344Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496157,
+      "productId": 157924,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（ゲームディスクのみ）",
+      "price": 1050,
+      "checkedAt": "2026-12-20T04:15:12.000Z"
+    },
+    {
+      "id": 496156,
+      "productId": 157924,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 750,
+      "checkedAt": "2026-12-20T04:15:12.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "TWILIGHT DUAL [初回版]",
+    "manufacturer": null,
+    "releaseDate": "2001-12-28",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1813,
+    "sourceTitle": "TWILIGHT DUAL",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ003565.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=ggs_0201/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/1813.json",
+  "otherShopSnapshot": {
+    "productCode": "145005894",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145005894",
+    "capturedAt": "2026-12-20T04:14:58.344Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 750
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（ゲームディスクのみ）",
+        "price": 1050
+      }
+    ],
+    "path": "data/other-shops/145005894.json"
+  }
+}

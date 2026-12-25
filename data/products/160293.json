@@ -1,0 +1,115 @@
+{
+  "product": {
+    "id": 160293,
+    "title": "ニイハオ! 称好",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012555",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012555.jpg",
+    "manufacturer": "CURIOUS",
+    "releaseDate": "2005-02-11",
+    "listPrice": 8580,
+    "modelNumber": "PIX-007P",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012555001",
+      "メーカー": "CURIOUS",
+      "発売日": "2005/02/11",
+      "定価": "8,580円",
+      "型番": "PIX-007P",
+      "原画": "此花",
+      "シナリオ": "十和期翔\n吹田太郎",
+      "声優": "谷俊介\n金田まひる\n児玉さとみ\nこのかなみ\nKOHIRO",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3250,
+    "latestRegularSalePrice": 3250,
+    "latestBuyPrice": 1900,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:44:09.790Z"
+  },
+  "histories": [
+    {
+      "id": 160307,
+      "productId": 160293,
+      "salePrice": 3250,
+      "regularSalePrice": 3250,
+      "buyPrice": 1900,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:44:09.790Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497585,
+      "productId": 160293,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3250,
+      "checkedAt": "2026-12-20T04:44:10.000Z"
+    },
+    {
+      "id": 497584,
+      "productId": 160293,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3011,
+      "checkedAt": "2026-12-20T04:44:10.000Z"
+    },
+    {
+      "id": 497583,
+      "productId": 160293,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3000,
+      "checkedAt": "2026-12-20T04:44:10.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ニイハオ! 称好",
+    "manufacturer": "CURIOUS",
+    "releaseDate": "2005-02-11",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 4439,
+    "sourceTitle": "ニイハオ! 称好",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012555",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012555",
+    "capturedAt": "2026-12-20T04:44:09.790Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3250
+      }
+    ],
+    "path": "data/other-shops/145012555.json"
+  }
+}

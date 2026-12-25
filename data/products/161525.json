@@ -1,0 +1,66 @@
+{
+  "product": {
+    "id": 161525,
+    "title": "イフ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/127000219",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/127000219.jpg",
+    "manufacturer": "アクティブ",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト FM-TOWNS",
+    "details": {
+      "管理番号": "127000219",
+      "メーカー": "アクティブ",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト FM-TOWNS",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 1400,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:57:58.089Z"
+  },
+  "histories": [
+    {
+      "id": 161539,
+      "productId": 161525,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 1400,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:57:58.089Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "イフ",
+    "manufacturer": "アクティブ",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "127000219",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/127000219",
+    "capturedAt": "2026-12-20T04:57:58.089Z",
+    "items": [],
+    "path": "data/other-shops/127000219.json"
+  }
+}

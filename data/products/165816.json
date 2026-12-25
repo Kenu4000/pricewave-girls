@@ -1,0 +1,71 @@
+{
+  "product": {
+    "id": 165816,
+    "title": "チェリーマドレット",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004884",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004884.jpg",
+    "manufacturer": "ユーコム",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004884001",
+      "メーカー": "ユーコム",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "3000",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2550,
+    "latestRegularSalePrice": 3000,
+    "latestBuyPrice": 1400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:44:55.588Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:44:55.152Z"
+  },
+  "histories": [
+    {
+      "id": 165830,
+      "productId": 165816,
+      "salePrice": 2550,
+      "regularSalePrice": 3000,
+      "buyPrice": 1400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:44:55.152Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499829,
+      "productId": 165816,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ランクB",
+      "price": 880,
+      "checkedAt": "2026-12-20T05:44:55.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "チェリーマドレット",
+    "manufacturer": "ユーコム",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": null
+}

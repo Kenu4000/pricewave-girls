@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 158116,
+    "title": "黒魔法少女サディステック妖子",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145005925",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145005925.jpg",
+    "manufacturer": null,
+    "releaseDate": "2002-01-25",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4571101680027",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145005925001",
+      "発売日": "2002/01/25",
+      "定価": "9,680円",
+      "原画": "石原ますみ",
+      "シナリオ": "林保成",
+      "声優": "杏露花梨\n草柳順子\n西田こむぎ\n長崎みなみ\n鮎川ひなた\n伴風太",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "420",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4571101680027"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 380,
+    "latestRegularSalePrice": 420,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:19:45.917Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:19:36.061Z"
+  },
+  "histories": [
+    {
+      "id": 158130,
+      "productId": 158116,
+      "salePrice": 380,
+      "regularSalePrice": 420,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:19:36.061Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496188,
+      "productId": 158116,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:19:45.000Z"
+    },
+    {
+      "id": 496187,
+      "productId": 158116,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 380,
+      "checkedAt": "2026-12-20T04:19:45.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "黒魔法少女サディステック妖子",
+    "manufacturer": null,
+    "releaseDate": "2002-01-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145005925",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145005925",
+    "capturedAt": "2026-12-20T04:19:36.061Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 380
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145005925.json"
+  }
+}

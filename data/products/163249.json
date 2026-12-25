@@ -1,0 +1,111 @@
+{
+  "product": {
+    "id": 163249,
+    "title": "かしましコミュニケーション SPECIALDISC[予約特典]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145023564",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145023564.jpg",
+    "manufacturer": "AXL（アクセル）",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "AXL-0024",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145023564001",
+      "メーカー": "AXL（アクセル）",
+      "型番": "AXL-0024",
+      "原画": "瀬之本久史",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 260,
+    "latestRegularSalePrice": 260,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:16:40.500Z"
+  },
+  "histories": [
+    {
+      "id": 163263,
+      "productId": 163249,
+      "salePrice": 260,
+      "regularSalePrice": 260,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:16:40.500Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499007,
+      "productId": 163249,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 511,
+      "checkedAt": "2026-12-20T05:16:41.000Z"
+    },
+    {
+      "id": 499006,
+      "productId": 163249,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 260,
+      "checkedAt": "2026-12-20T05:16:41.000Z"
+    },
+    {
+      "id": 499005,
+      "productId": 163249,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 249,
+      "checkedAt": "2026-12-20T05:16:41.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "かしましコミュニケーション SPECIALDISC[予約特典]",
+    "manufacturer": "AXL（アクセル）",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145023564",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145023564",
+    "capturedAt": "2026-12-20T05:16:40.500Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 249
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 260
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 511
+      }
+    ],
+    "path": "data/other-shops/145023564.json"
+  }
+}

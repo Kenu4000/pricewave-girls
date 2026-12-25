@@ -1,0 +1,102 @@
+{
+  "product": {
+    "id": 159424,
+    "title": "LOVEパッケージ [一般流通版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145010083",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145010083.jpg",
+    "manufacturer": "林組",
+    "releaseDate": "2003-12-26",
+    "listPrice": 7480,
+    "modelNumber": "HG-006",
+    "janCode": null,
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145010083001",
+      "メーカー": "林組",
+      "発売日": "2003/12/26",
+      "定価": "7,480円",
+      "型番": "HG-006",
+      "原画": "大泉だいさく\n村上水軍",
+      "シナリオ": "剛田ピンキー\n林保成",
+      "声優": "坂本薫\n長崎みなみ\n吉川華生\n涼森ちさと\n御影なつき\n鮎川ひなた\n天天\n比未子\n歌織\n中瀬ひな\nルネッサンス山田",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "2600",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2350,
+    "latestRegularSalePrice": 2600,
+    "latestBuyPrice": 1300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:34:33.530Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:34:32.725Z"
+  },
+  "histories": [
+    {
+      "id": 159438,
+      "productId": 159424,
+      "salePrice": 2350,
+      "regularSalePrice": 2600,
+      "buyPrice": 1300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:34:32.725Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497038,
+      "productId": 159424,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2350,
+      "checkedAt": "2026-12-20T04:34:33.000Z"
+    },
+    {
+      "id": 497037,
+      "productId": 159424,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古（7日以内に発送可）（併売品等理由で品切れの場合あり）",
+      "price": 1675,
+      "checkedAt": "2026-12-20T04:34:33.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "LOVEパッケージ [一般流通版]",
+    "manufacturer": "林組",
+    "releaseDate": "2003-12-26",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145010083",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145010083",
+    "capturedAt": "2026-12-20T04:34:32.725Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古（7日以内に発送可）（併売品等理由で品切れの場合あり）",
+        "price": 1675
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2350
+      }
+    ],
+    "path": "data/other-shops/145010083.json"
+  }
+}

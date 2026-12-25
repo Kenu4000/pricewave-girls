@@ -1,0 +1,60 @@
+{
+  "product": {
+    "id": 161210,
+    "title": "越後屋",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/125000585",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/125000585.jpg",
+    "manufacturer": null,
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：125000585001",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "1350",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1170,
+    "latestRegularSalePrice": 1350,
+    "latestBuyPrice": 500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:54:32.448Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:54:32.220Z"
+  },
+  "histories": [
+    {
+      "id": 161224,
+      "productId": 161210,
+      "salePrice": 1170,
+      "regularSalePrice": 1350,
+      "buyPrice": 500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:54:32.220Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "越後屋",
+    "manufacturer": null,
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": null
+}

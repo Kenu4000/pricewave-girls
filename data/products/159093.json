@@ -1,0 +1,138 @@
+{
+  "product": {
+    "id": 159093,
+    "title": "夏神楽",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009160",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009160.jpg",
+    "manufacturer": "Studio",
+    "releaseDate": "2003-06-20",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009160001",
+      "メーカー": "Studio",
+      "発売日": "2003/06/20",
+      "定価": "9,680円",
+      "原画": "山本和枝",
+      "シナリオ": "寺岡健治",
+      "声優": "鉄仮面\nはるかめぐみ\n大波こなみ\n青山ゆかり\nダイナマイト亜美",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "650",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 580,
+    "latestRegularSalePrice": 650,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:30:50.221Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:30:49.275Z"
+  },
+  "histories": [
+    {
+      "id": 159107,
+      "productId": 159093,
+      "salePrice": 580,
+      "regularSalePrice": 650,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:30:49.275Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496780,
+      "productId": 159093,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:30:50.000Z"
+    },
+    {
+      "id": 496779,
+      "productId": 159093,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 580,
+      "checkedAt": "2026-12-20T04:30:50.000Z"
+    },
+    {
+      "id": 496778,
+      "productId": 159093,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古説明書欠け",
+      "price": 420,
+      "checkedAt": "2026-12-20T04:30:50.000Z"
+    },
+    {
+      "id": 496777,
+      "productId": 159093,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外箱日焼け・外箱難有",
+      "price": 380,
+      "checkedAt": "2026-12-20T04:30:50.000Z"
+    },
+    {
+      "id": 496776,
+      "productId": 159093,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 説明書欠け",
+      "price": 420,
+      "checkedAt": "2026-12-20T04:30:50.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "夏神楽",
+    "manufacturer": "Studio",
+    "releaseDate": "2003-06-20",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145009160",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009160",
+    "capturedAt": "2026-12-20T04:30:49.275Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外箱日焼け・外箱難有",
+        "price": 380
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古説明書欠け",
+        "price": 420
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 580
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145009160.json"
+  }
+}

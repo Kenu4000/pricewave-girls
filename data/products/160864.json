@@ -1,0 +1,140 @@
+{
+  "product": {
+    "id": 160864,
+    "title": "プリンセスうぃっちぃず 電撃姫ゴージャス初体験版 with SPECIAL DEMO MOVIES 2005(電撃姫2005年4月号付録)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145040153",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145040153.jpg",
+    "manufacturer": "ぱじゃまソフト",
+    "releaseDate": "2005-04-01",
+    "listPrice": null,
+    "modelNumber": "DENGEKIHIME04",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145040153001",
+      "メーカー": "ぱじゃまソフト",
+      "発売日": "2005/04/01",
+      "型番": "DENGEKIHIME04",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveRegularSalePrice": "410",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 370,
+    "latestRegularSalePrice": 410,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:50:36.362Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:50:35.307Z"
+  },
+  "histories": [
+    {
+      "id": 160878,
+      "productId": 160864,
+      "salePrice": 370,
+      "regularSalePrice": 410,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:50:35.307Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498077,
+      "productId": 160864,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:50:36.000Z"
+    },
+    {
+      "id": 498076,
+      "productId": 160864,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 370,
+      "checkedAt": "2026-12-20T04:50:36.000Z"
+    },
+    {
+      "id": 498075,
+      "productId": 160864,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古 未開封品。袋のスレ等はご容赦下さい。",
+      "price": 280,
+      "checkedAt": "2026-12-20T04:50:36.000Z"
+    },
+    {
+      "id": 498074,
+      "productId": 160864,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古品です。多少の事はご容赦下さい",
+      "price": 250,
+      "checkedAt": "2026-12-20T04:50:36.000Z"
+    },
+    {
+      "id": 498073,
+      "productId": 160864,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 249,
+      "checkedAt": "2026-12-20T04:50:36.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "プリンセスうぃっちぃず 電撃姫ゴージャス初体験版 with SPECIAL DEMO MOVIES 2005(電撃姫2005年4月号付録)",
+    "manufacturer": "ぱじゃまソフト",
+    "releaseDate": "2005-04-01",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145040153",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145040153",
+    "capturedAt": "2026-12-20T04:50:35.307Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 249
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古品です。多少の事はご容赦下さい",
+        "price": 250
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古 未開封品。袋のスレ等はご容赦下さい。",
+        "price": 280
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 370
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145040153.json"
+  }
+}

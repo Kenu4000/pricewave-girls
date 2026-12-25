@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 160504,
+    "title": "女系家族 ～淫謀～ [NEWパッケージ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145013186",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145013186.jpg",
+    "manufacturer": "シルキーズ",
+    "releaseDate": "2005-07-08",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145013186001",
+      "メーカー": "シルキーズ",
+      "発売日": "2005/07/08",
+      "定価": "9,680円",
+      "原画": "市川小紗",
+      "シナリオ": "畑中仁\n野西武之",
+      "声優": "風華\n海原エレナ\n三咲里奈\n風音\nみる",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "3400",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3250,
+    "latestRegularSalePrice": 3400,
+    "latestBuyPrice": 1600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:46:35.515Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:46:34.620Z"
+  },
+  "histories": [
+    {
+      "id": 160518,
+      "productId": 160504,
+      "salePrice": 3250,
+      "regularSalePrice": 3400,
+      "buyPrice": 1600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:46:34.620Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497799,
+      "productId": 160504,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4300,
+      "checkedAt": "2026-12-20T04:46:35.000Z"
+    },
+    {
+      "id": 497798,
+      "productId": 160504,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3250,
+      "checkedAt": "2026-12-20T04:46:35.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "女系家族 ～淫謀～ [NEWパッケージ版]",
+    "manufacturer": "シルキーズ",
+    "releaseDate": "2005-07-08",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145013186",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145013186",
+    "capturedAt": "2026-12-20T04:46:34.620Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3250
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4300
+      }
+    ],
+    "path": "data/other-shops/145013186.json"
+  }
+}

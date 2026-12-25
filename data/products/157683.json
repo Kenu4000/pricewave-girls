@@ -1,0 +1,102 @@
+{
+  "product": {
+    "id": 157683,
+    "title": "水夏～SUIKA～ [通常版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004935",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004935.jpg",
+    "manufacturer": null,
+    "releaseDate": "2001-08-03",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4540295000089",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145004935001",
+      "発売日": "2001/08/03",
+      "定価": "9,680円",
+      "原画": "つきなが\n七尾奈留\nいくたたかのん",
+      "シナリオ": "呉(呉一郎)\n御影",
+      "音楽": "猫野こめっと",
+      "声優": "草柳順子\n春野日和\n西田こむぎ\n歌織\n日向裕羅\n長崎みなみ\n鳥居花音\n北都南\n金田まひる",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "800",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4540295000089"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 700,
+    "latestRegularSalePrice": 800,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:09:06.631Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:08:53.877Z"
+  },
+  "histories": [
+    {
+      "id": 157697,
+      "productId": 157683,
+      "salePrice": 700,
+      "regularSalePrice": 800,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:08:53.877Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496002,
+      "productId": 157683,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 760,
+      "checkedAt": "2026-12-20T04:09:06.000Z"
+    },
+    {
+      "id": 496001,
+      "productId": 157683,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 700,
+      "checkedAt": "2026-12-20T04:09:06.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "水夏～SUIKA～ [通常版]",
+    "manufacturer": null,
+    "releaseDate": "2001-08-03",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145004935",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004935",
+    "capturedAt": "2026-12-20T04:08:53.877Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 700
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 760
+      }
+    ],
+    "path": "data/other-shops/145004935.json"
+  }
+}

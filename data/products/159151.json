@@ -1,0 +1,138 @@
+{
+  "product": {
+    "id": 159151,
+    "title": "恋する妹はせつなくてお兄ちゃんを想うとすぐHしちゃうの",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009299",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009299.jpg",
+    "manufacturer": "CAGE",
+    "releaseDate": "2003-07-25",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009299001",
+      "メーカー": "CAGE",
+      "発売日": "2003/07/25",
+      "定価": "9,680円",
+      "原画": "うろたん",
+      "シナリオ": "武藤礼恵",
+      "声優": "富永理恵\n清水香\n松井みどり",
+      "主題歌": "楓",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 700,
+    "latestRegularSalePrice": 700,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:31:29.828Z"
+  },
+  "histories": [
+    {
+      "id": 159165,
+      "productId": 159151,
+      "salePrice": 700,
+      "regularSalePrice": 700,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:31:29.828Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496834,
+      "productId": 159151,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:31:30.000Z"
+    },
+    {
+      "id": 496833,
+      "productId": 159151,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:31:30.000Z"
+    },
+    {
+      "id": 496832,
+      "productId": 159151,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古通常（店舗併売品のため品切れの場合あり）",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:31:30.000Z"
+    },
+    {
+      "id": 496831,
+      "productId": 159151,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 700,
+      "checkedAt": "2026-12-20T04:31:30.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "恋する妹はせつなくてお兄ちゃんを想うとすぐHしちゃうの",
+    "manufacturer": "CAGE",
+    "releaseDate": "2003-07-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2887,
+    "sourceTitle": "恋する妹はせつなくてお兄ちゃんを想うとすぐHしちゃうの",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ002867.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=dcraft_0016/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2887.json",
+  "otherShopSnapshot": {
+    "productCode": "145009299",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009299",
+    "capturedAt": "2026-12-20T04:31:29.828Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 700
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古通常（店舗併売品のため品切れの場合あり）",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145009299.json"
+  }
+}

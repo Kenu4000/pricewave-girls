@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 164539,
+    "title": "PUSH!! CD-ROM EXTRA 2003年10月号付録",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145040272",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145040272.jpg",
+    "manufacturer": "晋遊舎",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "PUSH-0310-B",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145040272001",
+      "メーカー": "晋遊舎",
+      "型番": "PUSH-0310-B",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 260,
+    "latestRegularSalePrice": 260,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:30:53.328Z"
+  },
+  "histories": [
+    {
+      "id": 164553,
+      "productId": 164539,
+      "salePrice": 260,
+      "regularSalePrice": 260,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:30:53.328Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499373,
+      "productId": 164539,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:30:54.000Z"
+    },
+    {
+      "id": 499372,
+      "productId": 164539,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 260,
+      "checkedAt": "2026-12-20T05:30:54.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "PUSH!! CD-ROM EXTRA 2003年10月号付録",
+    "manufacturer": "晋遊舎",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145040272",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145040272",
+    "capturedAt": "2026-12-20T05:30:53.328Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 260
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145040272.json"
+  }
+}

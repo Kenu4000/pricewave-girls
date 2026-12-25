@@ -1,0 +1,106 @@
+{
+  "product": {
+    "id": 159349,
+    "title": "プレゼンス -PRESENCE-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009851",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009851.jpg",
+    "manufacturer": "CLOCKUP",
+    "releaseDate": "2003-11-28",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009851001",
+      "メーカー": "CLOCKUP",
+      "発売日": "2003/11/28",
+      "定価": "9,680円",
+      "原画": "たかぴこ\n騎士二千\nしのづかあつと",
+      "声優": "吉川華生\n武島あや\n乃田あす実\n北都南\n涼森ちさと\n島香麗子",
+      "シナリオ": "トンビ(とんび)\n巽ヒロヲ\nORU\n青匣新力\n桑原文彦\n朝凪軽\nたけうちこうた",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "880",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 850,
+    "latestRegularSalePrice": 880,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:33:42.477Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:33:41.441Z"
+  },
+  "histories": [
+    {
+      "id": 159363,
+      "productId": 159349,
+      "salePrice": 850,
+      "regularSalePrice": 880,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:33:41.441Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496977,
+      "productId": 159349,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（ゲームディスクのみ）",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:33:42.000Z"
+    },
+    {
+      "id": 496976,
+      "productId": 159349,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 850,
+      "checkedAt": "2026-12-20T04:33:42.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "プレゼンス -PRESENCE-",
+    "manufacturer": "CLOCKUP",
+    "releaseDate": "2003-11-28",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3132,
+    "sourceTitle": "プレゼンス",
+    "links": [
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=hobe_0438/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/3132.json",
+  "otherShopSnapshot": {
+    "productCode": "145009851",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009851",
+    "capturedAt": "2026-12-20T04:33:41.441Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 850
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（ゲームディスクのみ）",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145009851.json"
+  }
+}

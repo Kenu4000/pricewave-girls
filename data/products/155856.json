@@ -1,0 +1,136 @@
+{
+  "product": {
+    "id": 155856,
+    "title": "エスケイプ[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004180",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004180.jpg",
+    "manufacturer": "MBS",
+    "releaseDate": "1996-02-29",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4948072110165",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004180001",
+      "メーカー": "MBS",
+      "発売日": "1996/02/29",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "2040",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4948072110165"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1730,
+    "latestRegularSalePrice": 2040,
+    "latestBuyPrice": 900,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:15:02.817Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:14:52.076Z"
+  },
+  "histories": [
+    {
+      "id": 155870,
+      "productId": 155856,
+      "salePrice": 1730,
+      "regularSalePrice": 2040,
+      "buyPrice": 900,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:14:52.076Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495141,
+      "productId": 155856,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古品です。多少の事はご容赦下さい",
+      "price": 2300,
+      "checkedAt": "2026-12-20T03:15:02.000Z"
+    },
+    {
+      "id": 495140,
+      "productId": 155856,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1730,
+      "checkedAt": "2026-12-20T03:15:02.000Z"
+    },
+    {
+      "id": 495139,
+      "productId": 155856,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 1170,
+      "checkedAt": "2026-12-20T03:15:02.000Z"
+    },
+    {
+      "id": 495138,
+      "productId": 155856,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・ジャケット・ケース不備（中）",
+      "price": 800,
+      "checkedAt": "2026-12-20T03:15:02.000Z"
+    },
+    {
+      "id": 495137,
+      "productId": 155856,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 箱・ジャケット・ケース不備（中）",
+      "price": 800,
+      "checkedAt": "2026-12-20T03:15:02.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "エスケイプ[3.5インチ版]",
+    "manufacturer": "MBS",
+    "releaseDate": "1996-02-29",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004180",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004180",
+    "capturedAt": "2026-12-20T03:14:52.076Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・ジャケット・ケース不備（中）",
+        "price": 800
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB",
+        "price": 1170
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1730
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古品です。多少の事はご容赦下さい",
+        "price": 2300
+      }
+    ],
+    "path": "data/other-shops/155004180.json"
+  }
+}

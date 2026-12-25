@@ -1,0 +1,151 @@
+{
+  "product": {
+    "id": 159347,
+    "title": "激しくボテ腹! ～センパイ、私のコ、認めてくださいっ!～ [初回生産版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009862",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009862.jpg",
+    "manufacturer": "Acme・X",
+    "releaseDate": "2003-12-12",
+    "listPrice": 7480,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009862001",
+      "メーカー": "Acme・X",
+      "発売日": "2003/12/12",
+      "定価": "7,480円",
+      "原画": "上杉涼",
+      "声優": "榎津まお\n麻生明良\n綿貫萌花\n幸代彩里\n児玉さとみ",
+      "シナリオ": "小沢裕樹\n想ファクトリー\n七瀬流\n藤沢法円",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 850,
+    "latestRegularSalePrice": 850,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:33:41.427Z"
+  },
+  "histories": [
+    {
+      "id": 159361,
+      "productId": 159347,
+      "salePrice": 850,
+      "regularSalePrice": 850,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:33:41.427Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496966,
+      "productId": 159347,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（トールケース・未開封品）",
+      "price": 2350,
+      "checkedAt": "2026-12-20T04:33:42.000Z"
+    },
+    {
+      "id": 496965,
+      "productId": 159347,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1840,
+      "checkedAt": "2026-12-20T04:33:42.000Z"
+    },
+    {
+      "id": 496964,
+      "productId": 159347,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（トールケース）",
+      "price": 1380,
+      "checkedAt": "2026-12-20T04:33:42.000Z"
+    },
+    {
+      "id": 496963,
+      "productId": 159347,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古発送遅延中 展示品のため外箱を中心に色あせや痛み有り",
+      "price": 884,
+      "checkedAt": "2026-12-20T04:33:42.000Z"
+    },
+    {
+      "id": 496962,
+      "productId": 159347,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 850,
+      "checkedAt": "2026-12-20T04:33:42.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "激しくボテ腹! ～センパイ、私のコ、認めてくださいっ!～ [初回生産版]",
+    "manufacturer": "Acme・X",
+    "releaseDate": "2003-12-12",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3167,
+    "sourceTitle": "激しくボテ腹! ～センパイ、私のコ、認めてくださいっ!～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ002512.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=views_0087/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/3167.json",
+  "otherShopSnapshot": {
+    "productCode": "145009862",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009862",
+    "capturedAt": "2026-12-20T04:33:41.427Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 850
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古発送遅延中 展示品のため外箱を中心に色あせや痛み有り",
+        "price": 884
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（トールケース）",
+        "price": 1380
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1840
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（トールケース・未開封品）",
+        "price": 2350
+      }
+    ],
+    "path": "data/other-shops/145009862.json"
+  }
+}

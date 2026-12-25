@@ -1,0 +1,100 @@
+{
+  "product": {
+    "id": 160457,
+    "title": "くろふぁん 3GHz",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145013049",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145013049.jpg",
+    "manufacturer": null,
+    "releaseDate": "2005-06-24",
+    "listPrice": 2750,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145013049001",
+      "発売日": "2005/06/24",
+      "定価": "2,750円",
+      "原画": "しのづかあつと",
+      "シナリオ": "トンビ(とんび)\nORU",
+      "声優": "草柳順子\n白井綾乃\n神村ひな\n一色ヒカル\n涼森ちさと\n理多",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "350",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 320,
+    "latestRegularSalePrice": 350,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:46:05.218Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:46:04.461Z"
+  },
+  "histories": [
+    {
+      "id": 160471,
+      "productId": 160457,
+      "salePrice": 320,
+      "regularSalePrice": 350,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:46:04.461Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497762,
+      "productId": 160457,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 320,
+      "checkedAt": "2026-12-20T04:46:05.000Z"
+    },
+    {
+      "id": 497761,
+      "productId": 160457,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古：状態良好",
+      "price": 300,
+      "checkedAt": "2026-12-20T04:46:05.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "くろふぁん 3GHz",
+    "manufacturer": null,
+    "releaseDate": "2005-06-24",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 6076,
+    "sourceTitle": "くろふぁん3GHz",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145013049",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145013049",
+    "capturedAt": "2026-12-20T04:46:04.461Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古：状態良好",
+        "price": 300
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 320
+      }
+    ],
+    "path": "data/other-shops/145013049.json"
+  }
+}

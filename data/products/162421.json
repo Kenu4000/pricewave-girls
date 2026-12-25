@@ -1,0 +1,110 @@
+{
+  "product": {
+    "id": 162421,
+    "title": "すくぅ～るメイト ～写真撮影会～ [通信販売特典]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145016613",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145016613.jpg",
+    "manufacturer": "ILLUSION",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145016613001",
+      "メーカー": "ILLUSION",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "400",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 390,
+    "latestRegularSalePrice": 400,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:07:42.488Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:07:41.933Z"
+  },
+  "histories": [
+    {
+      "id": 162435,
+      "productId": 162421,
+      "salePrice": 390,
+      "regularSalePrice": 400,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:07:41.933Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498715,
+      "productId": 162421,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:07:42.000Z"
+    },
+    {
+      "id": 498714,
+      "productId": 162421,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 400,
+      "checkedAt": "2026-12-20T05:07:42.000Z"
+    },
+    {
+      "id": 498713,
+      "productId": 162421,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 390,
+      "checkedAt": "2026-12-20T05:07:42.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "すくぅ～るメイト ～写真撮影会～ [通信販売特典]",
+    "manufacturer": "ILLUSION",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145016613",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145016613",
+    "capturedAt": "2026-12-20T05:07:41.933Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 390
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 400
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145016613.json"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "product": {
+    "id": 155248,
+    "title": "電脳学園4 エイプハンターJ[5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/125000319",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/125000319.jpg",
+    "manufacturer": "ガイナックス",
+    "releaseDate": "1991-07-20",
+    "listPrice": 10780,
+    "modelNumber": null,
+    "janCode": "4984841980416",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：125000319001",
+      "メーカー": "ガイナックス",
+      "発売日": "1991/07/20",
+      "定価": "10,780円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "1910",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4984841980416"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1710,
+    "latestRegularSalePrice": 1910,
+    "latestBuyPrice": 900,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:43:38.113Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:43:24.092Z"
+  },
+  "histories": [
+    {
+      "id": 155262,
+      "productId": 155248,
+      "salePrice": 1710,
+      "regularSalePrice": 1910,
+      "buyPrice": 900,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:43:24.092Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494718,
+      "productId": 155248,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1811,
+      "checkedAt": "2026-12-20T02:43:38.000Z"
+    },
+    {
+      "id": 494717,
+      "productId": 155248,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1710,
+      "checkedAt": "2026-12-20T02:43:38.000Z"
+    },
+    {
+      "id": 494716,
+      "productId": 155248,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 1180,
+      "checkedAt": "2026-12-20T02:43:38.000Z"
+    },
+    {
+      "id": 494715,
+      "productId": 155248,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ランクB",
+      "price": 1180,
+      "checkedAt": "2026-12-20T02:43:38.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "電脳学園4 エイプハンターJ[5インチ版]",
+    "manufacturer": "ガイナックス",
+    "releaseDate": "1991-07-20",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "125000319",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/125000319",
+    "capturedAt": "2026-12-20T02:43:24.092Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB",
+        "price": 1180
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1710
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1811
+      }
+    ],
+    "path": "data/other-shops/125000319.json"
+  }
+}

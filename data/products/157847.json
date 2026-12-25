@@ -1,0 +1,110 @@
+{
+  "product": {
+    "id": 157847,
+    "title": "蜜柑",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145005696",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145005696.jpg",
+    "manufacturer": "シーズウェア",
+    "releaseDate": "2001-11-22",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4934029000740",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145005696001",
+      "メーカー": "シーズウェア",
+      "発売日": "2001/11/22",
+      "定価": "9,680円",
+      "原画": "葱",
+      "声優": "春日アン\n宇佐美桃香\nあおい和紀\n紫苑みやび\n氷室省吾\n立花十四郎",
+      "シナリオ": "ほしまる\n伽遠蒔絵\n朱門優\n小熊秀男",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4934029000740"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3550,
+    "latestRegularSalePrice": 3550,
+    "latestBuyPrice": 1500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:13:04.113Z"
+  },
+  "histories": [
+    {
+      "id": 157861,
+      "productId": 157847,
+      "salePrice": 3550,
+      "regularSalePrice": 3550,
+      "buyPrice": 1500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:13:04.113Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496098,
+      "productId": 157847,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3550,
+      "checkedAt": "2026-12-20T04:13:16.000Z"
+    },
+    {
+      "id": 496097,
+      "productId": 157847,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外箱難有",
+      "price": 2980,
+      "checkedAt": "2026-12-20T04:13:16.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "蜜柑",
+    "manufacturer": "シーズウェア",
+    "releaseDate": "2001-11-22",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1766,
+    "sourceTitle": "蜜柑",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001705.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=hobc_0028/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/1766.json",
+  "otherShopSnapshot": {
+    "productCode": "145005696",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145005696",
+    "capturedAt": "2026-12-20T04:13:04.113Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外箱難有",
+        "price": 2980
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3550
+      }
+    ],
+    "path": "data/other-shops/145005696.json"
+  }
+}

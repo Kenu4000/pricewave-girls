@@ -1,0 +1,161 @@
+{
+  "product": {
+    "id": 94314,
+    "title": "お兄ちゃん、右手の使用を禁止します! 2",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145058360",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145058360.jpg",
+    "manufacturer": "Galette",
+    "releaseDate": "2017-09-29",
+    "listPrice": 9680,
+    "modelNumber": "GALETTE-1709",
+    "janCode": "4944445029058",
+    "category": "アダルト Windows Windows 10",
+    "details": {
+      "管理番号": "145058360",
+      "メーカー": "Galette",
+      "発売日": "2017/09/29",
+      "定価": "9,680円",
+      "型番": "GALETTE-1709",
+      "原画": "カズナリ",
+      "シナリオ": "柚月もえな\n上遠乃きつぐ\n中森南文里\nゆくえしらず",
+      "声優": "きさらぎゆめは\n真亞紗\n春日アン\n星ノ詩\n伊津晶\n彩野純",
+      "カテゴリ": "アダルト Windows Windows 10",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4944445029058"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 600,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-23T22:23:38.890Z"
+  },
+  "histories": [
+    {
+      "id": 94328,
+      "productId": 94314,
+      "salePrice": 1900,
+      "regularSalePrice": 1900,
+      "buyPrice": 350,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-09-16T18:17:32.070Z"
+    },
+    {
+      "id": 107615,
+      "productId": 94314,
+      "salePrice": 1950,
+      "regularSalePrice": 1950,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-10-09T16:00:17.559Z"
+    },
+    {
+      "id": 122551,
+      "productId": 94314,
+      "salePrice": 1150,
+      "regularSalePrice": 1150,
+      "buyPrice": 350,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-11-03T12:41:41.040Z"
+    },
+    {
+      "id": 136599,
+      "productId": 94314,
+      "salePrice": 1030,
+      "regularSalePrice": 1030,
+      "buyPrice": 500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-11-26T15:39:00.996Z"
+    },
+    {
+      "id": 148265,
+      "productId": 94314,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 500,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-13T21:15:37.216Z"
+    },
+    {
+      "id": 175068,
+      "productId": 94314,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 600,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-23T22:23:38.890Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 392518,
+      "productId": 94314,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1150,
+      "checkedAt": "2026-11-03T12:41:41.000Z"
+    },
+    {
+      "id": 392517,
+      "productId": 94314,
+      "sourceType": "other_shop",
+      "storeName": "駿河屋 佐賀上峰店",
+      "condition": "中古",
+      "price": 1150,
+      "checkedAt": "2026-11-03T12:41:41.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "お兄ちゃん、右手の使用を禁止します! 2",
+    "manufacturer": "Galette",
+    "releaseDate": "2017-09-29",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 25386,
+    "sourceTitle": "お兄ちゃん、右手の使用を禁止します!2",
+    "links": [
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=views_0560/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/25386.json",
+  "otherShopSnapshot": {
+    "productCode": "145058360",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145058360",
+    "capturedAt": "2026-12-23T22:23:38.890Z",
+    "items": [],
+    "path": "data/other-shops/145058360.json"
+  }
+}

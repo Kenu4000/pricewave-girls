@@ -1,0 +1,65 @@
+{
+  "product": {
+    "id": 156577,
+    "title": "スクールデイズ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145002254",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145002254.jpg",
+    "manufacturer": null,
+    "releaseDate": "1999-06-18",
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "145002254",
+      "発売日": "1999/06/18",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 3100,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:31:15.038Z"
+  },
+  "histories": [
+    {
+      "id": 156591,
+      "productId": 156577,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 3100,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:31:15.038Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "スクールデイズ",
+    "manufacturer": null,
+    "releaseDate": "1999-06-18",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145002254",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145002254",
+    "capturedAt": "2026-12-20T03:31:15.038Z",
+    "items": [],
+    "path": "data/other-shops/145002254.json"
+  }
+}

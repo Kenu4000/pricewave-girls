@@ -1,0 +1,118 @@
+{
+  "product": {
+    "id": 159064,
+    "title": "河原崎家の一族2 [DVD-ROM版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009101",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009101.jpg",
+    "manufacturer": "エルフ",
+    "releaseDate": "2003-06-06",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009101001",
+      "メーカー": "エルフ",
+      "発売日": "2003/06/06",
+      "定価": "9,680円",
+      "原画": "りんしん",
+      "シナリオ": "蛭田昌人",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 5500,
+    "latestRegularSalePrice": 5500,
+    "latestBuyPrice": 2800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:30:28.646Z"
+  },
+  "histories": [
+    {
+      "id": 159078,
+      "productId": 159064,
+      "salePrice": 5500,
+      "regularSalePrice": 5500,
+      "buyPrice": 2800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:30:28.646Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496767,
+      "productId": 159064,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5500,
+      "checkedAt": "2026-12-20T04:30:29.000Z"
+    },
+    {
+      "id": 496766,
+      "productId": 159064,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3611,
+      "checkedAt": "2026-12-20T04:30:29.000Z"
+    },
+    {
+      "id": 496765,
+      "productId": 159064,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3420,
+      "checkedAt": "2026-12-20T04:30:29.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "河原崎家の一族2 [DVD-ROM版]",
+    "manufacturer": "エルフ",
+    "releaseDate": "2003-06-06",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2787,
+    "sourceTitle": "河原崎家の一族2",
+    "links": [
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=elf_0037/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2787.json",
+  "otherShopSnapshot": {
+    "productCode": "145009101",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009101",
+    "capturedAt": "2026-12-20T04:30:28.646Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3420
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3611
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5500
+      }
+    ],
+    "path": "data/other-shops/145009101.json"
+  }
+}

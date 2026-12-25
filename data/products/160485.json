@@ -1,0 +1,114 @@
+{
+  "product": {
+    "id": 160485,
+    "title": "DUEL SAVIOR コレクションディスク",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145013115",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145013115.jpg",
+    "manufacturer": "戯画",
+    "releaseDate": "2005-07-29",
+    "listPrice": 4378,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145013115001",
+      "メーカー": "戯画",
+      "発売日": "2005/07/29",
+      "定価": "4,378円",
+      "原画": "菊池政治",
+      "声優": "宮林康\n歌織\nカンザキカナリ\n西田こむぎ\n小田茉莉菜\n紫苑みやび\n春日アン\n水鏡\n神咲あかり\n前川健志\n石川大介\n成田剣\n松下雅\n大波こなみ",
+      "シナリオ": "小林且典\n砂月with企画屋\n丸戸史明\n卑影ムラサキ",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 880,
+    "latestRegularSalePrice": 880,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:46:24.819Z"
+  },
+  "histories": [
+    {
+      "id": 160499,
+      "productId": 160485,
+      "salePrice": 880,
+      "regularSalePrice": 880,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:46:24.819Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497784,
+      "productId": 160485,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古品です。多少の事はご容赦下さい",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:46:25.000Z"
+    },
+    {
+      "id": 497783,
+      "productId": 160485,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 880,
+      "checkedAt": "2026-12-20T04:46:25.000Z"
+    },
+    {
+      "id": 497782,
+      "productId": 160485,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 611,
+      "checkedAt": "2026-12-20T04:46:25.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "DUEL SAVIOR コレクションディスク",
+    "manufacturer": "戯画",
+    "releaseDate": "2005-07-29",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145013115",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145013115",
+    "capturedAt": "2026-12-20T04:46:24.819Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 611
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 880
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古品です。多少の事はご容赦下さい",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145013115.json"
+  }
+}

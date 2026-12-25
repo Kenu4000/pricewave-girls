@@ -1,0 +1,137 @@
+{
+  "product": {
+    "id": 159029,
+    "title": "斬魔大聖デモンベイン [初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009045",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009045.jpg",
+    "manufacturer": "ニトロプラス",
+    "releaseDate": "2003-04-25",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009045001",
+      "メーカー": "ニトロプラス",
+      "発売日": "2003/04/25",
+      "定価": "9,680円",
+      "原画": "Niθ",
+      "声優": "ほうでん亭ノドガシラ\nヘルシー太郎\n朝宮咲\n赤白杏奈\n成瀬未亜\n氷河流\n本山美奈\nProf.紫龍\n十文字隼人\n神村ひな\n篠崎双葉",
+      "シナリオ": "鋼屋ジン",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2450,
+    "latestRegularSalePrice": 2450,
+    "latestBuyPrice": 1200,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:30:08.107Z"
+  },
+  "histories": [
+    {
+      "id": 159043,
+      "productId": 159029,
+      "salePrice": 2450,
+      "regularSalePrice": 2450,
+      "buyPrice": 1200,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:30:08.107Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496729,
+      "productId": 159029,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2450,
+      "checkedAt": "2026-12-20T04:30:09.000Z"
+    },
+    {
+      "id": 496728,
+      "productId": 159029,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2411,
+      "checkedAt": "2026-12-20T04:30:09.000Z"
+    },
+    {
+      "id": 496727,
+      "productId": 159029,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1400,
+      "checkedAt": "2026-12-20T04:30:09.000Z"
+    },
+    {
+      "id": 496726,
+      "productId": 159029,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・ジャケット・ケース不備（中）",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:30:09.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "斬魔大聖デモンベイン [初回版]",
+    "manufacturer": "ニトロプラス",
+    "releaseDate": "2003-04-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2704,
+    "sourceTitle": "斬魔大聖デモンベイン",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ004186.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=hobc_0182/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145009045",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009045",
+    "capturedAt": "2026-12-20T04:30:08.107Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・ジャケット・ケース不備（中）",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1400
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2411
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2450
+      }
+    ],
+    "path": "data/other-shops/145009045.json"
+  }
+}

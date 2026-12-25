@@ -1,0 +1,79 @@
+{
+  "product": {
+    "id": 160258,
+    "title": "Cafe - AQUA",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012491",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012491.jpg",
+    "manufacturer": "RaSeN",
+    "releaseDate": "2005-01-21",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "145012491",
+      "メーカー": "RaSeN",
+      "発売日": "2005/01/21",
+      "定価": "9,680円",
+      "原画": "浅賀葵",
+      "シナリオ": "らいとむ\n有島悠也",
+      "声優": "倉田まりや\n紫華すみれ\n北都南\n芹園みや\n如月美琴\n井村屋ほのか\n深井晴花",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 350,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:43:48.544Z"
+  },
+  "histories": [
+    {
+      "id": 160272,
+      "productId": 160258,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 350,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:43:48.544Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "Cafe - AQUA",
+    "manufacturer": "RaSeN",
+    "releaseDate": "2005-01-21",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 4447,
+    "sourceTitle": "Cafe AQUA",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ007106.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=ggs_0730/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012491",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012491",
+    "capturedAt": "2026-12-20T04:43:48.544Z",
+    "items": [],
+    "path": "data/other-shops/145012491.json"
+  }
+}

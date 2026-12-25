@@ -1,0 +1,79 @@
+{
+  "product": {
+    "id": 157069,
+    "title": "Unbalance～アンバランス～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145003691",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145003691.jpg",
+    "manufacturer": null,
+    "releaseDate": "2000-07-07",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4525221110131",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "145003691",
+      "発売日": "2000/07/07",
+      "定価": "9,680円",
+      "原画": "タカーキ\nあきら",
+      "シナリオ": "ちゅんく",
+      "声優": "桜坂かい",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4525221110131"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": null,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:46:23.305Z"
+  },
+  "histories": [
+    {
+      "id": 157083,
+      "productId": 157069,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": null,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:46:23.305Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "Unbalance～アンバランス～",
+    "manufacturer": null,
+    "releaseDate": "2000-07-07",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 37,
+    "sourceTitle": "Unbalance ～アンバランス～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ007833.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=cherry_0006/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/37.json",
+  "otherShopSnapshot": {
+    "productCode": "145003691",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145003691",
+    "capturedAt": "2026-12-20T03:46:23.305Z",
+    "items": [],
+    "path": "data/other-shops/145003691.json"
+  }
+}

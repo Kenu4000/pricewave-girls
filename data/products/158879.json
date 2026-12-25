@@ -1,0 +1,79 @@
+{
+  "product": {
+    "id": 158879,
+    "title": "いたずらア・ラ・モード",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145008497",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145008497.jpg",
+    "manufacturer": "ベルダ",
+    "releaseDate": "2003-02-14",
+    "listPrice": 9680,
+    "modelNumber": "SKM871",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "145008497",
+      "メーカー": "ベルダ",
+      "発売日": "2003/02/14",
+      "定価": "9,680円",
+      "型番": "SKM871",
+      "原画": "天月アルト",
+      "シナリオ": "木全伸二",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 600,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:28:26.564Z"
+  },
+  "histories": [
+    {
+      "id": 158893,
+      "productId": 158879,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 600,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:28:26.564Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "いたずらア・ラ・モード",
+    "manufacturer": "ベルダ",
+    "releaseDate": "2003-02-14",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2620,
+    "sourceTitle": "いたずら ア・ラ・モード",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001278.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=ggs_0045/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2620.json",
+  "otherShopSnapshot": {
+    "productCode": "145008497",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145008497",
+    "capturedAt": "2026-12-20T04:28:26.564Z",
+    "items": [],
+    "path": "data/other-shops/145008497.json"
+  }
+}

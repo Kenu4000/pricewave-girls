@@ -1,0 +1,125 @@
+{
+  "product": {
+    "id": 162904,
+    "title": "PCφage CD-ROM2 VOL.01",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145021490",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145021490.jpg",
+    "manufacturer": "ファイアージュ",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "SKR-1358",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145021490001",
+      "メーカー": "ファイアージュ",
+      "型番": "SKR-1358",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveRegularSalePrice": "430",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 390,
+    "latestRegularSalePrice": 430,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:12:59.433Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:12:58.650Z"
+  },
+  "histories": [
+    {
+      "id": 162918,
+      "productId": 162904,
+      "salePrice": 390,
+      "regularSalePrice": 430,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:12:58.650Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498927,
+      "productId": 162904,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:12:59.000Z"
+    },
+    {
+      "id": 498926,
+      "productId": 162904,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:12:59.000Z"
+    },
+    {
+      "id": 498925,
+      "productId": 162904,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 411,
+      "checkedAt": "2026-12-20T05:12:59.000Z"
+    },
+    {
+      "id": 498924,
+      "productId": 162904,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 390,
+      "checkedAt": "2026-12-20T05:12:59.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "PCφage CD-ROM2 VOL.01",
+    "manufacturer": "ファイアージュ",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145021490",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145021490",
+    "capturedAt": "2026-12-20T05:12:58.650Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 390
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 411
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145021490.json"
+  }
+}

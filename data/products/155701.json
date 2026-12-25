@@ -1,0 +1,149 @@
+{
+  "product": {
+    "id": 155701,
+    "title": "for elise(エリーゼのために)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145000210",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145000210.jpg",
+    "manufacturer": "CRAFTWORK",
+    "releaseDate": "1996-12-06",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4933032000846",
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "145000210",
+      "メーカー": "CRAFTWORK",
+      "発売日": "1996/12/06",
+      "定価": "8,580円",
+      "原画": "長岡建蔵",
+      "シナリオ": "小林英茂",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4933032000846"
+    },
+    "crawlIntervalDays": 3,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 15000,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-25T13:41:15.067Z"
+  },
+  "histories": [
+    {
+      "id": 155715,
+      "productId": 155701,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 15000,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:11:19.230Z"
+    },
+    {
+      "id": 174258,
+      "productId": 155701,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 15000,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-23T08:34:52.423Z"
+    },
+    {
+      "id": 177978,
+      "productId": 155701,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 15000,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-25T13:41:15.067Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 519395,
+      "productId": 155701,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 37200,
+      "checkedAt": "2026-12-25T13:41:15.000Z"
+    },
+    {
+      "id": 519394,
+      "productId": 155701,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 35611,
+      "checkedAt": "2026-12-25T13:41:15.000Z"
+    },
+    {
+      "id": 509921,
+      "productId": 155701,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 37200,
+      "checkedAt": "2026-12-23T08:34:52.000Z"
+    },
+    {
+      "id": 509920,
+      "productId": 155701,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 35611,
+      "checkedAt": "2026-12-23T08:34:52.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "for elise(エリーゼのために)",
+    "manufacturer": "CRAFTWORK",
+    "releaseDate": "1996-12-06",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2414,
+    "sourceTitle": "for elise ～エリーゼのために～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ013956.html"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145000210",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145000210",
+    "capturedAt": "2026-12-25T13:41:15.067Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 35611
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 37200
+      }
+    ],
+    "path": "data/other-shops/145000210.json"
+  }
+}

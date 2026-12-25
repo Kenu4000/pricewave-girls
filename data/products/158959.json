@@ -1,0 +1,110 @@
+{
+  "product": {
+    "id": 158959,
+    "title": "Libido7 [CD-ROM]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145008793",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145008793.jpg",
+    "manufacturer": null,
+    "releaseDate": "2003-02-28",
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 3.1",
+    "details": {
+      "管理番号": "中古 ：145008793001",
+      "発売日": "2003/02/28",
+      "原画": "JOYRIDE",
+      "カテゴリ": "アダルト Windows Windows 3.1",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2000,
+    "latestRegularSalePrice": 2000,
+    "latestBuyPrice": 800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:29:17.975Z"
+  },
+  "histories": [
+    {
+      "id": 158973,
+      "productId": 158959,
+      "salePrice": 2000,
+      "regularSalePrice": 2000,
+      "buyPrice": 800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:29:17.975Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496701,
+      "productId": 158959,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2000,
+      "checkedAt": "2026-12-20T04:29:18.000Z"
+    },
+    {
+      "id": 496700,
+      "productId": 158959,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古通常",
+      "price": 1500,
+      "checkedAt": "2026-12-20T04:29:18.000Z"
+    },
+    {
+      "id": 496699,
+      "productId": 158959,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1460,
+      "checkedAt": "2026-12-20T04:29:18.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Libido7 [CD-ROM]",
+    "manufacturer": null,
+    "releaseDate": "2003-02-28",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145008793",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145008793",
+    "capturedAt": "2026-12-20T04:29:17.975Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1460
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古通常",
+        "price": 1500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2000
+      }
+    ],
+    "path": "data/other-shops/145008793.json"
+  }
+}

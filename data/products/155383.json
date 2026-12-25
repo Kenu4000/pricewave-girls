@@ -1,0 +1,113 @@
+{
+  "product": {
+    "id": 155383,
+    "title": "ワーズワース[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004079",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004079.jpg",
+    "manufacturer": "エルフ",
+    "releaseDate": "1993-07-22",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4988720891190",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004079001",
+      "メーカー": "エルフ",
+      "発売日": "1993/07/22",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "1381",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4988720891190"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1200,
+    "latestRegularSalePrice": 1381,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:47:06.592Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:46:50.642Z"
+  },
+  "histories": [
+    {
+      "id": 155397,
+      "productId": 155383,
+      "salePrice": 1200,
+      "regularSalePrice": 1381,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:46:50.642Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494793,
+      "productId": 155383,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2411,
+      "checkedAt": "2026-12-20T02:47:06.000Z"
+    },
+    {
+      "id": 494792,
+      "productId": 155383,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2360,
+      "checkedAt": "2026-12-20T02:47:06.000Z"
+    },
+    {
+      "id": 494791,
+      "productId": 155383,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1200,
+      "checkedAt": "2026-12-20T02:47:06.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ワーズワース[3.5インチ版]",
+    "manufacturer": "エルフ",
+    "releaseDate": "1993-07-22",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004079",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004079",
+    "capturedAt": "2026-12-20T02:46:50.642Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1200
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2360
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2411
+      }
+    ],
+    "path": "data/other-shops/155004079.json"
+  }
+}

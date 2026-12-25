@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 157160,
+    "title": "Revolution",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145003978",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145003978.jpg",
+    "manufacturer": "Waffle",
+    "releaseDate": "2000-09-29",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4525474000050",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145003978001",
+      "メーカー": "Waffle",
+      "発売日": "2000/09/29",
+      "定価": "9,680円",
+      "原画": "さくやついたち",
+      "シナリオ": "ウシ子",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "800",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4525474000050"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 750,
+    "latestRegularSalePrice": 800,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:50:14.801Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:50:02.967Z"
+  },
+  "histories": [
+    {
+      "id": 157174,
+      "productId": 157160,
+      "salePrice": 750,
+      "regularSalePrice": 800,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:50:02.967Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495749,
+      "productId": 157160,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古通常",
+      "price": 900,
+      "checkedAt": "2026-12-20T03:50:14.000Z"
+    },
+    {
+      "id": 495748,
+      "productId": 157160,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 750,
+      "checkedAt": "2026-12-20T03:50:14.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Revolution",
+    "manufacturer": "Waffle",
+    "releaseDate": "2000-09-29",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1079,
+    "sourceTitle": "Revolution ～レボリューション～",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145003978",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145003978",
+    "capturedAt": "2026-12-20T03:50:02.967Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 750
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古通常",
+        "price": 900
+      }
+    ],
+    "path": "data/other-shops/145003978.json"
+  }
+}

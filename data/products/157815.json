@@ -1,0 +1,80 @@
+{
+  "product": {
+    "id": 157815,
+    "title": "ソニック・プリンセス [初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145005483",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145005483.jpg",
+    "manufacturer": "ソフトウェアハウスぱせり",
+    "releaseDate": "2001-10-26",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4984328566829",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "145005483",
+      "メーカー": "ソフトウェアハウスぱせり",
+      "発売日": "2001/10/26",
+      "定価": "9,680円",
+      "原画": "TD-X",
+      "音楽": "I’ve",
+      "声優": "あおい和紀\n紫苑みやび\nダイナマイト亜美\n三島由紀\n神崎ちひろ",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4984328566829"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 1600,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:12:11.660Z"
+  },
+  "histories": [
+    {
+      "id": 157829,
+      "productId": 157815,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 1600,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:12:11.660Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "ソニック・プリンセス [初回版]",
+    "manufacturer": "ソフトウェアハウスぱせり",
+    "releaseDate": "2001-10-26",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1700,
+    "sourceTitle": "ソニックプリンセス",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001254.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=square_0028/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/1700.json",
+  "otherShopSnapshot": {
+    "productCode": "145005483",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145005483",
+    "capturedAt": "2026-12-20T04:12:11.660Z",
+    "items": [],
+    "path": "data/other-shops/145005483.json"
+  }
+}

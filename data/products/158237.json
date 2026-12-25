@@ -1,0 +1,125 @@
+{
+  "product": {
+    "id": 158237,
+    "title": "Battle Raper",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145006334",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145006334.jpg",
+    "manufacturer": "Dreams",
+    "releaseDate": "2002-04-19",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145006334001",
+      "メーカー": "Dreams",
+      "発売日": "2002/04/19",
+      "定価": "9,680円",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2850,
+    "latestRegularSalePrice": 2850,
+    "latestBuyPrice": 1400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:21:11.091Z"
+  },
+  "histories": [
+    {
+      "id": 158251,
+      "productId": 158237,
+      "salePrice": 2850,
+      "regularSalePrice": 2850,
+      "buyPrice": 1400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:21:11.091Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496274,
+      "productId": 158237,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2850,
+      "checkedAt": "2026-12-20T04:21:12.000Z"
+    },
+    {
+      "id": 496273,
+      "productId": 158237,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2450,
+      "checkedAt": "2026-12-20T04:21:12.000Z"
+    },
+    {
+      "id": 496272,
+      "productId": 158237,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2400,
+      "checkedAt": "2026-12-20T04:21:12.000Z"
+    },
+    {
+      "id": 496271,
+      "productId": 158237,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古 ディスクのみ。ジャケット無し。",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:21:12.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Battle Raper",
+    "manufacturer": "Dreams",
+    "releaseDate": "2002-04-19",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1993,
+    "sourceTitle": "Battle Raper",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145006334",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145006334",
+    "capturedAt": "2026-12-20T04:21:11.091Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古 ディスクのみ。ジャケット無し。",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2400
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2450
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2850
+      }
+    ],
+    "path": "data/other-shops/145006334.json"
+  }
+}

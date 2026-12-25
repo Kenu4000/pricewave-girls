@@ -1,0 +1,100 @@
+{
+  "product": {
+    "id": 157564,
+    "title": "とらぶるウィッチ～ズ!!",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004682",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004682.jpg",
+    "manufacturer": null,
+    "releaseDate": "2001-05-11",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4939993514170",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145004682001",
+      "発売日": "2001/05/11",
+      "定価": "8,580円",
+      "原画": "兼清みわ",
+      "シナリオ": "雑賀由真",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "350",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4939993514170"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 340,
+    "latestRegularSalePrice": 350,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:04:28.948Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:04:16.076Z"
+  },
+  "histories": [
+    {
+      "id": 157578,
+      "productId": 157564,
+      "salePrice": 340,
+      "regularSalePrice": 350,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:04:16.076Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495920,
+      "productId": 157564,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 340,
+      "checkedAt": "2026-12-20T04:04:28.000Z"
+    },
+    {
+      "id": 495919,
+      "productId": 157564,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 311,
+      "checkedAt": "2026-12-20T04:04:28.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "とらぶるウィッチ～ズ!!",
+    "manufacturer": null,
+    "releaseDate": "2001-05-11",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145004682",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004682",
+    "capturedAt": "2026-12-20T04:04:16.076Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 311
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 340
+      }
+    ],
+    "path": "data/other-shops/145004682.json"
+  }
+}

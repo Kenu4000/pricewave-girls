@@ -1,0 +1,103 @@
+{
+  "product": {
+    "id": 159140,
+    "title": "Maple Colors [DVD-ROM 初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009290",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009290.jpg",
+    "manufacturer": "CROSSNET",
+    "releaseDate": "2003-07-18",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009290001",
+      "メーカー": "CROSSNET",
+      "発売日": "2003/07/18",
+      "定価": "9,680円",
+      "声優": "高嶺悠賀\n木村あやか\n北都南\n青山ゆかり\nRuru\n宇佐美桃香\n大波こなみ\n内野ぽち\nかわの亜衣\n緒田マリ\n芹園みや\n柏倉れん\n金田まひる\nKOHIRO\n松永雪希\n三園あすか\n春野桜雪\n柚木かなめ\n生稲誓子\n桐野香澄\nみやびりん\n有賀桃\n芳幸末\n風見裕介\n田中一成\n鉄仮面\n松陰真\n坂本正吾\n佐藤宏\n四反田マイケル",
+      "原画/シナリオ": "TOMA",
+      "原画": "浮月たく",
+      "シナリオ": "渋谷五壱\n芳右島ドリル\n鏡裕之(和泉時彦)",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "OS": "SNET",
+      "__pricewaveRegularSalePrice": "750",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 700,
+    "latestRegularSalePrice": 750,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:31:26.496Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:31:26.057Z"
+  },
+  "histories": [
+    {
+      "id": 159154,
+      "productId": 159140,
+      "salePrice": 700,
+      "regularSalePrice": 750,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:31:26.057Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496827,
+      "productId": 159140,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1111,
+      "checkedAt": "2026-12-20T04:31:26.000Z"
+    },
+    {
+      "id": 496826,
+      "productId": 159140,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 700,
+      "checkedAt": "2026-12-20T04:31:26.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Maple Colors [DVD-ROM 初回版]",
+    "manufacturer": "CROSSNET",
+    "releaseDate": "2003-07-18",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145009290",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009290",
+    "capturedAt": "2026-12-20T04:31:26.057Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 700
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1111
+      }
+    ],
+    "path": "data/other-shops/145009290.json"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "product": {
+    "id": 160578,
+    "title": "淫妖蟲～凌触学園退魔録～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145013376",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145013376.jpg",
+    "manufacturer": "TinkerBell",
+    "releaseDate": "2005-10-14",
+    "listPrice": 9680,
+    "modelNumber": "TB-025",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145013376001",
+      "メーカー": "TinkerBell",
+      "発売日": "2005/10/14",
+      "定価": "9,680円",
+      "型番": "TB-025",
+      "原画": "あおじる",
+      "シナリオ": "秋華",
+      "声優": "鳩野比奈\n涼森ちさと\n天天\n佐倉凛",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 460,
+    "latestRegularSalePrice": 460,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:47:27.513Z"
+  },
+  "histories": [
+    {
+      "id": 160592,
+      "productId": 160578,
+      "salePrice": 460,
+      "regularSalePrice": 460,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:47:27.513Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497889,
+      "productId": 160578,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:47:28.000Z"
+    },
+    {
+      "id": 497888,
+      "productId": 160578,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 460,
+      "checkedAt": "2026-12-20T04:47:28.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "淫妖蟲～凌触学園退魔録～",
+    "manufacturer": "TinkerBell",
+    "releaseDate": "2005-10-14",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 6379,
+    "sourceTitle": "淫妖蟲 ～凌触学園退魔録～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ004869.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=cyber_0034/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/6379.json",
+  "otherShopSnapshot": {
+    "productCode": "145013376",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145013376",
+    "capturedAt": "2026-12-20T04:47:27.513Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 460
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145013376.json"
+  }
+}

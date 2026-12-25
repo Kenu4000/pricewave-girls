@@ -1,0 +1,100 @@
+{
+  "product": {
+    "id": 159993,
+    "title": "対戦ホットギミック フォーエバー [初回限定版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012033",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012033.jpg",
+    "manufacturer": "ハーベスト",
+    "releaseDate": "2004-10-22",
+    "listPrice": 9680,
+    "modelNumber": "MHV-017",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012033001",
+      "メーカー": "ハーベスト",
+      "発売日": "2004/10/22",
+      "定価": "9,680円",
+      "型番": "MHV-017",
+      "原画": "司淳",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "31000",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 28000,
+    "latestRegularSalePrice": 31000,
+    "latestBuyPrice": 15000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:40:50.721Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:40:50.203Z"
+  },
+  "histories": [
+    {
+      "id": 160007,
+      "productId": 159993,
+      "salePrice": 28000,
+      "regularSalePrice": 31000,
+      "buyPrice": 15000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:40:50.203Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497416,
+      "productId": 159993,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外箱難有・18禁シール無し",
+      "price": 29800,
+      "checkedAt": "2026-12-20T04:40:50.000Z"
+    },
+    {
+      "id": 497415,
+      "productId": 159993,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 28000,
+      "checkedAt": "2026-12-20T04:40:50.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "対戦ホットギミック フォーエバー [初回限定版]",
+    "manufacturer": "ハーベスト",
+    "releaseDate": "2004-10-22",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 4123,
+    "sourceTitle": "対戦ホットギミック フォーエバー",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012033",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012033",
+    "capturedAt": "2026-12-20T04:40:50.203Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 28000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外箱難有・18禁シール無し",
+        "price": 29800
+      }
+    ],
+    "path": "data/other-shops/145012033.json"
+  }
+}

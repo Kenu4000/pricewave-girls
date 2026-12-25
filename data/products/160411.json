@@ -1,0 +1,110 @@
+{
+  "product": {
+    "id": 160411,
+    "title": "もっといじってプリンセス ～もう!またこんなところで2～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012880",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012880.jpg",
+    "manufacturer": "ビタミン",
+    "releaseDate": "2005-05-27",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012880001",
+      "メーカー": "ビタミン",
+      "発売日": "2005/05/27",
+      "定価": "9,680円",
+      "原画": "坂下吹雪",
+      "シナリオ": "ピーナツ太郎\n慈恩大",
+      "声優": "どてら4号\n相模真\n柴田蕗\n黒崎猫\nまりもりん\nみすみ\n金田めい\n森藍子",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "360",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 340,
+    "latestRegularSalePrice": 360,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:45:34.646Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:45:33.628Z"
+  },
+  "histories": [
+    {
+      "id": 160425,
+      "productId": 160411,
+      "salePrice": 340,
+      "regularSalePrice": 360,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:45:33.628Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497727,
+      "productId": 160411,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外箱難有",
+      "price": 680,
+      "checkedAt": "2026-12-20T04:45:34.000Z"
+    },
+    {
+      "id": 497726,
+      "productId": 160411,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 340,
+      "checkedAt": "2026-12-20T04:45:34.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "もっといじってプリンセス ～もう!またこんなところで2～",
+    "manufacturer": "ビタミン",
+    "releaseDate": "2005-05-27",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 4938,
+    "sourceTitle": "もっといじってプリンセス ～もう!またこんなところで2～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ002308.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=discovery_0019/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/4938.json",
+  "otherShopSnapshot": {
+    "productCode": "145012880",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012880",
+    "capturedAt": "2026-12-20T04:45:33.628Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 340
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外箱難有",
+        "price": 680
+      }
+    ],
+    "path": "data/other-shops/145012880.json"
+  }
+}

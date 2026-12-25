@@ -1,0 +1,99 @@
+{
+  "product": {
+    "id": 155844,
+    "title": "デリシャスらんちぱっく",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004041",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004041.jpg",
+    "manufacturer": "スクープ",
+    "releaseDate": "1996-06-21",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4944554000139",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004041001",
+      "メーカー": "スクープ",
+      "発売日": "1996/06/21",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "1570",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4944554000139"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1330,
+    "latestRegularSalePrice": 1570,
+    "latestBuyPrice": 700,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:14:44.298Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:14:31.313Z"
+  },
+  "histories": [
+    {
+      "id": 155858,
+      "productId": 155844,
+      "salePrice": 1330,
+      "regularSalePrice": 1570,
+      "buyPrice": 700,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:14:31.313Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495130,
+      "productId": 155844,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古通常",
+      "price": 3280,
+      "checkedAt": "2026-12-20T03:14:44.000Z"
+    },
+    {
+      "id": 495129,
+      "productId": 155844,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1330,
+      "checkedAt": "2026-12-20T03:14:44.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "デリシャスらんちぱっく",
+    "manufacturer": "スクープ",
+    "releaseDate": "1996-06-21",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1119,
+    "sourceTitle": "デリシャスらんちぱっく",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004041",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004041",
+    "capturedAt": "2026-12-20T03:14:31.313Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1330
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古通常",
+        "price": 3280
+      }
+    ],
+    "path": "data/other-shops/155004041.json"
+  }
+}

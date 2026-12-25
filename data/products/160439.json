@@ -1,0 +1,85 @@
+{
+  "product": {
+    "id": 160439,
+    "title": "水仙花",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012963",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012963.jpg",
+    "manufacturer": "FLADY",
+    "releaseDate": "2005-05-27",
+    "listPrice": 9680,
+    "modelNumber": "1634-DR51",
+    "janCode": "4933032002949",
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "145012963",
+      "メーカー": "FLADY",
+      "発売日": "2005/05/27",
+      "定価": "9,680円",
+      "型番": "1634-DR51",
+      "原画": "さっぽろももこ",
+      "シナリオ": "HAIN",
+      "声優": "ひかる\n森山葵\n櫻レオナ\n佐々木あかり\n紬叶慧\n須藤彦一\n奥川久美子",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4933032002949"
+    },
+    "crawlIntervalDays": 7,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 42000,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-24T16:12:25.288Z"
+  },
+  "histories": [
+    {
+      "id": 160453,
+      "productId": 160439,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 42000,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:45:53.784Z"
+    },
+    {
+      "id": 177447,
+      "productId": 160439,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 42000,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-24T16:12:25.288Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "水仙花",
+    "manufacturer": "FLADY",
+    "releaseDate": "2005-05-27",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 4831,
+    "sourceTitle": "水仙花",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012963",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012963",
+    "capturedAt": "2026-12-24T16:12:25.288Z",
+    "items": [],
+    "path": "data/other-shops/145012963.json"
+  }
+}

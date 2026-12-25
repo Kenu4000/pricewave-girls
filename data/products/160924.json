@@ -1,0 +1,98 @@
+{
+  "product": {
+    "id": 160924,
+    "title": "ピーチアップ総集編II(笑)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/123000057",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/123000057.jpg",
+    "manufacturer": "モモノキハウス",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": "PU-9102",
+    "janCode": null,
+    "category": "パソコンソフト アダルト MSX",
+    "details": {
+      "管理番号": "中古 ：123000057001",
+      "メーカー": "モモノキハウス",
+      "定価": "8,580円",
+      "型番": "PU-9102",
+      "カテゴリ": "パソコンソフト アダルト MSX",
+      "__pricewaveRegularSalePrice": "8830",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 7500,
+    "latestRegularSalePrice": 8830,
+    "latestBuyPrice": 4000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:51:15.785Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:51:14.466Z"
+  },
+  "histories": [
+    {
+      "id": 160938,
+      "productId": 160924,
+      "salePrice": 7500,
+      "regularSalePrice": 8830,
+      "buyPrice": 4000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:51:14.466Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498103,
+      "productId": 160924,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 9230,
+      "checkedAt": "2026-12-20T04:51:15.000Z"
+    },
+    {
+      "id": 498102,
+      "productId": 160924,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 7500,
+      "checkedAt": "2026-12-20T04:51:15.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ピーチアップ総集編II(笑)",
+    "manufacturer": "モモノキハウス",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "123000057",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/123000057",
+    "capturedAt": "2026-12-20T04:51:14.466Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 7500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 9230
+      }
+    ],
+    "path": "data/other-shops/123000057.json"
+  }
+}

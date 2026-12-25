@@ -1,0 +1,111 @@
+{
+  "product": {
+    "id": 161191,
+    "title": "シャングリラ[5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/125000477",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/125000477.jpg",
+    "manufacturer": "エルフ",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：125000477001",
+      "メーカー": "エルフ",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "2120",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1930,
+    "latestRegularSalePrice": 2120,
+    "latestBuyPrice": 900,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:54:16.544Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:54:15.369Z"
+  },
+  "histories": [
+    {
+      "id": 161205,
+      "productId": 161191,
+      "salePrice": 1930,
+      "regularSalePrice": 2120,
+      "buyPrice": 900,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:54:15.369Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498287,
+      "productId": 161191,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2011,
+      "checkedAt": "2026-12-20T04:54:16.000Z"
+    },
+    {
+      "id": 498286,
+      "productId": 161191,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1930,
+      "checkedAt": "2026-12-20T04:54:16.000Z"
+    },
+    {
+      "id": 498285,
+      "productId": 161191,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1890,
+      "checkedAt": "2026-12-20T04:54:16.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "シャングリラ[5インチ版]",
+    "manufacturer": "エルフ",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "125000477",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/125000477",
+    "capturedAt": "2026-12-20T04:54:15.369Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1890
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1930
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2011
+      }
+    ],
+    "path": "data/other-shops/125000477.json"
+  }
+}

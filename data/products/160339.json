@@ -1,0 +1,129 @@
+{
+  "product": {
+    "id": 160339,
+    "title": "処女はお姉さまに恋してる [通常版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012613",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012613.jpg",
+    "manufacturer": "キャラメルBOX",
+    "releaseDate": "2005-02-18",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012613001",
+      "メーカー": "キャラメルBOX",
+      "発売日": "2005/02/18",
+      "定価": "9,680円",
+      "シナリオ": "嵩夜あや",
+      "原画": "のり太",
+      "キャラクターデザイン": "ヨダ",
+      "声優": "草柳順子\n神村ひな\nあおいひとみ\n一色ヒカル\n松永雪希\n木原泉\n佐本二厘\n木村あやか",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 980,
+    "latestRegularSalePrice": 980,
+    "latestBuyPrice": 350,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:44:41.153Z"
+  },
+  "histories": [
+    {
+      "id": 160353,
+      "productId": 160339,
+      "salePrice": 980,
+      "regularSalePrice": 980,
+      "buyPrice": 350,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:44:41.153Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497634,
+      "productId": 160339,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:44:42.000Z"
+    },
+    {
+      "id": 497633,
+      "productId": 160339,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古説明書欠け",
+      "price": 999,
+      "checkedAt": "2026-12-20T04:44:42.000Z"
+    },
+    {
+      "id": 497632,
+      "productId": 160339,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 980,
+      "checkedAt": "2026-12-20T04:44:42.000Z"
+    },
+    {
+      "id": 497631,
+      "productId": 160339,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱不備（小）（汚れ等イタミ有り） （品切れの場合あり）",
+      "price": 375,
+      "checkedAt": "2026-12-20T04:44:42.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "処女はお姉さまに恋してる [通常版]",
+    "manufacturer": "キャラメルBOX",
+    "releaseDate": "2005-02-18",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012613",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012613",
+    "capturedAt": "2026-12-20T04:44:41.153Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱不備（小）（汚れ等イタミ有り） （品切れの場合あり）",
+        "price": 375
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 980
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古説明書欠け",
+        "price": 999
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145012613.json"
+  }
+}

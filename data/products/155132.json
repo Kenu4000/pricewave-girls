@@ -1,0 +1,121 @@
+{
+  "product": {
+    "id": 155132,
+    "title": "夕凪荘のS級の彼女たち",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145075865",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145075865.jpg",
+    "manufacturer": "MOONSTONE Cherry",
+    "releaseDate": "2022-10-28",
+    "listPrice": 9900,
+    "modelNumber": "MSTN-060",
+    "janCode": null,
+    "category": "アダルト Windows Windows 11",
+    "details": {
+      "管理番号": "中古 ：145075865001",
+      "メーカー": "MOONSTONE Cherry",
+      "発売日": "2022/10/28",
+      "定価": "9,900円",
+      "型番": "MSTN-060",
+      "原画": "日向奈尾",
+      "SD原画": "まりオイル",
+      "シナリオ": "木葉尽",
+      "声優": "葵時緒\n倉田ありあ\n実羽ゆうき\n森谷こころ",
+      "カテゴリ": "アダルト Windows Windows 11",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": 6550,
+    "latestRegularSalePrice": 6550,
+    "latestBuyPrice": 3300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-18T17:44:58.700Z"
+  },
+  "histories": [
+    {
+      "id": 155146,
+      "productId": 155132,
+      "salePrice": 6550,
+      "regularSalePrice": 6550,
+      "buyPrice": 3300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-18T17:44:58.700Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494598,
+      "productId": 155132,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6550,
+      "checkedAt": "2026-12-18T17:45:00.000Z"
+    },
+    {
+      "id": 494597,
+      "productId": 155132,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（ゲームディスクのみ）",
+      "price": 5555,
+      "checkedAt": "2026-12-18T17:45:00.000Z"
+    },
+    {
+      "id": 494596,
+      "productId": 155132,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5011,
+      "checkedAt": "2026-12-18T17:45:00.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "夕凪荘のS級の彼女たち",
+    "manufacturer": "MOONSTONE Cherry",
+    "releaseDate": "2022-10-28",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 32974,
+    "sourceTitle": "夕凪荘のS級の彼女たち",
+    "links": [
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=moonstn_0027/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145075865",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145075865",
+    "capturedAt": "2026-12-18T17:44:58.700Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（ゲームディスクのみ）",
+        "price": 5555
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6550
+      }
+    ],
+    "path": "data/other-shops/145075865.json"
+  }
+}

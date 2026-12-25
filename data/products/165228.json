@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 165228,
+    "title": "G-Type DVD-Side 永久保存版(G-Type 2010年4月号付録)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145083504",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145083504.jpg",
+    "manufacturer": "コアマガジン",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "GTYPEDVD1004",
+    "janCode": null,
+    "category": "アダルト Windows Windows Vista",
+    "details": {
+      "管理番号": "中古 ：145083504001",
+      "メーカー": "コアマガジン",
+      "型番": "GTYPEDVD1004",
+      "カテゴリ": "アダルト Windows Windows Vista",
+      "__pricewaveRegularSalePrice": "410",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 390,
+    "latestRegularSalePrice": 410,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:38:20.881Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:38:19.857Z"
+  },
+  "histories": [
+    {
+      "id": 165242,
+      "productId": 165228,
+      "salePrice": 390,
+      "regularSalePrice": 410,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:38:19.857Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499501,
+      "productId": 165228,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム・ディスクのみ",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:38:20.000Z"
+    },
+    {
+      "id": 499500,
+      "productId": 165228,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 390,
+      "checkedAt": "2026-12-20T05:38:20.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "G-Type DVD-Side 永久保存版(G-Type 2010年4月号付録)",
+    "manufacturer": "コアマガジン",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145083504",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145083504",
+    "capturedAt": "2026-12-20T05:38:19.857Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 390
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム・ディスクのみ",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145083504.json"
+  }
+}

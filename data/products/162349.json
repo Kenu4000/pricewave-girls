@@ -1,0 +1,112 @@
+{
+  "product": {
+    "id": 162349,
+    "title": "YELLOWS PRIVACY AKIRAGOMI PHOTO (五味彬)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145014409",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145014409.jpg",
+    "manufacturer": "DIGITALOGUE",
+    "releaseDate": null,
+    "listPrice": 9680,
+    "modelNumber": "DHMS-W11",
+    "janCode": null,
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145014409001",
+      "メーカー": "DIGITALOGUE",
+      "定価": "9,680円",
+      "型番": "DHMS-W11",
+      "作者": "五味彬",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1050,
+    "latestRegularSalePrice": 1050,
+    "latestBuyPrice": 600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:06:52.695Z"
+  },
+  "histories": [
+    {
+      "id": 162363,
+      "productId": 162349,
+      "salePrice": 1050,
+      "regularSalePrice": 1050,
+      "buyPrice": 600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:06:52.695Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498694,
+      "productId": 162349,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1050,
+      "checkedAt": "2026-12-20T05:06:53.000Z"
+    },
+    {
+      "id": 498693,
+      "productId": 162349,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:06:53.000Z"
+    },
+    {
+      "id": 498692,
+      "productId": 162349,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:06:53.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "YELLOWS PRIVACY AKIRAGOMI PHOTO (五味彬)",
+    "manufacturer": "DIGITALOGUE",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145014409",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145014409",
+    "capturedAt": "2026-12-20T05:06:52.695Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1050
+      }
+    ],
+    "path": "data/other-shops/145014409.json"
+  }
+}

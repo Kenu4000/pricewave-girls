@@ -1,0 +1,123 @@
+{
+  "product": {
+    "id": 159934,
+    "title": "ナースにおまかせ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145011756",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145011756.jpg",
+    "manufacturer": "アトリエかぐや",
+    "releaseDate": "2004-09-24",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145011756001",
+      "メーカー": "アトリエかぐや",
+      "発売日": "2004/09/24",
+      "定価": "9,680円",
+      "原画": "choco chip",
+      "声優": "七ヶ瀬輪\n一色ヒカル\n草柳順子\n涼森ちさと",
+      "シナリオ": "想ファクトリー\n神無月ニトロ\n近江達裕\nもみあげルパンR\n小沢裕樹\n七瀬流\n速水漣",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1980,
+    "latestRegularSalePrice": 1980,
+    "latestBuyPrice": 600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:40:10.057Z"
+  },
+  "histories": [
+    {
+      "id": 159948,
+      "productId": 159934,
+      "salePrice": 1980,
+      "regularSalePrice": 1980,
+      "buyPrice": 600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:40:10.057Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497379,
+      "productId": 159934,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1980,
+      "checkedAt": "2026-12-20T04:40:10.000Z"
+    },
+    {
+      "id": 497378,
+      "productId": 159934,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1501,
+      "checkedAt": "2026-12-20T04:40:10.000Z"
+    },
+    {
+      "id": 497377,
+      "productId": 159934,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古【箱不備（小）（汚れ等イタミ有り）】",
+      "price": 1481,
+      "checkedAt": "2026-12-20T04:40:10.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ナースにおまかせ",
+    "manufacturer": "アトリエかぐや",
+    "releaseDate": "2004-09-24",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3950,
+    "sourceTitle": "ナースにおまかせ",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ007689.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=kaguya_0045/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/3950.json",
+  "otherShopSnapshot": {
+    "productCode": "145011756",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145011756",
+    "capturedAt": "2026-12-20T04:40:10.057Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古【箱不備（小）（汚れ等イタミ有り）】",
+        "price": 1481
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1501
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1980
+      }
+    ],
+    "path": "data/other-shops/145011756.json"
+  }
+}

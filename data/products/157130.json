@@ -1,0 +1,102 @@
+{
+  "product": {
+    "id": 157130,
+    "title": "好きなものは好きだからしょうがない!! Vol.1 ～FIRST LIMIT～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145003843",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145003843.jpg",
+    "manufacturer": "プラチナれーべる",
+    "releaseDate": "2000-08-10",
+    "listPrice": 7480,
+    "modelNumber": null,
+    "janCode": "4989061400386",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145003843001",
+      "メーカー": "プラチナれーべる",
+      "発売日": "2000/08/10",
+      "定価": "7,480円",
+      "原画/シナリオ": "つたえゆず",
+      "シナリオ": "沢城利穂",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "原画": "/",
+      "__pricewaveRegularSalePrice": "2480",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4989061400386"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2350,
+    "latestRegularSalePrice": 2480,
+    "latestBuyPrice": 700,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:49:31.856Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:49:18.844Z"
+  },
+  "histories": [
+    {
+      "id": 157144,
+      "productId": 157130,
+      "salePrice": 2350,
+      "regularSalePrice": 2480,
+      "buyPrice": 700,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:49:18.844Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495733,
+      "productId": 157130,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2350,
+      "checkedAt": "2026-12-20T03:49:31.000Z"
+    },
+    {
+      "id": 495732,
+      "productId": 157130,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外箱難有",
+      "price": 1280,
+      "checkedAt": "2026-12-20T03:49:31.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "好きなものは好きだからしょうがない!! Vol.1 ～FIRST LIMIT～",
+    "manufacturer": "プラチナれーべる",
+    "releaseDate": "2000-08-10",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145003843",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145003843",
+    "capturedAt": "2026-12-20T03:49:18.844Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外箱難有",
+        "price": 1280
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2350
+      }
+    ],
+    "path": "data/other-shops/145003843.json"
+  }
+}

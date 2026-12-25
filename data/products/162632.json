@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 162632,
+    "title": "あかべぇそふとつぅ+姉妹ブランド 体験版詰め合わせDVD",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145019932",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145019932.jpg",
+    "manufacturer": "あかべぇそふとつぅ",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145019932001",
+      "メーカー": "あかべぇそふとつぅ",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveRegularSalePrice": "450",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 430,
+    "latestRegularSalePrice": 450,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:10:03.913Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:10:03.108Z"
+  },
+  "histories": [
+    {
+      "id": 162646,
+      "productId": 162632,
+      "salePrice": 430,
+      "regularSalePrice": 450,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:10:03.108Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498841,
+      "productId": 162632,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 430,
+      "checkedAt": "2026-12-20T05:10:03.000Z"
+    },
+    {
+      "id": 498840,
+      "productId": 162632,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ディスクのみになります。",
+      "price": 300,
+      "checkedAt": "2026-12-20T05:10:03.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "あかべぇそふとつぅ+姉妹ブランド 体験版詰め合わせDVD",
+    "manufacturer": "あかべぇそふとつぅ",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145019932",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145019932",
+    "capturedAt": "2026-12-20T05:10:03.108Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ディスクのみになります。",
+        "price": 300
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 430
+      }
+    ],
+    "path": "data/other-shops/145019932.json"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 165273,
+    "title": "天使のいない12月 ファーストファンブック 付属CD-ROM",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145084586",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145084586.jpg",
+    "manufacturer": "ソフトバンク",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "M-200127",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145084586001",
+      "メーカー": "ソフトバンク",
+      "型番": "M-200127",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveRegularSalePrice": "1500",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1450,
+    "latestRegularSalePrice": 1500,
+    "latestBuyPrice": 800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:38:50.071Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:38:49.460Z"
+  },
+  "histories": [
+    {
+      "id": 165287,
+      "productId": 165273,
+      "salePrice": 1450,
+      "regularSalePrice": 1500,
+      "buyPrice": 800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:38:49.460Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499511,
+      "productId": 165273,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1450,
+      "checkedAt": "2026-12-20T05:38:50.000Z"
+    },
+    {
+      "id": 499510,
+      "productId": 165273,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1411,
+      "checkedAt": "2026-12-20T05:38:50.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "天使のいない12月 ファーストファンブック 付属CD-ROM",
+    "manufacturer": "ソフトバンク",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145084586",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145084586",
+    "capturedAt": "2026-12-20T05:38:49.460Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1411
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1450
+      }
+    ],
+    "path": "data/other-shops/145084586.json"
+  }
+}

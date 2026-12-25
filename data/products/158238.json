@@ -1,0 +1,135 @@
+{
+  "product": {
+    "id": 158238,
+    "title": "Wind -a breath of heart- [初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145006337",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145006337.jpg",
+    "manufacturer": "minori",
+    "releaseDate": "2002-04-19",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145006337001",
+      "メーカー": "minori",
+      "発売日": "2002/04/19",
+      "定価": "9,680円",
+      "原画": "庄名泉石\n結城辰也",
+      "シナリオ": "古我望\n向井正哉",
+      "声優": "大橋隆昌\n春野日和\n阿谷ほのか\n理多\nありす\n桜井美鈴\n陶山章央\n児玉さとみ\n門脇舞以(門脇舞)",
+      "オープニングムービー": "新海誠",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "1850",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1750,
+    "latestRegularSalePrice": 1850,
+    "latestBuyPrice": 700,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:21:12.309Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:21:11.138Z"
+  },
+  "histories": [
+    {
+      "id": 158252,
+      "productId": 158238,
+      "salePrice": 1750,
+      "regularSalePrice": 1850,
+      "buyPrice": 700,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:21:11.138Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496278,
+      "productId": 158238,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1750,
+      "checkedAt": "2026-12-20T04:21:12.000Z"
+    },
+    {
+      "id": 496277,
+      "productId": 158238,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1411,
+      "checkedAt": "2026-12-20T04:21:12.000Z"
+    },
+    {
+      "id": 496276,
+      "productId": 158238,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1400,
+      "checkedAt": "2026-12-20T04:21:12.000Z"
+    },
+    {
+      "id": 496275,
+      "productId": 158238,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 660,
+      "checkedAt": "2026-12-20T04:21:12.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Wind -a breath of heart- [初回版]",
+    "manufacturer": "minori",
+    "releaseDate": "2002-04-19",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1994,
+    "sourceTitle": "Wind -a breath of heart-",
+    "links": [
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=minori_0009/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/1994.json",
+  "otherShopSnapshot": {
+    "productCode": "145006337",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145006337",
+    "capturedAt": "2026-12-20T04:21:11.138Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 660
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1400
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1411
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1750
+      }
+    ],
+    "path": "data/other-shops/145006337.json"
+  }
+}

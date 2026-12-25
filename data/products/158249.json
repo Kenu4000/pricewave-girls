@@ -1,0 +1,137 @@
+{
+  "product": {
+    "id": 158249,
+    "title": "うたわれるもの [通常版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145006359",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145006359.jpg",
+    "manufacturer": "Leaf",
+    "releaseDate": "2002-04-26",
+    "listPrice": 9680,
+    "modelNumber": "WIC-7369",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145006359001",
+      "メーカー": "Leaf",
+      "発売日": "2002/04/26",
+      "定価": "9,680円",
+      "型番": "WIC-7369",
+      "原画": "甘露樹",
+      "シナリオ": "菅宗光",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveCondition": "説明書欠け",
+      "__pricewaveConditionRank": "B",
+      "__pricewaveRegularSalePrice": "1190",
+      "__pricewaveTimeSale": "true",
+      "__pricewaveCrawlSourceUrl": "https://www.suruga-ya.jp/product/detail/145006359?branch_number=0016"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1080,
+    "latestRegularSalePrice": 1190,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": "説明書欠け",
+    "conditionRank": "B",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:21:22.983Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:21:21.766Z"
+  },
+  "histories": [
+    {
+      "id": 158263,
+      "productId": 158249,
+      "salePrice": 1080,
+      "regularSalePrice": 1190,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": "説明書欠け",
+      "conditionRank": "B",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:21:21.766Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496291,
+      "productId": 158249,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（正規ケース）",
+      "price": 3500,
+      "checkedAt": "2026-12-20T04:21:22.000Z"
+    },
+    {
+      "id": 496290,
+      "productId": 158249,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2311,
+      "checkedAt": "2026-12-20T04:21:22.000Z"
+    },
+    {
+      "id": 496289,
+      "productId": 158249,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1999,
+      "checkedAt": "2026-12-20T04:21:22.000Z"
+    },
+    {
+      "id": 496288,
+      "productId": 158249,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古説明書欠け",
+      "price": 1080,
+      "checkedAt": "2026-12-20T04:21:22.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "うたわれるもの [通常版]",
+    "manufacturer": "Leaf",
+    "releaseDate": "2002-04-26",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2016,
+    "sourceTitle": "うたわれるもの",
+    "links": [
+      {
+        "store": "Steam",
+        "url": "https://store.steampowered.com/app/1151450/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145006359",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145006359",
+    "capturedAt": "2026-12-20T04:21:21.766Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古説明書欠け",
+        "price": 1080
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1999
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2311
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（正規ケース）",
+        "price": 3500
+      }
+    ],
+    "path": "data/other-shops/145006359.json"
+  }
+}

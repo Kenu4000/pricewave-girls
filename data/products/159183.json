@@ -1,0 +1,115 @@
+{
+  "product": {
+    "id": 159183,
+    "title": "はぴぶり いまさらふぁんでぃすく[通販版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009373",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009373.jpg",
+    "manufacturer": "パープルソフトウェア",
+    "releaseDate": "2003-05-04",
+    "listPrice": 6600,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009373001",
+      "メーカー": "パープルソフトウェア",
+      "発売日": "2003/05/04",
+      "定価": "6,600円",
+      "原画": "岩崎考司",
+      "シナリオ": "島津出水",
+      "声優": "風華\n飯田空\n杉沢結花\n長崎津久世\n海原エレナ\n鳥居花音",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "1750",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1580,
+    "latestRegularSalePrice": 1750,
+    "latestBuyPrice": 500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:31:50.910Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:31:49.988Z"
+  },
+  "histories": [
+    {
+      "id": 159197,
+      "productId": 159183,
+      "salePrice": 1580,
+      "regularSalePrice": 1750,
+      "buyPrice": 500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:31:49.988Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496856,
+      "productId": 159183,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1711,
+      "checkedAt": "2026-12-20T04:31:50.000Z"
+    },
+    {
+      "id": 496855,
+      "productId": 159183,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1580,
+      "checkedAt": "2026-12-20T04:31:50.000Z"
+    },
+    {
+      "id": 496854,
+      "productId": 159183,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:31:50.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "はぴぶり いまさらふぁんでぃすく[通販版]",
+    "manufacturer": "パープルソフトウェア",
+    "releaseDate": "2003-05-04",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145009373",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009373",
+    "capturedAt": "2026-12-20T04:31:49.988Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1580
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1711
+      }
+    ],
+    "path": "data/other-shops/145009373.json"
+  }
+}

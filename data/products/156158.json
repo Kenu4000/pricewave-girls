@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 156158,
+    "title": "人間昆虫.覗き",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004549",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004549.jpg",
+    "manufacturer": null,
+    "releaseDate": "1997-02-21",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4941463000380",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004549001",
+      "発売日": "1997/02/21",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4941463000380"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3550,
+    "latestRegularSalePrice": 3550,
+    "latestBuyPrice": 1400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:22:16.352Z"
+  },
+  "histories": [
+    {
+      "id": 156172,
+      "productId": 156158,
+      "salePrice": 3550,
+      "regularSalePrice": 3550,
+      "buyPrice": 1400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:22:16.352Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495324,
+      "productId": 156158,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3550,
+      "checkedAt": "2026-12-20T03:22:29.000Z"
+    },
+    {
+      "id": 495323,
+      "productId": 156158,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2640,
+      "checkedAt": "2026-12-20T03:22:29.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "人間昆虫.覗き",
+    "manufacturer": null,
+    "releaseDate": "1997-02-21",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 9133,
+    "sourceTitle": "人間昆虫 ～覗き～",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004549",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004549",
+    "capturedAt": "2026-12-20T03:22:16.352Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2640
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3550
+      }
+    ],
+    "path": "data/other-shops/155004549.json"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "product": {
+    "id": 157249,
+    "title": "花暦",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004202",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004202.jpg",
+    "manufacturer": "サイク",
+    "releaseDate": "2000-11-30",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4542495111039",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145004202001",
+      "メーカー": "サイク",
+      "発売日": "2000/11/30",
+      "定価": "9,680円",
+      "原画": "かん奈",
+      "シナリオ": "草壁祭\nみきのゆう",
+      "声優": "咲ゆたか\nみる\n深井晴花\nYuki-Lin\n神無月ほのか\n花芽原れんげ",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "2880",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4542495111039"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2600,
+    "latestRegularSalePrice": 2880,
+    "latestBuyPrice": 1800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:52:23.994Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:52:11.927Z"
+  },
+  "histories": [
+    {
+      "id": 157263,
+      "productId": 157249,
+      "salePrice": 2600,
+      "regularSalePrice": 2880,
+      "buyPrice": 1800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:52:11.927Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495794,
+      "productId": 157249,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2600,
+      "checkedAt": "2026-12-20T03:52:23.000Z"
+    },
+    {
+      "id": 495793,
+      "productId": 157249,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2111,
+      "checkedAt": "2026-12-20T03:52:23.000Z"
+    },
+    {
+      "id": 495792,
+      "productId": 157249,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古外箱欠品",
+      "price": 1470,
+      "checkedAt": "2026-12-20T03:52:23.000Z"
+    },
+    {
+      "id": 495791,
+      "productId": 157249,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 外箱欠品",
+      "price": 1470,
+      "checkedAt": "2026-12-20T03:52:23.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "花暦",
+    "manufacturer": "サイク",
+    "releaseDate": "2000-11-30",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 902,
+    "sourceTitle": "花暦",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145004202",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004202",
+    "capturedAt": "2026-12-20T03:52:11.927Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古外箱欠品",
+        "price": 1470
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2111
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2600
+      }
+    ],
+    "path": "data/other-shops/145004202.json"
+  }
+}

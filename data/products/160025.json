@@ -1,0 +1,163 @@
+{
+  "product": {
+    "id": 160025,
+    "title": "Dessert Love -彼とのはじまり-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012160",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012160.jpg",
+    "manufacturer": "ティラミスヴィラ",
+    "releaseDate": "2004-12-17",
+    "listPrice": 7480,
+    "modelNumber": "TVX-001",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012160001",
+      "メーカー": "ティラミスヴィラ",
+      "発売日": "2004/12/17",
+      "定価": "7,480円",
+      "型番": "TVX-001",
+      "原画": "霧野むや子",
+      "声優": "金田めい\nなみだ\n機動装甲\n先割れスプーン\n犬神帝\n小杉十郎太\n笹沼晃\n相模真\n大畑伸太郎\n井上和彦",
+      "シナリオ": "麻木\n望月柚枝",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "5780",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 5200,
+    "latestRegularSalePrice": 5780,
+    "latestBuyPrice": 2800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:41:17.976Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:41:17.247Z"
+  },
+  "histories": [
+    {
+      "id": 160039,
+      "productId": 160025,
+      "salePrice": 5200,
+      "regularSalePrice": 5780,
+      "buyPrice": 2800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:41:17.247Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497434,
+      "productId": 160025,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5711,
+      "checkedAt": "2026-12-20T04:41:17.000Z"
+    },
+    {
+      "id": 497433,
+      "productId": 160025,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5200,
+      "checkedAt": "2026-12-20T04:41:17.000Z"
+    },
+    {
+      "id": 497432,
+      "productId": 160025,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5020,
+      "checkedAt": "2026-12-20T04:41:17.000Z"
+    },
+    {
+      "id": 497431,
+      "productId": 160025,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5011,
+      "checkedAt": "2026-12-20T04:41:17.000Z"
+    },
+    {
+      "id": 497430,
+      "productId": 160025,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4900,
+      "checkedAt": "2026-12-20T04:41:17.000Z"
+    },
+    {
+      "id": 497429,
+      "productId": 160025,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外箱難有",
+      "price": 3980,
+      "checkedAt": "2026-12-20T04:41:17.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Dessert Love -彼とのはじまり-",
+    "manufacturer": "ティラミスヴィラ",
+    "releaseDate": "2004-12-17",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 4400,
+    "sourceTitle": "DessertLove -彼とのはじまり-",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ006059.html"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012160",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012160",
+    "capturedAt": "2026-12-20T04:41:17.247Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外箱難有",
+        "price": 3980
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4900
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5020
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5200
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5711
+      }
+    ],
+    "path": "data/other-shops/145012160.json"
+  }
+}

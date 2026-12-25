@@ -1,0 +1,114 @@
+{
+  "product": {
+    "id": 157145,
+    "title": "かてきょ ～明るく楽しく濃くエッチ～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145003908",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145003908.jpg",
+    "manufacturer": null,
+    "releaseDate": "2000-09-08",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4988166884299",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145003908001",
+      "発売日": "2000/09/08",
+      "定価": "9,680円",
+      "声優": "壬生夏生",
+      "シナリオ": "瀬谷博斗",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveRegularSalePrice": "1180",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4988166884299"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1100,
+    "latestRegularSalePrice": 1180,
+    "latestBuyPrice": 500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:49:54.618Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:49:40.266Z"
+  },
+  "histories": [
+    {
+      "id": 157159,
+      "productId": 157145,
+      "salePrice": 1100,
+      "regularSalePrice": 1180,
+      "buyPrice": 500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:49:40.266Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495745,
+      "productId": 157145,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1111,
+      "checkedAt": "2026-12-20T03:49:54.000Z"
+    },
+    {
+      "id": 495744,
+      "productId": 157145,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1100,
+      "checkedAt": "2026-12-20T03:49:54.000Z"
+    },
+    {
+      "id": 495743,
+      "productId": 157145,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古汚れ等イタミ有り（併売品等理由で品切れの場合あり）",
+      "price": 685,
+      "checkedAt": "2026-12-20T03:49:54.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "かてきょ ～明るく楽しく濃くエッチ～",
+    "manufacturer": null,
+    "releaseDate": "2000-09-08",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 181,
+    "sourceTitle": "かてきょ ～明るく楽しく濃くエッチ～",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145003908",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145003908",
+    "capturedAt": "2026-12-20T03:49:40.266Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古汚れ等イタミ有り（併売品等理由で品切れの場合あり）",
+        "price": 685
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1100
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1111
+      }
+    ],
+    "path": "data/other-shops/145003908.json"
+  }
+}

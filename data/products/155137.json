@@ -1,0 +1,114 @@
+{
+  "product": {
+    "id": 155137,
+    "title": "少女アンソロジー 1-3",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145059987",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145059987.jpg",
+    "manufacturer": "pure more",
+    "releaseDate": "2018-03-23",
+    "listPrice": 14300,
+    "modelNumber": "MS-117",
+    "janCode": null,
+    "category": "アダルト Windows Windows 10",
+    "details": {
+      "管理番号": "中古 ：145059987001",
+      "メーカー": "pure more",
+      "発売日": "2018/03/23",
+      "定価": "14,300円",
+      "型番": "MS-117",
+      "原画": "南浜よりこ",
+      "シナリオ": "小西翼",
+      "カテゴリ": "アダルト Windows Windows 10",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 4780,
+    "latestRegularSalePrice": 4780,
+    "latestBuyPrice": 3200,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-18T17:45:03.622Z"
+  },
+  "histories": [
+    {
+      "id": 155151,
+      "productId": 155137,
+      "salePrice": 4780,
+      "regularSalePrice": 4780,
+      "buyPrice": 3200,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-18T17:45:03.622Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494609,
+      "productId": 155137,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（トールケース）",
+      "price": 7500,
+      "checkedAt": "2026-12-18T17:45:04.000Z"
+    },
+    {
+      "id": 494608,
+      "productId": 155137,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 7280,
+      "checkedAt": "2026-12-18T17:45:04.000Z"
+    },
+    {
+      "id": 494607,
+      "productId": 155137,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4780,
+      "checkedAt": "2026-12-18T17:45:04.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "少女アンソロジー 1-3",
+    "manufacturer": "pure more",
+    "releaseDate": "2018-03-23",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145059987",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145059987",
+    "capturedAt": "2026-12-18T17:45:03.622Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4780
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 7280
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（トールケース）",
+        "price": 7500
+      }
+    ],
+    "path": "data/other-shops/145059987.json"
+  }
+}

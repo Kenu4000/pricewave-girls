@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 160486,
+    "title": "いもうと妊娠2 ～淫・胎・悶・絶～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145013113",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145013113.jpg",
+    "manufacturer": "わるきゅ～れ",
+    "releaseDate": "2005-06-24",
+    "listPrice": 2178,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145013113001",
+      "メーカー": "わるきゅ～れ",
+      "発売日": "2005/06/24",
+      "定価": "2,178円",
+      "原画": "林原ひかり",
+      "声優": "しまだかおり\n岩泉まい",
+      "シナリオ": "モルデカイ",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "500",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 450,
+    "latestRegularSalePrice": 500,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:46:25.709Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:46:24.839Z"
+  },
+  "histories": [
+    {
+      "id": 160500,
+      "productId": 160486,
+      "salePrice": 450,
+      "regularSalePrice": 500,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:46:24.839Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497786,
+      "productId": 160486,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古(非常に良い)",
+      "price": 3000,
+      "checkedAt": "2026-12-20T04:46:25.000Z"
+    },
+    {
+      "id": 497785,
+      "productId": 160486,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 450,
+      "checkedAt": "2026-12-20T04:46:25.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "いもうと妊娠2 ～淫・胎・悶・絶～",
+    "manufacturer": "わるきゅ～れ",
+    "releaseDate": "2005-06-24",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145013113",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145013113",
+    "capturedAt": "2026-12-20T04:46:24.839Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 450
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古(非常に良い)",
+        "price": 3000
+      }
+    ],
+    "path": "data/other-shops/145013113.json"
+  }
+}

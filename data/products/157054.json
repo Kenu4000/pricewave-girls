@@ -1,0 +1,98 @@
+{
+  "product": {
+    "id": 157054,
+    "title": "SCANDAL",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145003649",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145003649.jpg",
+    "manufacturer": null,
+    "releaseDate": "2000-05-26",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4935066504567",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145003649001",
+      "発売日": "2000/05/26",
+      "定価": "9,680円",
+      "原画": "THE SEIJI",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4935066504567"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3050,
+    "latestRegularSalePrice": 3050,
+    "latestBuyPrice": 350,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:46:00.484Z"
+  },
+  "histories": [
+    {
+      "id": 157068,
+      "productId": 157054,
+      "salePrice": 3050,
+      "regularSalePrice": 3050,
+      "buyPrice": 350,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:46:00.484Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495696,
+      "productId": 157054,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3111,
+      "checkedAt": "2026-12-20T03:46:11.000Z"
+    },
+    {
+      "id": 495695,
+      "productId": 157054,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3050,
+      "checkedAt": "2026-12-20T03:46:11.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "SCANDAL",
+    "manufacturer": null,
+    "releaseDate": "2000-05-26",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145003649",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145003649",
+    "capturedAt": "2026-12-20T03:46:00.484Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3050
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3111
+      }
+    ],
+    "path": "data/other-shops/145003649.json"
+  }
+}

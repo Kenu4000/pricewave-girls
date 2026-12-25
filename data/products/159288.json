@@ -1,0 +1,135 @@
+{
+  "product": {
+    "id": 159288,
+    "title": "ちくちくビーチ ～Sexyビーチ2キャラクター追加ディスク～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009680",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009680.jpg",
+    "manufacturer": "ILLUSION",
+    "releaseDate": "2003-09-12",
+    "listPrice": 4180,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009680001",
+      "メーカー": "ILLUSION",
+      "発売日": "2003/09/12",
+      "定価": "4,180円",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "950",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 850,
+    "latestRegularSalePrice": 950,
+    "latestBuyPrice": 350,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:33:01.988Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:33:00.888Z"
+  },
+  "histories": [
+    {
+      "id": 159302,
+      "productId": 159288,
+      "salePrice": 850,
+      "regularSalePrice": 950,
+      "buyPrice": 350,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:33:00.888Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496916,
+      "productId": 159288,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:33:01.000Z"
+    },
+    {
+      "id": 496915,
+      "productId": 159288,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:33:01.000Z"
+    },
+    {
+      "id": 496914,
+      "productId": 159288,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 850,
+      "checkedAt": "2026-12-20T04:33:01.000Z"
+    },
+    {
+      "id": 496913,
+      "productId": 159288,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ディスクのみ",
+      "price": 450,
+      "checkedAt": "2026-12-20T04:33:01.000Z"
+    },
+    {
+      "id": 496912,
+      "productId": 159288,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ディスクのみ",
+      "price": 450,
+      "checkedAt": "2026-12-20T04:33:01.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ちくちくビーチ ～Sexyビーチ2キャラクター追加ディスク～",
+    "manufacturer": "ILLUSION",
+    "releaseDate": "2003-09-12",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145009680",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009680",
+    "capturedAt": "2026-12-20T04:33:00.888Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ディスクのみ",
+        "price": 450
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 850
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145009680.json"
+  }
+}

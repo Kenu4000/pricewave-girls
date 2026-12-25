@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 164209,
+    "title": "魔王の娘たち THEME SONG CD",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145033812",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145033812.jpg",
+    "manufacturer": "Studio e・go！",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "STEG-04008",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145033812001",
+      "メーカー": "Studio e・go！",
+      "型番": "STEG-04008",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveRegularSalePrice": "300",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 290,
+    "latestRegularSalePrice": 300,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:27:21.024Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:27:20.306Z"
+  },
+  "histories": [
+    {
+      "id": 164223,
+      "productId": 164209,
+      "salePrice": 290,
+      "regularSalePrice": 300,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:27:20.306Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499319,
+      "productId": 164209,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム・ディスクのみ",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:27:21.000Z"
+    },
+    {
+      "id": 499318,
+      "productId": 164209,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 290,
+      "checkedAt": "2026-12-20T05:27:21.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "魔王の娘たち THEME SONG CD",
+    "manufacturer": "Studio e・go！",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145033812",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145033812",
+    "capturedAt": "2026-12-20T05:27:20.306Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 290
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム・ディスクのみ",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145033812.json"
+  }
+}

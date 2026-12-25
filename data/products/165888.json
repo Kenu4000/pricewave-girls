@@ -1,0 +1,142 @@
+{
+  "product": {
+    "id": 165888,
+    "title": "エレスト",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155005217",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155005217.jpg",
+    "manufacturer": null,
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155005217001",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "6990",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 6710,
+    "latestRegularSalePrice": 6990,
+    "latestBuyPrice": 4800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:45:37.990Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:45:36.968Z"
+  },
+  "histories": [
+    {
+      "id": 165902,
+      "productId": 165888,
+      "salePrice": 6710,
+      "regularSalePrice": 6990,
+      "buyPrice": 4800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:45:36.968Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499901,
+      "productId": 165888,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古美品",
+      "price": 7000,
+      "checkedAt": "2026-12-20T05:45:37.000Z"
+    },
+    {
+      "id": 499900,
+      "productId": 165888,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6710,
+      "checkedAt": "2026-12-20T05:45:37.000Z"
+    },
+    {
+      "id": 499899,
+      "productId": 165888,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6620,
+      "checkedAt": "2026-12-20T05:45:37.000Z"
+    },
+    {
+      "id": 499898,
+      "productId": 165888,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古外箱欠品",
+      "price": 3180,
+      "checkedAt": "2026-12-20T05:45:37.000Z"
+    },
+    {
+      "id": 499897,
+      "productId": 165888,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 外箱欠品",
+      "price": 3180,
+      "checkedAt": "2026-12-20T05:45:37.000Z"
+    },
+    {
+      "id": 499896,
+      "productId": 165888,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 美品",
+      "price": 7000,
+      "checkedAt": "2026-12-20T05:45:37.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "エレスト",
+    "manufacturer": null,
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155005217",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155005217",
+    "capturedAt": "2026-12-20T05:45:36.968Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古外箱欠品",
+        "price": 3180
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6620
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6710
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古美品",
+        "price": 7000
+      }
+    ],
+    "path": "data/other-shops/155005217.json"
+  }
+}

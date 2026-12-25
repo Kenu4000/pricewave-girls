@@ -1,0 +1,98 @@
+{
+  "product": {
+    "id": 161597,
+    "title": "や・く・そ・く",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145000318",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145000318.jpg",
+    "manufacturer": "May-Be SOFT",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": "MBS-YAKUSOKU",
+    "janCode": null,
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145000318001",
+      "メーカー": "May-Be SOFT",
+      "定価": "8,580円",
+      "型番": "MBS-YAKUSOKU",
+      "原画": "影崎由那",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 780,
+    "latestRegularSalePrice": 780,
+    "latestBuyPrice": 300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:58:38.790Z"
+  },
+  "histories": [
+    {
+      "id": 161611,
+      "productId": 161597,
+      "salePrice": 780,
+      "regularSalePrice": 780,
+      "buyPrice": 300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:58:38.790Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498458,
+      "productId": 161597,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:58:39.000Z"
+    },
+    {
+      "id": 498457,
+      "productId": 161597,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 780,
+      "checkedAt": "2026-12-20T04:58:39.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "や・く・そ・く",
+    "manufacturer": "May-Be SOFT",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145000318",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145000318",
+    "capturedAt": "2026-12-20T04:58:38.790Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 780
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145000318.json"
+  }
+}

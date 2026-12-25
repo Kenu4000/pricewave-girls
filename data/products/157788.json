@@ -1,0 +1,115 @@
+{
+  "product": {
+    "id": 157788,
+    "title": "ODEON(オデオン)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145005275",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145005275.jpg",
+    "manufacturer": "墨（BOKU)",
+    "releaseDate": "2001-09-29",
+    "listPrice": 7480,
+    "modelNumber": "BKMG-001",
+    "janCode": "4520424080014",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145005275001",
+      "メーカー": "墨（BOKU)",
+      "発売日": "2001/09/29",
+      "定価": "7,480円",
+      "型番": "BKMG-001",
+      "原画": "白亜右月",
+      "シナリオ": "青柳宇井朗",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4520424080014"
+    },
+    "crawlIntervalDays": 7,
+    "latestSalePrice": 80000,
+    "latestRegularSalePrice": 80000,
+    "latestBuyPrice": 38000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-24T16:12:13.998Z"
+  },
+  "histories": [
+    {
+      "id": 157802,
+      "productId": 157788,
+      "salePrice": 80800,
+      "regularSalePrice": 85000,
+      "buyPrice": 41000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:11:26.367Z"
+    },
+    {
+      "id": 177408,
+      "productId": 157788,
+      "salePrice": 80000,
+      "regularSalePrice": 80000,
+      "buyPrice": 38000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-24T16:12:13.998Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 517944,
+      "productId": 157788,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 外箱・原画集欠品",
+      "price": 50400,
+      "checkedAt": "2026-12-24T16:12:14.000Z"
+    },
+    {
+      "id": 517943,
+      "productId": 157788,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 箱・ジャケット・ケース不備（中）",
+      "price": 50400,
+      "checkedAt": "2026-12-24T16:12:14.000Z"
+    },
+    {
+      "id": 496075,
+      "productId": 157788,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 外箱・原画集欠品",
+      "price": 53600,
+      "checkedAt": "2026-12-20T04:11:39.000Z"
+    },
+    {
+      "id": 496074,
+      "productId": 157788,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 箱・ジャケット・ケース不備（中）",
+      "price": 45500,
+      "checkedAt": "2026-12-20T04:11:39.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ODEON(オデオン)",
+    "manufacturer": "墨（BOKU)",
+    "releaseDate": "2001-09-29",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": null
+}

@@ -1,0 +1,102 @@
+{
+  "product": {
+    "id": 155458,
+    "title": "AmbivalenZ -二律背反- (Win3.1対応)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001550",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001550.jpg",
+    "manufacturer": "ALICESOFT",
+    "releaseDate": "1994-04-28",
+    "listPrice": 7480,
+    "modelNumber": "ALS-0020",
+    "janCode": "4988650600121",
+    "category": "アダルト Windows Windows 3.1",
+    "details": {
+      "管理番号": "中古 ：145001550001",
+      "メーカー": "ALICESOFT",
+      "発売日": "1994/04/28",
+      "定価": "7,480円",
+      "型番": "ALS-0020",
+      "原画": "むつみまさと",
+      "シナリオ": "とり",
+      "カテゴリ": "アダルト Windows Windows 3.1",
+      "__pricewaveRegularSalePrice": "350",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4988650600121"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 340,
+    "latestRegularSalePrice": 350,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:49:06.377Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:48:53.121Z"
+  },
+  "histories": [
+    {
+      "id": 155472,
+      "productId": 155458,
+      "salePrice": 340,
+      "regularSalePrice": 350,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:48:53.121Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494872,
+      "productId": 155458,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T02:49:06.000Z"
+    },
+    {
+      "id": 494871,
+      "productId": 155458,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 340,
+      "checkedAt": "2026-12-20T02:49:06.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "AmbivalenZ -二律背反- (Win3.1対応)",
+    "manufacturer": "ALICESOFT",
+    "releaseDate": "1994-04-28",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145001550",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001550",
+    "capturedAt": "2026-12-20T02:48:53.121Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 340
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145001550.json"
+  }
+}

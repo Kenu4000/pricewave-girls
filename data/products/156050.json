@@ -1,0 +1,69 @@
+{
+  "product": {
+    "id": 156050,
+    "title": "うきうきアイランド",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001206",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001206.jpg",
+    "manufacturer": "フェアリーダスト",
+    "releaseDate": "1997-10-31",
+    "listPrice": 8580,
+    "modelNumber": "FDC-025",
+    "janCode": "4988166882790",
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "145001206",
+      "メーカー": "フェアリーダスト",
+      "発売日": "1997/10/31",
+      "定価": "8,580円",
+      "型番": "FDC-025",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4988166882790"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 600,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:19:43.035Z"
+  },
+  "histories": [
+    {
+      "id": 156064,
+      "productId": 156050,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 600,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:19:43.035Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "うきうきアイランド",
+    "manufacturer": "フェアリーダスト",
+    "releaseDate": "1997-10-31",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145001206",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001206",
+    "capturedAt": "2026-12-20T03:19:43.035Z",
+    "items": [],
+    "path": "data/other-shops/145001206.json"
+  }
+}

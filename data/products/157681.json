@@ -1,0 +1,115 @@
+{
+  "product": {
+    "id": 157681,
+    "title": "CONCERTO. [初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004931",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004931.jpg",
+    "manufacturer": null,
+    "releaseDate": "2001-07-27",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4562104544010",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145004931001",
+      "発売日": "2001/07/27",
+      "定価": "9,680円",
+      "原画": "大泉だいさく",
+      "シナリオ": "剛田ピンキー",
+      "声優": "七瀬ゆみる\n村上仁美\n芹園みや\n赤威林檎\n長崎みなみ\n神無月ほのか\n涼森ちさと\n静野ももか\nプログレス\n十文字隼人",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "900",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4562104544010"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 800,
+    "latestRegularSalePrice": 900,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:09:04.631Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:08:53.870Z"
+  },
+  "histories": [
+    {
+      "id": 157695,
+      "productId": 157681,
+      "salePrice": 800,
+      "regularSalePrice": 900,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:08:53.870Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495998,
+      "productId": 157681,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:09:04.000Z"
+    },
+    {
+      "id": 495997,
+      "productId": 157681,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・ジャケット・ケース不備（中）",
+      "price": 999,
+      "checkedAt": "2026-12-20T04:09:04.000Z"
+    },
+    {
+      "id": 495996,
+      "productId": 157681,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 800,
+      "checkedAt": "2026-12-20T04:09:04.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "CONCERTO. [初回版]",
+    "manufacturer": null,
+    "releaseDate": "2001-07-27",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1532,
+    "sourceTitle": "CONCERTO.",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145004931",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004931",
+    "capturedAt": "2026-12-20T04:08:53.870Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 800
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・ジャケット・ケース不備（中）",
+        "price": 999
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145004931.json"
+  }
+}

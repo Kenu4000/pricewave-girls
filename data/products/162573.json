@@ -1,0 +1,126 @@
+{
+  "product": {
+    "id": 162573,
+    "title": "タユタマ (体験版)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145019184",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145019184.jpg",
+    "manufacturer": "Lump of Sugar",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "LOS-004T",
+    "janCode": null,
+    "category": "アダルト Windows Windows Vista",
+    "details": {
+      "管理番号": "中古 ：145019184001",
+      "メーカー": "Lump of Sugar",
+      "型番": "LOS-004T",
+      "原画": "萌木原ふみたけ",
+      "カテゴリ": "アダルト Windows Windows Vista",
+      "OS": "-004T",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 300,
+    "latestRegularSalePrice": 300,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:09:23.128Z"
+  },
+  "histories": [
+    {
+      "id": 162587,
+      "productId": 162573,
+      "salePrice": 300,
+      "regularSalePrice": 300,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:09:23.128Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498819,
+      "productId": 162573,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:09:24.000Z"
+    },
+    {
+      "id": 498818,
+      "productId": 162573,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:09:24.000Z"
+    },
+    {
+      "id": 498817,
+      "productId": 162573,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古品です。多少の事はご容赦下さい",
+      "price": 400,
+      "checkedAt": "2026-12-20T05:09:24.000Z"
+    },
+    {
+      "id": 498816,
+      "productId": 162573,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 300,
+      "checkedAt": "2026-12-20T05:09:24.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "タユタマ (体験版)",
+    "manufacturer": "Lump of Sugar",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145019184",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145019184",
+    "capturedAt": "2026-12-20T05:09:23.128Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 300
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古品です。多少の事はご容赦下さい",
+        "price": 400
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145019184.json"
+  }
+}

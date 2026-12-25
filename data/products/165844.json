@@ -1,0 +1,120 @@
+{
+  "product": {
+    "id": 165844,
+    "title": "イメージルーム バナナ倶楽部[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004920",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004920.jpg",
+    "manufacturer": "XYZ(エクシーズ)",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004920001",
+      "メーカー": "XYZ(エクシーズ)",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "2450",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2080,
+    "latestRegularSalePrice": 2450,
+    "latestBuyPrice": 1100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:45:07.395Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:45:06.298Z"
+  },
+  "histories": [
+    {
+      "id": 165858,
+      "productId": 165844,
+      "salePrice": 2080,
+      "regularSalePrice": 2450,
+      "buyPrice": 1100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:45:06.298Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499872,
+      "productId": 165844,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2280,
+      "checkedAt": "2026-12-20T05:45:07.000Z"
+    },
+    {
+      "id": 499871,
+      "productId": 165844,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2080,
+      "checkedAt": "2026-12-20T05:45:07.000Z"
+    },
+    {
+      "id": 499870,
+      "productId": 165844,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古外箱欠品",
+      "price": 880,
+      "checkedAt": "2026-12-20T05:45:07.000Z"
+    },
+    {
+      "id": 499869,
+      "productId": 165844,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 外箱欠品",
+      "price": 880,
+      "checkedAt": "2026-12-20T05:45:07.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "イメージルーム バナナ倶楽部[3.5インチ版]",
+    "manufacturer": "XYZ(エクシーズ)",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004920",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004920",
+    "capturedAt": "2026-12-20T05:45:06.298Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古外箱欠品",
+        "price": 880
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2080
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2280
+      }
+    ],
+    "path": "data/other-shops/155004920.json"
+  }
+}

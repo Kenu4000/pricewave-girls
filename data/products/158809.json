@@ -1,0 +1,98 @@
+{
+  "product": {
+    "id": 158809,
+    "title": "426 -よんにいろく- スイートレガシー 単品",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145039540",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145039540.jpg",
+    "manufacturer": "フロントウィング",
+    "releaseDate": "2002-04-26",
+    "listPrice": null,
+    "modelNumber": "FWD-00012",
+    "janCode": null,
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145039540001",
+      "メーカー": "フロントウィング",
+      "発売日": "2002/04/26",
+      "型番": "FWD-00012",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "300",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 290,
+    "latestRegularSalePrice": 300,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:27:40.534Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:27:39.721Z"
+  },
+  "histories": [
+    {
+      "id": 158823,
+      "productId": 158809,
+      "salePrice": 290,
+      "regularSalePrice": 300,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:27:39.721Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496627,
+      "productId": 158809,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古：状態の良い中古商品です♪【2日以内にスピード発送！】",
+      "price": 330,
+      "checkedAt": "2026-12-20T04:27:40.000Z"
+    },
+    {
+      "id": 496626,
+      "productId": 158809,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 290,
+      "checkedAt": "2026-12-20T04:27:40.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "426 -よんにいろく- スイートレガシー 単品",
+    "manufacturer": "フロントウィング",
+    "releaseDate": "2002-04-26",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145039540",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145039540",
+    "capturedAt": "2026-12-20T04:27:39.721Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 290
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古：状態の良い中古商品です♪【2日以内にスピード発送！】",
+        "price": 330
+      }
+    ],
+    "path": "data/other-shops/145039540.json"
+  }
+}

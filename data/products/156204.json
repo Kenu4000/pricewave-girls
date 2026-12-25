@@ -1,0 +1,99 @@
+{
+  "product": {
+    "id": 156204,
+    "title": "罪 ‐ギルティア-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145000970",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145000970.jpg",
+    "manufacturer": "h.m.p",
+    "releaseDate": "1998-04-24",
+    "listPrice": 9680,
+    "modelNumber": "HOCR-00112",
+    "janCode": "4988121551129",
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145000970001",
+      "メーカー": "h.m.p",
+      "発売日": "1998/04/24",
+      "定価": "9,680円",
+      "型番": "HOCR-00112",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4988121551129"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1900,
+    "latestRegularSalePrice": 1900,
+    "latestBuyPrice": 1000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:23:22.764Z"
+  },
+  "histories": [
+    {
+      "id": 156218,
+      "productId": 156204,
+      "salePrice": 1900,
+      "regularSalePrice": 1900,
+      "buyPrice": 1000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:23:22.764Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495366,
+      "productId": 156204,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1900,
+      "checkedAt": "2026-12-20T03:23:38.000Z"
+    },
+    {
+      "id": 495365,
+      "productId": 156204,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1811,
+      "checkedAt": "2026-12-20T03:23:38.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "罪 ‐ギルティア-",
+    "manufacturer": "h.m.p",
+    "releaseDate": "1998-04-24",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145000970",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145000970",
+    "capturedAt": "2026-12-20T03:23:22.764Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1811
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1900
+      }
+    ],
+    "path": "data/other-shops/145000970.json"
+  }
+}

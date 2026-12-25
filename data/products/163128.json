@@ -1,0 +1,98 @@
+{
+  "product": {
+    "id": 163128,
+    "title": "Cafe-AQUA[特別体験版ディスク]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145022878",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145022878.jpg",
+    "manufacturer": "RaSeN",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "RAS-012T",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145022878001",
+      "メーカー": "RaSeN",
+      "型番": "RAS-012T",
+      "原画": "浅賀葵",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "300",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 270,
+    "latestRegularSalePrice": 300,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:15:24.508Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:15:23.657Z"
+  },
+  "histories": [
+    {
+      "id": 163142,
+      "productId": 163128,
+      "salePrice": 270,
+      "regularSalePrice": 300,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:15:23.657Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498982,
+      "productId": 163128,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:15:24.000Z"
+    },
+    {
+      "id": 498981,
+      "productId": 163128,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 270,
+      "checkedAt": "2026-12-20T05:15:24.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Cafe-AQUA[特別体験版ディスク]",
+    "manufacturer": "RaSeN",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145022878",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145022878",
+    "capturedAt": "2026-12-20T05:15:23.657Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 270
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145022878.json"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 163143,
+    "title": "FORTUNE ARTERIAL JUKEBOX",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145023046",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145023046.jpg",
+    "manufacturer": "オーガスト",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "AUG-5003-2",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145023046001",
+      "メーカー": "オーガスト",
+      "型番": "AUG-5003-2",
+      "原画": "べっかんこう",
+      "音楽": "ActivePlanets",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveCondition": "オーガスト/ARIA 冬コミセット 2007付属CDのみ",
+      "__pricewaveConditionRank": "B",
+      "__pricewaveRegularSalePrice": "350",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 340,
+    "latestRegularSalePrice": 350,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": "オーガスト/ARIA 冬コミセット 2007付属CDのみ",
+    "conditionRank": "B",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:15:34.099Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:15:33.288Z"
+  },
+  "histories": [
+    {
+      "id": 163157,
+      "productId": 163143,
+      "salePrice": 340,
+      "regularSalePrice": 350,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": "オーガスト/ARIA 冬コミセット 2007付属CDのみ",
+      "conditionRank": "B",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:15:33.288Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498986,
+      "productId": 163143,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 349,
+      "checkedAt": "2026-12-20T05:15:34.000Z"
+    },
+    {
+      "id": 498985,
+      "productId": 163143,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 340,
+      "checkedAt": "2026-12-20T05:15:34.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "FORTUNE ARTERIAL JUKEBOX",
+    "manufacturer": "オーガスト",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145023046",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145023046",
+    "capturedAt": "2026-12-20T05:15:33.288Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 340
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 349
+      }
+    ],
+    "path": "data/other-shops/145023046.json"
+  }
+}

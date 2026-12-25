@@ -1,0 +1,73 @@
+{
+  "product": {
+    "id": 159920,
+    "title": "天使 DE アクマ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145011752",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145011752.jpg",
+    "manufacturer": "クロストーク",
+    "releaseDate": "2004-11-12",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "145011752",
+      "メーカー": "クロストーク",
+      "発売日": "2004/11/12",
+      "定価": "9,680円",
+      "原画": "TATSU屋",
+      "シナリオ": "松島七生",
+      "声優": "金町ともみ\n大元静\n葉村千結",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": null,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:40:06.911Z"
+  },
+  "histories": [
+    {
+      "id": 159934,
+      "productId": 159920,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": null,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:40:06.911Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "天使 DE アクマ",
+    "manufacturer": "クロストーク",
+    "releaseDate": "2004-11-12",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3975,
+    "sourceTitle": "天使DEアクマ",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ002538.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=russ_0043/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/3975.json",
+  "otherShopSnapshot": null
+}

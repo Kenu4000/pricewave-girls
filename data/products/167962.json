@@ -1,0 +1,98 @@
+{
+  "product": {
+    "id": 167962,
+    "title": "CAST! プライベ-トヒロイン 予告編",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145023286",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145023286.jpg",
+    "manufacturer": "BELL-DA",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "SKM878T",
+    "janCode": null,
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145023286001",
+      "メーカー": "BELL-DA",
+      "型番": "SKM878T",
+      "原画": "鳴瀬ひろふみ",
+      "シナリオ": "実験機八号",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 260,
+    "latestRegularSalePrice": 260,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T11:44:56.810Z"
+  },
+  "histories": [
+    {
+      "id": 167976,
+      "productId": 167962,
+      "salePrice": 260,
+      "regularSalePrice": 260,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T11:44:56.810Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 500048,
+      "productId": 167962,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "新品新品未開封品です。丁寧に梱包し、発送いたします。",
+      "price": 1000,
+      "checkedAt": "2026-12-20T11:44:57.000Z"
+    },
+    {
+      "id": 500047,
+      "productId": 167962,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 260,
+      "checkedAt": "2026-12-20T11:44:57.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "CAST! プライベ-トヒロイン 予告編",
+    "manufacturer": "BELL-DA",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145023286",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145023286",
+    "capturedAt": "2026-12-20T11:44:56.810Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 260
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "新品新品未開封品です。丁寧に梱包し、発送いたします。",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145023286.json"
+  }
+}

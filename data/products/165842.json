@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 165842,
+    "title": "ジョーカー2[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004910",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004910.jpg",
+    "manufacturer": "バーディーソフト",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004910001",
+      "メーカー": "バーディーソフト",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "2390",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2030,
+    "latestRegularSalePrice": 2390,
+    "latestBuyPrice": 1100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:45:07.395Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:45:06.226Z"
+  },
+  "histories": [
+    {
+      "id": 165856,
+      "productId": 165842,
+      "salePrice": 2030,
+      "regularSalePrice": 2390,
+      "buyPrice": 1100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:45:06.226Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499860,
+      "productId": 165842,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2030,
+      "checkedAt": "2026-12-20T05:45:07.000Z"
+    },
+    {
+      "id": 499859,
+      "productId": 165842,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1600,
+      "checkedAt": "2026-12-20T05:45:07.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ジョーカー2[3.5インチ版]",
+    "manufacturer": "バーディーソフト",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004910",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004910",
+    "capturedAt": "2026-12-20T05:45:06.226Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1600
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2030
+      }
+    ],
+    "path": "data/other-shops/155004910.json"
+  }
+}

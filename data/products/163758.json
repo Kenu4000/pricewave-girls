@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 163758,
+    "title": "age/mirage SPECIAL DISK for DENGEKI-HIME",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145029789",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145029789.jpg",
+    "manufacturer": "AGE",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "HIME0403",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145029789001",
+      "メーカー": "AGE",
+      "型番": "HIME0403",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveRegularSalePrice": "450",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 430,
+    "latestRegularSalePrice": 450,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:22:24.223Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:22:23.253Z"
+  },
+  "histories": [
+    {
+      "id": 163772,
+      "productId": 163758,
+      "salePrice": 430,
+      "regularSalePrice": 450,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:22:23.253Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499144,
+      "productId": 163758,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 430,
+      "checkedAt": "2026-12-20T05:22:24.000Z"
+    },
+    {
+      "id": 499143,
+      "productId": 163758,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古品です。多少の事はご容赦下さい",
+      "price": 300,
+      "checkedAt": "2026-12-20T05:22:24.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "age/mirage SPECIAL DISK for DENGEKI-HIME",
+    "manufacturer": "AGE",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145029789",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145029789",
+    "capturedAt": "2026-12-20T05:22:23.253Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古品です。多少の事はご容赦下さい",
+        "price": 300
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 430
+      }
+    ],
+    "path": "data/other-shops/145029789.json"
+  }
+}

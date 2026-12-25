@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 161854,
+    "title": "DIVA-X ARIANA",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145002953",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145002953.jpg",
+    "manufacturer": "インターラックス",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "90101",
+    "janCode": null,
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145002953001",
+      "メーカー": "インターラックス",
+      "型番": "90101",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 260,
+    "latestRegularSalePrice": 260,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:01:28.399Z"
+  },
+  "histories": [
+    {
+      "id": 161868,
+      "productId": 161854,
+      "salePrice": 260,
+      "regularSalePrice": 260,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:01:28.399Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498561,
+      "productId": 161854,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:01:29.000Z"
+    },
+    {
+      "id": 498560,
+      "productId": 161854,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 260,
+      "checkedAt": "2026-12-20T05:01:29.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "DIVA-X ARIANA",
+    "manufacturer": "インターラックス",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145002953",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145002953",
+    "capturedAt": "2026-12-20T05:01:28.399Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 260
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145002953.json"
+  }
+}

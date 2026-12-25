@@ -1,0 +1,109 @@
+{
+  "product": {
+    "id": 161823,
+    "title": "HeavenlyBodies V1",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145002690",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145002690.jpg",
+    "manufacturer": null,
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 3.1",
+    "details": {
+      "管理番号": "中古 ：145002690001",
+      "カテゴリ": "アダルト Windows Windows 3.1",
+      "__pricewaveRegularSalePrice": "1080",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1050,
+    "latestRegularSalePrice": 1080,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:01:08.909Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:01:08.065Z"
+  },
+  "histories": [
+    {
+      "id": 161837,
+      "productId": 161823,
+      "salePrice": 1050,
+      "regularSalePrice": 1080,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:01:08.065Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498546,
+      "productId": 161823,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古通常",
+      "price": 5980,
+      "checkedAt": "2026-12-20T05:01:08.000Z"
+    },
+    {
+      "id": 498545,
+      "productId": 161823,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1100,
+      "checkedAt": "2026-12-20T05:01:08.000Z"
+    },
+    {
+      "id": 498544,
+      "productId": 161823,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1050,
+      "checkedAt": "2026-12-20T05:01:08.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "HeavenlyBodies V1",
+    "manufacturer": null,
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145002690",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145002690",
+    "capturedAt": "2026-12-20T05:01:08.065Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1050
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1100
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古通常",
+        "price": 5980
+      }
+    ],
+    "path": "data/other-shops/145002690.json"
+  }
+}

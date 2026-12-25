@@ -1,0 +1,99 @@
+{
+  "product": {
+    "id": 155621,
+    "title": "ホーニースイーパー2 女子校危機一発[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004030",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004030.jpg",
+    "manufacturer": "夢幻",
+    "releaseDate": "1995-07-14",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4935066103203",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004030001",
+      "メーカー": "夢幻",
+      "発売日": "1995/07/14",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "7750",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4935066103203"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 6200,
+    "latestRegularSalePrice": 7750,
+    "latestBuyPrice": 2700,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:54:58.821Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:54:47.062Z"
+  },
+  "histories": [
+    {
+      "id": 155635,
+      "productId": 155621,
+      "salePrice": 6200,
+      "regularSalePrice": 7750,
+      "buyPrice": 2700,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:54:47.062Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494997,
+      "productId": 155621,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 7360,
+      "checkedAt": "2026-12-20T02:54:58.000Z"
+    },
+    {
+      "id": 494996,
+      "productId": 155621,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6200,
+      "checkedAt": "2026-12-20T02:54:58.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ホーニースイーパー2 女子校危機一発[3.5インチ版]",
+    "manufacturer": "夢幻",
+    "releaseDate": "1995-07-14",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004030",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004030",
+    "capturedAt": "2026-12-20T02:54:47.062Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6200
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 7360
+      }
+    ],
+    "path": "data/other-shops/155004030.json"
+  }
+}

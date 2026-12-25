@@ -1,0 +1,99 @@
+{
+  "product": {
+    "id": 155888,
+    "title": "麗獣ツインロード[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004770",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004770.jpg",
+    "manufacturer": "アップルパイ",
+    "releaseDate": "1996-01-19",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4939344980302",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004770001",
+      "メーカー": "アップルパイ",
+      "発売日": "1996/01/19",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "10600",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4939344980302"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 10100,
+    "latestRegularSalePrice": 10600,
+    "latestBuyPrice": 5100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:15:47.011Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:15:34.396Z"
+  },
+  "histories": [
+    {
+      "id": 155902,
+      "productId": 155888,
+      "salePrice": 10100,
+      "regularSalePrice": 10600,
+      "buyPrice": 5100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:15:34.396Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495162,
+      "productId": 155888,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 10100,
+      "checkedAt": "2026-12-20T03:15:47.000Z"
+    },
+    {
+      "id": 495161,
+      "productId": 155888,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5720,
+      "checkedAt": "2026-12-20T03:15:47.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "麗獣ツインロード[3.5インチ版]",
+    "manufacturer": "アップルパイ",
+    "releaseDate": "1996-01-19",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004770",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004770",
+    "capturedAt": "2026-12-20T03:15:34.396Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5720
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 10100
+      }
+    ],
+    "path": "data/other-shops/155004770.json"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 163969,
+    "title": "恋めくりクローバー スペシャルデータディスク",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145032187",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145032187.jpg",
+    "manufacturer": "CLIP☆CRAFT",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "CT-241",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145032187001",
+      "メーカー": "CLIP☆CRAFT",
+      "型番": "CT-241",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1650,
+    "latestRegularSalePrice": 1650,
+    "latestBuyPrice": 900,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:24:41.297Z"
+  },
+  "histories": [
+    {
+      "id": 163983,
+      "productId": 163969,
+      "salePrice": 1650,
+      "regularSalePrice": 1650,
+      "buyPrice": 900,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:24:41.297Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499223,
+      "productId": 163969,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1650,
+      "checkedAt": "2026-12-20T05:24:42.000Z"
+    },
+    {
+      "id": 499222,
+      "productId": 163969,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1330,
+      "checkedAt": "2026-12-20T05:24:42.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "恋めくりクローバー スペシャルデータディスク",
+    "manufacturer": "CLIP☆CRAFT",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145032187",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145032187",
+    "capturedAt": "2026-12-20T05:24:41.297Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1330
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1650
+      }
+    ],
+    "path": "data/other-shops/145032187.json"
+  }
+}

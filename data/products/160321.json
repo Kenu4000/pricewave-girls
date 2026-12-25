@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 160321,
+    "title": "戦国の妹 七人の妹",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012609",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012609.jpg",
+    "manufacturer": "ジャノミチハヘビ",
+    "releaseDate": "2005-03-25",
+    "listPrice": 9680,
+    "modelNumber": "KAKUU-002",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012609001",
+      "メーカー": "ジャノミチハヘビ",
+      "発売日": "2005/03/25",
+      "定価": "9,680円",
+      "型番": "KAKUU-002",
+      "原画": "弾丸AI",
+      "声優": "森川明大\n奥川久美子\n比未子\nしまだかおり\n春野萌\n石井李奈\n森山葵\n百花ルナ",
+      "シナリオ": "西田一\nシロたん\nりりあん嬢",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 850,
+    "latestRegularSalePrice": 850,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:44:30.653Z"
+  },
+  "histories": [
+    {
+      "id": 160335,
+      "productId": 160321,
+      "salePrice": 850,
+      "regularSalePrice": 850,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:44:30.653Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497602,
+      "productId": 160321,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 850,
+      "checkedAt": "2026-12-20T04:44:31.000Z"
+    },
+    {
+      "id": 497601,
+      "productId": 160321,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 540,
+      "checkedAt": "2026-12-20T04:44:31.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "戦国の妹 七人の妹",
+    "manufacturer": "ジャノミチハヘビ",
+    "releaseDate": "2005-03-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012609",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012609",
+    "capturedAt": "2026-12-20T04:44:30.653Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 540
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 850
+      }
+    ],
+    "path": "data/other-shops/145012609.json"
+  }
+}

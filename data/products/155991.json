@@ -1,0 +1,103 @@
+{
+  "product": {
+    "id": 155991,
+    "title": "嫉み～報復の章",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145000588",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145000588.jpg",
+    "manufacturer": "DEEP ZONE",
+    "releaseDate": "1997-12-05",
+    "listPrice": 7480,
+    "modelNumber": "DZ-001",
+    "janCode": "4984328544520",
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145000588001",
+      "メーカー": "DEEP ZONE",
+      "発売日": "1997/12/05",
+      "定価": "7,480円",
+      "型番": "DZ-001",
+      "原画/シナリオ": "THE SEIJI",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "原画": "/",
+      "シナリオ": "THE SEIJI",
+      "__pricewaveRegularSalePrice": "300",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4984328544520"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 270,
+    "latestRegularSalePrice": 300,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:18:24.361Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:18:13.998Z"
+  },
+  "histories": [
+    {
+      "id": 156005,
+      "productId": 155991,
+      "salePrice": 270,
+      "regularSalePrice": 300,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:18:13.998Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495262,
+      "productId": 155991,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T03:18:24.000Z"
+    },
+    {
+      "id": 495261,
+      "productId": 155991,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 270,
+      "checkedAt": "2026-12-20T03:18:24.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "嫉み～報復の章",
+    "manufacturer": "DEEP ZONE",
+    "releaseDate": "1997-12-05",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145000588",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145000588",
+    "capturedAt": "2026-12-20T03:18:13.998Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 270
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145000588.json"
+  }
+}

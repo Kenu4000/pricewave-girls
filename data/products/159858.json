@@ -1,0 +1,79 @@
+{
+  "product": {
+    "id": 159858,
+    "title": "とらぶるトラップLaboratory",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145011435",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145011435.jpg",
+    "manufacturer": "メリケン",
+    "releaseDate": "2004-07-23",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "145011435",
+      "メーカー": "メリケン",
+      "発売日": "2004/07/23",
+      "定価": "8,580円",
+      "原画": "神無月元史",
+      "シナリオ": "石弓達也",
+      "声優": "一色ヒカル\n吉川華生\n涼森ちさと",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 800,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:39:18.362Z"
+  },
+  "histories": [
+    {
+      "id": 159872,
+      "productId": 159858,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 800,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:39:18.362Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "とらぶるトラップLaboratory",
+    "manufacturer": "メリケン",
+    "releaseDate": "2004-07-23",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3776,
+    "sourceTitle": "とらぶるトラップLaboratory",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001807.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=meriken_0001/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145011435",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145011435",
+    "capturedAt": "2026-12-20T04:39:18.362Z",
+    "items": [],
+    "path": "data/other-shops/145011435.json"
+  }
+}

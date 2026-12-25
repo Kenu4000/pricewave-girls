@@ -1,0 +1,115 @@
+{
+  "product": {
+    "id": 158494,
+    "title": "Princess Holiday ～転がるりんご亭千夜一夜～[通常版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145006998",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145006998.jpg",
+    "manufacturer": "オーガスト",
+    "releaseDate": "2002-09-27",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145006998001",
+      "メーカー": "オーガスト",
+      "発売日": "2002/09/27",
+      "定価": "9,680円",
+      "原画": "べっかんこう",
+      "シナリオ": "榊原拓",
+      "声優": "椎名奏子\n北都南\n海原エレナ\n鳥居花音\n野々田早苗",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "1350",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1200,
+    "latestRegularSalePrice": 1350,
+    "latestBuyPrice": 450,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:24:09.508Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:24:08.496Z"
+  },
+  "histories": [
+    {
+      "id": 158508,
+      "productId": 158494,
+      "salePrice": 1200,
+      "regularSalePrice": 1350,
+      "buyPrice": 450,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:24:08.496Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496463,
+      "productId": 158494,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1311,
+      "checkedAt": "2026-12-20T04:24:09.000Z"
+    },
+    {
+      "id": 496462,
+      "productId": 158494,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1200,
+      "checkedAt": "2026-12-20T04:24:09.000Z"
+    },
+    {
+      "id": 496461,
+      "productId": 158494,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外箱難有・内箱破損有・ポストカード欠品",
+      "price": 980,
+      "checkedAt": "2026-12-20T04:24:09.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Princess Holiday ～転がるりんご亭千夜一夜～[通常版]",
+    "manufacturer": "オーガスト",
+    "releaseDate": "2002-09-27",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2264,
+    "sourceTitle": "Princess Holiday ～転がるりんご亭千夜一夜～",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145006998",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145006998",
+    "capturedAt": "2026-12-20T04:24:08.496Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外箱難有・内箱破損有・ポストカード欠品",
+        "price": 980
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1200
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1311
+      }
+    ],
+    "path": "data/other-shops/145006998.json"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "product": {
+    "id": 158464,
+    "title": "Revolver357MAG",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145006964",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145006964.jpg",
+    "manufacturer": "PIL",
+    "releaseDate": "2002-08-30",
+    "listPrice": 7150,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145006964001",
+      "メーカー": "PIL",
+      "発売日": "2002/08/30",
+      "定価": "7,150円",
+      "原画": "真木八尋",
+      "シナリオ": "KeN",
+      "声優": "Kana\n中原ありす\n由貴\nほのか\n繭\nかすみん\n菜津樹\nみんみん",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1750,
+    "latestRegularSalePrice": 1750,
+    "latestBuyPrice": 900,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:23:48.039Z"
+  },
+  "histories": [
+    {
+      "id": 158478,
+      "productId": 158464,
+      "salePrice": 1750,
+      "regularSalePrice": 1750,
+      "buyPrice": 900,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:23:48.039Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496430,
+      "productId": 158464,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（ゲームディスクのみ）",
+      "price": 1750,
+      "checkedAt": "2026-12-20T04:23:48.000Z"
+    },
+    {
+      "id": 496429,
+      "productId": 158464,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1750,
+      "checkedAt": "2026-12-20T04:23:48.000Z"
+    },
+    {
+      "id": 496428,
+      "productId": 158464,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1711,
+      "checkedAt": "2026-12-20T04:23:48.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Revolver357MAG",
+    "manufacturer": "PIL",
+    "releaseDate": "2002-08-30",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2232,
+    "sourceTitle": "Revolver357MAG",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ013839.html"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2232.json",
+  "otherShopSnapshot": {
+    "productCode": "145006964",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145006964",
+    "capturedAt": "2026-12-20T04:23:48.039Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1711
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1750
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（ゲームディスクのみ）",
+        "price": 1750
+      }
+    ],
+    "path": "data/other-shops/145006964.json"
+  }
+}

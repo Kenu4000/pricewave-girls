@@ -1,0 +1,139 @@
+{
+  "product": {
+    "id": 156563,
+    "title": "贄 NIE",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145002223",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145002223.jpg",
+    "manufacturer": "HYPERSPACE",
+    "releaseDate": "1999-04-02",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145002223001",
+      "メーカー": "HYPERSPACE",
+      "発売日": "1999/04/02",
+      "定価": "9,680円",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 4700,
+    "latestRegularSalePrice": 4700,
+    "latestBuyPrice": 2300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:31:03.396Z"
+  },
+  "histories": [
+    {
+      "id": 156577,
+      "productId": 156563,
+      "salePrice": 4700,
+      "regularSalePrice": 4700,
+      "buyPrice": 2300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:31:03.396Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495542,
+      "productId": 156563,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4711,
+      "checkedAt": "2026-12-20T03:31:07.000Z"
+    },
+    {
+      "id": 495541,
+      "productId": 156563,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4700,
+      "checkedAt": "2026-12-20T03:31:07.000Z"
+    },
+    {
+      "id": 495540,
+      "productId": 156563,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4311,
+      "checkedAt": "2026-12-20T03:31:07.000Z"
+    },
+    {
+      "id": 495539,
+      "productId": 156563,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4301,
+      "checkedAt": "2026-12-20T03:31:07.000Z"
+    },
+    {
+      "id": 495538,
+      "productId": 156563,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ディスクのみ",
+      "price": 1000,
+      "checkedAt": "2026-12-20T03:31:07.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "贄 NIE",
+    "manufacturer": "HYPERSPACE",
+    "releaseDate": "1999-04-02",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145002223",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145002223",
+    "capturedAt": "2026-12-20T03:31:03.396Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ディスクのみ",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4301
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4311
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4700
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4711
+      }
+    ],
+    "path": "data/other-shops/145002223.json"
+  }
+}

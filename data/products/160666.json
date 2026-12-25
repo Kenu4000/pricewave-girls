@@ -1,0 +1,169 @@
+{
+  "product": {
+    "id": 160666,
+    "title": "魔法戦士スイートナイツ コンプリートDISC",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145013653",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145013653.jpg",
+    "manufacturer": "Triangle",
+    "releaseDate": "2005-11-25",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145013653001",
+      "メーカー": "Triangle",
+      "発売日": "2005/11/25",
+      "定価": "9,680円",
+      "原画": "斎藤なつき",
+      "声優": "島香麗子\n木葉楓\n北都南\n飯田空\n木村あやか",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1050,
+    "latestRegularSalePrice": 1050,
+    "latestBuyPrice": 300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:48:28.556Z"
+  },
+  "histories": [
+    {
+      "id": 160680,
+      "productId": 160666,
+      "salePrice": 1050,
+      "regularSalePrice": 1050,
+      "buyPrice": 300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:48:28.556Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497970,
+      "productId": 160666,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（トールケース）",
+      "price": 1450,
+      "checkedAt": "2026-12-20T04:48:29.000Z"
+    },
+    {
+      "id": 497969,
+      "productId": 160666,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1320,
+      "checkedAt": "2026-12-20T04:48:29.000Z"
+    },
+    {
+      "id": 497968,
+      "productId": 160666,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/通常",
+      "price": 1280,
+      "checkedAt": "2026-12-20T04:48:29.000Z"
+    },
+    {
+      "id": 497967,
+      "productId": 160666,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1050,
+      "checkedAt": "2026-12-20T04:48:29.000Z"
+    },
+    {
+      "id": 497966,
+      "productId": 160666,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:48:29.000Z"
+    },
+    {
+      "id": 497965,
+      "productId": 160666,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 880,
+      "checkedAt": "2026-12-20T04:48:29.000Z"
+    },
+    {
+      "id": 497964,
+      "productId": 160666,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・ジャケット・ケース不備（中）",
+      "price": 690,
+      "checkedAt": "2026-12-20T04:48:29.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "魔法戦士スイートナイツ コンプリートDISC",
+    "manufacturer": "Triangle",
+    "releaseDate": "2005-11-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145013653",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145013653",
+    "capturedAt": "2026-12-20T04:48:28.556Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・ジャケット・ケース不備（中）",
+        "price": 690
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 880
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1050
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/通常",
+        "price": 1280
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1320
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（トールケース）",
+        "price": 1450
+      }
+    ],
+    "path": "data/other-shops/145013653.json"
+  }
+}

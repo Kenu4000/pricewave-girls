@@ -1,0 +1,124 @@
+{
+  "product": {
+    "id": 160531,
+    "title": "着せかえフェティッシュ! [初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145013285",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145013285.jpg",
+    "manufacturer": "ＥＸＡ ｆｅａｔ．戯画",
+    "releaseDate": "2005-09-09",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145013285001",
+      "メーカー": "ＥＸＡ ｆｅａｔ．戯画",
+      "発売日": "2005/09/09",
+      "定価": "9,680円",
+      "声優": "さやかゆい\n戸沼ゆず\nこむら菜々\n蓮香\nみる\n神村ひな\n夏海萌\n羽音摩美\n山本華\n本田みか",
+      "原画": "古野将士",
+      "シナリオ": "leye",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "1380",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1300,
+    "latestRegularSalePrice": 1380,
+    "latestBuyPrice": 600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:46:55.928Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:46:55.117Z"
+  },
+  "histories": [
+    {
+      "id": 160545,
+      "productId": 160531,
+      "salePrice": 1300,
+      "regularSalePrice": 1380,
+      "buyPrice": 600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:46:55.117Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497815,
+      "productId": 160531,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1311,
+      "checkedAt": "2026-12-20T04:46:55.000Z"
+    },
+    {
+      "id": 497814,
+      "productId": 160531,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1300,
+      "checkedAt": "2026-12-20T04:46:55.000Z"
+    },
+    {
+      "id": 497813,
+      "productId": 160531,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ディスクのみ",
+      "price": 660,
+      "checkedAt": "2026-12-20T04:46:55.000Z"
+    },
+    {
+      "id": 497812,
+      "productId": 160531,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ディスクのみ",
+      "price": 660,
+      "checkedAt": "2026-12-20T04:46:55.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "着せかえフェティッシュ! [初回版]",
+    "manufacturer": "ＥＸＡ ｆｅａｔ．戯画",
+    "releaseDate": "2005-09-09",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 5131,
+    "sourceTitle": "着せかえフェティッシュ!",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145013285",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145013285",
+    "capturedAt": "2026-12-20T04:46:55.117Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ディスクのみ",
+        "price": 660
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1300
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1311
+      }
+    ],
+    "path": "data/other-shops/145013285.json"
+  }
+}

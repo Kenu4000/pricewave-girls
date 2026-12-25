@@ -1,0 +1,79 @@
+{
+  "product": {
+    "id": 165614,
+    "title": "魅惑の調書",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004254",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004254.jpg",
+    "manufacturer": null,
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004254001",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "2040",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1730,
+    "latestRegularSalePrice": 2040,
+    "latestBuyPrice": 900,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:42:31.679Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:42:30.241Z"
+  },
+  "histories": [
+    {
+      "id": 165628,
+      "productId": 165614,
+      "salePrice": 1730,
+      "regularSalePrice": 2040,
+      "buyPrice": 900,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:42:30.241Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499609,
+      "productId": 165614,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 箱・ジャケット・ケース不備（中）",
+      "price": 850,
+      "checkedAt": "2026-12-20T05:42:31.000Z"
+    },
+    {
+      "id": 499608,
+      "productId": 165614,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ランクB",
+      "price": 880,
+      "checkedAt": "2026-12-20T05:42:31.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "魅惑の調書",
+    "manufacturer": null,
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": null
+}

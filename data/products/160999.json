@@ -1,0 +1,120 @@
+{
+  "product": {
+    "id": 160999,
+    "title": "メタルオレンジEX",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/124000109",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/124000109.jpg",
+    "manufacturer": "CYBERTECH CUSTOM",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト X68000",
+    "details": {
+      "管理番号": "中古 ：124000109001",
+      "メーカー": "CYBERTECH CUSTOM",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト X68000",
+      "__pricewaveRegularSalePrice": "62900",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": 53400,
+    "latestRegularSalePrice": 62900,
+    "latestBuyPrice": 32000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:52:05.039Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:52:04.329Z"
+  },
+  "histories": [
+    {
+      "id": 161013,
+      "productId": 160999,
+      "salePrice": 53400,
+      "regularSalePrice": 62900,
+      "buyPrice": 32000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:52:04.329Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498150,
+      "productId": 160999,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古美品",
+      "price": 73000,
+      "checkedAt": "2026-12-20T04:52:05.000Z"
+    },
+    {
+      "id": 498149,
+      "productId": 160999,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 61640,
+      "checkedAt": "2026-12-20T04:52:05.000Z"
+    },
+    {
+      "id": 498148,
+      "productId": 160999,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 53400,
+      "checkedAt": "2026-12-20T04:52:05.000Z"
+    },
+    {
+      "id": 498147,
+      "productId": 160999,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 美品",
+      "price": 73000,
+      "checkedAt": "2026-12-20T04:52:05.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "メタルオレンジEX",
+    "manufacturer": "CYBERTECH CUSTOM",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "124000109",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/124000109",
+    "capturedAt": "2026-12-20T04:52:04.329Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 53400
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 61640
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古美品",
+        "price": 73000
+      }
+    ],
+    "path": "data/other-shops/124000109.json"
+  }
+}

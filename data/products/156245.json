@@ -1,0 +1,69 @@
+{
+  "product": {
+    "id": 156245,
+    "title": "フォレストインザダーク",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001270",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001270.jpg",
+    "manufacturer": null,
+    "releaseDate": "1998-06-26",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4948322130097",
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "145001270",
+      "発売日": "1998/06/26",
+      "定価": "8,580円",
+      "原画": "尾山泰永",
+      "シナリオ": "節政綾子\n茶羽根肉丸\n永井ゴーン",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4948322130097"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": null,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:24:31.290Z"
+  },
+  "histories": [
+    {
+      "id": 156259,
+      "productId": 156245,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": null,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:24:31.290Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "フォレストインザダーク",
+    "manufacturer": null,
+    "releaseDate": "1998-06-26",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145001270",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001270",
+    "capturedAt": "2026-12-20T03:24:31.290Z",
+    "items": [],
+    "path": "data/other-shops/145001270.json"
+  }
+}

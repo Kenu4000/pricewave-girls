@@ -1,0 +1,168 @@
+{
+  "product": {
+    "id": 155398,
+    "title": "WONPARAウォーズ[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004530",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004530.jpg",
+    "manufacturer": "ミンク",
+    "releaseDate": "1993-03-31",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4940733000129",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004530001",
+      "メーカー": "ミンク",
+      "発売日": "1993/03/31",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "3620",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4940733000129"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3400,
+    "latestRegularSalePrice": 3620,
+    "latestBuyPrice": 1600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:47:32.377Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:47:17.048Z"
+  },
+  "histories": [
+    {
+      "id": 155412,
+      "productId": 155398,
+      "salePrice": 3400,
+      "regularSalePrice": 3620,
+      "buyPrice": 1600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:47:17.048Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494835,
+      "productId": 155398,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3511,
+      "checkedAt": "2026-12-20T02:47:32.000Z"
+    },
+    {
+      "id": 494834,
+      "productId": 155398,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3400,
+      "checkedAt": "2026-12-20T02:47:32.000Z"
+    },
+    {
+      "id": 494833,
+      "productId": 155398,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古説明書欠け",
+      "price": 950,
+      "checkedAt": "2026-12-20T02:47:32.000Z"
+    },
+    {
+      "id": 494832,
+      "productId": 155398,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ポスター・ポストカード欠品",
+      "price": 650,
+      "checkedAt": "2026-12-20T02:47:32.000Z"
+    },
+    {
+      "id": 494831,
+      "productId": 155398,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古説明書・ポスター・ポストカード欠品",
+      "price": 570,
+      "checkedAt": "2026-12-20T02:47:32.000Z"
+    },
+    {
+      "id": 494830,
+      "productId": 155398,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 説明書・ポスター・ポストカード欠品",
+      "price": 570,
+      "checkedAt": "2026-12-20T02:47:32.000Z"
+    },
+    {
+      "id": 494829,
+      "productId": 155398,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ポスター・ポストカード欠品",
+      "price": 650,
+      "checkedAt": "2026-12-20T02:47:32.000Z"
+    },
+    {
+      "id": 494828,
+      "productId": 155398,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 説明書欠け",
+      "price": 950,
+      "checkedAt": "2026-12-20T02:47:32.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "WONPARAウォーズ[3.5インチ版]",
+    "manufacturer": "ミンク",
+    "releaseDate": "1993-03-31",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004530",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004530",
+    "capturedAt": "2026-12-20T02:47:17.048Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古説明書・ポスター・ポストカード欠品",
+        "price": 570
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ポスター・ポストカード欠品",
+        "price": 650
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古説明書欠け",
+        "price": 950
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3400
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3511
+      }
+    ],
+    "path": "data/other-shops/155004530.json"
+  }
+}

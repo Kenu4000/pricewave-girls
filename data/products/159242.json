@@ -1,0 +1,115 @@
+{
+  "product": {
+    "id": 159242,
+    "title": "紅い夜、星の囁きを聴け[初回限定版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009617",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009617.jpg",
+    "manufacturer": "Moon Parro",
+    "releaseDate": "2003-09-26",
+    "listPrice": 7480,
+    "modelNumber": "MOON-004",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009617001",
+      "メーカー": "Moon Parro",
+      "発売日": "2003/09/26",
+      "定価": "7,480円",
+      "型番": "MOON-004",
+      "原画/シナリオ": "荒木瑛",
+      "原画": "近永早苗",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "シナリオ": "荒木瑛",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 5450,
+    "latestRegularSalePrice": 5450,
+    "latestBuyPrice": 3100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:32:29.748Z"
+  },
+  "histories": [
+    {
+      "id": 159256,
+      "productId": 159242,
+      "salePrice": 5450,
+      "regularSalePrice": 5450,
+      "buyPrice": 3100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:32:29.748Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496880,
+      "productId": 159242,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5450,
+      "checkedAt": "2026-12-20T04:32:30.000Z"
+    },
+    {
+      "id": 496879,
+      "productId": 159242,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古説明書不備",
+      "price": 4680,
+      "checkedAt": "2026-12-20T04:32:30.000Z"
+    },
+    {
+      "id": 496878,
+      "productId": 159242,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3911,
+      "checkedAt": "2026-12-20T04:32:30.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "紅い夜、星の囁きを聴け[初回限定版]",
+    "manufacturer": "Moon Parro",
+    "releaseDate": "2003-09-26",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145009617",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009617",
+    "capturedAt": "2026-12-20T04:32:29.748Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3911
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古説明書不備",
+        "price": 4680
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5450
+      }
+    ],
+    "path": "data/other-shops/145009617.json"
+  }
+}

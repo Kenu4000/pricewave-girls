@@ -1,0 +1,67 @@
+{
+  "product": {
+    "id": 161607,
+    "title": "私",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145000347",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145000347.jpg",
+    "manufacturer": null,
+    "releaseDate": null,
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "145000347",
+      "定価": "9,680円",
+      "原画": "Na-Ga",
+      "シナリオ": "郷あきら",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": null,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:58:48.408Z"
+  },
+  "histories": [
+    {
+      "id": 161621,
+      "productId": 161607,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": null,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:58:48.408Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "私",
+    "manufacturer": null,
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145000347",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145000347",
+    "capturedAt": "2026-12-20T04:58:48.408Z",
+    "items": [],
+    "path": "data/other-shops/145000347.json"
+  }
+}

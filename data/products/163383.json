@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 163383,
+    "title": "Nitroplus2003[体験DISC] Version1.4",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145024690",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145024690.jpg",
+    "manufacturer": "ニトロプラス",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "TDE-3047",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145024690001",
+      "メーカー": "ニトロプラス",
+      "型番": "TDE-3047",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 260,
+    "latestRegularSalePrice": 260,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:18:07.451Z"
+  },
+  "histories": [
+    {
+      "id": 163397,
+      "productId": 163383,
+      "salePrice": 260,
+      "regularSalePrice": 260,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:18:07.451Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499037,
+      "productId": 163383,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:18:08.000Z"
+    },
+    {
+      "id": 499036,
+      "productId": 163383,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 260,
+      "checkedAt": "2026-12-20T05:18:08.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Nitroplus2003[体験DISC] Version1.4",
+    "manufacturer": "ニトロプラス",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145024690",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145024690",
+    "capturedAt": "2026-12-20T05:18:07.451Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 260
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145024690.json"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "product": {
+    "id": 163099,
+    "title": "AUGUSTIC PIECES 2009",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145022778",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145022778.jpg",
+    "manufacturer": "オーガスト",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "AUG-7301-662",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145022778001",
+      "メーカー": "オーガスト",
+      "型番": "AUG-7301-662",
+      "キャラクターデザイン": "べっかんこう",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveRegularSalePrice": "300",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 270,
+    "latestRegularSalePrice": 300,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:15:05.276Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:15:04.549Z"
+  },
+  "histories": [
+    {
+      "id": 163113,
+      "productId": 163099,
+      "salePrice": 270,
+      "regularSalePrice": 300,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:15:04.549Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498975,
+      "productId": 163099,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム(ジュエルサイズ・未開封品)",
+      "price": 1250,
+      "checkedAt": "2026-12-20T05:15:05.000Z"
+    },
+    {
+      "id": 498974,
+      "productId": 163099,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ディスクのみになります。",
+      "price": 350,
+      "checkedAt": "2026-12-20T05:15:05.000Z"
+    },
+    {
+      "id": 498973,
+      "productId": 163099,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古：状態の良い中古商品です♪【2日以内にスピード発送！】",
+      "price": 330,
+      "checkedAt": "2026-12-20T05:15:05.000Z"
+    },
+    {
+      "id": 498972,
+      "productId": 163099,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 270,
+      "checkedAt": "2026-12-20T05:15:05.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "AUGUSTIC PIECES 2009",
+    "manufacturer": "オーガスト",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145022778",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145022778",
+    "capturedAt": "2026-12-20T05:15:04.549Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 270
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古：状態の良い中古商品です♪【2日以内にスピード発送！】",
+        "price": 330
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ディスクのみになります。",
+        "price": 350
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム(ジュエルサイズ・未開封品)",
+        "price": 1250
+      }
+    ],
+    "path": "data/other-shops/145022778.json"
+  }
+}

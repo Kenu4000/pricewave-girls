@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 156278,
+    "title": "夏色デスティニー",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001426",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001426.jpg",
+    "manufacturer": "Milky Farm",
+    "releaseDate": "1998-07-24",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4539493000014",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145001426001",
+      "メーカー": "Milky Farm",
+      "発売日": "1998/07/24",
+      "定価": "9,680円",
+      "原画": "破軍星",
+      "シナリオ": "長岡志保",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveRegularSalePrice": "5100",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4539493000014"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 4850,
+    "latestRegularSalePrice": 5100,
+    "latestBuyPrice": 3000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:25:30.497Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:25:17.491Z"
+  },
+  "histories": [
+    {
+      "id": 156292,
+      "productId": 156278,
+      "salePrice": 4850,
+      "regularSalePrice": 5100,
+      "buyPrice": 3000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:25:17.491Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495411,
+      "productId": 156278,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4850,
+      "checkedAt": "2026-12-20T03:25:30.000Z"
+    },
+    {
+      "id": 495410,
+      "productId": 156278,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ディスクのみ",
+      "price": 1000,
+      "checkedAt": "2026-12-20T03:25:30.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "夏色デスティニー",
+    "manufacturer": "Milky Farm",
+    "releaseDate": "1998-07-24",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145001426",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001426",
+    "capturedAt": "2026-12-20T03:25:17.491Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ディスクのみ",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4850
+      }
+    ],
+    "path": "data/other-shops/145001426.json"
+  }
+}

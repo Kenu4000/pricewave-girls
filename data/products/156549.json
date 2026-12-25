@@ -1,0 +1,150 @@
+{
+  "product": {
+    "id": 156549,
+    "title": "VIPER-F50 ～未来特捜ブレイバン～ [初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145002158",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145002158.jpg",
+    "manufacturer": "ソニア",
+    "releaseDate": "1999-04-01",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145002158001",
+      "メーカー": "ソニア",
+      "発売日": "1999/04/01",
+      "定価": "9,680円",
+      "声優": "飯塚昭二\n月虚通\n林恵\n森永保奈美\n和佐律男\n矢代旬\n河市治\n水谷真希\n太田典子\n三根英検\n笠宗先成",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveRegularSalePrice": "2300",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2080,
+    "latestRegularSalePrice": 2300,
+    "latestBuyPrice": 1400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:30:54.559Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:30:50.803Z"
+  },
+  "histories": [
+    {
+      "id": 156563,
+      "productId": 156549,
+      "salePrice": 2080,
+      "regularSalePrice": 2300,
+      "buyPrice": 1400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:30:50.803Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495537,
+      "productId": 156549,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2080,
+      "checkedAt": "2026-12-20T03:30:54.000Z"
+    },
+    {
+      "id": 495536,
+      "productId": 156549,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古品です。多少の事はご容赦下さい",
+      "price": 2000,
+      "checkedAt": "2026-12-20T03:30:54.000Z"
+    },
+    {
+      "id": 495535,
+      "productId": 156549,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 1200,
+      "checkedAt": "2026-12-20T03:30:54.000Z"
+    },
+    {
+      "id": 495534,
+      "productId": 156549,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・ジャケット・ケース不備（中）",
+      "price": 1080,
+      "checkedAt": "2026-12-20T03:30:54.000Z"
+    },
+    {
+      "id": 495533,
+      "productId": 156549,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古（10日以内に発送可）（併売品等理由で品切れの場合あり）",
+      "price": 820,
+      "checkedAt": "2026-12-20T03:30:54.000Z"
+    },
+    {
+      "id": 495532,
+      "productId": 156549,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ランクB",
+      "price": 1200,
+      "checkedAt": "2026-12-20T03:30:54.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "VIPER-F50 ～未来特捜ブレイバン～ [初回版]",
+    "manufacturer": "ソニア",
+    "releaseDate": "1999-04-01",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145002158",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145002158",
+    "capturedAt": "2026-12-20T03:30:50.803Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古（10日以内に発送可）（併売品等理由で品切れの場合あり）",
+        "price": 820
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・ジャケット・ケース不備（中）",
+        "price": 1080
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB",
+        "price": 1200
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古品です。多少の事はご容赦下さい",
+        "price": 2000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2080
+      }
+    ],
+    "path": "data/other-shops/145002158.json"
+  }
+}

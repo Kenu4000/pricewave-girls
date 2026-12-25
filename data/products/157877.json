@@ -1,0 +1,115 @@
+{
+  "product": {
+    "id": 157877,
+    "title": "Piaキャロットへようこそ!!3 コンプリートBOX",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145005823",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145005823.jpg",
+    "manufacturer": "F＆C・FC02",
+    "releaseDate": "2001-11-30",
+    "listPrice": 10780,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145005823001",
+      "メーカー": "F＆C・FC02",
+      "発売日": "2001/11/30",
+      "定価": "10,780円",
+      "原画": "鈴平ひろ\n橋本タカシ\nささきむつみ\n蓮見江蘭",
+      "シナリオ": "稲村竜一",
+      "声優": "御園行洋\n永見はるか\n倖月美和\nかわしまりの\n日向裕羅\n和田カヨ\n姫川阿子\n緒田マリ\n草柳順子\n藤咲かおり\n梶田夕貴\n春野日和\n椎名奏子\n坂野茂\n金田まひる\n井上ゆうか\nルネッサンス山田\n高岡政人\n坂本薫\n歌織\n長崎みなみ",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "1400",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1250,
+    "latestRegularSalePrice": 1400,
+    "latestBuyPrice": 800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:14:02.572Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:13:49.485Z"
+  },
+  "histories": [
+    {
+      "id": 157891,
+      "productId": 157877,
+      "salePrice": 1250,
+      "regularSalePrice": 1400,
+      "buyPrice": 800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:13:49.485Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496119,
+      "productId": 157877,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1311,
+      "checkedAt": "2026-12-20T04:14:03.000Z"
+    },
+    {
+      "id": 496118,
+      "productId": 157877,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1260,
+      "checkedAt": "2026-12-20T04:14:03.000Z"
+    },
+    {
+      "id": 496117,
+      "productId": 157877,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1250,
+      "checkedAt": "2026-12-20T04:14:03.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Piaキャロットへようこそ!!3 コンプリートBOX",
+    "manufacturer": "F＆C・FC02",
+    "releaseDate": "2001-11-30",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145005823",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145005823",
+    "capturedAt": "2026-12-20T04:13:49.485Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1250
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1260
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1311
+      }
+    ],
+    "path": "data/other-shops/145005823.json"
+  }
+}

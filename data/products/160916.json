@@ -1,0 +1,72 @@
+{
+  "product": {
+    "id": 160916,
+    "title": "ピーチアップ6",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/123000053",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/123000053.jpg",
+    "manufacturer": "モモノキハウス",
+    "releaseDate": null,
+    "listPrice": 4180,
+    "modelNumber": "PU-9005",
+    "janCode": null,
+    "category": "パソコンソフト アダルト MSX",
+    "details": {
+      "管理番号": "中古 ：123000053001",
+      "メーカー": "モモノキハウス",
+      "定価": "4,180円",
+      "型番": "PU-9005",
+      "カテゴリ": "パソコンソフト アダルト MSX",
+      "__pricewaveRegularSalePrice": "9300",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 7440,
+    "latestRegularSalePrice": 9300,
+    "latestBuyPrice": 4000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:51:14.582Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:51:13.774Z"
+  },
+  "histories": [
+    {
+      "id": 160930,
+      "productId": 160916,
+      "salePrice": 7440,
+      "regularSalePrice": 9300,
+      "buyPrice": 4000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:51:13.774Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498095,
+      "productId": 160916,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 美品",
+      "price": 8800,
+      "checkedAt": "2026-12-20T04:51:14.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ピーチアップ6",
+    "manufacturer": "モモノキハウス",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": null
+}

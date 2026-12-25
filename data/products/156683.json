@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 156683,
+    "title": "淫打2 ～Hなタイプ練習～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145002659",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145002659.jpg",
+    "manufacturer": null,
+    "releaseDate": "1999-09-10",
+    "listPrice": 5060,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145002659001",
+      "発売日": "1999/09/10",
+      "定価": "5,060円",
+      "原画": "横瀬淳一",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1950,
+    "latestRegularSalePrice": 1950,
+    "latestBuyPrice": 900,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:32:35.652Z"
+  },
+  "histories": [
+    {
+      "id": 156697,
+      "productId": 156683,
+      "salePrice": 1950,
+      "regularSalePrice": 1950,
+      "buyPrice": 900,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:32:35.652Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495603,
+      "productId": 156683,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古 良い",
+      "price": 12999,
+      "checkedAt": "2026-12-20T03:32:40.000Z"
+    },
+    {
+      "id": 495602,
+      "productId": 156683,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1950,
+      "checkedAt": "2026-12-20T03:32:40.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "淫打2 ～Hなタイプ練習～",
+    "manufacturer": null,
+    "releaseDate": "1999-09-10",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145002659",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145002659",
+    "capturedAt": "2026-12-20T03:32:35.652Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1950
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古 良い",
+        "price": 12999
+      }
+    ],
+    "path": "data/other-shops/145002659.json"
+  }
+}

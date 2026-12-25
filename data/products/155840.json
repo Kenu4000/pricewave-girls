@@ -1,0 +1,82 @@
+{
+  "product": {
+    "id": 155840,
+    "title": "文化祭",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004031",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004031.jpg",
+    "manufacturer": "ユーコム",
+    "releaseDate": "1996-06-14",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4939993110228",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004031001",
+      "メーカー": "ユーコム",
+      "発売日": "1996/06/14",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "2470",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4939993110228"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2090,
+    "latestRegularSalePrice": 2470,
+    "latestBuyPrice": 1100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:14:41.130Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:14:30.960Z"
+  },
+  "histories": [
+    {
+      "id": 155854,
+      "productId": 155840,
+      "salePrice": 2090,
+      "regularSalePrice": 2470,
+      "buyPrice": 1100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:14:30.960Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495126,
+      "productId": 155840,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ディスクのみ",
+      "price": 560,
+      "checkedAt": "2026-12-20T03:14:41.000Z"
+    },
+    {
+      "id": 495125,
+      "productId": 155840,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 外箱欠品",
+      "price": 880,
+      "checkedAt": "2026-12-20T03:14:41.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "文化祭",
+    "manufacturer": "ユーコム",
+    "releaseDate": "1996-06-14",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": null
+}

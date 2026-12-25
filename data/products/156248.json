@@ -1,0 +1,72 @@
+{
+  "product": {
+    "id": 156248,
+    "title": "MORMOTTE(モルモット)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001243",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001243.jpg",
+    "manufacturer": "OUT GRID",
+    "releaseDate": "1998-06-25",
+    "listPrice": 9680,
+    "modelNumber": "OG-00010",
+    "janCode": "4989061200269",
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "145001243",
+      "メーカー": "OUT GRID",
+      "発売日": "1998/06/25",
+      "定価": "9,680円",
+      "型番": "OG-00010",
+      "原画": "奏亜希子",
+      "シナリオ": "増田部苔丸",
+      "声優": "悲村情\n加藤昌美\n松村元気\n中村典子\n小川由美子\n鳶野くるみ\n京本しずき\nMIKE",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4989061200269"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 1100,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:24:31.343Z"
+  },
+  "histories": [
+    {
+      "id": 156262,
+      "productId": 156248,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 1100,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:24:31.343Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "MORMOTTE(モルモット)",
+    "manufacturer": "OUT GRID",
+    "releaseDate": "1998-06-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145001243",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001243",
+    "capturedAt": "2026-12-20T03:24:31.343Z",
+    "items": [],
+    "path": "data/other-shops/145001243.json"
+  }
+}

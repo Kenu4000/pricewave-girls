@@ -1,0 +1,139 @@
+{
+  "product": {
+    "id": 157728,
+    "title": "銀色 -完全版- [DVD-ROM+CD-ROM版同梱]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145005034",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145005034.jpg",
+    "manufacturer": "ねこねこソフト",
+    "releaseDate": "2001-08-31",
+    "listPrice": 3960,
+    "modelNumber": null,
+    "janCode": "4935066900017",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145005034001",
+      "メーカー": "ねこねこソフト",
+      "発売日": "2001/08/31",
+      "定価": "3,960円",
+      "原画": "葵渚\n秋乃武彦\n綾瀬悠\n白凪マサ",
+      "シナリオ": "東トナタ\n片岡とも\nヤマタカユウキ\n高嶋栄二\nALFRED",
+      "声優": "カンザキカナリ\n綾川りの\n籐野らん\n夏海萌\n狩那まえ\n間瀬洋子\n春野ゆきね\n藤澤智子",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "4000",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4935066900017"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3800,
+    "latestRegularSalePrice": 4000,
+    "latestBuyPrice": 1700,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:10:10.295Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:09:57.406Z"
+  },
+  "histories": [
+    {
+      "id": 157742,
+      "productId": 157728,
+      "salePrice": 3800,
+      "regularSalePrice": 4000,
+      "buyPrice": 1700,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:09:57.406Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496033,
+      "productId": 157728,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3800,
+      "checkedAt": "2026-12-20T04:10:10.000Z"
+    },
+    {
+      "id": 496032,
+      "productId": 157728,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/状態:箱に難有り",
+      "price": 2500,
+      "checkedAt": "2026-12-20T04:10:10.000Z"
+    },
+    {
+      "id": 496031,
+      "productId": 157728,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（ゲームディスクのみ）",
+      "price": 2222,
+      "checkedAt": "2026-12-20T04:10:10.000Z"
+    },
+    {
+      "id": 496030,
+      "productId": 157728,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 2080,
+      "checkedAt": "2026-12-20T04:10:10.000Z"
+    },
+    {
+      "id": 496029,
+      "productId": 157728,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ランクB",
+      "price": 2080,
+      "checkedAt": "2026-12-20T04:10:10.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "銀色 -完全版- [DVD-ROM+CD-ROM版同梱]",
+    "manufacturer": "ねこねこソフト",
+    "releaseDate": "2001-08-31",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145005034",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145005034",
+    "capturedAt": "2026-12-20T04:09:57.406Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB",
+        "price": 2080
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（ゲームディスクのみ）",
+        "price": 2222
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/状態:箱に難有り",
+        "price": 2500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3800
+      }
+    ],
+    "path": "data/other-shops/145005034.json"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "product": {
+    "id": 156367,
+    "title": "乾杯かんぱい",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001740",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001740.jpg",
+    "manufacturer": "Sepia",
+    "releaseDate": "1998-12-04",
+    "listPrice": 8580,
+    "modelNumber": "HICR-00130",
+    "janCode": "4988121551303",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "145001740",
+      "メーカー": "Sepia",
+      "発売日": "1998/12/04",
+      "定価": "8,580円",
+      "型番": "HICR-00130",
+      "原画": "新田",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4988121551303"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 2900,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:27:30.395Z"
+  },
+  "histories": [
+    {
+      "id": 156381,
+      "productId": 156367,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 2900,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:27:30.395Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "乾杯かんぱい",
+    "manufacturer": "Sepia",
+    "releaseDate": "1998-12-04",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145001740",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001740",
+    "capturedAt": "2026-12-20T03:27:30.395Z",
+    "items": [],
+    "path": "data/other-shops/145001740.json"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "product": {
+    "id": 157571,
+    "title": "21-TwoOne- Limited edition",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004684",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004684.jpg",
+    "manufacturer": "Basil",
+    "releaseDate": "2001-05-25",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4542151002114",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145004684001",
+      "メーカー": "Basil",
+      "発売日": "2001/05/25",
+      "定価": "9,680円",
+      "原画": "里海ひなこ\n西又葵\n駒都えーじ",
+      "シナリオ": "王雀孫\nあごバリア",
+      "音楽": "アッチョリケ",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "800",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4542151002114"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 780,
+    "latestRegularSalePrice": 800,
+    "latestBuyPrice": 300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:04:42.634Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:04:37.112Z"
+  },
+  "histories": [
+    {
+      "id": 157585,
+      "productId": 157571,
+      "salePrice": 780,
+      "regularSalePrice": 800,
+      "buyPrice": 300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:04:37.112Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "21-TwoOne- Limited edition",
+    "manufacturer": "Basil",
+    "releaseDate": "2001-05-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1432,
+    "sourceTitle": "21 -Two One-",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ004871.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=ggs_0511/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/1432.json",
+  "otherShopSnapshot": null
+}

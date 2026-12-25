@@ -1,0 +1,124 @@
+{
+  "product": {
+    "id": 162288,
+    "title": "美咲ちゃんFight!!完全版 ～巫女さん細腕繁盛記外伝～[予約特典]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012097",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012097.jpg",
+    "manufacturer": "すたじお緑",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012097001",
+      "メーカー": "すたじお緑",
+      "原画": "てんまそ",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 350,
+    "latestRegularSalePrice": 350,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:06:13.553Z"
+  },
+  "histories": [
+    {
+      "id": 162302,
+      "productId": 162288,
+      "salePrice": 350,
+      "regularSalePrice": 350,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:06:13.553Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498679,
+      "productId": 162288,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:06:14.000Z"
+    },
+    {
+      "id": 498678,
+      "productId": 162288,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:06:14.000Z"
+    },
+    {
+      "id": 498677,
+      "productId": 162288,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 411,
+      "checkedAt": "2026-12-20T05:06:14.000Z"
+    },
+    {
+      "id": 498676,
+      "productId": 162288,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 350,
+      "checkedAt": "2026-12-20T05:06:14.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "美咲ちゃんFight!!完全版 ～巫女さん細腕繁盛記外伝～[予約特典]",
+    "manufacturer": "すたじお緑",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012097",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012097",
+    "capturedAt": "2026-12-20T05:06:13.553Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 350
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 411
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145012097.json"
+  }
+}

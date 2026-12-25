@@ -1,0 +1,99 @@
+{
+  "product": {
+    "id": 155857,
+    "title": "ESの方程式[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004130",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004130.jpg",
+    "manufacturer": "アボカドパワーズ",
+    "releaseDate": "1996-05-24",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4513869900016",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004130001",
+      "メーカー": "アボカドパワーズ",
+      "発売日": "1996/05/24",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "6530",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4513869900016"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 5550,
+    "latestRegularSalePrice": 6530,
+    "latestBuyPrice": 3000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:15:04.103Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:14:52.092Z"
+  },
+  "histories": [
+    {
+      "id": 155871,
+      "productId": 155857,
+      "salePrice": 5550,
+      "regularSalePrice": 6530,
+      "buyPrice": 3000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:14:52.092Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495143,
+      "productId": 155857,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5550,
+      "checkedAt": "2026-12-20T03:15:04.000Z"
+    },
+    {
+      "id": 495142,
+      "productId": 155857,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・ジャケット・ケース不備（中）",
+      "price": 1720,
+      "checkedAt": "2026-12-20T03:15:04.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ESの方程式[3.5インチ版]",
+    "manufacturer": "アボカドパワーズ",
+    "releaseDate": "1996-05-24",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004130",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004130",
+    "capturedAt": "2026-12-20T03:14:52.092Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・ジャケット・ケース不備（中）",
+        "price": 1720
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5550
+      }
+    ],
+    "path": "data/other-shops/155004130.json"
+  }
+}

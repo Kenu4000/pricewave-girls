@@ -1,0 +1,66 @@
+{
+  "product": {
+    "id": 161343,
+    "title": "怪傑NIKKI",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/125001763",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/125001763.jpg",
+    "manufacturer": "アンジェ",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "125001763",
+      "メーカー": "アンジェ",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 400,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:55:50.971Z"
+  },
+  "histories": [
+    {
+      "id": 161357,
+      "productId": 161343,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 400,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:55:50.971Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "怪傑NIKKI",
+    "manufacturer": "アンジェ",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "125001763",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/125001763",
+    "capturedAt": "2026-12-20T04:55:50.971Z",
+    "items": [],
+    "path": "data/other-shops/125001763.json"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "product": {
+    "id": 159603,
+    "title": "フェチ 裏の記憶。 [初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145010104",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145010104.jpg",
+    "manufacturer": "U・Me SOFT",
+    "releaseDate": "2004-02-06",
+    "listPrice": 5280,
+    "modelNumber": "UME-034",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145010104001",
+      "メーカー": "U・Me SOFT",
+      "発売日": "2004/02/06",
+      "定価": "5,280円",
+      "型番": "UME-034",
+      "原画": "金目鯛ぴんく",
+      "音楽": "BJ-AKI",
+      "声優": "芹園みや\nみる\n西田こむぎ\n春野かえる\n深井晴花",
+      "シナリオ": "首藤頼多",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "600",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 550,
+    "latestRegularSalePrice": 600,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:36:27.682Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:36:27.008Z"
+  },
+  "histories": [
+    {
+      "id": 159617,
+      "productId": 159603,
+      "salePrice": 550,
+      "regularSalePrice": 600,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:36:27.008Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497093,
+      "productId": 159603,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（トールケース・未開封品）",
+      "price": 1680,
+      "checkedAt": "2026-12-20T04:36:27.000Z"
+    },
+    {
+      "id": 497092,
+      "productId": 159603,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:36:27.000Z"
+    },
+    {
+      "id": 497091,
+      "productId": 159603,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 550,
+      "checkedAt": "2026-12-20T04:36:27.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "フェチ 裏の記憶。 [初回版]",
+    "manufacturer": "U・Me SOFT",
+    "releaseDate": "2004-02-06",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3281,
+    "sourceTitle": "フェチ 裏の記憶",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ002892.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=square_0079/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/3281.json",
+  "otherShopSnapshot": {
+    "productCode": "145010104",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145010104",
+    "capturedAt": "2026-12-20T04:36:27.008Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 550
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（トールケース・未開封品）",
+        "price": 1680
+      }
+    ],
+    "path": "data/other-shops/145010104.json"
+  }
+}

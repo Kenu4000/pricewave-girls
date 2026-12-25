@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 160188,
+    "title": "スク×スク MUSICDISC",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145030079",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145030079.jpg",
+    "manufacturer": "BLACK PACKAGE",
+    "releaseDate": "2004-04-09",
+    "listPrice": null,
+    "modelNumber": "BP0036B",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145030079001",
+      "メーカー": "BLACK PACKAGE",
+      "発売日": "2004/04/09",
+      "型番": "BP0036B",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1180,
+    "latestRegularSalePrice": 1180,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:42:59.712Z"
+  },
+  "histories": [
+    {
+      "id": 160202,
+      "productId": 160188,
+      "salePrice": 1180,
+      "regularSalePrice": 1180,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:42:59.712Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497535,
+      "productId": 160188,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1200,
+      "checkedAt": "2026-12-20T04:43:00.000Z"
+    },
+    {
+      "id": 497534,
+      "productId": 160188,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1180,
+      "checkedAt": "2026-12-20T04:43:00.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "スク×スク MUSICDISC",
+    "manufacturer": "BLACK PACKAGE",
+    "releaseDate": "2004-04-09",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145030079",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145030079",
+    "capturedAt": "2026-12-20T04:42:59.712Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1180
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1200
+      }
+    ],
+    "path": "data/other-shops/145030079.json"
+  }
+}

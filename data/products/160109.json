@@ -1,0 +1,172 @@
+{
+  "product": {
+    "id": 160109,
+    "title": "妖魔受胎～淫獄の退魔士～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012523",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012523.jpg",
+    "manufacturer": "Black Lilith",
+    "releaseDate": "2004-12-28",
+    "listPrice": 2640,
+    "modelNumber": "LBK-00019",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012523001",
+      "メーカー": "Black Lilith",
+      "発売日": "2004/12/28",
+      "定価": "2,640円",
+      "型番": "LBK-00019",
+      "原画": "ズンダレぽん",
+      "シナリオ": "春日森\n速水漣",
+      "声優": "七生みこと\n紫苑みやび\n春日アン",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "480",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 460,
+    "latestRegularSalePrice": 480,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:42:13.519Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:42:12.221Z"
+  },
+  "histories": [
+    {
+      "id": 160123,
+      "productId": 160109,
+      "salePrice": 460,
+      "regularSalePrice": 480,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:42:12.221Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497512,
+      "productId": 160109,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/状態:良い",
+      "price": 1400,
+      "checkedAt": "2026-12-20T04:42:13.000Z"
+    },
+    {
+      "id": 497511,
+      "productId": 160109,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:42:13.000Z"
+    },
+    {
+      "id": 497510,
+      "productId": 160109,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:42:13.000Z"
+    },
+    {
+      "id": 497509,
+      "productId": 160109,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 811,
+      "checkedAt": "2026-12-20T04:42:13.000Z"
+    },
+    {
+      "id": 497508,
+      "productId": 160109,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 590,
+      "checkedAt": "2026-12-20T04:42:13.000Z"
+    },
+    {
+      "id": 497507,
+      "productId": 160109,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 480,
+      "checkedAt": "2026-12-20T04:42:13.000Z"
+    },
+    {
+      "id": 497506,
+      "productId": 160109,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 460,
+      "checkedAt": "2026-12-20T04:42:13.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "妖魔受胎～淫獄の退魔士～",
+    "manufacturer": "Black Lilith",
+    "releaseDate": "2004-12-28",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012523",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012523",
+    "capturedAt": "2026-12-20T04:42:12.221Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 460
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 480
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 590
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 811
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/状態:良い",
+        "price": 1400
+      }
+    ],
+    "path": "data/other-shops/145012523.json"
+  }
+}

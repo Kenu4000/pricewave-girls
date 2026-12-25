@@ -1,0 +1,112 @@
+{
+  "product": {
+    "id": 162478,
+    "title": "Quartett! [体験版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145018343",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145018343.jpg",
+    "manufacturer": "Littlewitch",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145018343001",
+      "メーカー": "Littlewitch",
+      "原画": "大槍葦人",
+      "シナリオ": "飯田和彦",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "280",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 270,
+    "latestRegularSalePrice": 280,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:08:24.333Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:08:23.184Z"
+  },
+  "histories": [
+    {
+      "id": 162492,
+      "productId": 162478,
+      "salePrice": 270,
+      "regularSalePrice": 280,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:08:23.184Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498772,
+      "productId": 162478,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:08:24.000Z"
+    },
+    {
+      "id": 498771,
+      "productId": 162478,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 270,
+      "checkedAt": "2026-12-20T05:08:24.000Z"
+    },
+    {
+      "id": 498770,
+      "productId": 162478,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 249,
+      "checkedAt": "2026-12-20T05:08:24.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Quartett! [体験版]",
+    "manufacturer": "Littlewitch",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145018343",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145018343",
+    "capturedAt": "2026-12-20T05:08:23.184Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 249
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 270
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145018343.json"
+  }
+}

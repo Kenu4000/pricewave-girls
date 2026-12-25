@@ -1,0 +1,110 @@
+{
+  "product": {
+    "id": 161989,
+    "title": "COVER GIRLS VOL.4",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145005302",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145005302.jpg",
+    "manufacturer": null,
+    "releaseDate": null,
+    "listPrice": 4290,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 3.1",
+    "details": {
+      "管理番号": "中古 ：145005302001",
+      "定価": "4,290円",
+      "カテゴリ": "アダルト Windows Windows 3.1",
+      "__pricewaveRegularSalePrice": "750",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 700,
+    "latestRegularSalePrice": 750,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:02:56.859Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:02:56.116Z"
+  },
+  "histories": [
+    {
+      "id": 162003,
+      "productId": 161989,
+      "salePrice": 700,
+      "regularSalePrice": 750,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:02:56.116Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498595,
+      "productId": 161989,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:02:56.000Z"
+    },
+    {
+      "id": 498594,
+      "productId": 161989,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:02:56.000Z"
+    },
+    {
+      "id": 498593,
+      "productId": 161989,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 700,
+      "checkedAt": "2026-12-20T05:02:56.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "COVER GIRLS VOL.4",
+    "manufacturer": null,
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145005302",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145005302",
+    "capturedAt": "2026-12-20T05:02:56.116Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 700
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145005302.json"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 161104,
+    "title": "CARAT(キャラット)[5インチFD版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/125000128",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/125000128.jpg",
+    "manufacturer": "CYBERTECH CUSTOM",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：125000128001",
+      "メーカー": "CYBERTECH CUSTOM",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "7100",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 6810,
+    "latestRegularSalePrice": 7100,
+    "latestBuyPrice": 3400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:53:15.331Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:53:14.455Z"
+  },
+  "histories": [
+    {
+      "id": 161118,
+      "productId": 161104,
+      "salePrice": 6810,
+      "regularSalePrice": 7100,
+      "buyPrice": 3400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:53:14.455Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498225,
+      "productId": 161104,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 7011,
+      "checkedAt": "2026-12-20T04:53:15.000Z"
+    },
+    {
+      "id": 498224,
+      "productId": 161104,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6810,
+      "checkedAt": "2026-12-20T04:53:15.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "CARAT(キャラット)[5インチFD版]",
+    "manufacturer": "CYBERTECH CUSTOM",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "125000128",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/125000128",
+    "capturedAt": "2026-12-20T04:53:14.455Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6810
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 7011
+      }
+    ],
+    "path": "data/other-shops/125000128.json"
+  }
+}

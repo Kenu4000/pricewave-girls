@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 163068,
+    "title": "「君が主で執事が俺で」「Honey Coming」ダブルプレビューディスク EAST ver.",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145022493",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145022493.jpg",
+    "manufacturer": "みなとそふと",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "DAI-070425",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145022493001",
+      "メーカー": "みなとそふと",
+      "型番": "DAI-070425",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveRegularSalePrice": "260",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 250,
+    "latestRegularSalePrice": 260,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:14:45.745Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:14:45.086Z"
+  },
+  "histories": [
+    {
+      "id": 163082,
+      "productId": 163068,
+      "salePrice": 250,
+      "regularSalePrice": 260,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:14:45.086Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498961,
+      "productId": 163068,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:14:45.000Z"
+    },
+    {
+      "id": 498960,
+      "productId": 163068,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 250,
+      "checkedAt": "2026-12-20T05:14:45.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "「君が主で執事が俺で」「Honey Coming」ダブルプレビューディスク EAST ver.",
+    "manufacturer": "みなとそふと",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145022493",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145022493",
+    "capturedAt": "2026-12-20T05:14:45.086Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 250
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145022493.json"
+  }
+}

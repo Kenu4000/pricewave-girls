@@ -1,0 +1,75 @@
+{
+  "product": {
+    "id": 159750,
+    "title": "魔王の娘たち",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145010931",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145010931.jpg",
+    "manufacturer": "Studioe.go",
+    "releaseDate": "2004-04-23",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "145010931",
+      "メーカー": "Studioe.go",
+      "発売日": "2004/04/23",
+      "定価": "9,680円",
+      "原画": "山本和枝",
+      "シナリオ": "石川洋一",
+      "声優": "山川敦也\nむらきあかり\n金田まひる\n海原エレナ\n一条和矢\n木村あやか\n須本綾奈\n後野祭\n高岡政人\n城田幸子",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 300,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:38:08.114Z"
+  },
+  "histories": [
+    {
+      "id": 159764,
+      "productId": 159750,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 300,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:38:08.114Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "魔王の娘たち",
+    "manufacturer": "Studioe.go",
+    "releaseDate": "2004-04-23",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3441,
+    "sourceTitle": "魔王の娘たち",
+    "links": [
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=debo_0024/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/3441.json",
+  "otherShopSnapshot": {
+    "productCode": "145010931",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145010931",
+    "capturedAt": "2026-12-20T04:38:08.114Z",
+    "items": [],
+    "path": "data/other-shops/145010931.json"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "product": {
+    "id": 158618,
+    "title": "ぽぽたん[初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145008030",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145008030.jpg",
+    "manufacturer": "ぷちフェレット",
+    "releaseDate": "2002-12-13",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145008030001",
+      "メーカー": "ぷちフェレット",
+      "発売日": "2002/12/13",
+      "定価": "9,680円",
+      "原画": "ぽよよんろっく",
+      "シナリオ": "岩清水新一\n関隼",
+      "アーティスト": "UNDER17",
+      "声優": "東十条\nとろ美\n藤崎まゆ\n桜川未央\n乃田あす実\n春瀬みき\n長崎みなみ\n鳥居花音\n綾瀬まゆ\n草柳順子\n谷川将\n谷俊介",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 5100,
+    "latestRegularSalePrice": 5100,
+    "latestBuyPrice": 2800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:25:38.021Z"
+  },
+  "histories": [
+    {
+      "id": 158632,
+      "productId": 158618,
+      "salePrice": 5100,
+      "regularSalePrice": 5100,
+      "buyPrice": 2800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:25:38.021Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496534,
+      "productId": 158618,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ランクB",
+      "price": 3620,
+      "checkedAt": "2026-12-20T04:25:38.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ぽぽたん[初回版]",
+    "manufacturer": "ぷちフェレット",
+    "releaseDate": "2002-12-13",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2482,
+    "sourceTitle": "ぽぽたん",
+    "links": [
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=views_0350/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2482.json",
+  "otherShopSnapshot": null
+}

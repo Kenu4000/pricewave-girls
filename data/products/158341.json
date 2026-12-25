@@ -1,0 +1,110 @@
+{
+  "product": {
+    "id": 158341,
+    "title": "結い橋 [初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145006603",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145006603.jpg",
+    "manufacturer": "ウインドミル",
+    "releaseDate": "2002-06-21",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145006603001",
+      "メーカー": "ウインドミル",
+      "発売日": "2002/06/21",
+      "定価": "9,680円",
+      "原画": "こ~ちゃ",
+      "シナリオ": "ちゃとら\n雨之幸永",
+      "声優": "榎本ダッシュ\n桜井ミウ\n葉月ミカ\n風華\n日向裕羅\n藤城さらさ\n岩田由貴\n松本保典",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "360",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 340,
+    "latestRegularSalePrice": 360,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:22:24.450Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:22:23.296Z"
+  },
+  "histories": [
+    {
+      "id": 158355,
+      "productId": 158341,
+      "salePrice": 340,
+      "regularSalePrice": 360,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:22:23.296Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496369,
+      "productId": 158341,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/未開封品",
+      "price": 980,
+      "checkedAt": "2026-12-20T04:22:24.000Z"
+    },
+    {
+      "id": 496368,
+      "productId": 158341,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 340,
+      "checkedAt": "2026-12-20T04:22:24.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "結い橋 [初回版]",
+    "manufacturer": "ウインドミル",
+    "releaseDate": "2002-06-21",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2105,
+    "sourceTitle": "結い橋",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001442.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=hobe_0046/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2105.json",
+  "otherShopSnapshot": {
+    "productCode": "145006603",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145006603",
+    "capturedAt": "2026-12-20T04:22:23.296Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 340
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/未開封品",
+        "price": 980
+      }
+    ],
+    "path": "data/other-shops/145006603.json"
+  }
+}

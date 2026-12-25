@@ -1,0 +1,89 @@
+{
+  "product": {
+    "id": 165703,
+    "title": "棘 TOGE",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004496",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004496.jpg",
+    "manufacturer": "ポイズンブレス",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004496001",
+      "メーカー": "ポイズンブレス",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "3500",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2800,
+    "latestRegularSalePrice": 3500,
+    "latestBuyPrice": 1500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:43:34.319Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:43:32.997Z"
+  },
+  "histories": [
+    {
+      "id": 165717,
+      "productId": 165703,
+      "salePrice": 2800,
+      "regularSalePrice": 3500,
+      "buyPrice": 1500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:43:32.997Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499719,
+      "productId": 165703,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 箱・説明書欠け",
+      "price": 1500,
+      "checkedAt": "2026-12-20T05:43:34.000Z"
+    },
+    {
+      "id": 499718,
+      "productId": 165703,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 箱・ジャケット・ケース不備（中）",
+      "price": 1610,
+      "checkedAt": "2026-12-20T05:43:34.000Z"
+    },
+    {
+      "id": 499717,
+      "productId": 165703,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 箱・ジャケット・ケース不備（大）",
+      "price": 1960,
+      "checkedAt": "2026-12-20T05:43:34.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "棘 TOGE",
+    "manufacturer": "ポイズンブレス",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": null
+}

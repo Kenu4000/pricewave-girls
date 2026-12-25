@@ -1,0 +1,70 @@
+{
+  "product": {
+    "id": 159630,
+    "title": "Pink Style",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145010297",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145010297.jpg",
+    "manufacturer": "キュリウスCURIO",
+    "releaseDate": "2004-02-13",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "145010297",
+      "メーカー": "キュリウスCURIO",
+      "発売日": "2004/02/13",
+      "定価": "9,680円",
+      "原画": "らくじん",
+      "シナリオ": "ひらいでらく",
+      "声優": "児玉さとみ\n一色ヒカル\n金田まひる\n茶谷やすら\n緒田マリ\n文月かな\n冴月まりあ\n飯田空\n榎津まお",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 900,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:36:47.295Z"
+  },
+  "histories": [
+    {
+      "id": 159644,
+      "productId": 159630,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 900,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:36:47.295Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "Pink Style",
+    "manufacturer": "キュリウスCURIO",
+    "releaseDate": "2004-02-13",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145010297",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145010297",
+    "capturedAt": "2026-12-20T04:36:47.295Z",
+    "items": [],
+    "path": "data/other-shops/145010297.json"
+  }
+}

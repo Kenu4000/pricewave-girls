@@ -1,0 +1,67 @@
+{
+  "product": {
+    "id": 169267,
+    "title": "Y.B MAX Vol.4",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145059153",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145059153.jpg",
+    "manufacturer": "イエローボックス",
+    "releaseDate": null,
+    "listPrice": 6490,
+    "modelNumber": "YB-151",
+    "janCode": null,
+    "category": "アダルト Windows Windows 7",
+    "details": {
+      "管理番号": "145059153",
+      "メーカー": "イエローボックス",
+      "定価": "6,490円",
+      "型番": "YB-151",
+      "カテゴリ": "アダルト Windows Windows 7",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 2100,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T11:58:25.506Z"
+  },
+  "histories": [
+    {
+      "id": 169281,
+      "productId": 169267,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 2100,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T11:58:25.506Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "Y.B MAX Vol.4",
+    "manufacturer": "イエローボックス",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145059153",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145059153",
+    "capturedAt": "2026-12-20T11:58:25.506Z",
+    "items": [],
+    "path": "data/other-shops/145059153.json"
+  }
+}

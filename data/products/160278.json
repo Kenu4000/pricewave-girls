@@ -1,0 +1,151 @@
+{
+  "product": {
+    "id": 160278,
+    "title": "コスってエイリアン -誘惑のコスプレH-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012498",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012498.jpg",
+    "manufacturer": "SCORE",
+    "releaseDate": "2005-01-28",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012498001",
+      "メーカー": "SCORE",
+      "発売日": "2005/01/28",
+      "定価": "9,680円",
+      "原画": "士崎多結\n八葉香南",
+      "声優": "伊藤瞳子\n真宮鈴\n南見ちはる\n飯田空\n北条明日香\n羽高なる\n夏川菜々美",
+      "シナリオ": "不二川“でぇすて”巴人\n栗栖\n神代いづみ",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 550,
+    "latestRegularSalePrice": 550,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:43:59.675Z"
+  },
+  "histories": [
+    {
+      "id": 160292,
+      "productId": 160278,
+      "salePrice": 550,
+      "regularSalePrice": 550,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:43:59.675Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497577,
+      "productId": 160278,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古 使用感あり",
+      "price": 1500,
+      "checkedAt": "2026-12-20T04:44:00.000Z"
+    },
+    {
+      "id": 497576,
+      "productId": 160278,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ゲームディスク・説明書のみ",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:44:00.000Z"
+    },
+    {
+      "id": 497575,
+      "productId": 160278,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古通常",
+      "price": 980,
+      "checkedAt": "2026-12-20T04:44:00.000Z"
+    },
+    {
+      "id": 497574,
+      "productId": 160278,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 550,
+      "checkedAt": "2026-12-20T04:44:00.000Z"
+    },
+    {
+      "id": 497573,
+      "productId": 160278,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 511,
+      "checkedAt": "2026-12-20T04:44:00.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "コスってエイリアン -誘惑のコスプレH-",
+    "manufacturer": "SCORE",
+    "releaseDate": "2005-01-28",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 4448,
+    "sourceTitle": "コスってエイリアン -誘惑のコスプレH-",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ005714.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=ggs_0550/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012498",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012498",
+    "capturedAt": "2026-12-20T04:43:59.675Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 511
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 550
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古通常",
+        "price": 980
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ゲームディスク・説明書のみ",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古 使用感あり",
+        "price": 1500
+      }
+    ],
+    "path": "data/other-shops/145012498.json"
+  }
+}

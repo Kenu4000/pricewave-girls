@@ -1,0 +1,131 @@
+{
+  "product": {
+    "id": 157625,
+    "title": "アメリカンセクシーチャンネル3 [初回限定版] Proffesional",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004802",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004802.jpg",
+    "manufacturer": "TOBE",
+    "releaseDate": "2001-06-15",
+    "listPrice": 8580,
+    "modelNumber": "3CH-TOBE-3",
+    "janCode": "4542172000038",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145004802001",
+      "メーカー": "TOBE",
+      "発売日": "2001/06/15",
+      "定価": "8,580円",
+      "型番": "3CH-TOBE-3",
+      "原画": "ケムリ",
+      "シナリオ": "山田おろち",
+      "声優": "草野真治\n関和美\n成瀬未亜\nカンザキカナリ\n春野ゆきね",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "6180",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4542172000038"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 5880,
+    "latestRegularSalePrice": 6180,
+    "latestBuyPrice": 3000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:05:56.133Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:05:42.372Z"
+  },
+  "histories": [
+    {
+      "id": 157639,
+      "productId": 157625,
+      "salePrice": 5880,
+      "regularSalePrice": 6180,
+      "buyPrice": 3000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:05:42.372Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495982,
+      "productId": 157625,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 10290,
+      "checkedAt": "2026-12-20T04:05:56.000Z"
+    },
+    {
+      "id": 495981,
+      "productId": 157625,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/通常",
+      "price": 9800,
+      "checkedAt": "2026-12-20T04:05:56.000Z"
+    },
+    {
+      "id": 495980,
+      "productId": 157625,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5880,
+      "checkedAt": "2026-12-20T04:05:56.000Z"
+    },
+    {
+      "id": 495979,
+      "productId": 157625,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ｹﾞｰﾑﾊﾟｯﾄﾞ欠品",
+      "price": 3340,
+      "checkedAt": "2026-12-20T04:05:56.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "アメリカンセクシーチャンネル3 [初回限定版] Proffesional",
+    "manufacturer": "TOBE",
+    "releaseDate": "2001-06-15",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145004802",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004802",
+    "capturedAt": "2026-12-20T04:05:42.372Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ｹﾞｰﾑﾊﾟｯﾄﾞ欠品",
+        "price": 3340
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5880
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/通常",
+        "price": 9800
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 10290
+      }
+    ],
+    "path": "data/other-shops/145004802.json"
+  }
+}

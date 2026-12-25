@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 162619,
+    "title": "トリコロール データCD",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145019897",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145019897.jpg",
+    "manufacturer": "PL+US",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "SAMP-0001",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145019897001",
+      "メーカー": "PL+US",
+      "型番": "SAMP-0001",
+      "原画": "八葉香南",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 780,
+    "latestRegularSalePrice": 780,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:09:53.306Z"
+  },
+  "histories": [
+    {
+      "id": 162633,
+      "productId": 162619,
+      "salePrice": 780,
+      "regularSalePrice": 780,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:09:53.306Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498839,
+      "productId": 162619,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1020,
+      "checkedAt": "2026-12-20T05:09:54.000Z"
+    },
+    {
+      "id": 498838,
+      "productId": 162619,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 780,
+      "checkedAt": "2026-12-20T05:09:54.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "トリコロール データCD",
+    "manufacturer": "PL+US",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145019897",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145019897",
+    "capturedAt": "2026-12-20T05:09:53.306Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 780
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1020
+      }
+    ],
+    "path": "data/other-shops/145019897.json"
+  }
+}

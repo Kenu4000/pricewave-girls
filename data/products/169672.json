@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 169672,
+    "title": "あえかなる世界の終わりに[PREMIUM DISC] ONE DAY",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145079669",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145079669.jpg",
+    "manufacturer": "キャラメルBOX",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "SKR-1069",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145079669001",
+      "メーカー": "キャラメルBOX",
+      "型番": "SKR-1069",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 260,
+    "latestRegularSalePrice": 260,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T12:04:47.250Z"
+  },
+  "histories": [
+    {
+      "id": 169686,
+      "productId": 169672,
+      "salePrice": 260,
+      "regularSalePrice": 260,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T12:04:47.250Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 500066,
+      "productId": 169672,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 260,
+      "checkedAt": "2026-12-20T12:04:47.000Z"
+    },
+    {
+      "id": 500065,
+      "productId": 169672,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 249,
+      "checkedAt": "2026-12-20T12:04:47.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "あえかなる世界の終わりに[PREMIUM DISC] ONE DAY",
+    "manufacturer": "キャラメルBOX",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145079669",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145079669",
+    "capturedAt": "2026-12-20T12:04:47.250Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 249
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 260
+      }
+    ],
+    "path": "data/other-shops/145079669.json"
+  }
+}

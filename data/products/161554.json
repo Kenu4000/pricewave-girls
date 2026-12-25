@@ -1,0 +1,98 @@
+{
+  "product": {
+    "id": 161554,
+    "title": "雷の戦士ライディ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/127000296",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/127000296.jpg",
+    "manufacturer": "ジックス",
+    "releaseDate": null,
+    "listPrice": 9680,
+    "modelNumber": "ZYX-0001",
+    "janCode": null,
+    "category": "パソコンソフト アダルト FM-TOWNS",
+    "details": {
+      "管理番号": "中古 ：127000296001",
+      "メーカー": "ジックス",
+      "定価": "9,680円",
+      "型番": "ZYX-0001",
+      "カテゴリ": "パソコンソフト アダルト FM-TOWNS",
+      "__pricewaveRegularSalePrice": "4190",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3560,
+    "latestRegularSalePrice": 4190,
+    "latestBuyPrice": 2100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:58:09.839Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:58:09.067Z"
+  },
+  "histories": [
+    {
+      "id": 161568,
+      "productId": 161554,
+      "salePrice": 3560,
+      "regularSalePrice": 4190,
+      "buyPrice": 2100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:58:09.067Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498439,
+      "productId": 161554,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3560,
+      "checkedAt": "2026-12-20T04:58:09.000Z"
+    },
+    {
+      "id": 498438,
+      "productId": 161554,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・ジャケット・ケース不備（中）",
+      "price": 2930,
+      "checkedAt": "2026-12-20T04:58:09.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "雷の戦士ライディ",
+    "manufacturer": "ジックス",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "127000296",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/127000296",
+    "capturedAt": "2026-12-20T04:58:09.067Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・ジャケット・ケース不備（中）",
+        "price": 2930
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3560
+      }
+    ],
+    "path": "data/other-shops/127000296.json"
+  }
+}

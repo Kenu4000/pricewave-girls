@@ -1,0 +1,72 @@
+{
+  "product": {
+    "id": 157883,
+    "title": "グリーングリーン [通常版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145005827",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145005827.jpg",
+    "manufacturer": null,
+    "releaseDate": "2001-10-05",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4560109980024",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "145005827",
+      "発売日": "2001/10/05",
+      "定価": "9,680円",
+      "キャラクターデザイン": "片倉真二",
+      "シナリオ": "桑島由一\nヤマグチノボル",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4560109980024"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 1100,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:14:13.346Z"
+  },
+  "histories": [
+    {
+      "id": 157897,
+      "productId": 157883,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 1100,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:14:13.346Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "グリーングリーン [通常版]",
+    "manufacturer": null,
+    "releaseDate": "2001-10-05",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1616,
+    "sourceTitle": "グリーングリーン",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ004413.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=ijam_0001/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/1616.json",
+  "otherShopSnapshot": null
+}

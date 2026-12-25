@@ -1,0 +1,126 @@
+{
+  "product": {
+    "id": 160428,
+    "title": "凌辱アイドル牝奴隷 ～被虐の特別レッスン～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012898",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012898.jpg",
+    "manufacturer": "Nomad",
+    "releaseDate": "2005-05-27",
+    "listPrice": 9680,
+    "modelNumber": "NOM002",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012898001",
+      "メーカー": "Nomad",
+      "発売日": "2005/05/27",
+      "定価": "9,680円",
+      "型番": "NOM002",
+      "声優": "伊藤麻衣(声優)\n神崎ちひろ\n一色ヒカル\n羽高なる\n野神奈々\n白井綾乃\n伊藤瞳子\n内井理野\n野ノ宮恋",
+      "原画": "みどり葵\n刑。",
+      "シナリオ": "大熊陣八",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "シリーズ": "2,250円 Windows98/Me/2000/XP CDソフト ニセ教祖 [美少女ゲーム・ベスト",
+      "__pricewaveRegularSalePrice": "580",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 550,
+    "latestRegularSalePrice": 580,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:45:45.003Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:45:44.155Z"
+  },
+  "histories": [
+    {
+      "id": 160442,
+      "productId": 160428,
+      "salePrice": 550,
+      "regularSalePrice": 580,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:45:44.155Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497742,
+      "productId": 160428,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（ゲームディスクのみ）",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:45:45.000Z"
+    },
+    {
+      "id": 497741,
+      "productId": 160428,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外箱難有",
+      "price": 880,
+      "checkedAt": "2026-12-20T04:45:45.000Z"
+    },
+    {
+      "id": 497740,
+      "productId": 160428,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 550,
+      "checkedAt": "2026-12-20T04:45:45.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "凌辱アイドル牝奴隷 ～被虐の特別レッスン～",
+    "manufacturer": "Nomad",
+    "releaseDate": "2005-05-27",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 4895,
+    "sourceTitle": "凌辱アイドル牝奴隷 ～被虐の特別レッスン～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001415.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=next_0022/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/4895.json",
+  "otherShopSnapshot": {
+    "productCode": "145012898",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012898",
+    "capturedAt": "2026-12-20T04:45:44.155Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 550
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外箱難有",
+        "price": 880
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（ゲームディスクのみ）",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145012898.json"
+  }
+}

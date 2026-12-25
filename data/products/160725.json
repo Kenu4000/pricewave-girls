@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 160725,
+    "title": "ちゅ～かな雀士 てんほー牌娘 SPECIAL[初回限定版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145013841",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145013841.jpg",
+    "manufacturer": "ハーベスト",
+    "releaseDate": "2005-12-22",
+    "listPrice": 9680,
+    "modelNumber": "MYH-023",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145013841001",
+      "メーカー": "ハーベスト",
+      "発売日": "2005/12/22",
+      "定価": "9,680円",
+      "型番": "MYH-023",
+      "原画": "園田健一",
+      "キャラクターデザイン": "あかつきごもく",
+      "声優": "上宮あずさ\nかないみか\nこおろぎさとみ\n田村ゆかり\n櫻井孝宏\n西原久美子\n釘宮理恵\n高橋美紀\n堀内賢雄\n生天目仁美\n井上喜久子",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 19800,
+    "latestRegularSalePrice": 19800,
+    "latestBuyPrice": 9000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:49:10.180Z"
+  },
+  "histories": [
+    {
+      "id": 160739,
+      "productId": 160725,
+      "salePrice": 19800,
+      "regularSalePrice": 19800,
+      "buyPrice": 9000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:49:10.180Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498042,
+      "productId": 160725,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 19800,
+      "checkedAt": "2026-12-20T04:49:11.000Z"
+    },
+    {
+      "id": 498041,
+      "productId": 160725,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 19711,
+      "checkedAt": "2026-12-20T04:49:11.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ちゅ～かな雀士 てんほー牌娘 SPECIAL[初回限定版]",
+    "manufacturer": "ハーベスト",
+    "releaseDate": "2005-12-22",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 6770,
+    "sourceTitle": "ちゅ～かな雀士 てんほー牌娘 SPECIAL",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145013841",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145013841",
+    "capturedAt": "2026-12-20T04:49:10.180Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 19711
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 19800
+      }
+    ],
+    "path": "data/other-shops/145013841.json"
+  }
+}

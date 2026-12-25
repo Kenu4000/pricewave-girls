@@ -1,0 +1,103 @@
+{
+  "product": {
+    "id": 157819,
+    "title": "Twins2 -恋愛未満-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145005513",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145005513.jpg",
+    "manufacturer": "ディスカバリー",
+    "releaseDate": "2001-11-16",
+    "listPrice": 9680,
+    "modelNumber": "SDR-006",
+    "janCode": "4539253005051",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145005513001",
+      "メーカー": "ディスカバリー",
+      "発売日": "2001/11/16",
+      "定価": "9,680円",
+      "型番": "SDR-006",
+      "原画": "サクライユウイチ",
+      "シナリオ": "古月拓海",
+      "声優": "桜井みき\n永瀬江美弥\n桃月らみあ\n長崎みなみ\n彩世ゆう\n児玉さとみ\n楠鈴音\n坂口亜梨子\n笠原あきら",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "390",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4539253005051"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 370,
+    "latestRegularSalePrice": 390,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:12:27.192Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:12:11.959Z"
+  },
+  "histories": [
+    {
+      "id": 157833,
+      "productId": 157819,
+      "salePrice": 370,
+      "regularSalePrice": 390,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:12:11.959Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496087,
+      "productId": 157819,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外箱日焼け・外・内箱難有・マニュアル難有",
+      "price": 480,
+      "checkedAt": "2026-12-20T04:12:27.000Z"
+    },
+    {
+      "id": 496086,
+      "productId": 157819,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 370,
+      "checkedAt": "2026-12-20T04:12:27.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Twins2 -恋愛未満-",
+    "manufacturer": "ディスカバリー",
+    "releaseDate": "2001-11-16",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1821,
+    "sourceTitle": "Twins2 -恋愛未満-",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145005513",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145005513",
+    "capturedAt": "2026-12-20T04:12:11.959Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 370
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外箱日焼け・外・内箱難有・マニュアル難有",
+        "price": 480
+      }
+    ],
+    "path": "data/other-shops/145005513.json"
+  }
+}

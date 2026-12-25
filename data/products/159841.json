@@ -1,0 +1,75 @@
+{
+  "product": {
+    "id": 159841,
+    "title": "Dear My Friend [初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145011324",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145011324.jpg",
+    "manufacturer": "light",
+    "releaseDate": "2004-07-09",
+    "listPrice": 9219,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "145011324",
+      "メーカー": "light",
+      "発売日": "2004/07/09",
+      "定価": "9,219円",
+      "原画": "くすくす",
+      "シナリオ": "正田崇\nNYAON",
+      "声優": "ルネッサンス山田\nかわしまりの\n九条信乃\n金田まひる\n桜川未央\n西田こむぎ\n一色ヒカル\n緒田マリ",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": null,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:39:08.670Z"
+  },
+  "histories": [
+    {
+      "id": 159855,
+      "productId": 159841,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": null,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:39:08.670Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "Dear My Friend [初回版]",
+    "manufacturer": "light",
+    "releaseDate": "2004-07-09",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3730,
+    "sourceTitle": "Dear My Friend",
+    "links": [
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=views_0351/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/3730.json",
+  "otherShopSnapshot": {
+    "productCode": "145011324",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145011324",
+    "capturedAt": "2026-12-20T04:39:08.670Z",
+    "items": [],
+    "path": "data/other-shops/145011324.json"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 164479,
+    "title": "ロケットの夏 Trial version CD-ROM[体験版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145038698",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145038698.jpg",
+    "manufacturer": "アークライト",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "LUNAR001",
+    "janCode": null,
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145038698001",
+      "メーカー": "アークライト",
+      "型番": "LUNAR001",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 260,
+    "latestRegularSalePrice": 260,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:30:14.970Z"
+  },
+  "histories": [
+    {
+      "id": 164493,
+      "productId": 164479,
+      "salePrice": 260,
+      "regularSalePrice": 260,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:30:14.970Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499365,
+      "productId": 164479,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:30:15.000Z"
+    },
+    {
+      "id": 499364,
+      "productId": 164479,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 260,
+      "checkedAt": "2026-12-20T05:30:15.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ロケットの夏 Trial version CD-ROM[体験版]",
+    "manufacturer": "アークライト",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145038698",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145038698",
+    "capturedAt": "2026-12-20T05:30:14.970Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 260
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145038698.json"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "product": {
+    "id": 164012,
+    "title": "ティンクル☆くるせいだーす STARLIT BRAVE XTREAM!!",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145032497",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145032497.jpg",
+    "manufacturer": "Lillian",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "PAM-0146",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "145032497",
+      "メーカー": "Lillian",
+      "型番": "PAM-0146",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 1000,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:25:10.543Z"
+  },
+  "histories": [
+    {
+      "id": 164026,
+      "productId": 164012,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 1000,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:25:10.543Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "ティンクル☆くるせいだーす STARLIT BRAVE XTREAM!!",
+    "manufacturer": "Lillian",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 14896,
+    "sourceTitle": "ティンクル☆くるせいだーす STARLIT BRAVE XTREAM!!",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ008005.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=pencil_0015/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/14896.json",
+  "otherShopSnapshot": {
+    "productCode": "145032497",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145032497",
+    "capturedAt": "2026-12-20T05:25:10.543Z",
+    "items": [],
+    "path": "data/other-shops/145032497.json"
+  }
+}

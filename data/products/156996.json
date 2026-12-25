@@ -1,0 +1,80 @@
+{
+  "product": {
+    "id": 156996,
+    "title": "シンクロナイズドリーム",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145003412",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145003412.jpg",
+    "manufacturer": "Tinker Bell",
+    "releaseDate": "2000-04-14",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4538355200036",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "145003412",
+      "メーカー": "Tinker Bell",
+      "発売日": "2000/04/14",
+      "定価": "9,680円",
+      "原画": "酒月連",
+      "シナリオ": "前田あたり\n坂田徹也",
+      "声優": "めぐりぐり\nあさり☆\n里緒",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4538355200036"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 1000,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:40:04.539Z"
+  },
+  "histories": [
+    {
+      "id": 157010,
+      "productId": 156996,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 1000,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:40:04.539Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "シンクロナイズドリーム",
+    "manufacturer": "Tinker Bell",
+    "releaseDate": "2000-04-14",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 347,
+    "sourceTitle": "シンクロナイズ・ドリーム ～夢の中で会おうよ～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ008409.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=cyber_0084/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/347.json",
+  "otherShopSnapshot": {
+    "productCode": "145003412",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145003412",
+    "capturedAt": "2026-12-20T03:40:04.539Z",
+    "items": [],
+    "path": "data/other-shops/145003412.json"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "product": {
+    "id": 159879,
+    "title": "奴隷(オベイ)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145011496",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145011496.jpg",
+    "manufacturer": "ガイアGAIA",
+    "releaseDate": "2004-07-23",
+    "listPrice": 8360,
+    "modelNumber": "G-OBE1",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145011496001",
+      "メーカー": "ガイアGAIA",
+      "発売日": "2004/07/23",
+      "定価": "8,360円",
+      "型番": "G-OBE1",
+      "原画": "BERRY’S",
+      "シナリオ": "TAKASHI.Y",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 145000,
+    "latestRegularSalePrice": 145000,
+    "latestBuyPrice": 75000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:39:37.781Z"
+  },
+  "histories": [
+    {
+      "id": 159893,
+      "productId": 159879,
+      "salePrice": 145000,
+      "regularSalePrice": 145000,
+      "buyPrice": 75000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:39:37.781Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497319,
+      "productId": 159879,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 145000,
+      "checkedAt": "2026-12-20T04:39:38.000Z"
+    },
+    {
+      "id": 497318,
+      "productId": 159879,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 144911,
+      "checkedAt": "2026-12-20T04:39:38.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "奴隷(オベイ)",
+    "manufacturer": "ガイアGAIA",
+    "releaseDate": "2004-07-23",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145011496",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145011496",
+    "capturedAt": "2026-12-20T04:39:37.781Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 144911
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 145000
+      }
+    ],
+    "path": "data/other-shops/145011496.json"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "product": {
+    "id": 157984,
+    "title": "Portrait (ポートレイト) パラダイス38シリーズ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145008429",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145008429.jpg",
+    "manufacturer": "アリエルーフ",
+    "releaseDate": "2001-09-07",
+    "listPrice": 4180,
+    "modelNumber": null,
+    "janCode": "4528909000458",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145008429001",
+      "メーカー": "アリエルーフ",
+      "発売日": "2001/09/07",
+      "定価": "4,180円",
+      "原画": "ぶるべら",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4528909000458"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 900,
+    "latestRegularSalePrice": 900,
+    "latestBuyPrice": 350,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:16:25.833Z"
+  },
+  "histories": [
+    {
+      "id": 157998,
+      "productId": 157984,
+      "salePrice": 900,
+      "regularSalePrice": 900,
+      "buyPrice": 350,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:16:25.833Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496167,
+      "productId": 157984,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:16:39.000Z"
+    },
+    {
+      "id": 496166,
+      "productId": 157984,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 900,
+      "checkedAt": "2026-12-20T04:16:39.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Portrait (ポートレイト) パラダイス38シリーズ",
+    "manufacturer": "アリエルーフ",
+    "releaseDate": "2001-09-07",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145008429",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145008429",
+    "capturedAt": "2026-12-20T04:16:25.833Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 900
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145008429.json"
+  }
+}

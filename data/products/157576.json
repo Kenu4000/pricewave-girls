@@ -1,0 +1,124 @@
+{
+  "product": {
+    "id": 157576,
+    "title": "CASE266 ～266号事件～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004697",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004697.jpg",
+    "manufacturer": "コンプリーツ",
+    "releaseDate": "2001-04-13",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4542253414051",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145004697001",
+      "メーカー": "コンプリーツ",
+      "発売日": "2001/04/13",
+      "定価": "8,580円",
+      "原画": "まめ",
+      "シナリオ": "日高真一",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "1380",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4542253414051"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1300,
+    "latestRegularSalePrice": 1380,
+    "latestBuyPrice": 600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:04:47.632Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:04:37.614Z"
+  },
+  "histories": [
+    {
+      "id": 157590,
+      "productId": 157576,
+      "salePrice": 1300,
+      "regularSalePrice": 1380,
+      "buyPrice": 600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:04:37.614Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495929,
+      "productId": 157576,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1300,
+      "checkedAt": "2026-12-20T04:04:47.000Z"
+    },
+    {
+      "id": 495928,
+      "productId": 157576,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古通販のみ（店頭販売は行っておりません）",
+      "price": 1210,
+      "checkedAt": "2026-12-20T04:04:47.000Z"
+    },
+    {
+      "id": 495927,
+      "productId": 157576,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1111,
+      "checkedAt": "2026-12-20T04:04:47.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "CASE266 ～266号事件～",
+    "manufacturer": "コンプリーツ",
+    "releaseDate": "2001-04-13",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1438,
+    "sourceTitle": "CASE266 ～266号事件～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001429.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=hobe_0009/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/1438.json",
+  "otherShopSnapshot": {
+    "productCode": "145004697",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004697",
+    "capturedAt": "2026-12-20T04:04:37.614Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1111
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古通販のみ（店頭販売は行っておりません）",
+        "price": 1210
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1300
+      }
+    ],
+    "path": "data/other-shops/145004697.json"
+  }
+}

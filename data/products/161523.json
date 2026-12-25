@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 161523,
+    "title": "失われた楽園",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/127000178",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/127000178.jpg",
+    "manufacturer": "シルキーズ",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト FM-TOWNS",
+    "details": {
+      "管理番号": "中古 ：127000178001",
+      "メーカー": "シルキーズ",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト FM-TOWNS",
+      "__pricewaveRegularSalePrice": "2540",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2320,
+    "latestRegularSalePrice": 2540,
+    "latestBuyPrice": 1200,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:57:50.309Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:57:49.281Z"
+  },
+  "histories": [
+    {
+      "id": 161537,
+      "productId": 161523,
+      "salePrice": 2320,
+      "regularSalePrice": 2540,
+      "buyPrice": 1200,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:57:49.281Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498431,
+      "productId": 161523,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2520,
+      "checkedAt": "2026-12-20T04:57:50.000Z"
+    },
+    {
+      "id": 498430,
+      "productId": 161523,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2320,
+      "checkedAt": "2026-12-20T04:57:50.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "失われた楽園",
+    "manufacturer": "シルキーズ",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 13284,
+    "sourceTitle": "失われた楽園",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "127000178",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/127000178",
+    "capturedAt": "2026-12-20T04:57:49.281Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2320
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2520
+      }
+    ],
+    "path": "data/other-shops/127000178.json"
+  }
+}

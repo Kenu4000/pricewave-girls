@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 162797,
+    "title": "あるぺじお きみいろのメロディ ぷれびゅーでぃすく",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145020859",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145020859.jpg",
+    "manufacturer": "SIESTA",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "SIESTA-007DEMO",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145020859001",
+      "メーカー": "SIESTA",
+      "型番": "SIESTA-007DEMO",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveRegularSalePrice": "390",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 370,
+    "latestRegularSalePrice": 390,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:11:51.701Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:11:50.950Z"
+  },
+  "histories": [
+    {
+      "id": 162811,
+      "productId": 162797,
+      "salePrice": 370,
+      "regularSalePrice": 390,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:11:50.950Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498906,
+      "productId": 162797,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 370,
+      "checkedAt": "2026-12-20T05:11:51.000Z"
+    },
+    {
+      "id": 498905,
+      "productId": 162797,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 349,
+      "checkedAt": "2026-12-20T05:11:51.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "あるぺじお きみいろのメロディ ぷれびゅーでぃすく",
+    "manufacturer": "SIESTA",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145020859",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145020859",
+    "capturedAt": "2026-12-20T05:11:50.950Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 349
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 370
+      }
+    ],
+    "path": "data/other-shops/145020859.json"
+  }
+}

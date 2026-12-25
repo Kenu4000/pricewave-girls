@@ -1,0 +1,113 @@
+{
+  "product": {
+    "id": 158431,
+    "title": "紅蓮天衝 -修羅-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145006894",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145006894.jpg",
+    "manufacturer": "ZONE",
+    "releaseDate": "2002-07-19",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145006894001",
+      "メーカー": "ZONE",
+      "発売日": "2002/07/19",
+      "定価": "9,680円",
+      "原画": "AM-DVL",
+      "声優": "吾妻あづみ\nしまだかおり\n高橋夕稀\n篁瑞帆\n唯川みき\n桜井薔子\n唄野舞",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 750,
+    "latestRegularSalePrice": 750,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:23:26.729Z"
+  },
+  "histories": [
+    {
+      "id": 158445,
+      "productId": 158431,
+      "salePrice": 750,
+      "regularSalePrice": 750,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:23:26.729Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496411,
+      "productId": 158431,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:23:28.000Z"
+    },
+    {
+      "id": 496410,
+      "productId": 158431,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 750,
+      "checkedAt": "2026-12-20T04:23:28.000Z"
+    },
+    {
+      "id": 496409,
+      "productId": 158431,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 711,
+      "checkedAt": "2026-12-20T04:23:28.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "紅蓮天衝 -修羅-",
+    "manufacturer": "ZONE",
+    "releaseDate": "2002-07-19",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2147,
+    "sourceTitle": "紅蓮天衝 -修羅-",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145006894",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145006894",
+    "capturedAt": "2026-12-20T04:23:26.729Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 711
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 750
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145006894.json"
+  }
+}

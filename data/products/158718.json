@@ -1,0 +1,98 @@
+{
+  "product": {
+    "id": 158718,
+    "title": "VIPER -V10- クラシックコレクション",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145008751",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145008751.jpg",
+    "manufacturer": "ソニア",
+    "releaseDate": "2002-09-27",
+    "listPrice": 4180,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145008751001",
+      "メーカー": "ソニア",
+      "発売日": "2002/09/27",
+      "定価": "4,180円",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveRegularSalePrice": "2780",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2650,
+    "latestRegularSalePrice": 2780,
+    "latestBuyPrice": 1600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:26:42.794Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:26:41.849Z"
+  },
+  "histories": [
+    {
+      "id": 158732,
+      "productId": 158718,
+      "salePrice": 2650,
+      "regularSalePrice": 2780,
+      "buyPrice": 1600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:26:41.849Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496618,
+      "productId": 158718,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2650,
+      "checkedAt": "2026-12-20T04:26:42.000Z"
+    },
+    {
+      "id": 496617,
+      "productId": 158718,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2170,
+      "checkedAt": "2026-12-20T04:26:42.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "VIPER -V10- クラシックコレクション",
+    "manufacturer": "ソニア",
+    "releaseDate": "2002-09-27",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145008751",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145008751",
+    "capturedAt": "2026-12-20T04:26:41.849Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2170
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2650
+      }
+    ],
+    "path": "data/other-shops/145008751.json"
+  }
+}

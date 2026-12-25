@@ -1,0 +1,122 @@
+{
+  "product": {
+    "id": 157740,
+    "title": "灰被り姫の憂鬱",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145005085",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145005085.jpg",
+    "manufacturer": "M.B.S. Truth",
+    "releaseDate": "2001-09-14",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4527120131064",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145005085001",
+      "メーカー": "M.B.S. Truth",
+      "発売日": "2001/09/14",
+      "定価": "9,680円",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "1500",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4527120131064"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1450,
+    "latestRegularSalePrice": 1500,
+    "latestBuyPrice": 700,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:10:28.744Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:10:18.904Z"
+  },
+  "histories": [
+    {
+      "id": 157754,
+      "productId": 157740,
+      "salePrice": 1450,
+      "regularSalePrice": 1500,
+      "buyPrice": 700,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:10:18.904Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496039,
+      "productId": 157740,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1450,
+      "checkedAt": "2026-12-20T04:10:28.000Z"
+    },
+    {
+      "id": 496038,
+      "productId": 157740,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1400,
+      "checkedAt": "2026-12-20T04:10:28.000Z"
+    },
+    {
+      "id": 496037,
+      "productId": 157740,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1311,
+      "checkedAt": "2026-12-20T04:10:28.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "灰被り姫の憂鬱",
+    "manufacturer": "M.B.S. Truth",
+    "releaseDate": "2001-09-14",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1591,
+    "sourceTitle": "灰被り姫の憂鬱",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001811.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=hteac_0003/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/1591.json",
+  "otherShopSnapshot": {
+    "productCode": "145005085",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145005085",
+    "capturedAt": "2026-12-20T04:10:18.904Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1311
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1400
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1450
+      }
+    ],
+    "path": "data/other-shops/145005085.json"
+  }
+}

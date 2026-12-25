@@ -1,0 +1,65 @@
+{
+  "product": {
+    "id": 161069,
+    "title": "星の砂物語3",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/125000081",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/125000081.jpg",
+    "manufacturer": null,
+    "releaseDate": null,
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "125000081",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 700,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:52:53.391Z"
+  },
+  "histories": [
+    {
+      "id": 161083,
+      "productId": 161069,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 700,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:52:53.391Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "星の砂物語3",
+    "manufacturer": null,
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "125000081",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/125000081",
+    "capturedAt": "2026-12-20T04:52:53.391Z",
+    "items": [],
+    "path": "data/other-shops/125000081.json"
+  }
+}

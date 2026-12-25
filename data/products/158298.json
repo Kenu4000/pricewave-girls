@@ -1,0 +1,100 @@
+{
+  "product": {
+    "id": 158298,
+    "title": "ドラゴンマスターシルク 1＆2",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145006452",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145006452.jpg",
+    "manufacturer": "ギミックハウス",
+    "releaseDate": "2002-05-31",
+    "listPrice": 5280,
+    "modelNumber": "WIC-7418",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145006452001",
+      "メーカー": "ギミックハウス",
+      "発売日": "2002/05/31",
+      "定価": "5,280円",
+      "型番": "WIC-7418",
+      "原画": "梶山弘",
+      "シナリオ": "柳ひろひこ",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 36500,
+    "latestRegularSalePrice": 36500,
+    "latestBuyPrice": 20000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:21:53.277Z"
+  },
+  "histories": [
+    {
+      "id": 158312,
+      "productId": 158298,
+      "salePrice": 36500,
+      "regularSalePrice": 36500,
+      "buyPrice": 20000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:21:53.277Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496332,
+      "productId": 158298,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 36500,
+      "checkedAt": "2026-12-20T04:21:54.000Z"
+    },
+    {
+      "id": 496331,
+      "productId": 158298,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 32000,
+      "checkedAt": "2026-12-20T04:21:54.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ドラゴンマスターシルク 1＆2",
+    "manufacturer": "ギミックハウス",
+    "releaseDate": "2002-05-31",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3581,
+    "sourceTitle": "ドラゴンマスターシルク1&2",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145006452",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145006452",
+    "capturedAt": "2026-12-20T04:21:53.277Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 32000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 36500
+      }
+    ],
+    "path": "data/other-shops/145006452.json"
+  }
+}

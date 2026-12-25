@@ -1,0 +1,120 @@
+{
+  "product": {
+    "id": 165839,
+    "title": "わくわく麻雀パニック!2 刻視夢想[HDD専用/3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004899",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004899.jpg",
+    "manufacturer": "four-nine",
+    "releaseDate": null,
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004899001",
+      "メーカー": "four-nine",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "5760",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 5520,
+    "latestRegularSalePrice": 5760,
+    "latestBuyPrice": 2700,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:45:07.128Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:45:06.185Z"
+  },
+  "histories": [
+    {
+      "id": 165853,
+      "productId": 165839,
+      "salePrice": 5520,
+      "regularSalePrice": 5760,
+      "buyPrice": 2700,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:45:06.185Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499848,
+      "productId": 165839,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 9290,
+      "checkedAt": "2026-12-20T05:45:07.000Z"
+    },
+    {
+      "id": 499847,
+      "productId": 165839,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5520,
+      "checkedAt": "2026-12-20T05:45:07.000Z"
+    },
+    {
+      "id": 499846,
+      "productId": 165839,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古外箱欠品",
+      "price": 2040,
+      "checkedAt": "2026-12-20T05:45:07.000Z"
+    },
+    {
+      "id": 499845,
+      "productId": 165839,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 外箱欠品",
+      "price": 2040,
+      "checkedAt": "2026-12-20T05:45:07.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "わくわく麻雀パニック!2 刻視夢想[HDD専用/3.5インチ版]",
+    "manufacturer": "four-nine",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004899",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004899",
+    "capturedAt": "2026-12-20T05:45:06.185Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古外箱欠品",
+        "price": 2040
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5520
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 9290
+      }
+    ],
+    "path": "data/other-shops/155004899.json"
+  }
+}

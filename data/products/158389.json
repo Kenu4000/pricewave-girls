@@ -1,0 +1,129 @@
+{
+  "product": {
+    "id": 158389,
+    "title": "行殺☆新選組 ふれっしゅ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145006797",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145006797.jpg",
+    "manufacturer": "ライアーソフト",
+    "releaseDate": "2002-08-02",
+    "listPrice": 7480,
+    "modelNumber": "LIAR-008",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145006797001",
+      "メーカー": "ライアーソフト",
+      "発売日": "2002/08/02",
+      "定価": "7,480円",
+      "型番": "LIAR-008",
+      "原画": "八雲剣豪",
+      "声優": "風華\n歌織\nかわしまりの\n金田まひる\n草柳順子\n長崎みなみ\n綾瀬まゆ",
+      "シナリオ": "岩清水新一\n睦月たたら",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1280,
+    "latestRegularSalePrice": 1280,
+    "latestBuyPrice": 600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:22:54.638Z"
+  },
+  "histories": [
+    {
+      "id": 158403,
+      "productId": 158389,
+      "salePrice": 1280,
+      "regularSalePrice": 1280,
+      "buyPrice": 600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:22:54.638Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496393,
+      "productId": 158389,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1280,
+      "checkedAt": "2026-12-20T04:22:55.000Z"
+    },
+    {
+      "id": 496392,
+      "productId": 158389,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1211,
+      "checkedAt": "2026-12-20T04:22:55.000Z"
+    },
+    {
+      "id": 496391,
+      "productId": 158389,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 970,
+      "checkedAt": "2026-12-20T04:22:55.000Z"
+    },
+    {
+      "id": 496390,
+      "productId": 158389,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古（7日以内に発送可）（併売品等理由で品切れの場合あり）",
+      "price": 825,
+      "checkedAt": "2026-12-20T04:22:55.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "行殺☆新選組 ふれっしゅ",
+    "manufacturer": "ライアーソフト",
+    "releaseDate": "2002-08-02",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145006797",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145006797",
+    "capturedAt": "2026-12-20T04:22:54.638Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古（7日以内に発送可）（併売品等理由で品切れの場合あり）",
+        "price": 825
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 970
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1211
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1280
+      }
+    ],
+    "path": "data/other-shops/145006797.json"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "product": {
+    "id": 155456,
+    "title": "DESIRE ～背徳の螺旋～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145000200",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145000200.jpg",
+    "manufacturer": "シーズウェア",
+    "releaseDate": "1994-07-22",
+    "listPrice": 9680,
+    "modelNumber": "CSW-0001",
+    "janCode": "4934029000153",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "145000200",
+      "メーカー": "シーズウェア",
+      "発売日": "1994/07/22",
+      "定価": "9,680円",
+      "型番": "CSW-0001",
+      "シナリオ": "菅野ひろゆき",
+      "原画": "やさまたしやみ",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4934029000153"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 3200,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:48:52.789Z"
+  },
+  "histories": [
+    {
+      "id": 155470,
+      "productId": 155456,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 3200,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:48:52.789Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "DESIRE ～背徳の螺旋～",
+    "manufacturer": "シーズウェア",
+    "releaseDate": "1994-07-22",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3712,
+    "sourceTitle": "DESIRE 背徳の螺旋",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001770.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=cs_0015/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/3712.json",
+  "otherShopSnapshot": {
+    "productCode": "145000200",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145000200",
+    "capturedAt": "2026-12-20T02:48:52.789Z",
+    "items": [],
+    "path": "data/other-shops/145000200.json"
+  }
+}

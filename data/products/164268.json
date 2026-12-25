@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 164268,
+    "title": "SEX戦争 愛あるエッチは禁止ですっ! Hな日焼け跡パッチ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145034480",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145034480.jpg",
+    "manufacturer": "SWAN EVE",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "SWE-0007T",
+    "janCode": null,
+    "category": "アダルト Windows Windows 7",
+    "details": {
+      "管理番号": "中古 ：145034480001",
+      "メーカー": "SWAN EVE",
+      "型番": "SWE-0007T",
+      "カテゴリ": "アダルト Windows Windows 7",
+      "__pricewaveRegularSalePrice": "300",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 290,
+    "latestRegularSalePrice": 300,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:28:00.229Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:27:59.490Z"
+  },
+  "histories": [
+    {
+      "id": 164282,
+      "productId": 164268,
+      "salePrice": 290,
+      "regularSalePrice": 300,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:27:59.490Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499334,
+      "productId": 164268,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム・ディスクのみ（未開封）",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:28:00.000Z"
+    },
+    {
+      "id": 499333,
+      "productId": 164268,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 290,
+      "checkedAt": "2026-12-20T05:28:00.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "SEX戦争 愛あるエッチは禁止ですっ! Hな日焼け跡パッチ",
+    "manufacturer": "SWAN EVE",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145034480",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145034480",
+    "capturedAt": "2026-12-20T05:27:59.490Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 290
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム・ディスクのみ（未開封）",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145034480.json"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "product": {
+    "id": 155889,
+    "title": "ALICEの館3[HDD専用/3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155008496",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155008496.jpg",
+    "manufacturer": "ALICESOFT",
+    "releaseDate": "1996-11-22",
+    "listPrice": 6380,
+    "modelNumber": null,
+    "janCode": "4988650101031",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155008496001",
+      "メーカー": "ALICESOFT",
+      "発売日": "1996/11/22",
+      "定価": "6,380円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "620",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4988650101031"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 520,
+    "latestRegularSalePrice": 620,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:15:48.065Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:15:34.427Z"
+  },
+  "histories": [
+    {
+      "id": 155903,
+      "productId": 155889,
+      "salePrice": 520,
+      "regularSalePrice": 620,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:15:34.427Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495166,
+      "productId": 155889,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古外箱欠品",
+      "price": 880,
+      "checkedAt": "2026-12-20T03:15:48.000Z"
+    },
+    {
+      "id": 495165,
+      "productId": 155889,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 520,
+      "checkedAt": "2026-12-20T03:15:48.000Z"
+    },
+    {
+      "id": 495164,
+      "productId": 155889,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古説明書欠け",
+      "price": 260,
+      "checkedAt": "2026-12-20T03:15:48.000Z"
+    },
+    {
+      "id": 495163,
+      "productId": 155889,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 説明書欠け",
+      "price": 260,
+      "checkedAt": "2026-12-20T03:15:48.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ALICEの館3[HDD専用/3.5インチ版]",
+    "manufacturer": "ALICESOFT",
+    "releaseDate": "1996-11-22",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155008496",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155008496",
+    "capturedAt": "2026-12-20T03:15:34.427Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古説明書欠け",
+        "price": 260
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 520
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古外箱欠品",
+        "price": 880
+      }
+    ],
+    "path": "data/other-shops/155008496.json"
+  }
+}

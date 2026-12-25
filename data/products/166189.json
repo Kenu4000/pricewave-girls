@@ -1,0 +1,100 @@
+{
+  "product": {
+    "id": 166189,
+    "title": "かえで通り -brand new days innocent-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004207",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004207.jpg",
+    "manufacturer": "inspire",
+    "releaseDate": "2000-11-24",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145004207001",
+      "メーカー": "inspire",
+      "発売日": "2000/11/24",
+      "定価": "9,680円",
+      "原画": "神宮寺りお",
+      "シナリオ": "穂高望",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "21000",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 20000,
+    "latestRegularSalePrice": 21000,
+    "latestBuyPrice": 11000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:48:56.946Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:48:55.949Z"
+  },
+  "histories": [
+    {
+      "id": 166203,
+      "productId": 166189,
+      "salePrice": 20000,
+      "regularSalePrice": 21000,
+      "buyPrice": 11000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:48:55.949Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 500015,
+      "productId": 166189,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 20000,
+      "checkedAt": "2026-12-20T05:48:56.000Z"
+    },
+    {
+      "id": 500014,
+      "productId": 166189,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外箱難有",
+      "price": 17800,
+      "checkedAt": "2026-12-20T05:48:56.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "かえで通り -brand new days innocent-",
+    "manufacturer": "inspire",
+    "releaseDate": "2000-11-24",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 161,
+    "sourceTitle": "かえで通り - brandnew days innocent -",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145004207",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004207",
+    "capturedAt": "2026-12-20T05:48:55.949Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外箱難有",
+        "price": 17800
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 20000
+      }
+    ],
+    "path": "data/other-shops/145004207.json"
+  }
+}

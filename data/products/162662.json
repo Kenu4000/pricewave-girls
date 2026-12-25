@@ -1,0 +1,98 @@
+{
+  "product": {
+    "id": 162662,
+    "title": "Darling ～ダーリン～ オートデモ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145020028",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145020028.jpg",
+    "manufacturer": "ちぇりーそふと",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "WIC-7153",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145020028001",
+      "メーカー": "ちぇりーそふと",
+      "型番": "WIC-7153",
+      "原画": "弥弛\nあきら",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveRegularSalePrice": "300",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 290,
+    "latestRegularSalePrice": 300,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:10:23.843Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:10:23.067Z"
+  },
+  "histories": [
+    {
+      "id": 162676,
+      "productId": 162662,
+      "salePrice": 290,
+      "regularSalePrice": 300,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:10:23.067Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498854,
+      "productId": 162662,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 290,
+      "checkedAt": "2026-12-20T05:10:23.000Z"
+    },
+    {
+      "id": 498853,
+      "productId": 162662,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古 ：盤面の状態は良好です。",
+      "price": 250,
+      "checkedAt": "2026-12-20T05:10:23.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Darling ～ダーリン～ オートデモ",
+    "manufacturer": "ちぇりーそふと",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145020028",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145020028",
+    "capturedAt": "2026-12-20T05:10:23.067Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古 ：盤面の状態は良好です。",
+        "price": 250
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 290
+      }
+    ],
+    "path": "data/other-shops/145020028.json"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "product": {
+    "id": 159053,
+    "title": "愛玩具",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009114",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009114.jpg",
+    "manufacturer": "ハオウ",
+    "releaseDate": "2003-06-13",
+    "listPrice": 9680,
+    "modelNumber": "HAOH-0008",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "145009114",
+      "メーカー": "ハオウ",
+      "発売日": "2003/06/13",
+      "定価": "9,680円",
+      "型番": "HAOH-0008",
+      "原画": "酢田こふつ",
+      "シナリオ": "招き猫\nたいらひとし",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": null,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:30:27.773Z"
+  },
+  "histories": [
+    {
+      "id": 159067,
+      "productId": 159053,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": null,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:30:27.773Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "愛玩具",
+    "manufacturer": "ハオウ",
+    "releaseDate": "2003-06-13",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2873,
+    "sourceTitle": "愛玩具",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001057.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=rsp_0008/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2873.json",
+  "otherShopSnapshot": null
+}

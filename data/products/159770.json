@@ -1,0 +1,109 @@
+{
+  "product": {
+    "id": 159770,
+    "title": "終の館 ～罪と罰～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145011081",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145011081.jpg",
+    "manufacturer": null,
+    "releaseDate": "2004-04-30",
+    "listPrice": 1100,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145011081001",
+      "発売日": "2004/04/30",
+      "定価": "1,100円",
+      "原画": "八重樫南",
+      "シナリオ": "そのだまさき",
+      "声優": "草柳順子\n本山美奈",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "300",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 290,
+    "latestRegularSalePrice": 300,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:38:26.135Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:38:25.779Z"
+  },
+  "histories": [
+    {
+      "id": 159784,
+      "productId": 159770,
+      "salePrice": 290,
+      "regularSalePrice": 300,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:38:25.779Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497244,
+      "productId": 159770,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 411,
+      "checkedAt": "2026-12-20T04:38:26.000Z"
+    },
+    {
+      "id": 497243,
+      "productId": 159770,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 290,
+      "checkedAt": "2026-12-20T04:38:26.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "終の館 ～罪と罰～",
+    "manufacturer": null,
+    "releaseDate": "2004-04-30",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3457,
+    "sourceTitle": "終の館 ～罪と罰～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ006988.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=ggs_1053/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/3457.json",
+  "otherShopSnapshot": {
+    "productCode": "145011081",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145011081",
+    "capturedAt": "2026-12-20T04:38:25.779Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 290
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 411
+      }
+    ],
+    "path": "data/other-shops/145011081.json"
+  }
+}

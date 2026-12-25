@@ -1,0 +1,137 @@
+{
+  "product": {
+    "id": 159198,
+    "title": "対戦ホットギミック [初回限定版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009403",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009403.jpg",
+    "manufacturer": "ハーベスト",
+    "releaseDate": "2003-10-03",
+    "listPrice": null,
+    "modelNumber": "MYH-011",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009403001",
+      "メーカー": "ハーベスト",
+      "発売日": "2003/10/03",
+      "型番": "MYH-011",
+      "原画": "寺田克也\n司淳",
+      "声優": "くじら\nこおろぎさとみ\n矢島晶子\n若本規夫\n大谷育江\n高田由美\n松井菜桜子\n佐々木菜摘\n水谷優子",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "16800",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 15000,
+    "latestRegularSalePrice": 16800,
+    "latestBuyPrice": 10000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:32:00.711Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:31:59.931Z"
+  },
+  "histories": [
+    {
+      "id": 159212,
+      "productId": 159198,
+      "salePrice": 15000,
+      "regularSalePrice": 16800,
+      "buyPrice": 10000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:31:59.931Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496866,
+      "productId": 159198,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 15111,
+      "checkedAt": "2026-12-20T04:32:00.000Z"
+    },
+    {
+      "id": 496865,
+      "productId": 159198,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 15000,
+      "checkedAt": "2026-12-20T04:32:00.000Z"
+    },
+    {
+      "id": 496864,
+      "productId": 159198,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 14401,
+      "checkedAt": "2026-12-20T04:32:00.000Z"
+    },
+    {
+      "id": 496863,
+      "productId": 159198,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古説明書欠品、箱状態難",
+      "price": 11000,
+      "checkedAt": "2026-12-20T04:32:00.000Z"
+    },
+    {
+      "id": 496862,
+      "productId": 159198,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 説明書欠品、箱状態難",
+      "price": 11000,
+      "checkedAt": "2026-12-20T04:32:00.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "対戦ホットギミック [初回限定版]",
+    "manufacturer": "ハーベスト",
+    "releaseDate": "2003-10-03",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3029,
+    "sourceTitle": "対戦ホットギミック",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145009403",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009403",
+    "capturedAt": "2026-12-20T04:31:59.931Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古説明書欠品、箱状態難",
+        "price": 11000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 14401
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 15000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 15111
+      }
+    ],
+    "path": "data/other-shops/145009403.json"
+  }
+}

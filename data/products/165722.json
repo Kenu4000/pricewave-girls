@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 165722,
+    "title": "猟奇の檻[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004576",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004576.jpg",
+    "manufacturer": "プランテック",
+    "releaseDate": null,
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004576001",
+      "メーカー": "プランテック",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "5980",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 5080,
+    "latestRegularSalePrice": 5980,
+    "latestBuyPrice": 2700,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:43:44.882Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:43:43.882Z"
+  },
+  "histories": [
+    {
+      "id": 165736,
+      "productId": 165722,
+      "salePrice": 5080,
+      "regularSalePrice": 5980,
+      "buyPrice": 2700,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:43:43.882Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499739,
+      "productId": 165722,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5911,
+      "checkedAt": "2026-12-20T05:43:44.000Z"
+    },
+    {
+      "id": 499738,
+      "productId": 165722,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5080,
+      "checkedAt": "2026-12-20T05:43:44.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "猟奇の檻[3.5インチ版]",
+    "manufacturer": "プランテック",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004576",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004576",
+    "capturedAt": "2026-12-20T05:43:43.882Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5080
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5911
+      }
+    ],
+    "path": "data/other-shops/155004576.json"
+  }
+}

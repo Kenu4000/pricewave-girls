@@ -1,0 +1,113 @@
+{
+  "product": {
+    "id": 157203,
+    "title": "造形師",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004081",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004081.jpg",
+    "manufacturer": "レイヴ",
+    "releaseDate": "2000-10-06",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4539530000045",
+    "category": "アダルト Windows Windows 2000",
+    "details": {
+      "管理番号": "中古 ：145004081001",
+      "メーカー": "レイヴ",
+      "発売日": "2000/10/06",
+      "定価": "9,680円",
+      "原画": "時計兎",
+      "カテゴリ": "アダルト Windows Windows 2000",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4539530000045"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2350,
+    "latestRegularSalePrice": 2350,
+    "latestBuyPrice": 900,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:51:05.922Z"
+  },
+  "histories": [
+    {
+      "id": 157217,
+      "productId": 157203,
+      "salePrice": 2350,
+      "regularSalePrice": 2350,
+      "buyPrice": 900,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:51:05.922Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495765,
+      "productId": 157203,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 5500,
+      "checkedAt": "2026-12-20T03:51:17.000Z"
+    },
+    {
+      "id": 495764,
+      "productId": 157203,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2411,
+      "checkedAt": "2026-12-20T03:51:17.000Z"
+    },
+    {
+      "id": 495763,
+      "productId": 157203,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2350,
+      "checkedAt": "2026-12-20T03:51:17.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "造形師",
+    "manufacturer": "レイヴ",
+    "releaseDate": "2000-10-06",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1745,
+    "sourceTitle": "造形師",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145004081",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004081",
+    "capturedAt": "2026-12-20T03:51:05.922Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2350
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2411
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB",
+        "price": 5500
+      }
+    ],
+    "path": "data/other-shops/145004081.json"
+  }
+}

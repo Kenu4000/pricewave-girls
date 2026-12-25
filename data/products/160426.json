@@ -1,0 +1,115 @@
+{
+  "product": {
+    "id": 160426,
+    "title": "ぷり・プリ ～PRINCE×PRINCE～ [初回限定版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012894",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012894.jpg",
+    "manufacturer": "アマナットウ",
+    "releaseDate": "2005-06-17",
+    "listPrice": 7150,
+    "modelNumber": "WILL-133A",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012894001",
+      "メーカー": "アマナットウ",
+      "発売日": "2005/06/17",
+      "定価": "7,150円",
+      "型番": "WILL-133A",
+      "原画": "ヤマ・びっこ",
+      "シナリオ": "りりあん嬢\nゆうま",
+      "声優": "先割れ丼\n夕凪孝\n先割れチョップスティック\nヘルシー太郎\n先割れスプーン\nトム・クノレーズ\n空野太陽\n紫原遥\nリバウンド玉三郎\n本場伊江\n事務台車\n森田昌之",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 7080,
+    "latestRegularSalePrice": 7080,
+    "latestBuyPrice": 5200,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:45:44.141Z"
+  },
+  "histories": [
+    {
+      "id": 160440,
+      "productId": 160426,
+      "salePrice": 7080,
+      "regularSalePrice": 7080,
+      "buyPrice": 5200,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:45:44.141Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497737,
+      "productId": 160426,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 9611,
+      "checkedAt": "2026-12-20T04:45:44.000Z"
+    },
+    {
+      "id": 497736,
+      "productId": 160426,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 7080,
+      "checkedAt": "2026-12-20T04:45:44.000Z"
+    },
+    {
+      "id": 497735,
+      "productId": 160426,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古付属メディア欠け",
+      "price": 3770,
+      "checkedAt": "2026-12-20T04:45:44.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ぷり・プリ ～PRINCE×PRINCE～ [初回限定版]",
+    "manufacturer": "アマナットウ",
+    "releaseDate": "2005-06-17",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 4999,
+    "sourceTitle": "ぷり・プリ ～Prince×Prince～",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012894",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012894",
+    "capturedAt": "2026-12-20T04:45:44.141Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古付属メディア欠け",
+        "price": 3770
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 7080
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 9611
+      }
+    ],
+    "path": "data/other-shops/145012894.json"
+  }
+}

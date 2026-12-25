@@ -1,0 +1,68 @@
+{
+  "product": {
+    "id": 155861,
+    "title": "追憶",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004548",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004548.jpg",
+    "manufacturer": "BELL-DA",
+    "releaseDate": "1996-11-22",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4935907700011",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "155004548",
+      "メーカー": "BELL-DA",
+      "発売日": "1996/11/22",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4935907700011"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 300,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:15:13.378Z"
+  },
+  "histories": [
+    {
+      "id": 155875,
+      "productId": 155861,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 300,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:15:13.378Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "追憶",
+    "manufacturer": "BELL-DA",
+    "releaseDate": "1996-11-22",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004548",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004548",
+    "capturedAt": "2026-12-20T03:15:13.378Z",
+    "items": [],
+    "path": "data/other-shops/155004548.json"
+  }
+}

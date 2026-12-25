@@ -1,0 +1,153 @@
+{
+  "product": {
+    "id": 106542,
+    "title": "WAGA魔々かぷりちお -Memorial Edition-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145016920",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145016920.jpg",
+    "manufacturer": "ユニゾンシフト",
+    "releaseDate": "2007-11-22",
+    "listPrice": 3960,
+    "modelNumber": null,
+    "janCode": "4989061200955",
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "145016920",
+      "メーカー": "ユニゾンシフト",
+      "発売日": "2007/11/22",
+      "定価": "3,960円",
+      "原画": "織澤あきふみ",
+      "シナリオ": "朝凪軽",
+      "声優": "大野まりな\n金松由花\n春日アン",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4989061200955"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": null,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-21T02:30:45.966Z"
+  },
+  "histories": [
+    {
+      "id": 106556,
+      "productId": 106542,
+      "salePrice": 640,
+      "regularSalePrice": 640,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-10-08T03:14:41.183Z"
+    },
+    {
+      "id": 120453,
+      "productId": 106542,
+      "salePrice": 600,
+      "regularSalePrice": 600,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-11-01T03:31:21.814Z"
+    },
+    {
+      "id": 136274,
+      "productId": 106542,
+      "salePrice": 550,
+      "regularSalePrice": 550,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-11-26T15:36:59.466Z"
+    },
+    {
+      "id": 147275,
+      "productId": 106542,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": null,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-12T00:42:21.839Z"
+    },
+    {
+      "id": 173064,
+      "productId": 106542,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": null,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-21T02:30:45.966Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 506814,
+      "productId": 106542,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-21T02:30:56.000Z"
+    },
+    {
+      "id": 506813,
+      "productId": 106542,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古（7日以内に発送可）（併売品等理由で品切れの場合あり）",
+      "price": 505,
+      "checkedAt": "2026-12-21T02:30:56.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "WAGA魔々かぷりちお -Memorial Edition-",
+    "manufacturer": "ユニゾンシフト",
+    "releaseDate": "2007-11-22",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145016920",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145016920",
+    "capturedAt": "2026-12-21T02:30:45.966Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古（7日以内に発送可）（併売品等理由で品切れの場合あり）",
+        "price": 505
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145016920.json"
+  }
+}

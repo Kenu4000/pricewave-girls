@@ -1,0 +1,114 @@
+{
+  "product": {
+    "id": 158118,
+    "title": "knot(ノット) ～絆の魔法～[初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145005914",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145005914.jpg",
+    "manufacturer": null,
+    "releaseDate": "2002-07-26",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4935066300428",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145005914001",
+      "発売日": "2002/07/26",
+      "定価": "9,680円",
+      "原画": "神無月ねむ",
+      "シナリオ": "早川袖流",
+      "声優": "山本遼\nしみずたから\n岡田一歩\nMARI\n山口つづれ\n高森けいこ",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4935066300428"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2250,
+    "latestRegularSalePrice": 2250,
+    "latestBuyPrice": 1200,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:19:36.222Z"
+  },
+  "histories": [
+    {
+      "id": 158132,
+      "productId": 158118,
+      "salePrice": 2250,
+      "regularSalePrice": 2250,
+      "buyPrice": 1200,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:19:36.222Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496195,
+      "productId": 158118,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2250,
+      "checkedAt": "2026-12-20T04:19:48.000Z"
+    },
+    {
+      "id": 496194,
+      "productId": 158118,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1801,
+      "checkedAt": "2026-12-20T04:19:48.000Z"
+    },
+    {
+      "id": 496193,
+      "productId": 158118,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古通常",
+      "price": 1250,
+      "checkedAt": "2026-12-20T04:19:48.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "knot(ノット) ～絆の魔法～[初回版]",
+    "manufacturer": null,
+    "releaseDate": "2002-07-26",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145005914",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145005914",
+    "capturedAt": "2026-12-20T04:19:36.222Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古通常",
+        "price": 1250
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1801
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2250
+      }
+    ],
+    "path": "data/other-shops/145005914.json"
+  }
+}

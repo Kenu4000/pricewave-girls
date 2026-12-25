@@ -1,0 +1,110 @@
+{
+  "product": {
+    "id": 160396,
+    "title": "英雄×魔王",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012853",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012853.jpg",
+    "manufacturer": "エスクード",
+    "releaseDate": "2005-05-27",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012853001",
+      "メーカー": "エスクード",
+      "発売日": "2005/05/27",
+      "定価": "9,680円",
+      "原画": "水鼠",
+      "シナリオ": "azusa_m",
+      "声優": "高橋一休\nかわしまりの\n渋谷ひめ\n一色ヒカル\n杏露花梨\nアヤ\n坂野茂\n加古川高\n吉田篤司\n森川明大\n鳩野比奈\n高槻つばさ\n森山葵\n如月葵\n高城琉依\n比未子\n事務台車\n一条和矢\n甘美\n永倉仁八\n春日アン\n岩泉まい\n伴風太\n谷俊介\n植木亨\n川角一本松\n中瀬ひな\n内匠屋\n白髪太夫",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "600",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 550,
+    "latestRegularSalePrice": 600,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:45:24.329Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:45:22.955Z"
+  },
+  "histories": [
+    {
+      "id": 160410,
+      "productId": 160396,
+      "salePrice": 550,
+      "regularSalePrice": 600,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:45:22.955Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497695,
+      "productId": 160396,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 611,
+      "checkedAt": "2026-12-20T04:45:24.000Z"
+    },
+    {
+      "id": 497694,
+      "productId": 160396,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 550,
+      "checkedAt": "2026-12-20T04:45:24.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "英雄×魔王",
+    "manufacturer": "エスクード",
+    "releaseDate": "2005-05-27",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 4391,
+    "sourceTitle": "英雄×魔王",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ003564.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=hobe_0103/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/4391.json",
+  "otherShopSnapshot": {
+    "productCode": "145012853",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012853",
+    "capturedAt": "2026-12-20T04:45:22.955Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 550
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 611
+      }
+    ],
+    "path": "data/other-shops/145012853.json"
+  }
+}

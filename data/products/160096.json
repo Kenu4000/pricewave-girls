@@ -1,0 +1,114 @@
+{
+  "product": {
+    "id": 160096,
+    "title": "らいむいろプレミアムセット [完全限定版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012305",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012305.jpg",
+    "manufacturer": "エルフ",
+    "releaseDate": "2004-12-24",
+    "listPrice": 28380,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012305001",
+      "メーカー": "エルフ",
+      "発売日": "2004/12/24",
+      "定価": "28,380円",
+      "原画": "本田直樹",
+      "シナリオ": "あかほりさとる",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "8300",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 7480,
+    "latestRegularSalePrice": 8300,
+    "latestBuyPrice": 4000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:42:02.052Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:42:00.412Z"
+  },
+  "histories": [
+    {
+      "id": 160110,
+      "productId": 160096,
+      "salePrice": 7480,
+      "regularSalePrice": 8300,
+      "buyPrice": 4000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:42:00.412Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497484,
+      "productId": 160096,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 8211,
+      "checkedAt": "2026-12-20T04:42:02.000Z"
+    },
+    {
+      "id": 497483,
+      "productId": 160096,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 8199,
+      "checkedAt": "2026-12-20T04:42:02.000Z"
+    },
+    {
+      "id": 497482,
+      "productId": 160096,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 7480,
+      "checkedAt": "2026-12-20T04:42:02.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "らいむいろプレミアムセット [完全限定版]",
+    "manufacturer": "エルフ",
+    "releaseDate": "2004-12-24",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012305",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012305",
+    "capturedAt": "2026-12-20T04:42:00.412Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 7480
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 8199
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 8211
+      }
+    ],
+    "path": "data/other-shops/145012305.json"
+  }
+}

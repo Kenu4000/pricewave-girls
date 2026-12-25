@@ -1,0 +1,136 @@
+{
+  "product": {
+    "id": 155651,
+    "title": "ロマンスは剣の輝き[HD専用][3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004521",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004521.jpg",
+    "manufacturer": "フェアリーテール",
+    "releaseDate": "1995-06-23",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4988715004277",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004521001",
+      "メーカー": "フェアリーテール",
+      "発売日": "1995/06/23",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "3010",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4988715004277"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2790,
+    "latestRegularSalePrice": 3010,
+    "latestBuyPrice": 1300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:58:39.513Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:58:26.409Z"
+  },
+  "histories": [
+    {
+      "id": 155665,
+      "productId": 155651,
+      "salePrice": 2790,
+      "regularSalePrice": 3010,
+      "buyPrice": 1300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:58:26.409Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495047,
+      "productId": 155651,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2911,
+      "checkedAt": "2026-12-20T02:58:39.000Z"
+    },
+    {
+      "id": 495046,
+      "productId": 155651,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2910,
+      "checkedAt": "2026-12-20T02:58:39.000Z"
+    },
+    {
+      "id": 495045,
+      "productId": 155651,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2790,
+      "checkedAt": "2026-12-20T02:58:39.000Z"
+    },
+    {
+      "id": 495044,
+      "productId": 155651,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・ジャケット・ケース不備（中）",
+      "price": 1600,
+      "checkedAt": "2026-12-20T02:58:39.000Z"
+    },
+    {
+      "id": 495043,
+      "productId": 155651,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 箱・ジャケット・ケース不備（中）",
+      "price": 1600,
+      "checkedAt": "2026-12-20T02:58:39.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ロマンスは剣の輝き[HD専用][3.5インチ版]",
+    "manufacturer": "フェアリーテール",
+    "releaseDate": "1995-06-23",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004521",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004521",
+    "capturedAt": "2026-12-20T02:58:26.409Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・ジャケット・ケース不備（中）",
+        "price": 1600
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2790
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2910
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2911
+      }
+    ],
+    "path": "data/other-shops/155004521.json"
+  }
+}

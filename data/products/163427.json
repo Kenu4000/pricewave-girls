@@ -1,0 +1,115 @@
+{
+  "product": {
+    "id": 163427,
+    "title": "幼なじみは大統領 ファンディスク",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145025057",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145025057.jpg",
+    "manufacturer": "ALcot",
+    "releaseDate": null,
+    "listPrice": 3122,
+    "modelNumber": "AL-PR-002",
+    "janCode": null,
+    "category": "アダルト Windows Windows 7",
+    "details": {
+      "管理番号": "中古 ：145025057001",
+      "メーカー": "ALcot",
+      "定価": "3,122円",
+      "型番": "AL-PR-002",
+      "原画": "あおなまさお\nPRIMIL\nひさたけ",
+      "シナリオ": "宮蔵\n空下元",
+      "声優": "成瀬未亜\nみる\n海原エレナ\n青葉りんご\n柏さくら\n立花あや",
+      "カテゴリ": "アダルト Windows Windows 7",
+      "__pricewaveRegularSalePrice": "550",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 500,
+    "latestRegularSalePrice": 550,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:18:37.553Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:18:36.691Z"
+  },
+  "histories": [
+    {
+      "id": 163441,
+      "productId": 163427,
+      "salePrice": 500,
+      "regularSalePrice": 550,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:18:36.691Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499055,
+      "productId": 163427,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 800,
+      "checkedAt": "2026-12-20T05:18:37.000Z"
+    },
+    {
+      "id": 499054,
+      "productId": 163427,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 550,
+      "checkedAt": "2026-12-20T05:18:37.000Z"
+    },
+    {
+      "id": 499053,
+      "productId": 163427,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 500,
+      "checkedAt": "2026-12-20T05:18:37.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "幼なじみは大統領 ファンディスク",
+    "manufacturer": "ALcot",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145025057",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145025057",
+    "capturedAt": "2026-12-20T05:18:36.691Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 550
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 800
+      }
+    ],
+    "path": "data/other-shops/145025057.json"
+  }
+}

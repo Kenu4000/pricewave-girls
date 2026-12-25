@@ -1,0 +1,78 @@
+{
+  "product": {
+    "id": 157114,
+    "title": "よこどり～おまえのものはおれのもの～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145003807",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145003807.jpg",
+    "manufacturer": "ZERO",
+    "releaseDate": "2000-08-04",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4933032001744",
+    "category": "アダルト Windows Windows 2000",
+    "details": {
+      "管理番号": "145003807",
+      "メーカー": "ZERO",
+      "発売日": "2000/08/04",
+      "定価": "9,680円",
+      "声優": "櫻レオナ\n紬叶慧\nなかのくみん\n南菜実\n天天\nめぐりぐり\n佐々木あかり",
+      "カテゴリ": "アダルト Windows Windows 2000",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4933032001744"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 1600,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:48:56.450Z"
+  },
+  "histories": [
+    {
+      "id": 157128,
+      "productId": 157114,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 1600,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:48:56.450Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "よこどり～おまえのものはおれのもの～",
+    "manufacturer": "ZERO",
+    "releaseDate": "2000-08-04",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 814,
+    "sourceTitle": "よこどり ～おまえのものはおれのもの～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ002467.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=vsat_0029/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/814.json",
+  "otherShopSnapshot": {
+    "productCode": "145003807",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145003807",
+    "capturedAt": "2026-12-20T03:48:56.450Z",
+    "items": [],
+    "path": "data/other-shops/145003807.json"
+  }
+}

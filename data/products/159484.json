@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 159484,
+    "title": "V.G. NEO THE 10TH ANNIVERSARY デジタルコンテンツディスク",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145020118",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145020118.jpg",
+    "manufacturer": "戯画",
+    "releaseDate": "2003-12-19",
+    "listPrice": null,
+    "modelNumber": "GIGA-031224",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145020118001",
+      "メーカー": "戯画",
+      "発売日": "2003/12/19",
+      "型番": "GIGA-031224",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 780,
+    "latestRegularSalePrice": 780,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:35:11.470Z"
+  },
+  "histories": [
+    {
+      "id": 159498,
+      "productId": 159484,
+      "salePrice": 780,
+      "regularSalePrice": 780,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:35:11.470Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497069,
+      "productId": 159484,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 780,
+      "checkedAt": "2026-12-20T04:35:11.000Z"
+    },
+    {
+      "id": 497068,
+      "productId": 159484,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 741,
+      "checkedAt": "2026-12-20T04:35:11.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "V.G. NEO THE 10TH ANNIVERSARY デジタルコンテンツディスク",
+    "manufacturer": "戯画",
+    "releaseDate": "2003-12-19",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145020118",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145020118",
+    "capturedAt": "2026-12-20T04:35:11.470Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 741
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 780
+      }
+    ],
+    "path": "data/other-shops/145020118.json"
+  }
+}

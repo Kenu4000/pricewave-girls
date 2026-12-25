@@ -1,0 +1,100 @@
+{
+  "product": {
+    "id": 157010,
+    "title": "バーチャル投稿倶楽部",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145003463",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145003463.jpg",
+    "manufacturer": "猫球",
+    "releaseDate": "2000-04-21",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145003463001",
+      "メーカー": "猫球",
+      "発売日": "2000/04/21",
+      "定価": "9,680円",
+      "原画": "ケシ",
+      "シナリオ": "you",
+      "声優": "春日アン",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2500,
+    "latestRegularSalePrice": 2500,
+    "latestBuyPrice": 1400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:40:27.783Z"
+  },
+  "histories": [
+    {
+      "id": 157024,
+      "productId": 157010,
+      "salePrice": 2500,
+      "regularSalePrice": 2500,
+      "buyPrice": 1400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:40:27.783Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495670,
+      "productId": 157010,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2511,
+      "checkedAt": "2026-12-20T03:40:32.000Z"
+    },
+    {
+      "id": 495669,
+      "productId": 157010,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2500,
+      "checkedAt": "2026-12-20T03:40:32.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "バーチャル投稿倶楽部",
+    "manufacturer": "猫球",
+    "releaseDate": "2000-04-21",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1706,
+    "sourceTitle": "バーチャル投稿倶楽部",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145003463",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145003463",
+    "capturedAt": "2026-12-20T03:40:27.783Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2511
+      }
+    ],
+    "path": "data/other-shops/145003463.json"
+  }
+}

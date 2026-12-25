@@ -1,0 +1,166 @@
+{
+  "product": {
+    "id": 159094,
+    "title": "姉、ちゃんとしようよっ!",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009180",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009180.jpg",
+    "manufacturer": "きゃんでぃそふと",
+    "releaseDate": "2003-06-27",
+    "listPrice": 7480,
+    "modelNumber": "INH-230",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009180001",
+      "メーカー": "きゃんでぃそふと",
+      "発売日": "2003/06/27",
+      "定価": "7,480円",
+      "型番": "INH-230",
+      "原画": "白猫参謀",
+      "シナリオ": "タカヒロ",
+      "声優": "マルコ\n木葉楓\n北都南\nAYA\n芹園みや\n内村みるく",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 650,
+    "latestRegularSalePrice": 650,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:30:49.290Z"
+  },
+  "histories": [
+    {
+      "id": 159108,
+      "productId": 159094,
+      "salePrice": 650,
+      "regularSalePrice": 650,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:30:49.290Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496786,
+      "productId": 159094,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:30:50.000Z"
+    },
+    {
+      "id": 496785,
+      "productId": 159094,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:30:50.000Z"
+    },
+    {
+      "id": 496784,
+      "productId": 159094,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 999,
+      "checkedAt": "2026-12-20T04:30:50.000Z"
+    },
+    {
+      "id": 496783,
+      "productId": 159094,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 650,
+      "checkedAt": "2026-12-20T04:30:50.000Z"
+    },
+    {
+      "id": 496782,
+      "productId": 159094,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 611,
+      "checkedAt": "2026-12-20T04:30:50.000Z"
+    },
+    {
+      "id": 496781,
+      "productId": 159094,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古：箱説なし 本体のみ、いたみありです！",
+      "price": 550,
+      "checkedAt": "2026-12-20T04:30:50.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "姉、ちゃんとしようよっ!",
+    "manufacturer": "きゃんでぃそふと",
+    "releaseDate": "2003-06-27",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2831,
+    "sourceTitle": "姉、ちゃんとしようよっ!",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ003900.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=digib_0009/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2831.json",
+  "otherShopSnapshot": {
+    "productCode": "145009180",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009180",
+    "capturedAt": "2026-12-20T04:30:49.290Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古：箱説なし 本体のみ、いたみありです！",
+        "price": 550
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 611
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 650
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 999
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145009180.json"
+  }
+}

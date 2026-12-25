@@ -1,0 +1,100 @@
+{
+  "product": {
+    "id": 159978,
+    "title": "もじもじちびっ子魔法学園 ～痛くしちゃイヤだヨ～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012011",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012011.jpg",
+    "manufacturer": "キャロル",
+    "releaseDate": "2004-11-26",
+    "listPrice": 6930,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012011001",
+      "メーカー": "キャロル",
+      "発売日": "2004/11/26",
+      "定価": "6,930円",
+      "原画": "みいたん",
+      "シナリオ": "夢野Q作",
+      "声優": "松沢希美子\n小倉由結衣\n一色ヒカル\n飯田空\n新田あみ",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 880,
+    "latestRegularSalePrice": 880,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:40:39.835Z"
+  },
+  "histories": [
+    {
+      "id": 159992,
+      "productId": 159978,
+      "salePrice": 880,
+      "regularSalePrice": 880,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:40:39.835Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497406,
+      "productId": 159978,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:40:40.000Z"
+    },
+    {
+      "id": 497405,
+      "productId": 159978,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 880,
+      "checkedAt": "2026-12-20T04:40:40.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "もじもじちびっ子魔法学園 ～痛くしちゃイヤだヨ～",
+    "manufacturer": "キャロル",
+    "releaseDate": "2004-11-26",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3915,
+    "sourceTitle": "もじもじ ちびっ子魔法学園 ～痛くしちゃイヤだヨ～",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012011",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012011",
+    "capturedAt": "2026-12-20T04:40:39.835Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 880
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145012011.json"
+  }
+}

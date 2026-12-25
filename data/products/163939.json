@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 163939,
+    "title": "はっぴーぶりーでぃんぐ DESKTOP PICTURE 通信販売特典",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145031783",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145031783.jpg",
+    "manufacturer": "パープルソフトウェア",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "HAPPY-001TOKUTEN",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145031783001",
+      "メーカー": "パープルソフトウェア",
+      "型番": "HAPPY-001TOKUTEN",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 29000,
+    "latestRegularSalePrice": 29000,
+    "latestBuyPrice": 15000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:24:21.686Z"
+  },
+  "histories": [
+    {
+      "id": 163953,
+      "productId": 163939,
+      "salePrice": 29000,
+      "regularSalePrice": 29000,
+      "buyPrice": 15000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:24:21.686Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499213,
+      "productId": 163939,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 29000,
+      "checkedAt": "2026-12-20T05:24:22.000Z"
+    },
+    {
+      "id": 499212,
+      "productId": 163939,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ディスクのみ",
+      "price": 4711,
+      "checkedAt": "2026-12-20T05:24:22.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "はっぴーぶりーでぃんぐ DESKTOP PICTURE 通信販売特典",
+    "manufacturer": "パープルソフトウェア",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145031783",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145031783",
+    "capturedAt": "2026-12-20T05:24:21.686Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ディスクのみ",
+        "price": 4711
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 29000
+      }
+    ],
+    "path": "data/other-shops/145031783.json"
+  }
+}

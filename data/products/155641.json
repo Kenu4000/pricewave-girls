@@ -1,0 +1,70 @@
+{
+  "product": {
+    "id": 155641,
+    "title": "夢見坂",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004509",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004509.jpg",
+    "manufacturer": null,
+    "releaseDate": "1995-06-30",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4984328354228",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "155004509",
+      "発売日": "1995/06/30",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4984328354228"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 400,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:58:25.728Z"
+  },
+  "histories": [
+    {
+      "id": 155655,
+      "productId": 155641,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 400,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:58:25.728Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "夢見坂",
+    "manufacturer": null,
+    "releaseDate": "1995-06-30",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 4219,
+    "sourceTitle": "夢見坂",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001096.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=square_0008/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/4219.json",
+  "otherShopSnapshot": null
+}

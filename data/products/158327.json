@@ -1,0 +1,110 @@
+{
+  "product": {
+    "id": 158327,
+    "title": "Realize Me [通常版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145006499",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145006499.jpg",
+    "manufacturer": "ミンク",
+    "releaseDate": "2002-05-24",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145006499001",
+      "メーカー": "ミンク",
+      "発売日": "2002/05/24",
+      "定価": "9,680円",
+      "原画": "INO",
+      "シナリオ": "開田あや",
+      "声優": "朝比奈さゆり\n安達唯\n榎津まお\n平井真澄\n川原栞\nカンザキカナリ\nBLACK SIMIZU\n喜多嶋まりの\n清水洋\n香山かずみ\n地蔵一音\n発破蘭丸\n寺門尋問\n塩屋匠\n安住正隆\nシン\n麻生真之介",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "1100",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1050,
+    "latestRegularSalePrice": 1100,
+    "latestBuyPrice": 500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:22:13.542Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:22:13.023Z"
+  },
+  "histories": [
+    {
+      "id": 158341,
+      "productId": 158327,
+      "salePrice": 1050,
+      "regularSalePrice": 1100,
+      "buyPrice": 500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:22:13.023Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496348,
+      "productId": 158327,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1100,
+      "checkedAt": "2026-12-20T04:22:13.000Z"
+    },
+    {
+      "id": 496347,
+      "productId": 158327,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1050,
+      "checkedAt": "2026-12-20T04:22:13.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Realize Me [通常版]",
+    "manufacturer": "ミンク",
+    "releaseDate": "2002-05-24",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2058,
+    "sourceTitle": "Realize Me",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ002922.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=ggs_0152/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2058.json",
+  "otherShopSnapshot": {
+    "productCode": "145006499",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145006499",
+    "capturedAt": "2026-12-20T04:22:13.023Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1050
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1100
+      }
+    ],
+    "path": "data/other-shops/145006499.json"
+  }
+}

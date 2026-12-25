@@ -1,0 +1,110 @@
+{
+  "product": {
+    "id": 163069,
+    "title": "Sexteaビーチ2 らぶデス2購入特典 ショップ共通プレス版",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145022548",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145022548.jpg",
+    "manufacturer": "TEATIME",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145022548001",
+      "メーカー": "TEATIME",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "300",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 270,
+    "latestRegularSalePrice": 300,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:14:45.745Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:14:45.092Z"
+  },
+  "histories": [
+    {
+      "id": 163083,
+      "productId": 163069,
+      "salePrice": 270,
+      "regularSalePrice": 300,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:14:45.092Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498964,
+      "productId": 163069,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:14:45.000Z"
+    },
+    {
+      "id": 498963,
+      "productId": 163069,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:14:45.000Z"
+    },
+    {
+      "id": 498962,
+      "productId": 163069,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 270,
+      "checkedAt": "2026-12-20T05:14:45.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Sexteaビーチ2 らぶデス2購入特典 ショップ共通プレス版",
+    "manufacturer": "TEATIME",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145022548",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145022548",
+    "capturedAt": "2026-12-20T05:14:45.092Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 270
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145022548.json"
+  }
+}

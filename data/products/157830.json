@@ -1,0 +1,77 @@
+{
+  "product": {
+    "id": 157830,
+    "title": "ひなたのおか～記憶のかけら～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145005633",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145005633.jpg",
+    "manufacturer": null,
+    "releaseDate": "2001-11-02",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4519229333098",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "145005633",
+      "発売日": "2001/11/02",
+      "定価": "9,680円",
+      "原画": "小夜翠",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4519229333098"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": null,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:12:35.118Z"
+  },
+  "histories": [
+    {
+      "id": 157844,
+      "productId": 157830,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": null,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:12:35.118Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "ひなたのおか～記憶のかけら～",
+    "manufacturer": null,
+    "releaseDate": "2001-11-02",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2550,
+    "sourceTitle": "ひなたのおか ～記憶のかけら～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001262.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=tp_02/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2550.json",
+  "otherShopSnapshot": {
+    "productCode": "145005633",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145005633",
+    "capturedAt": "2026-12-20T04:12:35.118Z",
+    "items": [],
+    "path": "data/other-shops/145005633.json"
+  }
+}

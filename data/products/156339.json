@@ -1,0 +1,99 @@
+{
+  "product": {
+    "id": 156339,
+    "title": "フィジカルレッスン[限定版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001631",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001631.jpg",
+    "manufacturer": "ラッグ",
+    "releaseDate": "1998-10-30",
+    "listPrice": 9680,
+    "modelNumber": "LGA-0003",
+    "janCode": "4537180000330",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145001631001",
+      "メーカー": "ラッグ",
+      "発売日": "1998/10/30",
+      "定価": "9,680円",
+      "型番": "LGA-0003",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4537180000330"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 750,
+    "latestRegularSalePrice": 750,
+    "latestBuyPrice": 300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:26:46.536Z"
+  },
+  "histories": [
+    {
+      "id": 156353,
+      "productId": 156339,
+      "salePrice": 750,
+      "regularSalePrice": 750,
+      "buyPrice": 300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:26:46.536Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495444,
+      "productId": 156339,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T03:27:01.000Z"
+    },
+    {
+      "id": 495443,
+      "productId": 156339,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 750,
+      "checkedAt": "2026-12-20T03:27:01.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "フィジカルレッスン[限定版]",
+    "manufacturer": "ラッグ",
+    "releaseDate": "1998-10-30",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145001631",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001631",
+    "capturedAt": "2026-12-20T03:26:46.536Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 750
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145001631.json"
+  }
+}

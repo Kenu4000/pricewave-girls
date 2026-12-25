@@ -1,0 +1,109 @@
+{
+  "product": {
+    "id": 159376,
+    "title": "淫獄の館",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009963",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009963.jpg",
+    "manufacturer": "ガールズソフトウェア",
+    "releaseDate": "2003-12-12",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009963001",
+      "メーカー": "ガールズソフトウェア",
+      "発売日": "2003/12/12",
+      "定価": "9,680円",
+      "原画": "吉野恵子",
+      "シナリオ": "卯月春香",
+      "声優": "しおみれい\n長崎みなみ\n一色ヒカル\n金田まひる\n文月かな\n小倉結衣\n榎津まお\n乃田あす実\n児玉さとみ",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 980,
+    "latestRegularSalePrice": 980,
+    "latestBuyPrice": 400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:34:02.510Z"
+  },
+  "histories": [
+    {
+      "id": 159390,
+      "productId": 159376,
+      "salePrice": 980,
+      "regularSalePrice": 980,
+      "buyPrice": 400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:34:02.510Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496995,
+      "productId": 159376,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外・内箱難有",
+      "price": 1380,
+      "checkedAt": "2026-12-20T04:34:03.000Z"
+    },
+    {
+      "id": 496994,
+      "productId": 159376,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 980,
+      "checkedAt": "2026-12-20T04:34:03.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "淫獄の館",
+    "manufacturer": "ガールズソフトウェア",
+    "releaseDate": "2003-12-12",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3220,
+    "sourceTitle": "淫獄の館",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ002150.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=gals_0001/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145009963",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009963",
+    "capturedAt": "2026-12-20T04:34:02.510Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 980
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外・内箱難有",
+        "price": 1380
+      }
+    ],
+    "path": "data/other-shops/145009963.json"
+  }
+}

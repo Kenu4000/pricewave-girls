@@ -1,0 +1,99 @@
+{
+  "product": {
+    "id": 155664,
+    "title": "同級生2[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004981",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004981.jpg",
+    "manufacturer": "エルフ",
+    "releaseDate": "1995-01-31",
+    "listPrice": 10780,
+    "modelNumber": null,
+    "janCode": "4988720891367",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004981001",
+      "メーカー": "エルフ",
+      "発売日": "1995/01/31",
+      "定価": "10,780円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "2640",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4988720891367"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2410,
+    "latestRegularSalePrice": 2640,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:59:23.626Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:59:11.927Z"
+  },
+  "histories": [
+    {
+      "id": 155678,
+      "productId": 155664,
+      "salePrice": 2410,
+      "regularSalePrice": 2640,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:59:11.927Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495062,
+      "productId": 155664,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2580,
+      "checkedAt": "2026-12-20T02:59:23.000Z"
+    },
+    {
+      "id": 495061,
+      "productId": 155664,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2410,
+      "checkedAt": "2026-12-20T02:59:23.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "同級生2[3.5インチ版]",
+    "manufacturer": "エルフ",
+    "releaseDate": "1995-01-31",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004981",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004981",
+    "capturedAt": "2026-12-20T02:59:11.927Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2410
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2580
+      }
+    ],
+    "path": "data/other-shops/155004981.json"
+  }
+}

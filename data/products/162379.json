@@ -1,0 +1,112 @@
+{
+  "product": {
+    "id": 162379,
+    "title": "PC age CD-ROM2 vol.03",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145015871",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145015871.jpg",
+    "manufacturer": "アージュ",
+    "releaseDate": null,
+    "listPrice": 2096,
+    "modelNumber": "G-039",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145015871001",
+      "メーカー": "アージュ",
+      "定価": "2,096円",
+      "型番": "G-039",
+      "出演": "浅井清己",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 850,
+    "latestRegularSalePrice": 850,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:07:11.802Z"
+  },
+  "histories": [
+    {
+      "id": 162393,
+      "productId": 162379,
+      "salePrice": 850,
+      "regularSalePrice": 850,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:07:11.802Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498699,
+      "productId": 162379,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 850,
+      "checkedAt": "2026-12-20T05:07:12.000Z"
+    },
+    {
+      "id": 498698,
+      "productId": 162379,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古品です。多少の事はご容赦下さい",
+      "price": 350,
+      "checkedAt": "2026-12-20T05:07:12.000Z"
+    },
+    {
+      "id": 498697,
+      "productId": 162379,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 300,
+      "checkedAt": "2026-12-20T05:07:12.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "PC age CD-ROM2 vol.03",
+    "manufacturer": "アージュ",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145015871",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145015871",
+    "capturedAt": "2026-12-20T05:07:11.802Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 300
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古品です。多少の事はご容赦下さい",
+        "price": 350
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 850
+      }
+    ],
+    "path": "data/other-shops/145015871.json"
+  }
+}

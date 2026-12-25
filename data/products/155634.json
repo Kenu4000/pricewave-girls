@@ -1,0 +1,122 @@
+{
+  "product": {
+    "id": 155634,
+    "title": "Coming Heart",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004508",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004508.jpg",
+    "manufacturer": "May-Be SOFT",
+    "releaseDate": "1995-11-30",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4948072110158",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004508001",
+      "メーカー": "May-Be SOFT",
+      "発売日": "1995/11/30",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "1280",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4948072110158"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1110,
+    "latestRegularSalePrice": 1280,
+    "latestBuyPrice": 400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:55:17.608Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:55:09.145Z"
+  },
+  "histories": [
+    {
+      "id": 155648,
+      "productId": 155634,
+      "salePrice": 1110,
+      "regularSalePrice": 1280,
+      "buyPrice": 400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:55:09.145Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495012,
+      "productId": 155634,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1211,
+      "checkedAt": "2026-12-20T02:55:17.000Z"
+    },
+    {
+      "id": 495011,
+      "productId": 155634,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1110,
+      "checkedAt": "2026-12-20T02:55:17.000Z"
+    },
+    {
+      "id": 495010,
+      "productId": 155634,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古説明書欠け",
+      "price": 480,
+      "checkedAt": "2026-12-20T02:55:17.000Z"
+    },
+    {
+      "id": 495009,
+      "productId": 155634,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 説明書欠け",
+      "price": 480,
+      "checkedAt": "2026-12-20T02:55:17.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Coming Heart",
+    "manufacturer": "May-Be SOFT",
+    "releaseDate": "1995-11-30",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 965,
+    "sourceTitle": "Coming Heart",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004508",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004508",
+    "capturedAt": "2026-12-20T02:55:09.145Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古説明書欠け",
+        "price": 480
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1110
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1211
+      }
+    ],
+    "path": "data/other-shops/155004508.json"
+  }
+}

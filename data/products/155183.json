@@ -1,0 +1,98 @@
+{
+  "product": {
+    "id": 155183,
+    "title": "電脳学園3 トップをねらえ!",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/126000052",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/126000052.jpg",
+    "manufacturer": "ガイナックス",
+    "releaseDate": "1990-03-24",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4984841880310",
+    "category": "パソコンソフト アダルト PC-8801",
+    "details": {
+      "管理番号": "中古 ：126000052001",
+      "メーカー": "ガイナックス",
+      "発売日": "1990/03/24",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-8801",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4984841880310"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 8300,
+    "latestRegularSalePrice": 8300,
+    "latestBuyPrice": 3300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:41:58.773Z"
+  },
+  "histories": [
+    {
+      "id": 155197,
+      "productId": 155183,
+      "salePrice": 8300,
+      "regularSalePrice": 8300,
+      "buyPrice": 3300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:41:58.773Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494665,
+      "productId": 155183,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 8300,
+      "checkedAt": "2026-12-20T02:42:06.000Z"
+    },
+    {
+      "id": 494664,
+      "productId": 155183,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 7760,
+      "checkedAt": "2026-12-20T02:42:06.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "電脳学園3 トップをねらえ!",
+    "manufacturer": "ガイナックス",
+    "releaseDate": "1990-03-24",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "126000052",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/126000052",
+    "capturedAt": "2026-12-20T02:41:58.773Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 7760
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 8300
+      }
+    ],
+    "path": "data/other-shops/126000052.json"
+  }
+}

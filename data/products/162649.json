@@ -1,0 +1,111 @@
+{
+  "product": {
+    "id": 162649,
+    "title": "めいくるッ!Complete Disc～happy days～ [めいくるッ!予約特典]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145019994",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145019994.jpg",
+    "manufacturer": "ASa Project",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "DAI-070517",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145019994001",
+      "メーカー": "ASa Project",
+      "型番": "DAI-070517",
+      "原画": "都桜なごみ\n夕凪セシナ\n燵成",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1380,
+    "latestRegularSalePrice": 1380,
+    "latestBuyPrice": 400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:10:13.175Z"
+  },
+  "histories": [
+    {
+      "id": 162663,
+      "productId": 162649,
+      "salePrice": 1380,
+      "regularSalePrice": 1380,
+      "buyPrice": 400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:10:13.175Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498852,
+      "productId": 162649,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1411,
+      "checkedAt": "2026-12-20T05:10:14.000Z"
+    },
+    {
+      "id": 498851,
+      "productId": 162649,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1380,
+      "checkedAt": "2026-12-20T05:10:14.000Z"
+    },
+    {
+      "id": 498850,
+      "productId": 162649,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1311,
+      "checkedAt": "2026-12-20T05:10:14.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "めいくるッ!Complete Disc～happy days～ [めいくるッ!予約特典]",
+    "manufacturer": "ASa Project",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145019994",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145019994",
+    "capturedAt": "2026-12-20T05:10:13.175Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1311
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1380
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1411
+      }
+    ],
+    "path": "data/other-shops/145019994.json"
+  }
+}

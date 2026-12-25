@@ -1,0 +1,122 @@
+{
+  "product": {
+    "id": 155499,
+    "title": "JINN ～永遠の勇士～[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004747",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004747.jpg",
+    "manufacturer": "天津堂",
+    "releaseDate": "1994-09-01",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4989061100125",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004747001",
+      "メーカー": "天津堂",
+      "発売日": "1994/09/01",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "1660",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4989061100125"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1460,
+    "latestRegularSalePrice": 1660,
+    "latestBuyPrice": 750,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:50:13.101Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:50:01.315Z"
+  },
+  "histories": [
+    {
+      "id": 155513,
+      "productId": 155499,
+      "salePrice": 1460,
+      "regularSalePrice": 1660,
+      "buyPrice": 750,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:50:01.315Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494925,
+      "productId": 155499,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2750,
+      "checkedAt": "2026-12-20T02:50:13.000Z"
+    },
+    {
+      "id": 494924,
+      "productId": 155499,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1460,
+      "checkedAt": "2026-12-20T02:50:13.000Z"
+    },
+    {
+      "id": 494923,
+      "productId": 155499,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古説明書不備",
+      "price": 850,
+      "checkedAt": "2026-12-20T02:50:13.000Z"
+    },
+    {
+      "id": 494922,
+      "productId": 155499,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 説明書不備",
+      "price": 850,
+      "checkedAt": "2026-12-20T02:50:13.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "JINN ～永遠の勇士～[3.5インチ版]",
+    "manufacturer": "天津堂",
+    "releaseDate": "1994-09-01",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004747",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004747",
+    "capturedAt": "2026-12-20T02:50:01.315Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古説明書不備",
+        "price": 850
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1460
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2750
+      }
+    ],
+    "path": "data/other-shops/155004747.json"
+  }
+}

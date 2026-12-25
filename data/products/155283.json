@@ -1,0 +1,112 @@
+{
+  "product": {
+    "id": 155283,
+    "title": "狂った果実",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/124000964",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/124000964.jpg",
+    "manufacturer": "フェアリーテイル",
+    "releaseDate": "1992-05-01",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4988715001122",
+    "category": "パソコンソフト アダルト X68000",
+    "details": {
+      "管理番号": "中古 ：124000964001",
+      "メーカー": "フェアリーテール",
+      "発売日": "1992/05/01",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト X68000",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4988715001122"
+    },
+    "crawlIntervalDays": 7,
+    "latestSalePrice": 74900,
+    "latestRegularSalePrice": 74900,
+    "latestBuyPrice": 36000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-24T16:12:11.428Z"
+  },
+  "histories": [
+    {
+      "id": 155297,
+      "productId": 155283,
+      "salePrice": 71900,
+      "regularSalePrice": 74900,
+      "buyPrice": 36000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:44:28.266Z"
+    },
+    {
+      "id": 177405,
+      "productId": 155283,
+      "salePrice": 74900,
+      "regularSalePrice": 74900,
+      "buyPrice": 36000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-24T16:12:11.428Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 517942,
+      "productId": 155283,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 パッケージ・説明書・ディスク状態難",
+      "price": 22500,
+      "checkedAt": "2026-12-24T16:12:11.000Z"
+    },
+    {
+      "id": 517941,
+      "productId": 155283,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 説明書不備",
+      "price": 41900,
+      "checkedAt": "2026-12-24T16:12:11.000Z"
+    },
+    {
+      "id": 494733,
+      "productId": 155283,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 パッケージ・説明書・ディスク状態難",
+      "price": 19100,
+      "checkedAt": "2026-12-20T02:44:32.000Z"
+    },
+    {
+      "id": 494732,
+      "productId": 155283,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 説明書不備",
+      "price": 33500,
+      "checkedAt": "2026-12-20T02:44:32.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "狂った果実",
+    "manufacturer": "フェアリーテイル",
+    "releaseDate": "1992-05-01",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": null
+}

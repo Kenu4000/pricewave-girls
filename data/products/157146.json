@@ -1,0 +1,100 @@
+{
+  "product": {
+    "id": 157146,
+    "title": "The ガッツ!2～海でガッツ!～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145003924",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145003924.jpg",
+    "manufacturer": "オーサリングヘブン",
+    "releaseDate": "2000-08-31",
+    "listPrice": 6380,
+    "modelNumber": null,
+    "janCode": "4542253414037",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145003924001",
+      "メーカー": "オーサリングヘブン",
+      "発売日": "2000/08/31",
+      "定価": "6,380円",
+      "原画": "川崎恵",
+      "シナリオ": "日高真一",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4542253414037"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 650,
+    "latestRegularSalePrice": 650,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:49:40.344Z"
+  },
+  "histories": [
+    {
+      "id": 157160,
+      "productId": 157146,
+      "salePrice": 650,
+      "regularSalePrice": 650,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:49:40.344Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495747,
+      "productId": 157146,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 650,
+      "checkedAt": "2026-12-20T03:49:55.000Z"
+    },
+    {
+      "id": 495746,
+      "productId": 157146,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古通常/店舗併売",
+      "price": 440,
+      "checkedAt": "2026-12-20T03:49:55.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "The ガッツ!2～海でガッツ!～",
+    "manufacturer": "オーサリングヘブン",
+    "releaseDate": "2000-08-31",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145003924",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145003924",
+    "capturedAt": "2026-12-20T03:49:40.344Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古通常/店舗併売",
+        "price": 440
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 650
+      }
+    ],
+    "path": "data/other-shops/145003924.json"
+  }
+}

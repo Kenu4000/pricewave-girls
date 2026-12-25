@@ -1,0 +1,67 @@
+{
+  "product": {
+    "id": 161717,
+    "title": "夢の精",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001357",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001357.jpg",
+    "manufacturer": null,
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "145001357",
+      "定価": "8,580円",
+      "原画": "あんみつ草",
+      "シナリオ": "TAMAMI",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 7500,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:59:58.082Z"
+  },
+  "histories": [
+    {
+      "id": 161731,
+      "productId": 161717,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 7500,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:59:58.082Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "夢の精",
+    "manufacturer": null,
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145001357",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001357",
+    "capturedAt": "2026-12-20T04:59:58.082Z",
+    "items": [],
+    "path": "data/other-shops/145001357.json"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "product": {
+    "id": 159437,
+    "title": "マジカル☆ユニティー",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145010419",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145010419.jpg",
+    "manufacturer": "Overflow",
+    "releaseDate": "2003-12-28",
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145010419001",
+      "メーカー": "Overflow",
+      "発売日": "2003/12/28",
+      "原画": "窪敏",
+      "声優": "大沢千秋\n大野まりな\n上野みつき",
+      "シナリオ": "メイザーズぬまきち",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "1200",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1080,
+    "latestRegularSalePrice": 1200,
+    "latestBuyPrice": 600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:34:43.161Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:34:42.404Z"
+  },
+  "histories": [
+    {
+      "id": 159451,
+      "productId": 159437,
+      "salePrice": 1080,
+      "regularSalePrice": 1200,
+      "buyPrice": 600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:34:42.404Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497041,
+      "productId": 159437,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1300,
+      "checkedAt": "2026-12-20T04:34:43.000Z"
+    },
+    {
+      "id": 497040,
+      "productId": 159437,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1170,
+      "checkedAt": "2026-12-20T04:34:43.000Z"
+    },
+    {
+      "id": 497039,
+      "productId": 159437,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1080,
+      "checkedAt": "2026-12-20T04:34:43.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "マジカル☆ユニティー",
+    "manufacturer": "Overflow",
+    "releaseDate": "2003-12-28",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3555,
+    "sourceTitle": "マジカル☆ユニティー",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145010419",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145010419",
+    "capturedAt": "2026-12-20T04:34:42.404Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1080
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1170
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1300
+      }
+    ],
+    "path": "data/other-shops/145010419.json"
+  }
+}

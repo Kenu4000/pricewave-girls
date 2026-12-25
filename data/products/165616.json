@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 165616,
+    "title": "ゲルニカ[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004230",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004230.jpg",
+    "manufacturer": "バックスピン",
+    "releaseDate": null,
+    "listPrice": 4180,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004230001",
+      "メーカー": "バックスピン",
+      "定価": "4,180円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "3530",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3280,
+    "latestRegularSalePrice": 3530,
+    "latestBuyPrice": 1800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:42:31.679Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:42:31.056Z"
+  },
+  "histories": [
+    {
+      "id": 165630,
+      "productId": 165616,
+      "salePrice": 3280,
+      "regularSalePrice": 3530,
+      "buyPrice": 1800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:42:31.056Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499613,
+      "productId": 165616,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古難あり。箱に破れ・剥がれ等破損あり",
+      "price": 3800,
+      "checkedAt": "2026-12-20T05:42:31.000Z"
+    },
+    {
+      "id": 499612,
+      "productId": 165616,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3280,
+      "checkedAt": "2026-12-20T05:42:31.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ゲルニカ[3.5インチ版]",
+    "manufacturer": "バックスピン",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004230",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004230",
+    "capturedAt": "2026-12-20T05:42:31.056Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3280
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古難あり。箱に破れ・剥がれ等破損あり",
+        "price": 3800
+      }
+    ],
+    "path": "data/other-shops/155004230.json"
+  }
+}

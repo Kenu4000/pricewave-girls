@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 162813,
+    "title": "リリミエスタ [体験版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145020965",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145020965.jpg",
+    "manufacturer": "SMEE",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "44800831",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145020965001",
+      "メーカー": "SMEE",
+      "型番": "44800831",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveRegularSalePrice": "270",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 250,
+    "latestRegularSalePrice": 270,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:12:01.551Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:12:00.776Z"
+  },
+  "histories": [
+    {
+      "id": 162827,
+      "productId": 162813,
+      "salePrice": 250,
+      "regularSalePrice": 270,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:12:00.776Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498912,
+      "productId": 162813,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:12:01.000Z"
+    },
+    {
+      "id": 498911,
+      "productId": 162813,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 250,
+      "checkedAt": "2026-12-20T05:12:01.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "リリミエスタ [体験版]",
+    "manufacturer": "SMEE",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145020965",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145020965",
+    "capturedAt": "2026-12-20T05:12:00.776Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 250
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145020965.json"
+  }
+}

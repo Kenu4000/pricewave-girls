@@ -1,0 +1,125 @@
+{
+  "product": {
+    "id": 156502,
+    "title": "Acid Ware(アシッドウェア)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001962",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001962.jpg",
+    "manufacturer": null,
+    "releaseDate": "1999-02-26",
+    "listPrice": 4180,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145001962001",
+      "発売日": "1999/02/26",
+      "定価": "4,180円",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveRegularSalePrice": "400",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 390,
+    "latestRegularSalePrice": 400,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:30:13.179Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:30:11.403Z"
+  },
+  "histories": [
+    {
+      "id": 156516,
+      "productId": 156502,
+      "salePrice": 390,
+      "regularSalePrice": 400,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:30:11.403Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495487,
+      "productId": 156502,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古 良い",
+      "price": 1600,
+      "checkedAt": "2026-12-20T03:30:13.000Z"
+    },
+    {
+      "id": 495486,
+      "productId": 156502,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T03:30:13.000Z"
+    },
+    {
+      "id": 495485,
+      "productId": 156502,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T03:30:13.000Z"
+    },
+    {
+      "id": 495484,
+      "productId": 156502,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 390,
+      "checkedAt": "2026-12-20T03:30:13.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Acid Ware(アシッドウェア)",
+    "manufacturer": null,
+    "releaseDate": "1999-02-26",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 38785,
+    "sourceTitle": "Acid Ware(アシッドウェア)",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145001962",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001962",
+    "capturedAt": "2026-12-20T03:30:11.403Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 390
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古 良い",
+        "price": 1600
+      }
+    ],
+    "path": "data/other-shops/145001962.json"
+  }
+}

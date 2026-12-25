@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 161433,
+    "title": "ファーラの時結界",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/126000254",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/126000254.jpg",
+    "manufacturer": "ハート電子",
+    "releaseDate": null,
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-8801",
+    "details": {
+      "管理番号": "中古 ：126000254001",
+      "メーカー": "ハート電子",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-8801",
+      "__pricewaveRegularSalePrice": "9400",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 9000,
+    "latestRegularSalePrice": 9400,
+    "latestBuyPrice": 4600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:56:51.717Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:56:50.751Z"
+  },
+  "histories": [
+    {
+      "id": 161447,
+      "productId": 161433,
+      "salePrice": 9000,
+      "regularSalePrice": 9400,
+      "buyPrice": 4600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:56:50.751Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498407,
+      "productId": 161433,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 9000,
+      "checkedAt": "2026-12-20T04:56:51.000Z"
+    },
+    {
+      "id": 498406,
+      "productId": 161433,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6860,
+      "checkedAt": "2026-12-20T04:56:51.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ファーラの時結界",
+    "manufacturer": "ハート電子",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "126000254",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/126000254",
+    "capturedAt": "2026-12-20T04:56:50.751Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6860
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 9000
+      }
+    ],
+    "path": "data/other-shops/126000254.json"
+  }
+}

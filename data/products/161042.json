@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 161042,
+    "title": "花よりダンゴ2",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/124000860",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/124000860.jpg",
+    "manufacturer": "アクティブ",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト X68000",
+    "details": {
+      "管理番号": "中古 ：124000860001",
+      "メーカー": "アクティブ",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト X68000",
+      "__pricewaveRegularSalePrice": "6130",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 5210,
+    "latestRegularSalePrice": 6130,
+    "latestBuyPrice": 3100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:52:34.358Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:52:33.799Z"
+  },
+  "histories": [
+    {
+      "id": 161056,
+      "productId": 161042,
+      "salePrice": 5210,
+      "regularSalePrice": 6130,
+      "buyPrice": 3100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:52:33.799Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498171,
+      "productId": 161042,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5720,
+      "checkedAt": "2026-12-20T04:52:34.000Z"
+    },
+    {
+      "id": 498170,
+      "productId": 161042,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5210,
+      "checkedAt": "2026-12-20T04:52:34.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "花よりダンゴ2",
+    "manufacturer": "アクティブ",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "124000860",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/124000860",
+    "capturedAt": "2026-12-20T04:52:33.799Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5210
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5720
+      }
+    ],
+    "path": "data/other-shops/124000860.json"
+  }
+}

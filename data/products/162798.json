@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 162798,
+    "title": "冤罪 Special CD-ROM",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145020835",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145020835.jpg",
+    "manufacturer": "郎猫ル(ランマール)",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "MESSE-045",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145020835001",
+      "メーカー": "郎猫ル(ランマール)",
+      "型番": "MESSE-045",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 850,
+    "latestRegularSalePrice": 850,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:11:51.007Z"
+  },
+  "histories": [
+    {
+      "id": 162812,
+      "productId": 162798,
+      "salePrice": 850,
+      "regularSalePrice": 850,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:11:51.007Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498908,
+      "productId": 162798,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 850,
+      "checkedAt": "2026-12-20T05:11:51.000Z"
+    },
+    {
+      "id": 498907,
+      "productId": 162798,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 811,
+      "checkedAt": "2026-12-20T05:11:51.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "冤罪 Special CD-ROM",
+    "manufacturer": "郎猫ル(ランマール)",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145020835",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145020835",
+    "capturedAt": "2026-12-20T05:11:51.007Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 811
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 850
+      }
+    ],
+    "path": "data/other-shops/145020835.json"
+  }
+}

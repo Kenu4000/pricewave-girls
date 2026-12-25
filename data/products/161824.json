@@ -1,0 +1,111 @@
+{
+  "product": {
+    "id": 161824,
+    "title": "カレイドスコープ 万華鏡",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145002580",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145002580.jpg",
+    "manufacturer": null,
+    "releaseDate": null,
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145002580001",
+      "定価": "9,680円",
+      "原画": "浅野晃",
+      "シナリオ": "五月みゆ",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3800,
+    "latestRegularSalePrice": 3800,
+    "latestBuyPrice": 1700,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:01:08.105Z"
+  },
+  "histories": [
+    {
+      "id": 161838,
+      "productId": 161824,
+      "salePrice": 3800,
+      "regularSalePrice": 3800,
+      "buyPrice": 1700,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:01:08.105Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498549,
+      "productId": 161824,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3800,
+      "checkedAt": "2026-12-20T05:01:08.000Z"
+    },
+    {
+      "id": 498548,
+      "productId": 161824,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3501,
+      "checkedAt": "2026-12-20T05:01:08.000Z"
+    },
+    {
+      "id": 498547,
+      "productId": 161824,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 2700,
+      "checkedAt": "2026-12-20T05:01:08.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "カレイドスコープ 万華鏡",
+    "manufacturer": null,
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145002580",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145002580",
+    "capturedAt": "2026-12-20T05:01:08.105Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB",
+        "price": 2700
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3501
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3800
+      }
+    ],
+    "path": "data/other-shops/145002580.json"
+  }
+}

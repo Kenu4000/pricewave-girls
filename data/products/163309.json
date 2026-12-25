@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 163309,
+    "title": "明日もきっと晴れ♪[オートデモ・体験版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145023873",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145023873.jpg",
+    "manufacturer": "forte",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "WIC-7149",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145023873001",
+      "メーカー": "forte",
+      "型番": "WIC-7149",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveRegularSalePrice": "280",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 270,
+    "latestRegularSalePrice": 280,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:17:19.872Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:17:18.994Z"
+  },
+  "histories": [
+    {
+      "id": 163323,
+      "productId": 163309,
+      "salePrice": 270,
+      "regularSalePrice": 280,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:17:18.994Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499021,
+      "productId": 163309,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 270,
+      "checkedAt": "2026-12-20T05:17:19.000Z"
+    },
+    {
+      "id": 499020,
+      "productId": 163309,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古 ディスクのみ。ジャケット無し。",
+      "price": 250,
+      "checkedAt": "2026-12-20T05:17:19.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "明日もきっと晴れ♪[オートデモ・体験版]",
+    "manufacturer": "forte",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145023873",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145023873",
+    "capturedAt": "2026-12-20T05:17:18.994Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古 ディスクのみ。ジャケット無し。",
+        "price": 250
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 270
+      }
+    ],
+    "path": "data/other-shops/145023873.json"
+  }
+}

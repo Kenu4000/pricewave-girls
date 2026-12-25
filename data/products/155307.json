@@ -1,0 +1,136 @@
+{
+  "product": {
+    "id": 155307,
+    "title": "PHOBOS フォボス[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004299",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004299.jpg",
+    "manufacturer": "姫屋ソフト",
+    "releaseDate": "1992-07-16",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4934029003031",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004299001",
+      "メーカー": "姫屋ソフト",
+      "発売日": "1992/07/16",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "12400",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4934029003031"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 10500,
+    "latestRegularSalePrice": 12400,
+    "latestBuyPrice": 6200,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:45:03.059Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:44:51.202Z"
+  },
+  "histories": [
+    {
+      "id": 155321,
+      "productId": 155307,
+      "salePrice": 10500,
+      "regularSalePrice": 12400,
+      "buyPrice": 6200,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:44:51.202Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494753,
+      "productId": 155307,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 10500,
+      "checkedAt": "2026-12-20T02:45:03.000Z"
+    },
+    {
+      "id": 494752,
+      "productId": 155307,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 9030,
+      "checkedAt": "2026-12-20T02:45:03.000Z"
+    },
+    {
+      "id": 494751,
+      "productId": 155307,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古全付属品欠品",
+      "price": 3440,
+      "checkedAt": "2026-12-20T02:45:03.000Z"
+    },
+    {
+      "id": 494750,
+      "productId": 155307,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古動作不良品(データ破損)",
+      "price": 1720,
+      "checkedAt": "2026-12-20T02:45:03.000Z"
+    },
+    {
+      "id": 494749,
+      "productId": 155307,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 動作不良品(データ破損)",
+      "price": 1720,
+      "checkedAt": "2026-12-20T02:45:03.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "PHOBOS フォボス[3.5インチ版]",
+    "manufacturer": "姫屋ソフト",
+    "releaseDate": "1992-07-16",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004299",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004299",
+    "capturedAt": "2026-12-20T02:44:51.202Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古動作不良品(データ破損)",
+        "price": 1720
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古全付属品欠品",
+        "price": 3440
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 9030
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 10500
+      }
+    ],
+    "path": "data/other-shops/155004299.json"
+  }
+}

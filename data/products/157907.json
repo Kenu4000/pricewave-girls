@@ -1,0 +1,130 @@
+{
+  "product": {
+    "id": 157907,
+    "title": "新体操(仮) [初回限定版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145005851",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145005851.jpg",
+    "manufacturer": "パンドラハウス",
+    "releaseDate": "2001-12-20",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4520424100019",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145005851001",
+      "メーカー": "パンドラハウス",
+      "発売日": "2001/12/20",
+      "定価": "9,680円",
+      "原画": "ZATOU",
+      "シナリオ": "渡部雅弘\n岡田桃子\nみっちぃ",
+      "声優": "渋谷ひな\n大波こなみ\n岩泉まい\n宇佐美桃香\n三島由紀",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "550",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4520424100019"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 500,
+    "latestRegularSalePrice": 550,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:14:47.558Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:14:35.082Z"
+  },
+  "histories": [
+    {
+      "id": 157921,
+      "productId": 157907,
+      "salePrice": 500,
+      "regularSalePrice": 550,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:14:35.082Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496148,
+      "productId": 157907,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:14:47.000Z"
+    },
+    {
+      "id": 496147,
+      "productId": 157907,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古品です。多少の事はご容赦下さい",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:14:47.000Z"
+    },
+    {
+      "id": 496146,
+      "productId": 157907,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 560,
+      "checkedAt": "2026-12-20T04:14:47.000Z"
+    },
+    {
+      "id": 496145,
+      "productId": 157907,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 500,
+      "checkedAt": "2026-12-20T04:14:47.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "新体操(仮) [初回限定版]",
+    "manufacturer": "パンドラハウス",
+    "releaseDate": "2001-12-20",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145005851",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145005851",
+    "capturedAt": "2026-12-20T04:14:35.082Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 560
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古品です。多少の事はご容赦下さい",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145005851.json"
+  }
+}

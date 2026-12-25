@@ -1,0 +1,116 @@
+{
+  "product": {
+    "id": 157504,
+    "title": "盛夏の杜",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004497",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004497.jpg",
+    "manufacturer": "ガッツ",
+    "releaseDate": "2001-03-16",
+    "listPrice": 9680,
+    "modelNumber": "SEIKA-101",
+    "janCode": "4949654040825",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145004497001",
+      "メーカー": "ガッツ",
+      "発売日": "2001/03/16",
+      "定価": "9,680円",
+      "型番": "SEIKA-101",
+      "原画": "ぢたま某",
+      "シナリオ": "羽室奏一",
+      "声優": "井村屋さくら\n深井晴花\nみる\n神無月ほのか",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4949654040825"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2950,
+    "latestRegularSalePrice": 2950,
+    "latestBuyPrice": 1800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:02:50.941Z"
+  },
+  "histories": [
+    {
+      "id": 157518,
+      "productId": 157504,
+      "salePrice": 2950,
+      "regularSalePrice": 2950,
+      "buyPrice": 1800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:02:50.941Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495879,
+      "productId": 157504,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2950,
+      "checkedAt": "2026-12-20T04:03:03.000Z"
+    },
+    {
+      "id": 495878,
+      "productId": 157504,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2712,
+      "checkedAt": "2026-12-20T04:03:03.000Z"
+    },
+    {
+      "id": 495877,
+      "productId": 157504,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古品です。多少の事はご容赦下さい",
+      "price": 2200,
+      "checkedAt": "2026-12-20T04:03:03.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "盛夏の杜",
+    "manufacturer": "ガッツ",
+    "releaseDate": "2001-03-16",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1172,
+    "sourceTitle": "盛夏の杜",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145004497",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004497",
+    "capturedAt": "2026-12-20T04:02:50.941Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古品です。多少の事はご容赦下さい",
+        "price": 2200
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2712
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2950
+      }
+    ],
+    "path": "data/other-shops/145004497.json"
+  }
+}

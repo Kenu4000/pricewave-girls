@@ -1,0 +1,72 @@
+{
+  "product": {
+    "id": 157581,
+    "title": "股人タクシー スペシャルエディション",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004754",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004754.jpg",
+    "manufacturer": "ザウス",
+    "releaseDate": "2001-06-22",
+    "listPrice": 6380,
+    "modelNumber": null,
+    "janCode": "4541816000175",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "145004754",
+      "メーカー": "ザウス",
+      "発売日": "2001/06/22",
+      "定価": "6,380円",
+      "シナリオ": "TAKA\n堂門桜",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4541816000175"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 700,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:04:58.553Z"
+  },
+  "histories": [
+    {
+      "id": 157595,
+      "productId": 157581,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 700,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:04:58.553Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "股人タクシー スペシャルエディション",
+    "manufacturer": "ザウス",
+    "releaseDate": "2001-06-22",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1664,
+    "sourceTitle": "股人タクシー スペシャルエディション",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001118.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=xuse_0002/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/1664.json",
+  "otherShopSnapshot": null
+}

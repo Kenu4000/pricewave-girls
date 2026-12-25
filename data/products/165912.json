@@ -1,0 +1,79 @@
+{
+  "product": {
+    "id": 165912,
+    "title": "FALL フォール",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155005410",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155005410.jpg",
+    "manufacturer": null,
+    "releaseDate": null,
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155005410001",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "15900",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 13500,
+    "latestRegularSalePrice": 15900,
+    "latestBuyPrice": 7900,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:45:57.015Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:45:56.531Z"
+  },
+  "histories": [
+    {
+      "id": 165926,
+      "productId": 165912,
+      "salePrice": 13500,
+      "regularSalePrice": 15900,
+      "buyPrice": 7900,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:45:56.531Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499920,
+      "productId": 165912,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 外箱欠品",
+      "price": 5160,
+      "checkedAt": "2026-12-20T05:45:57.000Z"
+    },
+    {
+      "id": 499919,
+      "productId": 165912,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 箱・ジャケット・ケース不備（中）",
+      "price": 6150,
+      "checkedAt": "2026-12-20T05:45:57.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "FALL フォール",
+    "manufacturer": null,
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": null
+}

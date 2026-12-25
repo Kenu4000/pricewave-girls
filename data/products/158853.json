@@ -1,0 +1,132 @@
+{
+  "product": {
+    "id": 158853,
+    "title": "ももいろパラダイス -住み込みバイト恋愛付-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145008209",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145008209.jpg",
+    "manufacturer": "ainos",
+    "releaseDate": "2003-01-24",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145008209001",
+      "メーカー": "ainos",
+      "発売日": "2003/01/24",
+      "定価": "9,680円",
+      "原画": "まきまきなると",
+      "声優": "宮本千鶴\n九条信乃\n中瀬ひな\nアカネ\n三重野亜未",
+      "シナリオ": "福原直樹",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3180,
+    "latestRegularSalePrice": 3180,
+    "latestBuyPrice": 1600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:28:07.435Z"
+  },
+  "histories": [
+    {
+      "id": 158867,
+      "productId": 158853,
+      "salePrice": 3180,
+      "regularSalePrice": 3180,
+      "buyPrice": 1600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:28:07.435Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496644,
+      "productId": 158853,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3180,
+      "checkedAt": "2026-12-20T04:28:08.000Z"
+    },
+    {
+      "id": 496643,
+      "productId": 158853,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2400,
+      "checkedAt": "2026-12-20T04:28:08.000Z"
+    },
+    {
+      "id": 496642,
+      "productId": 158853,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ディスクのみ",
+      "price": 1460,
+      "checkedAt": "2026-12-20T04:28:08.000Z"
+    },
+    {
+      "id": 496641,
+      "productId": 158853,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ディスクのみ",
+      "price": 1460,
+      "checkedAt": "2026-12-20T04:28:08.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ももいろパラダイス -住み込みバイト恋愛付-",
+    "manufacturer": "ainos",
+    "releaseDate": "2003-01-24",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2543,
+    "sourceTitle": "ももいろパラダイス ～住み込みバイト 恋愛付～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001231.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=jamu_0005/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145008209",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145008209",
+    "capturedAt": "2026-12-20T04:28:07.435Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ディスクのみ",
+        "price": 1460
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2400
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3180
+      }
+    ],
+    "path": "data/other-shops/145008209.json"
+  }
+}

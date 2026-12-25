@@ -1,0 +1,122 @@
+{
+  "product": {
+    "id": 155636,
+    "title": "リング・アウト!![3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004382",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004382.jpg",
+    "manufacturer": "Zyx",
+    "releaseDate": "1995-04-21",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4946570010529",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004382001",
+      "メーカー": "Zyx",
+      "発売日": "1995/04/21",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "4420",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4946570010529"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3750,
+    "latestRegularSalePrice": 4420,
+    "latestBuyPrice": 2000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:55:19.633Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:55:09.207Z"
+  },
+  "histories": [
+    {
+      "id": 155650,
+      "productId": 155636,
+      "salePrice": 3750,
+      "regularSalePrice": 4420,
+      "buyPrice": 2000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:55:09.207Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495019,
+      "productId": 155636,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3750,
+      "checkedAt": "2026-12-20T02:55:19.000Z"
+    },
+    {
+      "id": 495018,
+      "productId": 155636,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古説明書欠け",
+      "price": 2280,
+      "checkedAt": "2026-12-20T02:55:19.000Z"
+    },
+    {
+      "id": 495017,
+      "productId": 155636,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古外箱欠品",
+      "price": 1210,
+      "checkedAt": "2026-12-20T02:55:19.000Z"
+    },
+    {
+      "id": 495016,
+      "productId": 155636,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 外箱欠品",
+      "price": 1210,
+      "checkedAt": "2026-12-20T02:55:19.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "リング・アウト!![3.5インチ版]",
+    "manufacturer": "Zyx",
+    "releaseDate": "1995-04-21",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004382",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004382",
+    "capturedAt": "2026-12-20T02:55:09.207Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古外箱欠品",
+        "price": 1210
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古説明書欠け",
+        "price": 2280
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3750
+      }
+    ],
+    "path": "data/other-shops/155004382.json"
+  }
+}

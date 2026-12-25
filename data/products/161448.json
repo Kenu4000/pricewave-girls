@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 161448,
+    "title": "天使たちの午後III 番外編",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/126000372",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/126000372.jpg",
+    "manufacturer": "JAST",
+    "releaseDate": null,
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-8801",
+    "details": {
+      "管理番号": "中古 ：126000372001",
+      "メーカー": "JAST",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-8801",
+      "__pricewaveRegularSalePrice": "33800",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": 32400,
+    "latestRegularSalePrice": 33800,
+    "latestBuyPrice": 17000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:57:01.840Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:57:00.898Z"
+  },
+  "histories": [
+    {
+      "id": 161462,
+      "productId": 161448,
+      "salePrice": 32400,
+      "regularSalePrice": 33800,
+      "buyPrice": 17000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:57:00.898Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498416,
+      "productId": 161448,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 33800,
+      "checkedAt": "2026-12-20T04:57:01.000Z"
+    },
+    {
+      "id": 498415,
+      "productId": 161448,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 32400,
+      "checkedAt": "2026-12-20T04:57:01.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "天使たちの午後III 番外編",
+    "manufacturer": "JAST",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 14901,
+    "sourceTitle": "天使たちの午後III 番外編",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "126000372",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/126000372",
+    "capturedAt": "2026-12-20T04:57:00.898Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 32400
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 33800
+      }
+    ],
+    "path": "data/other-shops/126000372.json"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 160219,
+    "title": "シスターシスター ～恋のハートフルパニック～ ぷれみあDISC",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145046475",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145046475.jpg",
+    "manufacturer": "トロイ",
+    "releaseDate": "2004-09-24",
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145046475001",
+      "メーカー": "トロイ",
+      "発売日": "2004/09/24",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 430,
+    "latestRegularSalePrice": 430,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:43:19.667Z"
+  },
+  "histories": [
+    {
+      "id": 160233,
+      "productId": 160219,
+      "salePrice": 430,
+      "regularSalePrice": 430,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:43:19.667Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497542,
+      "productId": 160219,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:43:20.000Z"
+    },
+    {
+      "id": 497541,
+      "productId": 160219,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 430,
+      "checkedAt": "2026-12-20T04:43:20.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "シスターシスター ～恋のハートフルパニック～ ぷれみあDISC",
+    "manufacturer": "トロイ",
+    "releaseDate": "2004-09-24",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145046475",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145046475",
+    "capturedAt": "2026-12-20T04:43:19.667Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 430
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145046475.json"
+  }
+}

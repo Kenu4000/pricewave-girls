@@ -1,0 +1,135 @@
+{
+  "product": {
+    "id": 158089,
+    "title": "鬼作[DVD版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145042129",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145042129.jpg",
+    "manufacturer": "エルフ",
+    "releaseDate": "2001-09-28",
+    "listPrice": 10780,
+    "modelNumber": "ELFD009",
+    "janCode": "4988720891763",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145042129001",
+      "メーカー": "エルフ",
+      "発売日": "2001/09/28",
+      "定価": "10,780円",
+      "型番": "ELFD009",
+      "原画": "堀部秀郎",
+      "シナリオ": "蛭田昌人",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "6700",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4988720891763"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 6000,
+    "latestRegularSalePrice": 6700,
+    "latestBuyPrice": 4100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:19:07.352Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:18:53.303Z"
+  },
+  "histories": [
+    {
+      "id": 158103,
+      "productId": 158089,
+      "salePrice": 6000,
+      "regularSalePrice": 6700,
+      "buyPrice": 4100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:18:53.303Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496184,
+      "productId": 158089,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 10450,
+      "checkedAt": "2026-12-20T04:19:07.000Z"
+    },
+    {
+      "id": 496183,
+      "productId": 158089,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6611,
+      "checkedAt": "2026-12-20T04:19:07.000Z"
+    },
+    {
+      "id": 496182,
+      "productId": 158089,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6000,
+      "checkedAt": "2026-12-20T04:19:07.000Z"
+    },
+    {
+      "id": 496181,
+      "productId": 158089,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・ジャケット・ケース不備（中）",
+      "price": 4411,
+      "checkedAt": "2026-12-20T04:19:07.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "鬼作[DVD版]",
+    "manufacturer": "エルフ",
+    "releaseDate": "2001-09-28",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1650,
+    "sourceTitle": "鬼作 DVD-ROM版",
+    "links": [
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=elf_0042/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/1650.json",
+  "otherShopSnapshot": {
+    "productCode": "145042129",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145042129",
+    "capturedAt": "2026-12-20T04:18:53.303Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・ジャケット・ケース不備（中）",
+        "price": 4411
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6611
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 10450
+      }
+    ],
+    "path": "data/other-shops/145042129.json"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "product": {
+    "id": 160698,
+    "title": "牝畜ー淫辱の収容所ー",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145013748",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145013748.jpg",
+    "manufacturer": "BLACK PACKAGE TRY",
+    "releaseDate": "2005-12-09",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145013748001",
+      "メーカー": "BLACK PACKAGE TRY",
+      "発売日": "2005/12/09",
+      "定価": "9,680円",
+      "原画": "鐘多淳哉",
+      "シナリオ": "楠ゆういち\n有巻洋太",
+      "声優": "草柳順子\n歌織\nAYA\n一色ヒカル\n紫苑みやび\n中野志乃",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3280,
+    "latestRegularSalePrice": 3280,
+    "latestBuyPrice": 1800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:48:49.229Z"
+  },
+  "histories": [
+    {
+      "id": 160712,
+      "productId": 160698,
+      "salePrice": 3280,
+      "regularSalePrice": 3280,
+      "buyPrice": 1800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:48:49.229Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497997,
+      "productId": 160698,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3280,
+      "checkedAt": "2026-12-20T04:48:50.000Z"
+    },
+    {
+      "id": 497996,
+      "productId": 160698,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2911,
+      "checkedAt": "2026-12-20T04:48:50.000Z"
+    },
+    {
+      "id": 497995,
+      "productId": 160698,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 2360,
+      "checkedAt": "2026-12-20T04:48:50.000Z"
+    },
+    {
+      "id": 497994,
+      "productId": 160698,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ランクB",
+      "price": 2360,
+      "checkedAt": "2026-12-20T04:48:50.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "牝畜ー淫辱の収容所ー",
+    "manufacturer": "BLACK PACKAGE TRY",
+    "releaseDate": "2005-12-09",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145013748",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145013748",
+    "capturedAt": "2026-12-20T04:48:49.229Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB",
+        "price": 2360
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2911
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3280
+      }
+    ],
+    "path": "data/other-shops/145013748.json"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "product": {
+    "id": 165915,
+    "title": "魔竜学園 汚された肉体[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155005416",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155005416.jpg",
+    "manufacturer": "Peach Soft",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155005416001",
+      "メーカー": "Peach Soft",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "9100",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 8730,
+    "latestRegularSalePrice": 9100,
+    "latestBuyPrice": 4000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:45:58.118Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:45:57.201Z"
+  },
+  "histories": [
+    {
+      "id": 165929,
+      "productId": 165915,
+      "salePrice": 8730,
+      "regularSalePrice": 9100,
+      "buyPrice": 4000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:45:57.201Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499924,
+      "productId": 165915,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 9100,
+      "checkedAt": "2026-12-20T05:45:58.000Z"
+    },
+    {
+      "id": 499923,
+      "productId": 165915,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 8730,
+      "checkedAt": "2026-12-20T05:45:58.000Z"
+    },
+    {
+      "id": 499922,
+      "productId": 165915,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 7290,
+      "checkedAt": "2026-12-20T05:45:58.000Z"
+    },
+    {
+      "id": 499921,
+      "productId": 165915,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ランクB",
+      "price": 7290,
+      "checkedAt": "2026-12-20T05:45:58.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "魔竜学園 汚された肉体[3.5インチ版]",
+    "manufacturer": "Peach Soft",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155005416",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155005416",
+    "capturedAt": "2026-12-20T05:45:57.201Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB",
+        "price": 7290
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 8730
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 9100
+      }
+    ],
+    "path": "data/other-shops/155005416.json"
+  }
+}

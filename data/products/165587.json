@@ -1,0 +1,119 @@
+{
+  "product": {
+    "id": 165587,
+    "title": "夢幻泡影",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004125",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004125.jpg",
+    "manufacturer": null,
+    "releaseDate": null,
+    "listPrice": 8250,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004125001",
+      "定価": "8,250円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "620",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 520,
+    "latestRegularSalePrice": 620,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:42:10.867Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:42:10.328Z"
+  },
+  "histories": [
+    {
+      "id": 165601,
+      "productId": 165587,
+      "salePrice": 520,
+      "regularSalePrice": 620,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:42:10.328Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499583,
+      "productId": 165587,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:42:10.000Z"
+    },
+    {
+      "id": 499582,
+      "productId": 165587,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 520,
+      "checkedAt": "2026-12-20T05:42:10.000Z"
+    },
+    {
+      "id": 499581,
+      "productId": 165587,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古外箱欠品",
+      "price": 260,
+      "checkedAt": "2026-12-20T05:42:10.000Z"
+    },
+    {
+      "id": 499580,
+      "productId": 165587,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 外箱欠品",
+      "price": 260,
+      "checkedAt": "2026-12-20T05:42:10.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "夢幻泡影",
+    "manufacturer": null,
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004125",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004125",
+    "capturedAt": "2026-12-20T05:42:10.328Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古外箱欠品",
+        "price": 260
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 520
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/155004125.json"
+  }
+}

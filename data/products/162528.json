@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 162528,
+    "title": "ホワイトブレス 予約プレゼントディスク",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145018640",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145018640.jpg",
+    "manufacturer": "F＆C・FC02",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145018640001",
+      "メーカー": "F＆C・FC02",
+      "声優": "夏野こおり",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "350",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 340,
+    "latestRegularSalePrice": 350,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:08:54.044Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:08:53.163Z"
+  },
+  "histories": [
+    {
+      "id": 162542,
+      "productId": 162528,
+      "salePrice": 340,
+      "regularSalePrice": 350,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:08:53.163Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498792,
+      "productId": 162528,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 340,
+      "checkedAt": "2026-12-20T05:08:54.000Z"
+    },
+    {
+      "id": 498791,
+      "productId": 162528,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古品です。多少の事はご容赦下さい",
+      "price": 250,
+      "checkedAt": "2026-12-20T05:08:54.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ホワイトブレス 予約プレゼントディスク",
+    "manufacturer": "F＆C・FC02",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145018640",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145018640",
+    "capturedAt": "2026-12-20T05:08:53.163Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古品です。多少の事はご容赦下さい",
+        "price": 250
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 340
+      }
+    ],
+    "path": "data/other-shops/145018640.json"
+  }
+}

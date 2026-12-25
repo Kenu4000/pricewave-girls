@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 159360,
+    "title": "夏色☆こみゅにけ～しょん♪ [再販版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009908",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009908.jpg",
+    "manufacturer": "テリオス",
+    "releaseDate": "2003-11-14",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009908001",
+      "メーカー": "テリオス",
+      "発売日": "2003/11/14",
+      "定価": "9,680円",
+      "声優": "Mr.鷺ノ宮\n長崎みなみ\n彩世ゆう\n北都南\n飯田空\n高奈ゆか\n無量小路兜之介\n鳩野比奈\n中瀬ひな\n白髪太夫\nブーメラン戻\n桜島大吾",
+      "原画": "桐生蒼八\n横田守",
+      "シナリオ": "藤木隻\n無頼寿あさむ\n林ふみと\nドイハラフミト\n文月京",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "700",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 650,
+    "latestRegularSalePrice": 700,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:33:53.114Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:33:51.829Z"
+  },
+  "histories": [
+    {
+      "id": 159374,
+      "productId": 159360,
+      "salePrice": 650,
+      "regularSalePrice": 700,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:33:51.829Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496982,
+      "productId": 159360,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 999,
+      "checkedAt": "2026-12-20T04:33:53.000Z"
+    },
+    {
+      "id": 496981,
+      "productId": 159360,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 650,
+      "checkedAt": "2026-12-20T04:33:53.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "夏色☆こみゅにけ～しょん♪ [再販版]",
+    "manufacturer": "テリオス",
+    "releaseDate": "2003-11-14",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145009908",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009908",
+    "capturedAt": "2026-12-20T04:33:51.829Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 650
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 999
+      }
+    ],
+    "path": "data/other-shops/145009908.json"
+  }
+}

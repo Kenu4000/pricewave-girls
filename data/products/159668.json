@@ -1,0 +1,73 @@
+{
+  "product": {
+    "id": 159668,
+    "title": "SHAMPOO",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145010396",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145010396.jpg",
+    "manufacturer": "U・MESOFT",
+    "releaseDate": "2004-03-12",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "145010396",
+      "メーカー": "U・MESOFT",
+      "発売日": "2004/03/12",
+      "定価": "9,680円",
+      "原画": "泉綾人",
+      "シナリオ": "稲葉克己",
+      "声優": "長崎みなみ\n桜川未央\nかわしまりの",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": null,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:37:17.557Z"
+  },
+  "histories": [
+    {
+      "id": 159682,
+      "productId": 159668,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": null,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:37:17.557Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "SHAMPOO",
+    "manufacturer": "U・MESOFT",
+    "releaseDate": "2004-03-12",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3440,
+    "sourceTitle": "SHAMPOO",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001618.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=square_0046/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/3440.json",
+  "otherShopSnapshot": null
+}

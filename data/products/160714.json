@@ -1,0 +1,144 @@
+{
+  "product": {
+    "id": 160714,
+    "title": "みずいろ[再販トールサイズ XP対応版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145013796",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145013796.jpg",
+    "manufacturer": "ねこねこソフト",
+    "releaseDate": "2005-11-25",
+    "listPrice": 6076,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145013796001",
+      "メーカー": "ねこねこソフト",
+      "発売日": "2005/11/25",
+      "定価": "6,076円",
+      "原画": "綾瀬悠\n秋乃武彦\nねこにゃん\n葵渚",
+      "シナリオ": "米村純一\n片岡とも",
+      "アーティスト": "佐藤ひろ美",
+      "声優": "吉住梢\n籐野らん\n綾川りの\n上本のぞみ\n堀奈生\n橘律香",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "3550",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3200,
+    "latestRegularSalePrice": 3550,
+    "latestBuyPrice": 1800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:49:00.649Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:48:59.223Z"
+  },
+  "histories": [
+    {
+      "id": 160728,
+      "productId": 160714,
+      "salePrice": 3200,
+      "regularSalePrice": 3550,
+      "buyPrice": 1800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:48:59.223Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498034,
+      "productId": 160714,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3200,
+      "checkedAt": "2026-12-20T04:49:00.000Z"
+    },
+    {
+      "id": 498033,
+      "productId": 160714,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3050,
+      "checkedAt": "2026-12-20T04:49:00.000Z"
+    },
+    {
+      "id": 498032,
+      "productId": 160714,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2811,
+      "checkedAt": "2026-12-20T04:49:00.000Z"
+    },
+    {
+      "id": 498031,
+      "productId": 160714,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2801,
+      "checkedAt": "2026-12-20T04:49:00.000Z"
+    },
+    {
+      "id": 498030,
+      "productId": 160714,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 1200,
+      "checkedAt": "2026-12-20T04:49:00.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "みずいろ[再販トールサイズ XP対応版]",
+    "manufacturer": "ねこねこソフト",
+    "releaseDate": "2005-11-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145013796",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145013796",
+    "capturedAt": "2026-12-20T04:48:59.223Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB",
+        "price": 1200
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2801
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2811
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3050
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3200
+      }
+    ],
+    "path": "data/other-shops/145013796.json"
+  }
+}

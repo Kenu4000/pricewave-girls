@@ -1,0 +1,79 @@
+{
+  "product": {
+    "id": 158878,
+    "title": "ダイアの約束～逢いたくて～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145008494",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145008494.jpg",
+    "manufacturer": "ジュエリー",
+    "releaseDate": "2003-02-28",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "145008494",
+      "メーカー": "ジュエリー",
+      "発売日": "2003/02/28",
+      "定価": "9,680円",
+      "原画": "ジェントル佐々木",
+      "シナリオ": "中善商会\nハッピー清原",
+      "声優": "寿あんず\n桜井瞳\n澤野あいこ",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 350,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:28:26.533Z"
+  },
+  "histories": [
+    {
+      "id": 158892,
+      "productId": 158878,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 350,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:28:26.533Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "ダイアの約束～逢いたくて～",
+    "manufacturer": "ジュエリー",
+    "releaseDate": "2003-02-28",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2626,
+    "sourceTitle": "ダイアの約束 ～逢いたくて～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001034.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=bluesky_0005/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2626.json",
+  "otherShopSnapshot": {
+    "productCode": "145008494",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145008494",
+    "capturedAt": "2026-12-20T04:28:26.533Z",
+    "items": [],
+    "path": "data/other-shops/145008494.json"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "product": {
+    "id": 156293,
+    "title": "淫内感染 真夜中のナースコール",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001463",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001463.jpg",
+    "manufacturer": null,
+    "releaseDate": "1998-09-04",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4946570011618",
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145001463001",
+      "発売日": "1998/09/04",
+      "定価": "9,680円",
+      "原画": "むとうけいじ",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveRegularSalePrice": "700",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4946570011618"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 650,
+    "latestRegularSalePrice": 700,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:25:52.361Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:25:40.480Z"
+  },
+  "histories": [
+    {
+      "id": 156307,
+      "productId": 156293,
+      "salePrice": 650,
+      "regularSalePrice": 700,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:25:40.480Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495426,
+      "productId": 156293,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T03:25:52.000Z"
+    },
+    {
+      "id": 495425,
+      "productId": 156293,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 650,
+      "checkedAt": "2026-12-20T03:25:52.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "淫内感染 真夜中のナースコール",
+    "manufacturer": null,
+    "releaseDate": "1998-09-04",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 69,
+    "sourceTitle": "淫内感染 ～真夜中のナースコール～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001301.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=cdb_0203/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/69.json",
+  "otherShopSnapshot": {
+    "productCode": "145001463",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001463",
+    "capturedAt": "2026-12-20T03:25:40.480Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 650
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145001463.json"
+  }
+}

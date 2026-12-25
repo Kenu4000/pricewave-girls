@@ -1,0 +1,71 @@
+{
+  "product": {
+    "id": 160948,
+    "title": "悪女伝説",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/123000663",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/123000663.jpg",
+    "manufacturer": "ドリームソフト",
+    "releaseDate": null,
+    "listPrice": 5280,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト MSX",
+    "details": {
+      "管理番号": "中古 ：123000663001",
+      "メーカー": "ドリームソフト",
+      "定価": "5,280円",
+      "カテゴリ": "パソコンソフト アダルト MSX",
+      "__pricewaveRegularSalePrice": "9500",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 9100,
+    "latestRegularSalePrice": 9500,
+    "latestBuyPrice": 4600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:51:34.520Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:51:34.003Z"
+  },
+  "histories": [
+    {
+      "id": 160962,
+      "productId": 160948,
+      "salePrice": 9100,
+      "regularSalePrice": 9500,
+      "buyPrice": 4600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:51:34.003Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498118,
+      "productId": 160948,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 箱・説明書欠け",
+      "price": 4100,
+      "checkedAt": "2026-12-20T04:51:34.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "悪女伝説",
+    "manufacturer": "ドリームソフト",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 26357,
+    "sourceTitle": "悪女伝説",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": null
+}

@@ -1,0 +1,109 @@
+{
+  "product": {
+    "id": 158520,
+    "title": "私に今夜☆会いに来て2 ～お嫁さんは姫巫女☆～ [限定版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145007141",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145007141.jpg",
+    "manufacturer": "セ・キ・ラ・ラ",
+    "releaseDate": "2002-10-18",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145007141001",
+      "メーカー": "セ・キ・ラ・ラ",
+      "発売日": "2002/10/18",
+      "定価": "9,680円",
+      "原画": "Maruto!",
+      "シナリオ": "裏小路猫魔",
+      "声優": "桜杏子\n岬ゆうか\n大花どん\n大橋小夜子",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1250,
+    "latestRegularSalePrice": 1250,
+    "latestBuyPrice": 300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:24:29.089Z"
+  },
+  "histories": [
+    {
+      "id": 158534,
+      "productId": 158520,
+      "salePrice": 1250,
+      "regularSalePrice": 1250,
+      "buyPrice": 300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:24:29.089Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496473,
+      "productId": 158520,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1250,
+      "checkedAt": "2026-12-20T04:24:29.000Z"
+    },
+    {
+      "id": 496472,
+      "productId": 158520,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古：状態の良い中古商品です♪【2日以内にスピード発送！】",
+      "price": 770,
+      "checkedAt": "2026-12-20T04:24:29.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "私に今夜☆会いに来て2 ～お嫁さんは姫巫女☆～ [限定版]",
+    "manufacturer": "セ・キ・ラ・ラ",
+    "releaseDate": "2002-10-18",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2327,
+    "sourceTitle": "私に今夜会いに来て2 ～お嫁さんは姫巫女～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001356.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=cdb_0222/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2327.json",
+  "otherShopSnapshot": {
+    "productCode": "145007141",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145007141",
+    "capturedAt": "2026-12-20T04:24:29.089Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古：状態の良い中古商品です♪【2日以内にスピード発送！】",
+        "price": 770
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1250
+      }
+    ],
+    "path": "data/other-shops/145007141.json"
+  }
+}

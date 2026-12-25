@@ -1,0 +1,138 @@
+{
+  "product": {
+    "id": 159619,
+    "title": "OL狩り ～濡れたオフィス～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145010234",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145010234.jpg",
+    "manufacturer": "WestVision",
+    "releaseDate": "2004-01-23",
+    "listPrice": 9680,
+    "modelNumber": "TW-11",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145010234001",
+      "メーカー": "WestVision",
+      "発売日": "2004/01/23",
+      "定価": "9,680円",
+      "型番": "TW-11",
+      "原画": "田島直",
+      "声優": "Yuki-Lin\nみる\n深井晴花\n風音\n咲ゆたか",
+      "シナリオ": "西矢沙広",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1450,
+    "latestRegularSalePrice": 1450,
+    "latestBuyPrice": 700,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:36:37.398Z"
+  },
+  "histories": [
+    {
+      "id": 159633,
+      "productId": 159619,
+      "salePrice": 1450,
+      "regularSalePrice": 1450,
+      "buyPrice": 700,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:36:37.398Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497122,
+      "productId": 159619,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1450,
+      "checkedAt": "2026-12-20T04:36:38.000Z"
+    },
+    {
+      "id": 497121,
+      "productId": 159619,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1411,
+      "checkedAt": "2026-12-20T04:36:38.000Z"
+    },
+    {
+      "id": 497120,
+      "productId": 159619,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1400,
+      "checkedAt": "2026-12-20T04:36:38.000Z"
+    },
+    {
+      "id": 497119,
+      "productId": 159619,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 1040,
+      "checkedAt": "2026-12-20T04:36:38.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "OL狩り ～濡れたオフィス～",
+    "manufacturer": "WestVision",
+    "releaseDate": "2004-01-23",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3240,
+    "sourceTitle": "OL狩り ～濡れたオフィス～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ002218.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=views_0034/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/3240.json",
+  "otherShopSnapshot": {
+    "productCode": "145010234",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145010234",
+    "capturedAt": "2026-12-20T04:36:37.398Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB",
+        "price": 1040
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1400
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1411
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1450
+      }
+    ],
+    "path": "data/other-shops/145010234.json"
+  }
+}

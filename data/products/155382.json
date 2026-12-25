@@ -1,0 +1,99 @@
+{
+  "product": {
+    "id": 155382,
+    "title": "GOKKO VOL.03[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004364",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004364.jpg",
+    "manufacturer": "ミンク",
+    "releaseDate": "1993-12-16",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4940733000426",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004364001",
+      "メーカー": "ミンク",
+      "発売日": "1993/12/16",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "1260",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4940733000426"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1000,
+    "latestRegularSalePrice": 1260,
+    "latestBuyPrice": 400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:47:05.096Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:46:50.639Z"
+  },
+  "histories": [
+    {
+      "id": 155396,
+      "productId": 155382,
+      "salePrice": 1000,
+      "regularSalePrice": 1260,
+      "buyPrice": 400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:46:50.639Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494790,
+      "productId": 155382,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1200,
+      "checkedAt": "2026-12-20T02:47:05.000Z"
+    },
+    {
+      "id": 494789,
+      "productId": 155382,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T02:47:05.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "GOKKO VOL.03[3.5インチ版]",
+    "manufacturer": "ミンク",
+    "releaseDate": "1993-12-16",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004364",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004364",
+    "capturedAt": "2026-12-20T02:46:50.639Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1200
+      }
+    ],
+    "path": "data/other-shops/155004364.json"
+  }
+}

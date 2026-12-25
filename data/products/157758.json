@@ -1,0 +1,109 @@
+{
+  "product": {
+    "id": 157758,
+    "title": "露出調教同好会 [初回限定版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145005122",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145005122.jpg",
+    "manufacturer": null,
+    "releaseDate": "2001-10-05",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4946569400218",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145005122001",
+      "発売日": "2001/10/05",
+      "定価": "9,680円",
+      "原画": "てってち",
+      "シナリオ": "青木花菜子\n山北改",
+      "声優": "内村みるく\n結城みづほ\n真姫澪香",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4946569400218"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 550,
+    "latestRegularSalePrice": 550,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:10:40.425Z"
+  },
+  "histories": [
+    {
+      "id": 157772,
+      "productId": 157758,
+      "salePrice": 550,
+      "regularSalePrice": 550,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:10:40.425Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496058,
+      "productId": 157758,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 550,
+      "checkedAt": "2026-12-20T04:10:51.000Z"
+    },
+    {
+      "id": 496057,
+      "productId": 157758,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 411,
+      "checkedAt": "2026-12-20T04:10:51.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "露出調教同好会 [初回限定版]",
+    "manufacturer": null,
+    "releaseDate": "2001-10-05",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1617,
+    "sourceTitle": "露出調教同好会",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001352.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=cdb_0199/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/1617.json",
+  "otherShopSnapshot": {
+    "productCode": "145005122",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145005122",
+    "capturedAt": "2026-12-20T04:10:40.425Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 411
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 550
+      }
+    ],
+    "path": "data/other-shops/145005122.json"
+  }
+}

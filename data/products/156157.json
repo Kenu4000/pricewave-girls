@@ -1,0 +1,121 @@
+{
+  "product": {
+    "id": 156157,
+    "title": "うきうきアイランド",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004545",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004545.jpg",
+    "manufacturer": null,
+    "releaseDate": "1997-04-11",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4988166881878",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004545001",
+      "発売日": "1997/04/11",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "2400",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4988166881878"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2190,
+    "latestRegularSalePrice": 2400,
+    "latestBuyPrice": 1100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:22:27.513Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:22:16.328Z"
+  },
+  "histories": [
+    {
+      "id": 156171,
+      "productId": 156157,
+      "salePrice": 2190,
+      "regularSalePrice": 2400,
+      "buyPrice": 1100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:22:16.328Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495322,
+      "productId": 156157,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2280,
+      "checkedAt": "2026-12-20T03:22:27.000Z"
+    },
+    {
+      "id": 495321,
+      "productId": 156157,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2190,
+      "checkedAt": "2026-12-20T03:22:27.000Z"
+    },
+    {
+      "id": 495320,
+      "productId": 156157,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・ジャケット・ケース不備（中）",
+      "price": 1000,
+      "checkedAt": "2026-12-20T03:22:27.000Z"
+    },
+    {
+      "id": 495319,
+      "productId": 156157,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 箱・ジャケット・ケース不備（中）",
+      "price": 1000,
+      "checkedAt": "2026-12-20T03:22:27.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "うきうきアイランド",
+    "manufacturer": null,
+    "releaseDate": "1997-04-11",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004545",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004545",
+    "capturedAt": "2026-12-20T03:22:16.328Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・ジャケット・ケース不備（中）",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2190
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2280
+      }
+    ],
+    "path": "data/other-shops/155004545.json"
+  }
+}

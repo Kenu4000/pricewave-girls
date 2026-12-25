@@ -1,0 +1,149 @@
+{
+  "product": {
+    "id": 159874,
+    "title": "燐月[初回限定版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145011443",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145011443.jpg",
+    "manufacturer": "Selen",
+    "releaseDate": "2004-08-06",
+    "listPrice": 9680,
+    "modelNumber": "SLPR-009",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145011443001",
+      "メーカー": "Selen",
+      "発売日": "2004/08/06",
+      "定価": "9,680円",
+      "型番": "SLPR-009",
+      "原画": "カワギシケイタロウ",
+      "シナリオ": "紫楼巧\nジョージカシハラ",
+      "声優": "北都南\n北条明日香\n黒沢まゆ\nみすみ",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "3380",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3200,
+    "latestRegularSalePrice": 3380,
+    "latestBuyPrice": 2200,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:39:29.495Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:39:28.507Z"
+  },
+  "histories": [
+    {
+      "id": 159888,
+      "productId": 159874,
+      "salePrice": 3200,
+      "regularSalePrice": 3380,
+      "buyPrice": 2200,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:39:28.507Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497317,
+      "productId": 159874,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3211,
+      "checkedAt": "2026-12-20T04:39:29.000Z"
+    },
+    {
+      "id": 497316,
+      "productId": 159874,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3200,
+      "checkedAt": "2026-12-20T04:39:29.000Z"
+    },
+    {
+      "id": 497315,
+      "productId": 159874,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ゲームディスク・説明書のみ（説明書：イタミ有）",
+      "price": 2500,
+      "checkedAt": "2026-12-20T04:39:29.000Z"
+    },
+    {
+      "id": 497314,
+      "productId": 159874,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2500,
+      "checkedAt": "2026-12-20T04:39:29.000Z"
+    },
+    {
+      "id": 497313,
+      "productId": 159874,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1940,
+      "checkedAt": "2026-12-20T04:39:29.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "燐月[初回限定版]",
+    "manufacturer": "Selen",
+    "releaseDate": "2004-08-06",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3804,
+    "sourceTitle": "燐月 -リンゲツ-",
+    "links": [
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=selen_0012/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145011443",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145011443",
+    "capturedAt": "2026-12-20T04:39:28.507Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1940
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ゲームディスク・説明書のみ（説明書：イタミ有）",
+        "price": 2500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3200
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3211
+      }
+    ],
+    "path": "data/other-shops/145011443.json"
+  }
+}

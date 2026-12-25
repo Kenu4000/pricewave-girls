@@ -1,0 +1,143 @@
+{
+  "product": {
+    "id": 155904,
+    "title": "STEAM HEART’S Perfect Collection",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145000201",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145000201.jpg",
+    "manufacturer": "戯画",
+    "releaseDate": "1997-06-13",
+    "listPrice": 6380,
+    "modelNumber": "GIGA-970430",
+    "janCode": "4935066504178",
+    "category": "アダルト Windows Windows 7",
+    "details": {
+      "管理番号": "中古 ：145000201001",
+      "メーカー": "戯画",
+      "発売日": "1997/06/13",
+      "定価": "6,380円",
+      "型番": "GIGA-970430",
+      "原画": "木村貴宏",
+      "カテゴリ": "アダルト Windows Windows 7",
+      "__pricewaveRegularSalePrice": "11800",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4935066504178"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 11000,
+    "latestRegularSalePrice": 11800,
+    "latestBuyPrice": 6900,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:16:09.682Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:15:56.066Z"
+  },
+  "histories": [
+    {
+      "id": 155918,
+      "productId": 155904,
+      "salePrice": 11000,
+      "regularSalePrice": 11800,
+      "buyPrice": 6900,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:15:56.066Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495185,
+      "productId": 155904,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 11000,
+      "checkedAt": "2026-12-20T03:16:09.000Z"
+    },
+    {
+      "id": 495184,
+      "productId": 155904,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 9311,
+      "checkedAt": "2026-12-20T03:16:09.000Z"
+    },
+    {
+      "id": 495183,
+      "productId": 155904,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 9300,
+      "checkedAt": "2026-12-20T03:16:09.000Z"
+    },
+    {
+      "id": 495182,
+      "productId": 155904,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 9180,
+      "checkedAt": "2026-12-20T03:16:09.000Z"
+    },
+    {
+      "id": 495181,
+      "productId": 155904,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ゲームディスク+説明書のみ",
+      "price": 5811,
+      "checkedAt": "2026-12-20T03:16:09.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "STEAM HEART’S Perfect Collection",
+    "manufacturer": "戯画",
+    "releaseDate": "1997-06-13",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145000201",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145000201",
+    "capturedAt": "2026-12-20T03:15:56.066Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ゲームディスク+説明書のみ",
+        "price": 5811
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 9180
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 9300
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 9311
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 11000
+      }
+    ],
+    "path": "data/other-shops/145000201.json"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "product": {
+    "id": 159033,
+    "title": "快感戦士バスティー",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145008990",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145008990.jpg",
+    "manufacturer": "CRONUS",
+    "releaseDate": "2003-04-25",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145008990001",
+      "メーカー": "CRONUS",
+      "発売日": "2003/04/25",
+      "定価": "9,680円",
+      "原画": "てんまそ\n葵羽鳥",
+      "シナリオ": "富樫つか沙",
+      "声優": "茉莉奈\n芹園みや\n飯田空\n彩世ゆう",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1580,
+    "latestRegularSalePrice": 1580,
+    "latestBuyPrice": 350,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:30:08.227Z"
+  },
+  "histories": [
+    {
+      "id": 159047,
+      "productId": 159033,
+      "salePrice": 1580,
+      "regularSalePrice": 1580,
+      "buyPrice": 350,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:30:08.227Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496744,
+      "productId": 159033,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1580,
+      "checkedAt": "2026-12-20T04:30:09.000Z"
+    },
+    {
+      "id": 496743,
+      "productId": 159033,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:30:09.000Z"
+    },
+    {
+      "id": 496742,
+      "productId": 159033,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古【箱不備（小）（汚れ等イタミ有り）】",
+      "price": 810,
+      "checkedAt": "2026-12-20T04:30:09.000Z"
+    },
+    {
+      "id": 496741,
+      "productId": 159033,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外箱難有",
+      "price": 480,
+      "checkedAt": "2026-12-20T04:30:09.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "快感戦士バスティー",
+    "manufacturer": "CRONUS",
+    "releaseDate": "2003-04-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2707,
+    "sourceTitle": "快感戦士バスティー",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ007160.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=ridd_0019/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2707.json",
+  "otherShopSnapshot": {
+    "productCode": "145008990",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145008990",
+    "capturedAt": "2026-12-20T04:30:08.227Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外箱難有",
+        "price": 480
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古【箱不備（小）（汚れ等イタミ有り）】",
+        "price": 810
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1580
+      }
+    ],
+    "path": "data/other-shops/145008990.json"
+  }
+}

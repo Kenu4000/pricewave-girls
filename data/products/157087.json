@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 157087,
+    "title": "夜想夢(やそうむ)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145003737",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145003737.jpg",
+    "manufacturer": null,
+    "releaseDate": "2000-06-09",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4988166884190",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145003737001",
+      "発売日": "2000/06/09",
+      "定価": "9,680円",
+      "原画": "真行寺たつや\n東岡忍\nVOSS\n才藤武\n綾坂みつね\nみずきひとし",
+      "シナリオ": "ましらあさみ",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "OS": "S",
+      "__pricewaveRegularSalePrice": "1650",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4988166884190"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1580,
+    "latestRegularSalePrice": 1650,
+    "latestBuyPrice": 900,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:46:58.925Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:46:45.154Z"
+  },
+  "histories": [
+    {
+      "id": 157101,
+      "productId": 157087,
+      "salePrice": 1580,
+      "regularSalePrice": 1650,
+      "buyPrice": 900,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:46:45.154Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495713,
+      "productId": 157087,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1611,
+      "checkedAt": "2026-12-20T03:46:58.000Z"
+    },
+    {
+      "id": 495712,
+      "productId": 157087,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1580,
+      "checkedAt": "2026-12-20T03:46:58.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "夜想夢(やそうむ)",
+    "manufacturer": null,
+    "releaseDate": "2000-06-09",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145003737",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145003737",
+    "capturedAt": "2026-12-20T03:46:45.154Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1580
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1611
+      }
+    ],
+    "path": "data/other-shops/145003737.json"
+  }
+}

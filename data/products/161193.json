@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 161193,
+    "title": "はっちゃけあやよさん4 セクシーオリンピック",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/125000475",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/125000475.jpg",
+    "manufacturer": "HARD(ハード)",
+    "releaseDate": null,
+    "listPrice": 5280,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：125000475001",
+      "メーカー": "HARD(ハード)",
+      "定価": "5,280円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "2130",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1810,
+    "latestRegularSalePrice": 2130,
+    "latestBuyPrice": 900,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:54:16.544Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:54:15.397Z"
+  },
+  "histories": [
+    {
+      "id": 161207,
+      "productId": 161193,
+      "salePrice": 1810,
+      "regularSalePrice": 2130,
+      "buyPrice": 900,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:54:15.397Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498291,
+      "productId": 161193,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1874,
+      "checkedAt": "2026-12-20T04:54:16.000Z"
+    },
+    {
+      "id": 498290,
+      "productId": 161193,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1810,
+      "checkedAt": "2026-12-20T04:54:16.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "はっちゃけあやよさん4 セクシーオリンピック",
+    "manufacturer": "HARD(ハード)",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "125000475",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/125000475",
+    "capturedAt": "2026-12-20T04:54:15.397Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1810
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1874
+      }
+    ],
+    "path": "data/other-shops/125000475.json"
+  }
+}

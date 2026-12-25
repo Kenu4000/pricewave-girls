@@ -1,0 +1,119 @@
+{
+  "product": {
+    "id": 165916,
+    "title": "リバース",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155005374",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155005374.jpg",
+    "manufacturer": null,
+    "releaseDate": null,
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155005374001",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "1660",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1460,
+    "latestRegularSalePrice": 1660,
+    "latestBuyPrice": 750,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:45:58.118Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:45:57.248Z"
+  },
+  "histories": [
+    {
+      "id": 165930,
+      "productId": 165916,
+      "salePrice": 1460,
+      "regularSalePrice": 1660,
+      "buyPrice": 750,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:45:57.248Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499928,
+      "productId": 165916,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1460,
+      "checkedAt": "2026-12-20T05:45:58.000Z"
+    },
+    {
+      "id": 499927,
+      "productId": 165916,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・ジャケット・ケース不備（中）",
+      "price": 1160,
+      "checkedAt": "2026-12-20T05:45:58.000Z"
+    },
+    {
+      "id": 499926,
+      "productId": 165916,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 980,
+      "checkedAt": "2026-12-20T05:45:58.000Z"
+    },
+    {
+      "id": 499925,
+      "productId": 165916,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ランクB",
+      "price": 980,
+      "checkedAt": "2026-12-20T05:45:58.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "リバース",
+    "manufacturer": null,
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155005374",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155005374",
+    "capturedAt": "2026-12-20T05:45:57.248Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB",
+        "price": 980
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・ジャケット・ケース不備（中）",
+        "price": 1160
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1460
+      }
+    ],
+    "path": "data/other-shops/155005374.json"
+  }
+}

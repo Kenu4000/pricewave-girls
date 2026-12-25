@@ -1,0 +1,124 @@
+{
+  "product": {
+    "id": 160727,
+    "title": "姉☆孕みっくす2",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145013844",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145013844.jpg",
+    "manufacturer": "Lilith",
+    "releaseDate": "2005-12-29",
+    "listPrice": 2200,
+    "modelNumber": "LBL-00013",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145013844001",
+      "メーカー": "Lilith",
+      "発売日": "2005/12/29",
+      "定価": "2,200円",
+      "型番": "LBL-00013",
+      "原画": "ズンダレぽん",
+      "シナリオ": "松本竜",
+      "声優": "ダイナマイト亜美\n紫苑みやび\n春日アン",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 650,
+    "latestRegularSalePrice": 650,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:49:10.208Z"
+  },
+  "histories": [
+    {
+      "id": 160741,
+      "productId": 160727,
+      "salePrice": 650,
+      "regularSalePrice": 650,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:49:10.208Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498048,
+      "productId": 160727,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:49:11.000Z"
+    },
+    {
+      "id": 498047,
+      "productId": 160727,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 650,
+      "checkedAt": "2026-12-20T04:49:11.000Z"
+    },
+    {
+      "id": 498046,
+      "productId": 160727,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古(状態：使用感有)/店舗併売",
+      "price": 330,
+      "checkedAt": "2026-12-20T04:49:11.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "姉☆孕みっくす2",
+    "manufacturer": "Lilith",
+    "releaseDate": "2005-12-29",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 7097,
+    "sourceTitle": "姉☆孕みっくす2",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ021154.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=inf_0036/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/7097.json",
+  "otherShopSnapshot": {
+    "productCode": "145013844",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145013844",
+    "capturedAt": "2026-12-20T04:49:10.208Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古(状態：使用感有)/店舗併売",
+        "price": 330
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 650
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145013844.json"
+  }
+}

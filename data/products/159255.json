@@ -1,0 +1,98 @@
+{
+  "product": {
+    "id": 159255,
+    "title": "翡翠の眸 ～ひすいのひとみ～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009628",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009628.jpg",
+    "manufacturer": "AliceNoir（アリスノワール）",
+    "releaseDate": "2003-08-29",
+    "listPrice": 3080,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009628001",
+      "メーカー": "AliceNoir（アリスノワール）",
+      "発売日": "2003/08/29",
+      "定価": "3,080円",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "450",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 430,
+    "latestRegularSalePrice": 450,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:32:40.356Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:32:40.015Z"
+  },
+  "histories": [
+    {
+      "id": 159269,
+      "productId": 159255,
+      "salePrice": 430,
+      "regularSalePrice": 450,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:32:40.015Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496886,
+      "productId": 159255,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:32:40.000Z"
+    },
+    {
+      "id": 496885,
+      "productId": 159255,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 430,
+      "checkedAt": "2026-12-20T04:32:40.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "翡翠の眸 ～ひすいのひとみ～",
+    "manufacturer": "AliceNoir（アリスノワール）",
+    "releaseDate": "2003-08-29",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2949,
+    "sourceTitle": "翡翠の眸",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145009628",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009628",
+    "capturedAt": "2026-12-20T04:32:40.015Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 430
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145009628.json"
+  }
+}

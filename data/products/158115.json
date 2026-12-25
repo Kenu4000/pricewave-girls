@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 158115,
+    "title": "チャットしようよ!!",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145003626",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145003626.jpg",
+    "manufacturer": null,
+    "releaseDate": "2002-06-23",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4522899000054",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145003626001",
+      "発売日": "2002/06/23",
+      "定価": "9,680円",
+      "原画": "大越秀武",
+      "シナリオ": "桜吹雪仁",
+      "音楽": "ミリオンバンブー",
+      "声優": "児玉さとみ\n関和美",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4522899000054"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 580,
+    "latestRegularSalePrice": 580,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:19:36.060Z"
+  },
+  "histories": [
+    {
+      "id": 158129,
+      "productId": 158115,
+      "salePrice": 580,
+      "regularSalePrice": 580,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:19:36.060Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496186,
+      "productId": 158115,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古通常",
+      "price": 580,
+      "checkedAt": "2026-12-20T04:19:44.000Z"
+    },
+    {
+      "id": 496185,
+      "productId": 158115,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 580,
+      "checkedAt": "2026-12-20T04:19:44.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "チャットしようよ!!",
+    "manufacturer": null,
+    "releaseDate": "2002-06-23",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145003626",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145003626",
+    "capturedAt": "2026-12-20T04:19:36.060Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 580
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古通常",
+        "price": 580
+      }
+    ],
+    "path": "data/other-shops/145003626.json"
+  }
+}

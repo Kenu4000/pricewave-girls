@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 163623,
+    "title": "SISTERS -夏の最後の日- Special Disc 「1988年のハムスター」",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145028504",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145028504.jpg",
+    "manufacturer": "Jellyfish(ジェリーフィッシュ)",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "SKR-1531",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145028504001",
+      "メーカー": "Jellyfish(ジェリーフィッシュ)",
+      "型番": "SKR-1531",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1050,
+    "latestRegularSalePrice": 1050,
+    "latestBuyPrice": 400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:20:53.716Z"
+  },
+  "histories": [
+    {
+      "id": 163637,
+      "productId": 163623,
+      "salePrice": 1050,
+      "regularSalePrice": 1050,
+      "buyPrice": 400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:20:53.716Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499085,
+      "productId": 163623,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1050,
+      "checkedAt": "2026-12-20T05:20:54.000Z"
+    },
+    {
+      "id": 499084,
+      "productId": 163623,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:20:54.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "SISTERS -夏の最後の日- Special Disc 「1988年のハムスター」",
+    "manufacturer": "Jellyfish(ジェリーフィッシュ)",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145028504",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145028504",
+    "capturedAt": "2026-12-20T05:20:53.716Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1050
+      }
+    ],
+    "path": "data/other-shops/145028504.json"
+  }
+}

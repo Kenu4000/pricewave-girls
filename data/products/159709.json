@@ -1,0 +1,98 @@
+{
+  "product": {
+    "id": 159709,
+    "title": "空色の風琴(オルガン) デビュー記念プレス",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145010491",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145010491.jpg",
+    "manufacturer": null,
+    "releaseDate": "2004-03-26",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145010491001",
+      "発売日": "2004/03/26",
+      "定価": "9,680円",
+      "原画": "水瀬凛\n植田亮",
+      "シナリオ": "春菜ななこ",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2450,
+    "latestRegularSalePrice": 2450,
+    "latestBuyPrice": 1200,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:37:37.799Z"
+  },
+  "histories": [
+    {
+      "id": 159723,
+      "productId": 159709,
+      "salePrice": 2450,
+      "regularSalePrice": 2450,
+      "buyPrice": 1200,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:37:37.799Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497189,
+      "productId": 159709,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2450,
+      "checkedAt": "2026-12-20T04:37:38.000Z"
+    },
+    {
+      "id": 497188,
+      "productId": 159709,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:37:38.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "空色の風琴(オルガン) デビュー記念プレス",
+    "manufacturer": null,
+    "releaseDate": "2004-03-26",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145010491",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145010491",
+    "capturedAt": "2026-12-20T04:37:37.799Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2450
+      }
+    ],
+    "path": "data/other-shops/145010491.json"
+  }
+}

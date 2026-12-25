@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 164509,
+    "title": "TECH GIAN 第5期定期購読 スペシャル特典CD-ROM",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145039450",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145039450.jpg",
+    "manufacturer": "エンターブレイン",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "TEIKI2008A",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145039450001",
+      "メーカー": "エンターブレイン",
+      "型番": "TEIKI2008A",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 580,
+    "latestRegularSalePrice": 580,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:30:34.435Z"
+  },
+  "histories": [
+    {
+      "id": 164523,
+      "productId": 164509,
+      "salePrice": 580,
+      "regularSalePrice": 580,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:30:34.435Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499371,
+      "productId": 164509,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:30:34.000Z"
+    },
+    {
+      "id": 499370,
+      "productId": 164509,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 580,
+      "checkedAt": "2026-12-20T05:30:34.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "TECH GIAN 第5期定期購読 スペシャル特典CD-ROM",
+    "manufacturer": "エンターブレイン",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145039450",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145039450",
+    "capturedAt": "2026-12-20T05:30:34.435Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 580
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145039450.json"
+  }
+}

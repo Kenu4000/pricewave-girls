@@ -1,0 +1,136 @@
+{
+  "product": {
+    "id": 155184,
+    "title": "ドラゴンナイトII[5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/125000132",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/125000132.jpg",
+    "manufacturer": "エルフ",
+    "releaseDate": "1990-12-01",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4988720890612",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：125000132001",
+      "メーカー": "エルフ",
+      "発売日": "1990/12/01",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "6650",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4988720890612"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 5320,
+    "latestRegularSalePrice": 6650,
+    "latestBuyPrice": 2400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:42:07.680Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:41:58.798Z"
+  },
+  "histories": [
+    {
+      "id": 155198,
+      "productId": 155184,
+      "salePrice": 5320,
+      "regularSalePrice": 6650,
+      "buyPrice": 2400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:41:58.798Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494670,
+      "productId": 155184,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5870,
+      "checkedAt": "2026-12-20T02:42:07.000Z"
+    },
+    {
+      "id": 494669,
+      "productId": 155184,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5320,
+      "checkedAt": "2026-12-20T02:42:07.000Z"
+    },
+    {
+      "id": 494668,
+      "productId": 155184,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 3480,
+      "checkedAt": "2026-12-20T02:42:07.000Z"
+    },
+    {
+      "id": 494667,
+      "productId": 155184,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 3280,
+      "checkedAt": "2026-12-20T02:42:07.000Z"
+    },
+    {
+      "id": 494666,
+      "productId": 155184,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ランクB",
+      "price": 3280,
+      "checkedAt": "2026-12-20T02:42:07.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ドラゴンナイトII[5インチ版]",
+    "manufacturer": "エルフ",
+    "releaseDate": "1990-12-01",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "125000132",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/125000132",
+    "capturedAt": "2026-12-20T02:41:58.798Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB",
+        "price": 3280
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB",
+        "price": 3480
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5320
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5870
+      }
+    ],
+    "path": "data/other-shops/125000132.json"
+  }
+}

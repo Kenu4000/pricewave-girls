@@ -1,0 +1,142 @@
+{
+  "product": {
+    "id": 155708,
+    "title": "痕 -きずあと-[旧パッケージ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145000190",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145000190.jpg",
+    "manufacturer": "Leaf",
+    "releaseDate": "1996-07-26",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4996802960702",
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145000190001",
+      "メーカー": "Leaf",
+      "発売日": "1996/07/26",
+      "定価": "9,680円",
+      "原画": "水無月徹",
+      "シナリオ": "高橋龍也",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4996802960702"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 4780,
+    "latestRegularSalePrice": 4780,
+    "latestBuyPrice": 2100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:11:19.731Z"
+  },
+  "histories": [
+    {
+      "id": 155722,
+      "productId": 155708,
+      "salePrice": 4780,
+      "regularSalePrice": 4780,
+      "buyPrice": 2100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:11:19.731Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495087,
+      "productId": 155708,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4780,
+      "checkedAt": "2026-12-20T03:11:32.000Z"
+    },
+    {
+      "id": 495086,
+      "productId": 155708,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3811,
+      "checkedAt": "2026-12-20T03:11:32.000Z"
+    },
+    {
+      "id": 495085,
+      "productId": 155708,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3611,
+      "checkedAt": "2026-12-20T03:11:32.000Z"
+    },
+    {
+      "id": 495084,
+      "productId": 155708,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3511,
+      "checkedAt": "2026-12-20T03:11:32.000Z"
+    },
+    {
+      "id": 495083,
+      "productId": 155708,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3501,
+      "checkedAt": "2026-12-20T03:11:32.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "痕 -きずあと-[旧パッケージ版]",
+    "manufacturer": "Leaf",
+    "releaseDate": "1996-07-26",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145000190",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145000190",
+    "capturedAt": "2026-12-20T03:11:19.731Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3501
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3511
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3611
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3811
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4780
+      }
+    ],
+    "path": "data/other-shops/145000190.json"
+  }
+}

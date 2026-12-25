@@ -1,0 +1,157 @@
+{
+  "product": {
+    "id": 159767,
+    "title": "Canvas2 ～茜色のパレット～ [初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145011021",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145011021.jpg",
+    "manufacturer": "F＆CFC01",
+    "releaseDate": "2004-04-23",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145011021001",
+      "メーカー": "F＆CFC01",
+      "発売日": "2004/04/23",
+      "定価": "9,680円",
+      "原画": "魚\n七尾奈留\nちこたむ",
+      "声優": "星野涼\n中家菜穂\n澤ゆり\n幡宮かのこ\n木村美佐\n夏野向日葵\n春野かえる",
+      "シナリオ": "定池真実\n宮村優\n田中タクヤ",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "580",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 500,
+    "latestRegularSalePrice": 580,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:38:19.523Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:38:18.071Z"
+  },
+  "histories": [
+    {
+      "id": 159781,
+      "productId": 159767,
+      "salePrice": 500,
+      "regularSalePrice": 580,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:38:18.071Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497235,
+      "productId": 159767,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ケース傷みあり",
+      "price": 3980,
+      "checkedAt": "2026-12-20T04:38:19.000Z"
+    },
+    {
+      "id": 497234,
+      "productId": 159767,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 611,
+      "checkedAt": "2026-12-20T04:38:19.000Z"
+    },
+    {
+      "id": 497233,
+      "productId": 159767,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 500,
+      "checkedAt": "2026-12-20T04:38:19.000Z"
+    },
+    {
+      "id": 497232,
+      "productId": 159767,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外・内箱難有・マニュアル及び設定資料集欠品",
+      "price": 480,
+      "checkedAt": "2026-12-20T04:38:19.000Z"
+    },
+    {
+      "id": 497231,
+      "productId": 159767,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 420,
+      "checkedAt": "2026-12-20T04:38:19.000Z"
+    },
+    {
+      "id": 497230,
+      "productId": 159767,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古通常",
+      "price": 410,
+      "checkedAt": "2026-12-20T04:38:19.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Canvas2 ～茜色のパレット～ [初回版]",
+    "manufacturer": "F＆CFC01",
+    "releaseDate": "2004-04-23",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145011021",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145011021",
+    "capturedAt": "2026-12-20T04:38:18.071Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古通常",
+        "price": 410
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 420
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外・内箱難有・マニュアル及び設定資料集欠品",
+        "price": 480
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 611
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ケース傷みあり",
+        "price": 3980
+      }
+    ],
+    "path": "data/other-shops/145011021.json"
+  }
+}

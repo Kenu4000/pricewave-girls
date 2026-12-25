@@ -1,0 +1,65 @@
+{
+  "product": {
+    "id": 165645,
+    "title": "タニア",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004346",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004346.jpg",
+    "manufacturer": null,
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "155004346",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 2500,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:42:51.200Z"
+  },
+  "histories": [
+    {
+      "id": 165659,
+      "productId": 165645,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 2500,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:42:51.200Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "タニア",
+    "manufacturer": null,
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004346",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004346",
+    "capturedAt": "2026-12-20T05:42:51.200Z",
+    "items": [],
+    "path": "data/other-shops/155004346.json"
+  }
+}

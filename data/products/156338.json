@@ -1,0 +1,157 @@
+{
+  "product": {
+    "id": 156338,
+    "title": "ぴあきゃろTOYBOX",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001616",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001616.jpg",
+    "manufacturer": "カクテル・ソフト",
+    "releaseDate": "1998-10-30",
+    "listPrice": 5280,
+    "modelNumber": null,
+    "janCode": "4988715005250",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145001616001",
+      "メーカー": "カクテル・ソフト",
+      "発売日": "1998/10/30",
+      "定価": "5,280円",
+      "原画": "橋本タカシ\n松本規之\nみつみ美里\n甘露樹\nCHARM",
+      "声優": "児玉さとみ\n夏野蛍\n長崎みなみ\n鳩野比奈\n琴美\n長谷川舞\n吉野茜\n美都いずみ",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveRegularSalePrice": "580",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4988715005250"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 500,
+    "latestRegularSalePrice": 580,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:27:01.804Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:26:46.509Z"
+  },
+  "histories": [
+    {
+      "id": 156352,
+      "productId": 156338,
+      "salePrice": 500,
+      "regularSalePrice": 580,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:26:46.509Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495442,
+      "productId": 156338,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T03:27:01.000Z"
+    },
+    {
+      "id": 495441,
+      "productId": 156338,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 611,
+      "checkedAt": "2026-12-20T03:27:01.000Z"
+    },
+    {
+      "id": 495440,
+      "productId": 156338,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 500,
+      "checkedAt": "2026-12-20T03:27:01.000Z"
+    },
+    {
+      "id": 495439,
+      "productId": 156338,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ゲームディスクのみです。ご注意ください。",
+      "price": 250,
+      "checkedAt": "2026-12-20T03:27:01.000Z"
+    },
+    {
+      "id": 495438,
+      "productId": 156338,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ディスクのみ",
+      "price": 249,
+      "checkedAt": "2026-12-20T03:27:01.000Z"
+    },
+    {
+      "id": 495437,
+      "productId": 156338,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古 ディスクのみ。ジャケット無し。",
+      "price": 200,
+      "checkedAt": "2026-12-20T03:27:01.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ぴあきゃろTOYBOX",
+    "manufacturer": "カクテル・ソフト",
+    "releaseDate": "1998-10-30",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 605,
+    "sourceTitle": "ぴあきゃろ TOYBOX",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145001616",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001616",
+    "capturedAt": "2026-12-20T03:26:46.509Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古 ディスクのみ。ジャケット無し。",
+        "price": 200
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ディスクのみ",
+        "price": 249
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ゲームディスクのみです。ご注意ください。",
+        "price": 250
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 611
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145001616.json"
+  }
+}

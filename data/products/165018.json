@@ -1,0 +1,95 @@
+{
+  "product": {
+    "id": 165018,
+    "title": "PC-9821 チュートリアルCD-ROM",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145068546",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145068546.jpg",
+    "manufacturer": "ＮＥＣ",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145068546001",
+      "メーカー": "ＮＥＣ",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 800,
+    "latestRegularSalePrice": 800,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:36:03.562Z"
+  },
+  "histories": [
+    {
+      "id": 165032,
+      "productId": 165018,
+      "salePrice": 800,
+      "regularSalePrice": 800,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:36:03.562Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499476,
+      "productId": 165018,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 800,
+      "checkedAt": "2026-12-20T05:36:04.000Z"
+    },
+    {
+      "id": 499475,
+      "productId": 165018,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 760,
+      "checkedAt": "2026-12-20T05:36:04.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "PC-9821 チュートリアルCD-ROM",
+    "manufacturer": "ＮＥＣ",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145068546",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145068546",
+    "capturedAt": "2026-12-20T05:36:03.562Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 760
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 800
+      }
+    ],
+    "path": "data/other-shops/145068546.json"
+  }
+}

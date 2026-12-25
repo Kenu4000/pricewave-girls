@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 167227,
+    "title": "美少女CGコレクションvol1",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145002648",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145002648.jpg",
+    "manufacturer": "MAINSTREAM.JAPAN",
+    "releaseDate": null,
+    "listPrice": 5280,
+    "modelNumber": "MSDJ-94051",
+    "janCode": null,
+    "category": "アダルト Windows Windows 3.1",
+    "details": {
+      "管理番号": "中古 ：145002648001",
+      "メーカー": "MAINSTREAM.JAPAN",
+      "定価": "5,280円",
+      "型番": "MSDJ-94051",
+      "カテゴリ": "アダルト Windows Windows 3.1",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 750,
+    "latestRegularSalePrice": 750,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T11:37:14.367Z"
+  },
+  "histories": [
+    {
+      "id": 167241,
+      "productId": 167227,
+      "salePrice": 750,
+      "regularSalePrice": 750,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T11:37:14.367Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 500022,
+      "productId": 167227,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古通常",
+      "price": 980,
+      "checkedAt": "2026-12-20T11:37:14.000Z"
+    },
+    {
+      "id": 500021,
+      "productId": 167227,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 750,
+      "checkedAt": "2026-12-20T11:37:14.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "美少女CGコレクションvol1",
+    "manufacturer": "MAINSTREAM.JAPAN",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145002648",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145002648",
+    "capturedAt": "2026-12-20T11:37:14.367Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 750
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古通常",
+        "price": 980
+      }
+    ],
+    "path": "data/other-shops/145002648.json"
+  }
+}

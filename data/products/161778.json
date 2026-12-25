@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 161778,
+    "title": "PixyGals2",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145002129",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145002129.jpg",
+    "manufacturer": "LIQUID",
+    "releaseDate": null,
+    "listPrice": 4180,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 3.1",
+    "details": {
+      "管理番号": "中古 ：145002129001",
+      "メーカー": "LIQUID",
+      "定価": "4,180円",
+      "カテゴリ": "アダルト Windows Windows 3.1",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 780,
+    "latestRegularSalePrice": 780,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:00:38.745Z"
+  },
+  "histories": [
+    {
+      "id": 161792,
+      "productId": 161778,
+      "salePrice": 780,
+      "regularSalePrice": 780,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:00:38.745Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498536,
+      "productId": 161778,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:00:39.000Z"
+    },
+    {
+      "id": 498535,
+      "productId": 161778,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 780,
+      "checkedAt": "2026-12-20T05:00:39.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "PixyGals2",
+    "manufacturer": "LIQUID",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145002129",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145002129",
+    "capturedAt": "2026-12-20T05:00:38.745Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 780
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145002129.json"
+  }
+}

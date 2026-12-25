@@ -1,0 +1,109 @@
+{
+  "product": {
+    "id": 158339,
+    "title": "しっぽのきもち",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145006531",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145006531.jpg",
+    "manufacturer": "CAGE（ケージ）",
+    "releaseDate": "2002-06-21",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145006531001",
+      "メーカー": "CAGE（ケージ）",
+      "発売日": "2002/06/21",
+      "定価": "9,680円",
+      "原画": "空中幼彩",
+      "シナリオ": "しだれ桜",
+      "声優": "富永理恵\nまきいづみ\n草柳順子\n西田こむぎ\n長崎みなみ\n遠野由佳",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2050,
+    "latestRegularSalePrice": 2050,
+    "latestBuyPrice": 1100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:22:23.249Z"
+  },
+  "histories": [
+    {
+      "id": 158353,
+      "productId": 158339,
+      "salePrice": 2050,
+      "regularSalePrice": 2050,
+      "buyPrice": 1100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:22:23.249Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496359,
+      "productId": 158339,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2050,
+      "checkedAt": "2026-12-20T04:22:24.000Z"
+    },
+    {
+      "id": 496358,
+      "productId": 158339,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1850,
+      "checkedAt": "2026-12-20T04:22:24.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "しっぽのきもち",
+    "manufacturer": "CAGE（ケージ）",
+    "releaseDate": "2002-06-21",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2106,
+    "sourceTitle": "しっぽのきもち",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ002877.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=dcraft_0019/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2106.json",
+  "otherShopSnapshot": {
+    "productCode": "145006531",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145006531",
+    "capturedAt": "2026-12-20T04:22:23.249Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1850
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2050
+      }
+    ],
+    "path": "data/other-shops/145006531.json"
+  }
+}

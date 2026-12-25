@@ -1,0 +1,100 @@
+{
+  "product": {
+    "id": 160353,
+    "title": "幼なじみな彼女",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012673",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012673.jpg",
+    "manufacturer": "E.G.O.",
+    "releaseDate": "2005-03-25",
+    "listPrice": 6380,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012673001",
+      "メーカー": "E.G.O.",
+      "発売日": "2005/03/25",
+      "定価": "6,380円",
+      "原画": "風見春樹",
+      "声優": "櫻レオナ\n田中美智\n佐々木あかり",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "1950",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1900,
+    "latestRegularSalePrice": 1950,
+    "latestBuyPrice": 600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:44:52.212Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:44:51.500Z"
+  },
+  "histories": [
+    {
+      "id": 160367,
+      "productId": 160353,
+      "salePrice": 1900,
+      "regularSalePrice": 1950,
+      "buyPrice": 600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:44:51.500Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497638,
+      "productId": 160353,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1900,
+      "checkedAt": "2026-12-20T04:44:52.000Z"
+    },
+    {
+      "id": 497637,
+      "productId": 160353,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 690,
+      "checkedAt": "2026-12-20T04:44:52.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "幼なじみな彼女",
+    "manufacturer": "E.G.O.",
+    "releaseDate": "2005-03-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012673",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012673",
+    "capturedAt": "2026-12-20T04:44:51.500Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 690
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1900
+      }
+    ],
+    "path": "data/other-shops/145012673.json"
+  }
+}

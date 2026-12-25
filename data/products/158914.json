@@ -1,0 +1,124 @@
+{
+  "product": {
+    "id": 158914,
+    "title": "DOOP ADVANCE",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145008558",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145008558.jpg",
+    "manufacturer": "MBS TRUTH",
+    "releaseDate": "2003-02-28",
+    "listPrice": 9680,
+    "modelNumber": "874-DR51",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145008558001",
+      "メーカー": "MBS TRUTH",
+      "発売日": "2003/02/28",
+      "定価": "9,680円",
+      "型番": "874-DR51",
+      "原画": "望月望\n葉沢武梓",
+      "シナリオ": "猫柳まんぼ",
+      "声優": "矢沢泉\n海原エレナ\n木村あやか\n北都南\n笠原准\n島香麗子",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2700,
+    "latestRegularSalePrice": 2700,
+    "latestBuyPrice": 1800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:28:47.711Z"
+  },
+  "histories": [
+    {
+      "id": 158928,
+      "productId": 158914,
+      "salePrice": 2700,
+      "regularSalePrice": 2700,
+      "buyPrice": 1800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:28:47.711Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496679,
+      "productId": 158914,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ゲームディスク・説明書のみ",
+      "price": 3333,
+      "checkedAt": "2026-12-20T04:28:48.000Z"
+    },
+    {
+      "id": 496678,
+      "productId": 158914,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古発送遅延中 展示品のため外箱を中心に色あせや痛み有り",
+      "price": 2795,
+      "checkedAt": "2026-12-20T04:28:48.000Z"
+    },
+    {
+      "id": 496677,
+      "productId": 158914,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2700,
+      "checkedAt": "2026-12-20T04:28:48.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "DOOP ADVANCE",
+    "manufacturer": "MBS TRUTH",
+    "releaseDate": "2003-02-28",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2611,
+    "sourceTitle": "DOOP ADVANCE",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001715.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=hteac_0005/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2611.json",
+  "otherShopSnapshot": {
+    "productCode": "145008558",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145008558",
+    "capturedAt": "2026-12-20T04:28:47.711Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2700
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古発送遅延中 展示品のため外箱を中心に色あせや痛み有り",
+        "price": 2795
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ゲームディスク・説明書のみ",
+        "price": 3333
+      }
+    ],
+    "path": "data/other-shops/145008558.json"
+  }
+}

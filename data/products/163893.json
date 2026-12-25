@@ -1,0 +1,113 @@
+{
+  "product": {
+    "id": 163893,
+    "title": "真夏の夜の雪物語 MIDSUMMER SNOW NIGHT 真夏の夜のすぺしゃるサンキューディスク!",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145031249",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145031249.jpg",
+    "manufacturer": "EX-ONE",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "SKR-1600",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145031249001",
+      "メーカー": "EX-ONE",
+      "型番": "SKR-1600",
+      "原画": "みけおう",
+      "シナリオ": "深山ユーキ\nサイトウケンジ",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveRegularSalePrice": "350",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 340,
+    "latestRegularSalePrice": 350,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:23:53.409Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:23:52.487Z"
+  },
+  "histories": [
+    {
+      "id": 163907,
+      "productId": 163893,
+      "salePrice": 340,
+      "regularSalePrice": 350,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:23:52.487Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499205,
+      "productId": 163893,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:23:53.000Z"
+    },
+    {
+      "id": 499204,
+      "productId": 163893,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古通常",
+      "price": 390,
+      "checkedAt": "2026-12-20T05:23:53.000Z"
+    },
+    {
+      "id": 499203,
+      "productId": 163893,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 340,
+      "checkedAt": "2026-12-20T05:23:53.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "真夏の夜の雪物語 MIDSUMMER SNOW NIGHT 真夏の夜のすぺしゃるサンキューディスク!",
+    "manufacturer": "EX-ONE",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145031249",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145031249",
+    "capturedAt": "2026-12-20T05:23:52.487Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 340
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古通常",
+        "price": 390
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145031249.json"
+  }
+}

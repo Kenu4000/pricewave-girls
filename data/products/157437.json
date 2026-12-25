@@ -1,0 +1,72 @@
+{
+  "product": {
+    "id": 157437,
+    "title": "あめいろの季節",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/150001482",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/150001482.jpg",
+    "manufacturer": "ジックス",
+    "releaseDate": "2000-06-30",
+    "listPrice": 9680,
+    "modelNumber": "ZYX-00212",
+    "janCode": "4946570012127",
+    "category": "パソコンソフト アダルト Mac",
+    "details": {
+      "管理番号": "150001482",
+      "メーカー": "ジックス",
+      "発売日": "2000/06/30",
+      "定価": "9,680円",
+      "型番": "ZYX-00212",
+      "カテゴリ": "パソコンソフト アダルト Mac",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4946570012127"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 300,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:01:24.380Z"
+  },
+  "histories": [
+    {
+      "id": 157451,
+      "productId": 157437,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 300,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:01:24.380Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "あめいろの季節",
+    "manufacturer": "ジックス",
+    "releaseDate": "2000-06-30",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 28,
+    "sourceTitle": "あめいろの季節",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001308.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=cdb_0245/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/28.json",
+  "otherShopSnapshot": null
+}

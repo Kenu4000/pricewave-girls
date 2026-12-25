@@ -1,0 +1,67 @@
+{
+  "product": {
+    "id": 166172,
+    "title": "秘打",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145003527",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145003527.jpg",
+    "manufacturer": "電脳クラブ",
+    "releaseDate": "2000-05-21",
+    "listPrice": 3278,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "145003527",
+      "メーカー": "電脳クラブ",
+      "発売日": "2000/05/21",
+      "定価": "3,278円",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": null,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:48:45.407Z"
+  },
+  "histories": [
+    {
+      "id": 166186,
+      "productId": 166172,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": null,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:48:45.407Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "秘打",
+    "manufacturer": "電脳クラブ",
+    "releaseDate": "2000-05-21",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145003527",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145003527",
+    "capturedAt": "2026-12-20T05:48:45.407Z",
+    "items": [],
+    "path": "data/other-shops/145003527.json"
+  }
+}

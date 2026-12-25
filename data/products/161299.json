@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 161299,
+    "title": "誘惑の吐息[5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/125001039",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/125001039.jpg",
+    "manufacturer": "メイビーソフト",
+    "releaseDate": null,
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：125001039001",
+      "メーカー": "メイビーソフト",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "1100",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 850,
+    "latestRegularSalePrice": 1100,
+    "latestBuyPrice": 400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:55:22.463Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:55:21.571Z"
+  },
+  "histories": [
+    {
+      "id": 161313,
+      "productId": 161299,
+      "salePrice": 850,
+      "regularSalePrice": 1100,
+      "buyPrice": 400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:55:21.571Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498367,
+      "productId": 161299,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:55:22.000Z"
+    },
+    {
+      "id": 498366,
+      "productId": 161299,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 850,
+      "checkedAt": "2026-12-20T04:55:22.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "誘惑の吐息[5インチ版]",
+    "manufacturer": "メイビーソフト",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "125001039",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/125001039",
+    "capturedAt": "2026-12-20T04:55:21.571Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 850
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/125001039.json"
+  }
+}

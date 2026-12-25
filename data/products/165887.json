@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 165887,
+    "title": "ドラゴンナイト4 スペシャルディスク[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155005202",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155005202.jpg",
+    "manufacturer": "エルフ",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155005202001",
+      "メーカー": "エルフ",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "4830",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3380,
+    "latestRegularSalePrice": 4830,
+    "latestBuyPrice": 1300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:45:37.744Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:45:36.948Z"
+  },
+  "histories": [
+    {
+      "id": 165901,
+      "productId": 165887,
+      "salePrice": 3380,
+      "regularSalePrice": 4830,
+      "buyPrice": 1300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:45:36.948Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499895,
+      "productId": 165887,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4711,
+      "checkedAt": "2026-12-20T05:45:37.000Z"
+    },
+    {
+      "id": 499894,
+      "productId": 165887,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3380,
+      "checkedAt": "2026-12-20T05:45:37.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ドラゴンナイト4 スペシャルディスク[3.5インチ版]",
+    "manufacturer": "エルフ",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155005202",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155005202",
+    "capturedAt": "2026-12-20T05:45:36.948Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3380
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4711
+      }
+    ],
+    "path": "data/other-shops/155005202.json"
+  }
+}

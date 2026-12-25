@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 159812,
+    "title": "双子ノ母性本能 [CD-ROM版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145011244",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145011244.jpg",
+    "manufacturer": "G.J?",
+    "releaseDate": "2004-06-04",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145011244001",
+      "メーカー": "G.J?",
+      "発売日": "2004/06/04",
+      "定価": "9,680円",
+      "原画": "佐野俊英",
+      "声優": "児玉さとみ\nまきいづみ\n堂本あかり",
+      "シナリオ": "マ・タロー",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "1200",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1150,
+    "latestRegularSalePrice": 1200,
+    "latestBuyPrice": 500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:38:49.448Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:38:48.628Z"
+  },
+  "histories": [
+    {
+      "id": 159826,
+      "productId": 159812,
+      "salePrice": 1150,
+      "regularSalePrice": 1200,
+      "buyPrice": 500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:38:48.628Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497276,
+      "productId": 159812,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1500,
+      "checkedAt": "2026-12-20T04:38:49.000Z"
+    },
+    {
+      "id": 497275,
+      "productId": 159812,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1150,
+      "checkedAt": "2026-12-20T04:38:49.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "双子ノ母性本能 [CD-ROM版]",
+    "manufacturer": "G.J?",
+    "releaseDate": "2004-06-04",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145011244",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145011244",
+    "capturedAt": "2026-12-20T04:38:48.628Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1150
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1500
+      }
+    ],
+    "path": "data/other-shops/145011244.json"
+  }
+}

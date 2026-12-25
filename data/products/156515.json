@@ -1,0 +1,71 @@
+{
+  "product": {
+    "id": 156515,
+    "title": "Touch me 恋のおくすり初回版",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145002016",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145002016.jpg",
+    "manufacturer": null,
+    "releaseDate": "1999-03-06",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145002016001",
+      "発売日": "1999/03/06",
+      "定価": "9,680円",
+      "原画": "ZATOU",
+      "声優": "島涼香\n小田真由美\n吉田小百合\n岩本里夏\n米田貴美\n新谷恵",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 650,
+    "latestRegularSalePrice": 650,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:30:20.646Z"
+  },
+  "histories": [
+    {
+      "id": 156529,
+      "productId": 156515,
+      "salePrice": 650,
+      "regularSalePrice": 650,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:30:20.646Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "Touch me 恋のおくすり初回版",
+    "manufacturer": null,
+    "releaseDate": "1999-03-06",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 412,
+    "sourceTitle": "Touch me ～恋のおくすり～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ003798.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=ggs_0156/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/412.json",
+  "otherShopSnapshot": null
+}

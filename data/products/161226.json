@@ -1,0 +1,80 @@
+{
+  "product": {
+    "id": 161226,
+    "title": "ツモっきー[5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/125000690",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/125000690.jpg",
+    "manufacturer": "May-Be SOFT",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：125000690001",
+      "メーカー": "May-Be SOFT",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "3450",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3200,
+    "latestRegularSalePrice": 3450,
+    "latestBuyPrice": 1700,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:54:43.386Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:54:43.064Z"
+  },
+  "histories": [
+    {
+      "id": 161240,
+      "productId": 161226,
+      "salePrice": 3200,
+      "regularSalePrice": 3450,
+      "buyPrice": 1700,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:54:43.064Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498311,
+      "productId": 161226,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 外箱欠品",
+      "price": 1040,
+      "checkedAt": "2026-12-20T04:54:43.000Z"
+    },
+    {
+      "id": 498310,
+      "productId": 161226,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 箱・ジャケット・ケース不備（中）",
+      "price": 1710,
+      "checkedAt": "2026-12-20T04:54:43.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ツモっきー[5インチ版]",
+    "manufacturer": "May-Be SOFT",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": null
+}

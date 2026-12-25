@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 164778,
+    "title": "11月のアルカディア High-Resolution Audio ＆ Live Track",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145052126",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145052126.jpg",
+    "manufacturer": "LevoL",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "LVLDV-001",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145052126001",
+      "メーカー": "LevoL",
+      "型番": "LVLDV-001",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 6900,
+    "latestRegularSalePrice": 6900,
+    "latestBuyPrice": 3000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:33:27.818Z"
+  },
+  "histories": [
+    {
+      "id": 164792,
+      "productId": 164778,
+      "salePrice": 6900,
+      "regularSalePrice": 6900,
+      "buyPrice": 3000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:33:27.818Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499410,
+      "productId": 164778,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6900,
+      "checkedAt": "2026-12-20T05:33:28.000Z"
+    },
+    {
+      "id": 499409,
+      "productId": 164778,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6811,
+      "checkedAt": "2026-12-20T05:33:28.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "11月のアルカディア High-Resolution Audio ＆ Live Track",
+    "manufacturer": "LevoL",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145052126",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145052126",
+    "capturedAt": "2026-12-20T05:33:27.818Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6811
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6900
+      }
+    ],
+    "path": "data/other-shops/145052126.json"
+  }
+}

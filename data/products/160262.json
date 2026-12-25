@@ -1,0 +1,125 @@
+{
+  "product": {
+    "id": 160262,
+    "title": "蝶ノ夢",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012493",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012493.jpg",
+    "manufacturer": "TinkerBell",
+    "releaseDate": "2005-01-21",
+    "listPrice": 9680,
+    "modelNumber": "TB-022",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012493001",
+      "メーカー": "TinkerBell",
+      "発売日": "2005/01/21",
+      "定価": "9,680円",
+      "型番": "TB-022",
+      "原画": "あおじる",
+      "シナリオ": "秋華",
+      "声優": "鳩野比奈\n天天\n中瀬ひな\n鈴森ちさと",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "1400",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1350,
+    "latestRegularSalePrice": 1400,
+    "latestBuyPrice": 600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:43:50.273Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:43:49.320Z"
+  },
+  "histories": [
+    {
+      "id": 160276,
+      "productId": 160262,
+      "salePrice": 1350,
+      "regularSalePrice": 1400,
+      "buyPrice": 600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:43:49.320Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497555,
+      "productId": 160262,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1400,
+      "checkedAt": "2026-12-20T04:43:50.000Z"
+    },
+    {
+      "id": 497554,
+      "productId": 160262,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1350,
+      "checkedAt": "2026-12-20T04:43:50.000Z"
+    },
+    {
+      "id": 497553,
+      "productId": 160262,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1311,
+      "checkedAt": "2026-12-20T04:43:50.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "蝶ノ夢",
+    "manufacturer": "TinkerBell",
+    "releaseDate": "2005-01-21",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 4506,
+    "sourceTitle": "蝶ノ夢 ～遊郭絵草紙～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ01004143.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=cyber_0007/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/4506.json",
+  "otherShopSnapshot": {
+    "productCode": "145012493",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012493",
+    "capturedAt": "2026-12-20T04:43:49.320Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1311
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1350
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1400
+      }
+    ],
+    "path": "data/other-shops/145012493.json"
+  }
+}

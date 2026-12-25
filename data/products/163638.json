@@ -1,0 +1,110 @@
+{
+  "product": {
+    "id": 163638,
+    "title": "Cyc Fan!Disk vol.2 神愛[体験版ほか]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145028635",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145028635.jpg",
+    "manufacturer": "Cyc",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "CYC-D05",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145028635001",
+      "メーカー": "Cyc",
+      "型番": "CYC-D05",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3400,
+    "latestRegularSalePrice": 3400,
+    "latestBuyPrice": 1300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:21:03.369Z"
+  },
+  "histories": [
+    {
+      "id": 163652,
+      "productId": 163638,
+      "salePrice": 3400,
+      "regularSalePrice": 3400,
+      "buyPrice": 1300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:21:03.369Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499093,
+      "productId": 163638,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3411,
+      "checkedAt": "2026-12-20T05:21:04.000Z"
+    },
+    {
+      "id": 499092,
+      "productId": 163638,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3400,
+      "checkedAt": "2026-12-20T05:21:04.000Z"
+    },
+    {
+      "id": 499091,
+      "productId": 163638,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古【10日以内に発送可】（併売品等理由で品切れの場合あり）",
+      "price": 3300,
+      "checkedAt": "2026-12-20T05:21:04.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Cyc Fan!Disk vol.2 神愛[体験版ほか]",
+    "manufacturer": "Cyc",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145028635",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145028635",
+    "capturedAt": "2026-12-20T05:21:03.369Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古【10日以内に発送可】（併売品等理由で品切れの場合あり）",
+        "price": 3300
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3400
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3411
+      }
+    ],
+    "path": "data/other-shops/145028635.json"
+  }
+}

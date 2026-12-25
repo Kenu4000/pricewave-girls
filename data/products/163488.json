@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 163488,
+    "title": "感謝と挑戦の銀盤 サーカス10周年記念謝恩ROM",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145025620",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145025620.jpg",
+    "manufacturer": "サーカス",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "CIRCUS-0254",
+    "janCode": null,
+    "category": "アダルト Windows Windows 7",
+    "details": {
+      "管理番号": "中古 ：145025620001",
+      "メーカー": "サーカス",
+      "型番": "CIRCUS-0254",
+      "カテゴリ": "アダルト Windows Windows 7",
+      "__pricewaveRegularSalePrice": "300",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 270,
+    "latestRegularSalePrice": 300,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:19:15.603Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:19:14.935Z"
+  },
+  "histories": [
+    {
+      "id": 163502,
+      "productId": 163488,
+      "salePrice": 270,
+      "regularSalePrice": 300,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:19:14.935Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499065,
+      "productId": 163488,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:19:15.000Z"
+    },
+    {
+      "id": 499064,
+      "productId": 163488,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 270,
+      "checkedAt": "2026-12-20T05:19:15.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "感謝と挑戦の銀盤 サーカス10周年記念謝恩ROM",
+    "manufacturer": "サーカス",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145025620",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145025620",
+    "capturedAt": "2026-12-20T05:19:14.935Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 270
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145025620.json"
+  }
+}

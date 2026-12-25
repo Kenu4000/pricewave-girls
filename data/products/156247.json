@@ -1,0 +1,78 @@
+{
+  "product": {
+    "id": 156247,
+    "title": "魔薬",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001247",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001247.jpg",
+    "manufacturer": null,
+    "releaseDate": "1998-06-26",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4933032001027",
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "145001247",
+      "発売日": "1998/06/26",
+      "定価": "9,680円",
+      "シナリオ": "紫楼巧",
+      "声優": "南菜実\n鮎川ひなた\n佐々木あかり\n菊池いほり\n櫻レオナ\n伊香まのん\n杏露花梨\nなかのくみん\nももこ",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4933032001027"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": null,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:24:31.296Z"
+  },
+  "histories": [
+    {
+      "id": 156261,
+      "productId": 156247,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": null,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:24:31.296Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "魔薬",
+    "manufacturer": null,
+    "releaseDate": "1998-06-26",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 735,
+    "sourceTitle": "魔薬",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001246.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=vsat_0016/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/735.json",
+  "otherShopSnapshot": {
+    "productCode": "145001247",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001247",
+    "capturedAt": "2026-12-20T03:24:31.296Z",
+    "items": [],
+    "path": "data/other-shops/145001247.json"
+  }
+}

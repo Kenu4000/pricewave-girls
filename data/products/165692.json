@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 165692,
+    "title": "ハーフムーンにかわるまで[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004457",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004457.jpg",
+    "manufacturer": "カクテルソフト",
+    "releaseDate": null,
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004457001",
+      "メーカー": "カクテルソフト",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "1880",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1500,
+    "latestRegularSalePrice": 1880,
+    "latestBuyPrice": 800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:43:24.552Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:43:23.597Z"
+  },
+  "histories": [
+    {
+      "id": 165706,
+      "productId": 165692,
+      "salePrice": 1500,
+      "regularSalePrice": 1880,
+      "buyPrice": 800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:43:23.597Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499704,
+      "productId": 165692,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1880,
+      "checkedAt": "2026-12-20T05:43:24.000Z"
+    },
+    {
+      "id": 499703,
+      "productId": 165692,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1500,
+      "checkedAt": "2026-12-20T05:43:24.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ハーフムーンにかわるまで[3.5インチ版]",
+    "manufacturer": "カクテルソフト",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004457",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004457",
+    "capturedAt": "2026-12-20T05:43:23.597Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1880
+      }
+    ],
+    "path": "data/other-shops/155004457.json"
+  }
+}

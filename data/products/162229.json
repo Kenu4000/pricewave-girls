@@ -1,0 +1,140 @@
+{
+  "product": {
+    "id": 162229,
+    "title": "illusion [幻影] ～イリュージョン～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145010819",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145010819.jpg",
+    "manufacturer": "CMZ",
+    "releaseDate": null,
+    "listPrice": 6380,
+    "modelNumber": "CMZ-017",
+    "janCode": null,
+    "category": "アダルト Windows Windows 7",
+    "details": {
+      "管理番号": "中古 ：145010819001",
+      "メーカー": "CMZ",
+      "定価": "6,380円",
+      "型番": "CMZ-017",
+      "作者": "新井田孝",
+      "カテゴリ": "アダルト Windows Windows 7",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 10500,
+    "latestRegularSalePrice": 10500,
+    "latestBuyPrice": 2200,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:05:34.320Z"
+  },
+  "histories": [
+    {
+      "id": 162243,
+      "productId": 162229,
+      "salePrice": 10500,
+      "regularSalePrice": 10500,
+      "buyPrice": 2200,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:05:34.320Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498660,
+      "productId": 162229,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 12011,
+      "checkedAt": "2026-12-20T05:05:35.000Z"
+    },
+    {
+      "id": 498659,
+      "productId": 162229,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 10500,
+      "checkedAt": "2026-12-20T05:05:35.000Z"
+    },
+    {
+      "id": 498658,
+      "productId": 162229,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 10411,
+      "checkedAt": "2026-12-20T05:05:35.000Z"
+    },
+    {
+      "id": 498657,
+      "productId": 162229,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 9501,
+      "checkedAt": "2026-12-20T05:05:35.000Z"
+    },
+    {
+      "id": 498656,
+      "productId": 162229,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 9220,
+      "checkedAt": "2026-12-20T05:05:35.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "illusion [幻影] ～イリュージョン～",
+    "manufacturer": "CMZ",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145010819",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145010819",
+    "capturedAt": "2026-12-20T05:05:34.320Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 9220
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 9501
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 10411
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 10500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 12011
+      }
+    ],
+    "path": "data/other-shops/145010819.json"
+  }
+}

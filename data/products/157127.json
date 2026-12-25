@@ -1,0 +1,79 @@
+{
+  "product": {
+    "id": 157127,
+    "title": "ピュアメール",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145003836",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145003836.jpg",
+    "manufacturer": null,
+    "releaseDate": "2000-08-25",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4527872000014",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "145003836",
+      "発売日": "2000/08/25",
+      "定価": "9,680円",
+      "原画": "西E田",
+      "シナリオ": "GON\n屑美たけゆき\nマロ☆ガッツ\nメイザーズぬまきち",
+      "声優": "森本れおな\nダイナマイト亜美\n小嶋千明\n春日アン\n齋藤よし子\n寧々\n岩泉まい",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4527872000014"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": null,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:49:18.511Z"
+  },
+  "histories": [
+    {
+      "id": 157141,
+      "productId": 157127,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": null,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:49:18.511Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "ピュアメール",
+    "manufacturer": null,
+    "releaseDate": "2000-08-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 625,
+    "sourceTitle": "ピュアメール",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001453.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=hobe_0052/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/625.json",
+  "otherShopSnapshot": {
+    "productCode": "145003836",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145003836",
+    "capturedAt": "2026-12-20T03:49:18.511Z",
+    "items": [],
+    "path": "data/other-shops/145003836.json"
+  }
+}

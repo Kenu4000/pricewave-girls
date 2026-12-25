@@ -1,0 +1,152 @@
+{
+  "product": {
+    "id": 157503,
+    "title": "私立大成学園物語",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004466",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004466.jpg",
+    "manufacturer": "SWALLOWTAIL",
+    "releaseDate": "2001-03-02",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4941463000779",
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145004466001",
+      "メーカー": "SWALLOWTAIL",
+      "発売日": "2001/03/02",
+      "定価": "9,680円",
+      "原画": "高嶋上総",
+      "シナリオ": "雅桃子",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "7180",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4941463000779"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 6800,
+    "latestRegularSalePrice": 7180,
+    "latestBuyPrice": 4400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:03:02.856Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:02:50.882Z"
+  },
+  "histories": [
+    {
+      "id": 157517,
+      "productId": 157503,
+      "salePrice": 6800,
+      "regularSalePrice": 7180,
+      "buyPrice": 4400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:02:50.882Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495876,
+      "productId": 157503,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 7111,
+      "checkedAt": "2026-12-20T04:03:02.000Z"
+    },
+    {
+      "id": 495875,
+      "productId": 157503,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6800,
+      "checkedAt": "2026-12-20T04:03:02.000Z"
+    },
+    {
+      "id": 495874,
+      "productId": 157503,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外箱難有・マニュアル難有",
+      "price": 6480,
+      "checkedAt": "2026-12-20T04:03:02.000Z"
+    },
+    {
+      "id": 495873,
+      "productId": 157503,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 5000,
+      "checkedAt": "2026-12-20T04:03:02.000Z"
+    },
+    {
+      "id": 495872,
+      "productId": 157503,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 4611,
+      "checkedAt": "2026-12-20T04:03:02.000Z"
+    },
+    {
+      "id": 495871,
+      "productId": 157503,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ランクB",
+      "price": 5000,
+      "checkedAt": "2026-12-20T04:03:02.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "私立大成学園物語",
+    "manufacturer": "SWALLOWTAIL",
+    "releaseDate": "2001-03-02",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1375,
+    "sourceTitle": "私立大成学園物語",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145004466",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004466",
+    "capturedAt": "2026-12-20T04:02:50.882Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB",
+        "price": 4611
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB",
+        "price": 5000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外箱難有・マニュアル難有",
+        "price": 6480
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6800
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 7111
+      }
+    ],
+    "path": "data/other-shops/145004466.json"
+  }
+}

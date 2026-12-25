@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 163338,
+    "title": "みみをすませば [おまけつき体験版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145024139",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145024139.jpg",
+    "manufacturer": "しゃくなげ",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "SHA-005TRY",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145024139001",
+      "メーカー": "しゃくなげ",
+      "型番": "SHA-005TRY",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveRegularSalePrice": "300",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 290,
+    "latestRegularSalePrice": 300,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:17:39.171Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:17:38.479Z"
+  },
+  "histories": [
+    {
+      "id": 163352,
+      "productId": 163338,
+      "salePrice": 290,
+      "regularSalePrice": 300,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:17:38.479Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499031,
+      "productId": 163338,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 290,
+      "checkedAt": "2026-12-20T05:17:39.000Z"
+    },
+    {
+      "id": 499030,
+      "productId": 163338,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古 使用感あり",
+      "price": 230,
+      "checkedAt": "2026-12-20T05:17:39.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "みみをすませば [おまけつき体験版]",
+    "manufacturer": "しゃくなげ",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145024139",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145024139",
+    "capturedAt": "2026-12-20T05:17:38.479Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古 使用感あり",
+        "price": 230
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 290
+      }
+    ],
+    "path": "data/other-shops/145024139.json"
+  }
+}

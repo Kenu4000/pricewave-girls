@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 163594,
+    "title": "ライアーソフトスチームパンクボーカルCD「ricordo」特典ROM",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145027864",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145027864.jpg",
+    "manufacturer": "ライアーソフト",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "BP-032",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145027864001",
+      "メーカー": "ライアーソフト",
+      "型番": "BP-032",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 650,
+    "latestRegularSalePrice": 650,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:20:33.992Z"
+  },
+  "histories": [
+    {
+      "id": 163608,
+      "productId": 163594,
+      "salePrice": 650,
+      "regularSalePrice": 650,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:20:33.992Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499081,
+      "productId": 163594,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:20:35.000Z"
+    },
+    {
+      "id": 499080,
+      "productId": 163594,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 650,
+      "checkedAt": "2026-12-20T05:20:35.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ライアーソフトスチームパンクボーカルCD「ricordo」特典ROM",
+    "manufacturer": "ライアーソフト",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145027864",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145027864",
+    "capturedAt": "2026-12-20T05:20:33.992Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 650
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145027864.json"
+  }
+}

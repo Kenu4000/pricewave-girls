@@ -1,0 +1,125 @@
+{
+  "product": {
+    "id": 163819,
+    "title": "With You Soundtracks",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145030090",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145030090.jpg",
+    "manufacturer": "カクテルソフト",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "FANDC-098",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145030090001",
+      "メーカー": "カクテルソフト",
+      "型番": "FANDC-098",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveRegularSalePrice": "350",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 340,
+    "latestRegularSalePrice": 350,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:23:04.512Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:23:03.791Z"
+  },
+  "histories": [
+    {
+      "id": 163833,
+      "productId": 163819,
+      "salePrice": 340,
+      "regularSalePrice": 350,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:23:03.791Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499189,
+      "productId": 163819,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:23:04.000Z"
+    },
+    {
+      "id": 499188,
+      "productId": 163819,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム・ディスクのみ",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:23:04.000Z"
+    },
+    {
+      "id": 499187,
+      "productId": 163819,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古 ディスクのみ。ジャケット無し。",
+      "price": 400,
+      "checkedAt": "2026-12-20T05:23:04.000Z"
+    },
+    {
+      "id": 499186,
+      "productId": 163819,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 340,
+      "checkedAt": "2026-12-20T05:23:04.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "With You Soundtracks",
+    "manufacturer": "カクテルソフト",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145030090",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145030090",
+    "capturedAt": "2026-12-20T05:23:03.791Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 340
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古 ディスクのみ。ジャケット無し。",
+        "price": 400
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム・ディスクのみ",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145030090.json"
+  }
+}

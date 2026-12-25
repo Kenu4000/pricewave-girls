@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 158629,
+    "title": "神無ノ鳥",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145008066",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145008066.jpg",
+    "manufacturer": "すたじおみりす",
+    "releaseDate": "2002-11-29",
+    "listPrice": 9680,
+    "modelNumber": "MRS-0013",
+    "janCode": null,
+    "category": "アダルト Windows Windows 10",
+    "details": {
+      "管理番号": "中古 ：145008066001",
+      "メーカー": "すたじおみりす",
+      "発売日": "2002/11/29",
+      "定価": "9,680円",
+      "型番": "MRS-0013",
+      "声優": "森川智之\n鈴村健一\n緑川光\n遊佐浩二\n平川大輔\n山口勝平",
+      "原画": "唯月一",
+      "シナリオ": "長野和泉",
+      "カテゴリ": "アダルト Windows Windows 10",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 31000,
+    "latestRegularSalePrice": 31000,
+    "latestBuyPrice": 20000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:25:38.711Z"
+  },
+  "histories": [
+    {
+      "id": 158643,
+      "productId": 158629,
+      "salePrice": 31000,
+      "regularSalePrice": 31000,
+      "buyPrice": 20000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:25:38.711Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496536,
+      "productId": 158629,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外・内箱難有",
+      "price": 36800,
+      "checkedAt": "2026-12-20T04:25:39.000Z"
+    },
+    {
+      "id": 496535,
+      "productId": 158629,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 31000,
+      "checkedAt": "2026-12-20T04:25:39.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "神無ノ鳥",
+    "manufacturer": "すたじおみりす",
+    "releaseDate": "2002-11-29",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145008066",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145008066",
+    "capturedAt": "2026-12-20T04:25:38.711Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 31000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外・内箱難有",
+        "price": 36800
+      }
+    ],
+    "path": "data/other-shops/145008066.json"
+  }
+}

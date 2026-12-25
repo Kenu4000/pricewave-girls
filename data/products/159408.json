@@ -1,0 +1,137 @@
+{
+  "product": {
+    "id": 159408,
+    "title": "大番長 ～Big Bang Age～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145010045",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145010045.jpg",
+    "manufacturer": "ALICESOFT",
+    "releaseDate": "2003-12-19",
+    "listPrice": 9350,
+    "modelNumber": "ALS-0053",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145010045001",
+      "メーカー": "ALICESOFT",
+      "発売日": "2003/12/19",
+      "定価": "9,350円",
+      "型番": "ALS-0053",
+      "原画": "MIN-NARAKEN\nむつみまさと\nおにぎりくん\n織音\nK\n黒田晶見\nえびちり\nよーいちろーW\n福西雅彦\nドラ之介モグ太\nはぎやまさかげ\n佐伯たかし",
+      "シナリオ": "はちまん\nイマーム\nHIRO",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 700,
+    "latestRegularSalePrice": 700,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:34:22.409Z"
+  },
+  "histories": [
+    {
+      "id": 159422,
+      "productId": 159408,
+      "salePrice": 700,
+      "regularSalePrice": 700,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:34:22.409Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497020,
+      "productId": 159408,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古品です。多少の事はご容赦下さい",
+      "price": 1200,
+      "checkedAt": "2026-12-20T04:34:23.000Z"
+    },
+    {
+      "id": 497019,
+      "productId": 159408,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:34:23.000Z"
+    },
+    {
+      "id": 497018,
+      "productId": 159408,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（ゲームディスクのみ）",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:34:23.000Z"
+    },
+    {
+      "id": 497017,
+      "productId": 159408,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 700,
+      "checkedAt": "2026-12-20T04:34:23.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "大番長 ～Big Bang Age～",
+    "manufacturer": "ALICESOFT",
+    "releaseDate": "2003-12-19",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3178,
+    "sourceTitle": "大番長 Big Bang Age",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ005893.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=alice_0014/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/3178.json",
+  "otherShopSnapshot": {
+    "productCode": "145010045",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145010045",
+    "capturedAt": "2026-12-20T04:34:22.409Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 700
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（ゲームディスクのみ）",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古品です。多少の事はご容赦下さい",
+        "price": 1200
+      }
+    ],
+    "path": "data/other-shops/145010045.json"
+  }
+}

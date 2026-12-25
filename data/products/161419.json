@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 161419,
+    "title": "デリンジャー",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/126000114",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/126000114.jpg",
+    "manufacturer": "JUST",
+    "releaseDate": null,
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-8801",
+    "details": {
+      "管理番号": "中古 ：126000114001",
+      "メーカー": "JUST",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-8801",
+      "__pricewaveRegularSalePrice": "18500",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 17700,
+    "latestRegularSalePrice": 18500,
+    "latestBuyPrice": 9400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:56:41.761Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:56:40.755Z"
+  },
+  "histories": [
+    {
+      "id": 161433,
+      "productId": 161419,
+      "salePrice": 17700,
+      "regularSalePrice": 18500,
+      "buyPrice": 9400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:56:40.755Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498399,
+      "productId": 161419,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 18500,
+      "checkedAt": "2026-12-20T04:56:41.000Z"
+    },
+    {
+      "id": 498398,
+      "productId": 161419,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 17700,
+      "checkedAt": "2026-12-20T04:56:41.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "デリンジャー",
+    "manufacturer": "JUST",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "126000114",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/126000114",
+    "capturedAt": "2026-12-20T04:56:40.755Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 17700
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 18500
+      }
+    ],
+    "path": "data/other-shops/126000114.json"
+  }
+}

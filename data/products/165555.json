@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 165555,
+    "title": "麻雀美少女伝 リップル[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004056",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004056.jpg",
+    "manufacturer": "フォーサイト",
+    "releaseDate": null,
+    "listPrice": 9020,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004056001",
+      "メーカー": "フォーサイト",
+      "定価": "9,020円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "4600",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3910,
+    "latestRegularSalePrice": 4600,
+    "latestBuyPrice": 2200,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:41:50.543Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:41:49.880Z"
+  },
+  "histories": [
+    {
+      "id": 165569,
+      "productId": 165555,
+      "salePrice": 3910,
+      "regularSalePrice": 4600,
+      "buyPrice": 2200,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:41:49.880Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499536,
+      "productId": 165555,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3910,
+      "checkedAt": "2026-12-20T05:41:50.000Z"
+    },
+    {
+      "id": 499535,
+      "productId": 165555,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3440,
+      "checkedAt": "2026-12-20T05:41:50.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "麻雀美少女伝 リップル[3.5インチ版]",
+    "manufacturer": "フォーサイト",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004056",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004056",
+    "capturedAt": "2026-12-20T05:41:49.880Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3440
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3910
+      }
+    ],
+    "path": "data/other-shops/155004056.json"
+  }
+}

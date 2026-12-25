@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 159931,
+    "title": "めいめいめい !",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145011767",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145011767.jpg",
+    "manufacturer": "LaLa",
+    "releaseDate": "2004-09-17",
+    "listPrice": 9680,
+    "modelNumber": "LALA-0002",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145011767001",
+      "メーカー": "LaLa",
+      "発売日": "2004/09/17",
+      "定価": "9,680円",
+      "型番": "LALA-0002",
+      "原画": "みすと",
+      "シナリオ": "加納京太",
+      "声優": "西郷朋美\n榎津まお\n楠鈴音\n萌木唯",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1550,
+    "latestRegularSalePrice": 1550,
+    "latestBuyPrice": 600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:40:10.027Z"
+  },
+  "histories": [
+    {
+      "id": 159945,
+      "productId": 159931,
+      "salePrice": 1550,
+      "regularSalePrice": 1550,
+      "buyPrice": 600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:40:10.027Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497372,
+      "productId": 159931,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1550,
+      "checkedAt": "2026-12-20T04:40:10.000Z"
+    },
+    {
+      "id": 497371,
+      "productId": 159931,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1470,
+      "checkedAt": "2026-12-20T04:40:10.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "めいめいめい !",
+    "manufacturer": "LaLa",
+    "releaseDate": "2004-09-17",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3931,
+    "sourceTitle": "めいめいめい!",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145011767",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145011767",
+    "capturedAt": "2026-12-20T04:40:10.027Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1470
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1550
+      }
+    ],
+    "path": "data/other-shops/145011767.json"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "product": {
+    "id": 169923,
+    "title": "S.A.4",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/152005251",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/152005251.jpg",
+    "manufacturer": "エクスト",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "SER-3",
+    "janCode": null,
+    "category": "パソコンソフト アダルト DOS/V(PC/AT)",
+    "details": {
+      "管理番号": "152005251",
+      "メーカー": "エクスト",
+      "型番": "SER-3",
+      "カテゴリ": "パソコンソフト アダルト DOS/V(PC/AT)",
+      "OS": "/V(PC/AT) よくあるご質問 中古商品のコンディション表記について ▼ コンディションをお知らせする必要のある中古商品については、「ランクＢ」や「不備」などの表記を行っています。 上記のようなコンディション表記が無い中古商品は、本来の使用目的を十分に果たせるものとなります。 ※詳しい基準は「中古販売基準について」をご確認ください。 商品価格以外にお支払いいただく料金について ▼ ご注文合計金額や配送地域に応じて「送料」および「通信販売手数料」が発生いたします。 また、代金引換をご利用時には手数料550円が発生いたします。 送料 1,000円未満 440円 1,500円未満 385円 1,500円以上 送料無料 ※北海道、沖縄、離島、その他一部地域につきましては追加送料がかかる場合がございます。 ※送料無料の場合も通信販売手数料をいただく場合がございます。 通信販売手数料 ■本州・四国・九州 お買上金額 5,000円未満...240円 お買上金額 5,000円以上...無料 ■北海道・沖縄 お買上金額 5,000円未満...570円 お買上金額 5,000円以上10,000円未満...285円 お買上金額 10,000円以上...無料 ※ 離島、その他一部地域につきましては追加料金がかかる場合がございます。 ※マケプレの出品商品は対象外です。 ※詳細は「お支払いについて」を参照してください。 document.getElementById(\"bluesky-share-btn\").addEventListener(\"click\", function(event) { event.preventDefault(); var title = document.title; var url = window.location.href; var shareUrl = `https://bsky.app/intent/compose?text=${encodeURIComponent(title)}%0A${encodeURIComponent(url)}`; var screenWidth = window.screen.width; var screenHeight = window.screen.height; var popupWidth = 800; var popupHeight = 600; var left = (screenWidth - popupWidth) / 2; var top = (screenHeight - popupHeight) / 2; window.open(shareUrl, \"_blank\", `width=${popupWidth},height=${popupHeight},left=${left},top=${top}`); });",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 3500,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T12:08:07.859Z"
+  },
+  "histories": [
+    {
+      "id": 169937,
+      "productId": 169923,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 3500,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T12:08:07.859Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "S.A.4",
+    "manufacturer": "エクスト",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": null
+}

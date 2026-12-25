@@ -1,0 +1,123 @@
+{
+  "product": {
+    "id": 158656,
+    "title": "MISSION OF MURDER [初回限定版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145008099",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145008099.jpg",
+    "manufacturer": "ミンク",
+    "releaseDate": "2002-12-13",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145008099001",
+      "メーカー": "ミンク",
+      "発売日": "2002/12/13",
+      "定価": "9,680円",
+      "原画": "夢恋落",
+      "シナリオ": "メリケン",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "1250",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1180,
+    "latestRegularSalePrice": 1250,
+    "latestBuyPrice": 500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:26:00.897Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:25:59.669Z"
+  },
+  "histories": [
+    {
+      "id": 158670,
+      "productId": 158656,
+      "salePrice": 1180,
+      "regularSalePrice": 1250,
+      "buyPrice": 500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:25:59.669Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496562,
+      "productId": 158656,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1211,
+      "checkedAt": "2026-12-20T04:26:00.000Z"
+    },
+    {
+      "id": 496561,
+      "productId": 158656,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古 ディスクのみ。ジャケット無し。",
+      "price": 1200,
+      "checkedAt": "2026-12-20T04:26:00.000Z"
+    },
+    {
+      "id": 496560,
+      "productId": 158656,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1180,
+      "checkedAt": "2026-12-20T04:26:00.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "MISSION OF MURDER [初回限定版]",
+    "manufacturer": "ミンク",
+    "releaseDate": "2002-12-13",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2460,
+    "sourceTitle": "MISSION OF MURDER",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ002923.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=ggs_0151/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2460.json",
+  "otherShopSnapshot": {
+    "productCode": "145008099",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145008099",
+    "capturedAt": "2026-12-20T04:25:59.669Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1180
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古 ディスクのみ。ジャケット無し。",
+        "price": 1200
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1211
+      }
+    ],
+    "path": "data/other-shops/145008099.json"
+  }
+}

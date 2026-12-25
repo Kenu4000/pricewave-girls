@@ -1,0 +1,120 @@
+{
+  "product": {
+    "id": 165934,
+    "title": "魔竜学園 狙われた肢体[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155005469",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155005469.jpg",
+    "manufacturer": "Peach Soft",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155005469001",
+      "メーカー": "Peach Soft",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "19900",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 16900,
+    "latestRegularSalePrice": 19900,
+    "latestBuyPrice": 10000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:46:08.289Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:46:07.135Z"
+  },
+  "histories": [
+    {
+      "id": 165948,
+      "productId": 165934,
+      "salePrice": 16900,
+      "regularSalePrice": 19900,
+      "buyPrice": 10000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:46:07.135Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499944,
+      "productId": 165934,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 16900,
+      "checkedAt": "2026-12-20T05:46:08.000Z"
+    },
+    {
+      "id": 499943,
+      "productId": 165934,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 12570,
+      "checkedAt": "2026-12-20T05:46:08.000Z"
+    },
+    {
+      "id": 499942,
+      "productId": 165934,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古動作不良品(カビ)",
+      "price": 5000,
+      "checkedAt": "2026-12-20T05:46:08.000Z"
+    },
+    {
+      "id": 499941,
+      "productId": 165934,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 動作不良品(カビ)",
+      "price": 5000,
+      "checkedAt": "2026-12-20T05:46:08.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "魔竜学園 狙われた肢体[3.5インチ版]",
+    "manufacturer": "Peach Soft",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155005469",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155005469",
+    "capturedAt": "2026-12-20T05:46:07.135Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古動作不良品(カビ)",
+        "price": 5000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 12570
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 16900
+      }
+    ],
+    "path": "data/other-shops/155005469.json"
+  }
+}

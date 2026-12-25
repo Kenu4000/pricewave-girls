@@ -1,0 +1,98 @@
+{
+  "product": {
+    "id": 155338,
+    "title": "同級生",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/124000076",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/124000076.jpg",
+    "manufacturer": "エルフ",
+    "releaseDate": "1993-02-10",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4988720891121",
+    "category": "パソコンソフト アダルト X68000",
+    "details": {
+      "管理番号": "中古 ：124000076001",
+      "メーカー": "エルフ",
+      "発売日": "1993/02/10",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト X68000",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4988720891121"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3650,
+    "latestRegularSalePrice": 3650,
+    "latestBuyPrice": 1300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:45:36.721Z"
+  },
+  "histories": [
+    {
+      "id": 155352,
+      "productId": 155338,
+      "salePrice": 3650,
+      "regularSalePrice": 3650,
+      "buyPrice": 1300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:45:36.721Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494775,
+      "productId": 155338,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/状態:動作未確認 ※返品不可",
+      "price": 8500,
+      "checkedAt": "2026-12-20T02:45:51.000Z"
+    },
+    {
+      "id": 494774,
+      "productId": 155338,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3650,
+      "checkedAt": "2026-12-20T02:45:51.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "同級生",
+    "manufacturer": "エルフ",
+    "releaseDate": "1993-02-10",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "124000076",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/124000076",
+    "capturedAt": "2026-12-20T02:45:36.721Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3650
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/状態:動作未確認 ※返品不可",
+        "price": 8500
+      }
+    ],
+    "path": "data/other-shops/124000076.json"
+  }
+}

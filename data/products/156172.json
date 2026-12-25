@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 156172,
+    "title": "Girl Doll Toy コレクション [初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145000862",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145000862.jpg",
+    "manufacturer": "ウラン",
+    "releaseDate": "1998-03-05",
+    "listPrice": 6380,
+    "modelNumber": null,
+    "janCode": "4531676000101",
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145000862001",
+      "メーカー": "ウラン",
+      "発売日": "1998/03/05",
+      "定価": "6,380円",
+      "原画": "浅野ヒロ",
+      "声優": "近藤真昼\n福島菜七子\n岩居由希子(岩井由希子)\n岡本麻弥\n内川藍維\n森沢芙美",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveRegularSalePrice": "500",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4531676000101"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 450,
+    "latestRegularSalePrice": 500,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:22:50.659Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:22:38.839Z"
+  },
+  "histories": [
+    {
+      "id": 156186,
+      "productId": 156172,
+      "salePrice": 450,
+      "regularSalePrice": 500,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:22:38.839Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495333,
+      "productId": 156172,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ゲームディスク・説明書のみ",
+      "price": 1000,
+      "checkedAt": "2026-12-20T03:22:50.000Z"
+    },
+    {
+      "id": 495332,
+      "productId": 156172,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 450,
+      "checkedAt": "2026-12-20T03:22:50.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Girl Doll Toy コレクション [初回版]",
+    "manufacturer": "ウラン",
+    "releaseDate": "1998-03-05",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145000862",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145000862",
+    "capturedAt": "2026-12-20T03:22:38.839Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 450
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ゲームディスク・説明書のみ",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145000862.json"
+  }
+}

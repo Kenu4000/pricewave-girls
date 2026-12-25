@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 164073,
+    "title": "シーディッシュ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145032932",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145032932.jpg",
+    "manufacturer": "シネマサプライ",
+    "releaseDate": null,
+    "listPrice": 4180,
+    "modelNumber": "CSROM-0025",
+    "janCode": null,
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145032932001",
+      "メーカー": "シネマサプライ",
+      "定価": "4,180円",
+      "型番": "CSROM-0025",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 4000,
+    "latestRegularSalePrice": 4000,
+    "latestBuyPrice": 1800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:25:50.702Z"
+  },
+  "histories": [
+    {
+      "id": 164087,
+      "productId": 164073,
+      "salePrice": 4000,
+      "regularSalePrice": 4000,
+      "buyPrice": 1800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:25:50.702Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499256,
+      "productId": 164073,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4000,
+      "checkedAt": "2026-12-20T05:25:51.000Z"
+    },
+    {
+      "id": 499255,
+      "productId": 164073,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古【箱不備（小）（汚れ等イタミ有り）】",
+      "price": 2650,
+      "checkedAt": "2026-12-20T05:25:51.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "シーディッシュ",
+    "manufacturer": "シネマサプライ",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145032932",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145032932",
+    "capturedAt": "2026-12-20T05:25:50.702Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古【箱不備（小）（汚れ等イタミ有り）】",
+        "price": 2650
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4000
+      }
+    ],
+    "path": "data/other-shops/145032932.json"
+  }
+}

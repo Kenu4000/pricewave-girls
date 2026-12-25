@@ -1,0 +1,98 @@
+{
+  "product": {
+    "id": 156099,
+    "title": "週間フロムH",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145006076",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145006076.jpg",
+    "manufacturer": "JAST",
+    "releaseDate": "1997-09-17",
+    "listPrice": 9412,
+    "modelNumber": null,
+    "janCode": "4982260003686",
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145006076001",
+      "メーカー": "JAST",
+      "発売日": "1997/09/17",
+      "定価": "9,412円",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4982260003686"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2350,
+    "latestRegularSalePrice": 2350,
+    "latestBuyPrice": 1100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:20:48.967Z"
+  },
+  "histories": [
+    {
+      "id": 156113,
+      "productId": 156099,
+      "salePrice": 2350,
+      "regularSalePrice": 2350,
+      "buyPrice": 1100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:20:48.967Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495306,
+      "productId": 156099,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2350,
+      "checkedAt": "2026-12-20T03:21:03.000Z"
+    },
+    {
+      "id": 495305,
+      "productId": 156099,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2311,
+      "checkedAt": "2026-12-20T03:21:03.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "週間フロムH",
+    "manufacturer": "JAST",
+    "releaseDate": "1997-09-17",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145006076",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145006076",
+    "capturedAt": "2026-12-20T03:20:48.967Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2311
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2350
+      }
+    ],
+    "path": "data/other-shops/145006076.json"
+  }
+}

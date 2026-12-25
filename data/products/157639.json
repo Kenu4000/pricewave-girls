@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 157639,
+    "title": "D’z The 4P",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004829",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004829.jpg",
+    "manufacturer": null,
+    "releaseDate": "2001-06-08",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4984328664785",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145004829001",
+      "発売日": "2001/06/08",
+      "定価": "9,680円",
+      "原画/シナリオ": "THE SEIJI",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "原画": "/",
+      "シナリオ": "THE SEIJI",
+      "__pricewaveRegularSalePrice": "580",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4984328664785"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 550,
+    "latestRegularSalePrice": 580,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:06:15.597Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:06:03.635Z"
+  },
+  "histories": [
+    {
+      "id": 157653,
+      "productId": 157639,
+      "salePrice": 550,
+      "regularSalePrice": 580,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:06:03.635Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495984,
+      "productId": 157639,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:06:15.000Z"
+    },
+    {
+      "id": 495983,
+      "productId": 157639,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 550,
+      "checkedAt": "2026-12-20T04:06:15.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "D’z The 4P",
+    "manufacturer": null,
+    "releaseDate": "2001-06-08",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145004829",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004829",
+    "capturedAt": "2026-12-20T04:06:03.635Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 550
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145004829.json"
+  }
+}

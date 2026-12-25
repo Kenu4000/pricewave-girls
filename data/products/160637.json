@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 160637,
+    "title": "VAMPANERA～絶望の地下牢～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145013598",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145013598.jpg",
+    "manufacturer": "ディストーション Distortion",
+    "releaseDate": "2005-12-16",
+    "listPrice": 7480,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145013598001",
+      "メーカー": "ディストーション Distortion",
+      "発売日": "2005/12/16",
+      "定価": "7,480円",
+      "原画": "ぽいんたぁ",
+      "シナリオ": "只野鼎",
+      "声優": "中澤アユム\n芹園みや\n風音",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "550",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 500,
+    "latestRegularSalePrice": 550,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:48:08.491Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:48:07.925Z"
+  },
+  "histories": [
+    {
+      "id": 160651,
+      "productId": 160637,
+      "salePrice": 500,
+      "regularSalePrice": 550,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:48:07.925Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497939,
+      "productId": 160637,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 500,
+      "checkedAt": "2026-12-20T04:48:08.000Z"
+    },
+    {
+      "id": 497938,
+      "productId": 160637,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 411,
+      "checkedAt": "2026-12-20T04:48:08.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "VAMPANERA～絶望の地下牢～",
+    "manufacturer": "ディストーション Distortion",
+    "releaseDate": "2005-12-16",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145013598",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145013598",
+    "capturedAt": "2026-12-20T04:48:07.925Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 411
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 500
+      }
+    ],
+    "path": "data/other-shops/145013598.json"
+  }
+}

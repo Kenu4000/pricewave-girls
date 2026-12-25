@@ -1,0 +1,99 @@
+{
+  "product": {
+    "id": 157176,
+    "title": "M’s If it is true...",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145003985",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145003985.jpg",
+    "manufacturer": "幻ウェア",
+    "releaseDate": "2000-09-01",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4988658009209",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145003985001",
+      "メーカー": "幻ウェア",
+      "発売日": "2000/09/01",
+      "定価": "8,580円",
+      "原画": "早川ナオミ",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4988658009209"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1780,
+    "latestRegularSalePrice": 1780,
+    "latestBuyPrice": 800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:50:23.484Z"
+  },
+  "histories": [
+    {
+      "id": 157190,
+      "productId": 157176,
+      "salePrice": 1780,
+      "regularSalePrice": 1780,
+      "buyPrice": 800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:50:23.484Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495762,
+      "productId": 157176,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古【箱不備（小）（汚れ等イタミ有り）】",
+      "price": 2600,
+      "checkedAt": "2026-12-20T03:50:37.000Z"
+    },
+    {
+      "id": 495761,
+      "productId": 157176,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1780,
+      "checkedAt": "2026-12-20T03:50:37.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "M’s If it is true...",
+    "manufacturer": "幻ウェア",
+    "releaseDate": "2000-09-01",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1746,
+    "sourceTitle": "M’s ～If it is true...～",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145003985",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145003985",
+    "capturedAt": "2026-12-20T03:50:23.484Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1780
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古【箱不備（小）（汚れ等イタミ有り）】",
+        "price": 2600
+      }
+    ],
+    "path": "data/other-shops/145003985.json"
+  }
+}

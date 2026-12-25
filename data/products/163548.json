@@ -1,0 +1,126 @@
+{
+  "product": {
+    "id": 163548,
+    "title": "穢翼のユースティア[体験版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145027044",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145027044.jpg",
+    "manufacturer": "オーガスト",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "AUG-8012",
+    "janCode": null,
+    "category": "アダルト Windows Windows 7",
+    "details": {
+      "管理番号": "中古 ：145027044001",
+      "メーカー": "オーガスト",
+      "型番": "AUG-8012",
+      "原画": "べっかんこう",
+      "シナリオ": "榊原拓",
+      "カテゴリ": "アダルト Windows Windows 7",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 450,
+    "latestRegularSalePrice": 450,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:19:52.474Z"
+  },
+  "histories": [
+    {
+      "id": 163562,
+      "productId": 163548,
+      "salePrice": 450,
+      "regularSalePrice": 450,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:19:52.474Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499073,
+      "productId": 163548,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:19:53.000Z"
+    },
+    {
+      "id": 499072,
+      "productId": 163548,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 450,
+      "checkedAt": "2026-12-20T05:19:53.000Z"
+    },
+    {
+      "id": 499071,
+      "productId": 163548,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 340,
+      "checkedAt": "2026-12-20T05:19:53.000Z"
+    },
+    {
+      "id": 499070,
+      "productId": 163548,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 299,
+      "checkedAt": "2026-12-20T05:19:53.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "穢翼のユースティア[体験版]",
+    "manufacturer": "オーガスト",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145027044",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145027044",
+    "capturedAt": "2026-12-20T05:19:52.474Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 299
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 340
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 450
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145027044.json"
+  }
+}

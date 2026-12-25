@@ -1,0 +1,98 @@
+{
+  "product": {
+    "id": 167782,
+    "title": "エロイデーVOL.5",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145021162",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145021162.jpg",
+    "manufacturer": "オフサイド",
+    "releaseDate": null,
+    "listPrice": 3190,
+    "modelNumber": "OS-020",
+    "janCode": null,
+    "category": "アダルト Windows Windows 7",
+    "details": {
+      "管理番号": "中古 ：145021162001",
+      "メーカー": "オフサイド",
+      "定価": "3,190円",
+      "型番": "OS-020",
+      "カテゴリ": "アダルト Windows Windows 7",
+      "OS": "-020",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 260,
+    "latestRegularSalePrice": 260,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T11:43:02.504Z"
+  },
+  "histories": [
+    {
+      "id": 167796,
+      "productId": 167782,
+      "salePrice": 260,
+      "regularSalePrice": 260,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T11:43:02.504Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 500034,
+      "productId": 167782,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 260,
+      "checkedAt": "2026-12-20T11:43:03.000Z"
+    },
+    {
+      "id": 500033,
+      "productId": 167782,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古通常",
+      "price": 250,
+      "checkedAt": "2026-12-20T11:43:03.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "エロイデーVOL.5",
+    "manufacturer": "オフサイド",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145021162",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145021162",
+    "capturedAt": "2026-12-20T11:43:02.504Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古通常",
+        "price": 250
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 260
+      }
+    ],
+    "path": "data/other-shops/145021162.json"
+  }
+}

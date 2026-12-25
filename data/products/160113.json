@@ -1,0 +1,100 @@
+{
+  "product": {
+    "id": 160113,
+    "title": "ひとがたルイン",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012429",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012429.jpg",
+    "manufacturer": "Studio e・go!",
+    "releaseDate": "2004-12-24",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012429001",
+      "メーカー": "Studio e・go!",
+      "発売日": "2004/12/24",
+      "定価": "9,680円",
+      "原画": "山本和枝",
+      "シナリオ": "寺岡健治",
+      "声優": "みすみ\n野神奈々\n金田めい\n風音\n細田なな\n雅(声優)\n萌木唯\n相模真\n柴田蕗\n睦月申\nしゃぶ太郎\n森藍子\n一一\n鉄滝次",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1680,
+    "latestRegularSalePrice": 1680,
+    "latestBuyPrice": 700,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:42:12.224Z"
+  },
+  "histories": [
+    {
+      "id": 160127,
+      "productId": 160113,
+      "salePrice": 1680,
+      "regularSalePrice": 1680,
+      "buyPrice": 700,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:42:12.224Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497526,
+      "productId": 160113,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1680,
+      "checkedAt": "2026-12-20T04:42:13.000Z"
+    },
+    {
+      "id": 497525,
+      "productId": 160113,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:42:13.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ひとがたルイン",
+    "manufacturer": "Studio e・go!",
+    "releaseDate": "2004-12-24",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 4409,
+    "sourceTitle": "ひとがたルイン",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012429",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012429",
+    "capturedAt": "2026-12-20T04:42:12.224Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1680
+      }
+    ],
+    "path": "data/other-shops/145012429.json"
+  }
+}

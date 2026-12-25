@@ -1,0 +1,155 @@
+{
+  "product": {
+    "id": 158583,
+    "title": "俺の下であがけ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145007345",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145007345.jpg",
+    "manufacturer": "Alice Blue",
+    "releaseDate": "2002-11-29",
+    "listPrice": 8580,
+    "modelNumber": "ALB-005",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145007345001",
+      "メーカー": "Alice Blue",
+      "発売日": "2002/11/29",
+      "定価": "8,580円",
+      "型番": "ALB-005",
+      "声優": "飛田展男\n緑川光\n森川智之\n石川英郎\n阪口大助",
+      "原画": "スズケン",
+      "シナリオ": "陣内",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveCondition": "説明書欠け",
+      "__pricewaveConditionRank": "B",
+      "__pricewaveTimeSale": "false",
+      "__pricewaveCrawlSourceUrl": "https://www.suruga-ya.jp/product/detail/145007345?branch_number=0016"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 13000,
+    "latestRegularSalePrice": 13000,
+    "latestBuyPrice": 7400,
+    "stockStatus": "in_stock",
+    "condition": "説明書欠け",
+    "conditionRank": "B",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:25:09.169Z"
+  },
+  "histories": [
+    {
+      "id": 158597,
+      "productId": 158583,
+      "salePrice": 13000,
+      "regularSalePrice": 13000,
+      "buyPrice": 7400,
+      "stockStatus": "in_stock",
+      "condition": "説明書欠け",
+      "conditionRank": "B",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:25:09.169Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496510,
+      "productId": 158583,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 26111,
+      "checkedAt": "2026-12-20T04:25:09.000Z"
+    },
+    {
+      "id": 496509,
+      "productId": 158583,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 26100,
+      "checkedAt": "2026-12-20T04:25:09.000Z"
+    },
+    {
+      "id": 496508,
+      "productId": 158583,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 18901,
+      "checkedAt": "2026-12-20T04:25:09.000Z"
+    },
+    {
+      "id": 496507,
+      "productId": 158583,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古説明書欠け",
+      "price": 13000,
+      "checkedAt": "2026-12-20T04:25:09.000Z"
+    },
+    {
+      "id": 496506,
+      "productId": 158583,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱、説明書状態難",
+      "price": 9280,
+      "checkedAt": "2026-12-20T04:25:09.000Z"
+    },
+    {
+      "id": 496505,
+      "productId": 158583,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 箱、説明書状態難",
+      "price": 9280,
+      "checkedAt": "2026-12-20T04:25:09.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "俺の下であがけ",
+    "manufacturer": "Alice Blue",
+    "releaseDate": "2002-11-29",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2395,
+    "sourceTitle": "俺の下であがけ",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145007345",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145007345",
+    "capturedAt": "2026-12-20T04:25:09.169Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱、説明書状態難",
+        "price": 9280
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古説明書欠け",
+        "price": 13000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 18901
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 26100
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 26111
+      }
+    ],
+    "path": "data/other-shops/145007345.json"
+  }
+}

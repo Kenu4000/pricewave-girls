@@ -1,0 +1,134 @@
+{
+  "product": {
+    "id": 161163,
+    "title": "きゃんきゃんバニー[5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/125000363",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/125000363.jpg",
+    "manufacturer": "カクテル・ソフト",
+    "releaseDate": null,
+    "listPrice": 6380,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：125000363001",
+      "メーカー": "カクテル・ソフト",
+      "定価": "6,380円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "7400",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 7100,
+    "latestRegularSalePrice": 7400,
+    "latestBuyPrice": 3500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:53:55.790Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:53:54.451Z"
+  },
+  "histories": [
+    {
+      "id": 161177,
+      "productId": 161163,
+      "salePrice": 7100,
+      "regularSalePrice": 7400,
+      "buyPrice": 3500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:53:54.451Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498262,
+      "productId": 161163,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 8000,
+      "checkedAt": "2026-12-20T04:53:55.000Z"
+    },
+    {
+      "id": 498261,
+      "productId": 161163,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 7180,
+      "checkedAt": "2026-12-20T04:53:55.000Z"
+    },
+    {
+      "id": 498260,
+      "productId": 161163,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 7100,
+      "checkedAt": "2026-12-20T04:53:55.000Z"
+    },
+    {
+      "id": 498259,
+      "productId": 161163,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古外箱欠品",
+      "price": 3570,
+      "checkedAt": "2026-12-20T04:53:55.000Z"
+    },
+    {
+      "id": 498258,
+      "productId": 161163,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 外箱欠品",
+      "price": 3570,
+      "checkedAt": "2026-12-20T04:53:55.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "きゃんきゃんバニー[5インチ版]",
+    "manufacturer": "カクテル・ソフト",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "125000363",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/125000363",
+    "capturedAt": "2026-12-20T04:53:54.451Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古外箱欠品",
+        "price": 3570
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 7100
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 7180
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 8000
+      }
+    ],
+    "path": "data/other-shops/125000363.json"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "product": {
+    "id": 156609,
+    "title": "ママトト ～a record of war～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145002387",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145002387.jpg",
+    "manufacturer": "ALICESOFT",
+    "releaseDate": "1999-07-01",
+    "listPrice": 9350,
+    "modelNumber": "ALS-0035",
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145002387001",
+      "メーカー": "ALICESOFT",
+      "発売日": "1999/07/01",
+      "定価": "9,350円",
+      "型番": "ALS-0035",
+      "原画": "えびちり\nMIN-NARAKEN\n織音",
+      "シナリオ": "とり\nふみゃ",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 4880,
+    "latestRegularSalePrice": 4880,
+    "latestBuyPrice": 2700,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:31:39.229Z"
+  },
+  "histories": [
+    {
+      "id": 156623,
+      "productId": 156609,
+      "salePrice": 4880,
+      "regularSalePrice": 4880,
+      "buyPrice": 2700,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:31:39.229Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495569,
+      "productId": 156609,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4880,
+      "checkedAt": "2026-12-20T03:31:43.000Z"
+    },
+    {
+      "id": 495568,
+      "productId": 156609,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4611,
+      "checkedAt": "2026-12-20T03:31:43.000Z"
+    },
+    {
+      "id": 495567,
+      "productId": 156609,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3811,
+      "checkedAt": "2026-12-20T03:31:43.000Z"
+    },
+    {
+      "id": 495566,
+      "productId": 156609,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3411,
+      "checkedAt": "2026-12-20T03:31:43.000Z"
+    },
+    {
+      "id": 495565,
+      "productId": 156609,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古汚れ等イタミ有り（併売品等理由で品切れの場合あり）",
+      "price": 1561,
+      "checkedAt": "2026-12-20T03:31:43.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ママトト ～a record of war～",
+    "manufacturer": "ALICESOFT",
+    "releaseDate": "1999-07-01",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 731,
+    "sourceTitle": "ママトト ～a record of war～",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145002387",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145002387",
+    "capturedAt": "2026-12-20T03:31:39.229Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古汚れ等イタミ有り（併売品等理由で品切れの場合あり）",
+        "price": 1561
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3411
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3811
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4611
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4880
+      }
+    ],
+    "path": "data/other-shops/145002387.json"
+  }
+}

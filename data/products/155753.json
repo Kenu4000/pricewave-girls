@@ -1,0 +1,67 @@
+{
+  "product": {
+    "id": 155753,
+    "title": "みっくすキャンディ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145000900",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145000900.jpg",
+    "manufacturer": null,
+    "releaseDate": "1996-04-05",
+    "listPrice": 4180,
+    "modelNumber": null,
+    "janCode": "4988715004710",
+    "category": "アダルト Windows Windows 3.1",
+    "details": {
+      "管理番号": "145000900",
+      "発売日": "1996/04/05",
+      "定価": "4,180円",
+      "カテゴリ": "アダルト Windows Windows 3.1",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4988715004710"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 300,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:12:24.403Z"
+  },
+  "histories": [
+    {
+      "id": 155767,
+      "productId": 155753,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 300,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:12:24.403Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "みっくすキャンディ",
+    "manufacturer": null,
+    "releaseDate": "1996-04-05",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145000900",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145000900",
+    "capturedAt": "2026-12-20T03:12:24.403Z",
+    "items": [],
+    "path": "data/other-shops/145000900.json"
+  }
+}

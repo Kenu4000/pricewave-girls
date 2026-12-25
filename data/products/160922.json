@@ -1,0 +1,67 @@
+{
+  "product": {
+    "id": 160922,
+    "title": "ピンクソックス5",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/123000026",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/123000026.jpg",
+    "manufacturer": "ウェンディマガジン",
+    "releaseDate": null,
+    "listPrice": 3960,
+    "modelNumber": "WDM-109",
+    "janCode": null,
+    "category": "パソコンソフト アダルト MSX",
+    "details": {
+      "管理番号": "123000026",
+      "メーカー": "ウェンディマガジン",
+      "定価": "3,960円",
+      "型番": "WDM-109",
+      "カテゴリ": "パソコンソフト アダルト MSX",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 1100,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:51:13.962Z"
+  },
+  "histories": [
+    {
+      "id": 160936,
+      "productId": 160922,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 1100,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:51:13.962Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "ピンクソックス5",
+    "manufacturer": "ウェンディマガジン",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 15803,
+    "sourceTitle": "ピンクソックス5",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "123000026",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/123000026",
+    "capturedAt": "2026-12-20T04:51:13.962Z",
+    "items": [],
+    "path": "data/other-shops/123000026.json"
+  }
+}

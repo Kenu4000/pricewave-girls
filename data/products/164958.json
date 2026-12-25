@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 164958,
+    "title": "天結いキャッスルマイスター パーフェクトガイドブック 購入特典アペンドディスク",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145065305",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145065305.jpg",
+    "manufacturer": "角川書店",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 10",
+    "details": {
+      "管理番号": "中古 ：145065305001",
+      "メーカー": "角川書店",
+      "カテゴリ": "アダルト Windows Windows 10",
+      "__pricewaveRegularSalePrice": "10500",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 9980,
+    "latestRegularSalePrice": 10500,
+    "latestBuyPrice": 6100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:35:24.796Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:35:23.777Z"
+  },
+  "histories": [
+    {
+      "id": 164972,
+      "productId": 164958,
+      "salePrice": 9980,
+      "regularSalePrice": 10500,
+      "buyPrice": 6100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:35:23.777Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499461,
+      "productId": 164958,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム・ディスクのみ",
+      "price": 28000,
+      "checkedAt": "2026-12-20T05:35:24.000Z"
+    },
+    {
+      "id": 499460,
+      "productId": 164958,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 9980,
+      "checkedAt": "2026-12-20T05:35:24.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "天結いキャッスルマイスター パーフェクトガイドブック 購入特典アペンドディスク",
+    "manufacturer": "角川書店",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145065305",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145065305",
+    "capturedAt": "2026-12-20T05:35:23.777Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 9980
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム・ディスクのみ",
+        "price": 28000
+      }
+    ],
+    "path": "data/other-shops/145065305.json"
+  }
+}

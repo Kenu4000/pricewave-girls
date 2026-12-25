@@ -1,0 +1,128 @@
+{
+  "product": {
+    "id": 160719,
+    "title": "Dear My Friend Complete version [通常版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145013814",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145013814.jpg",
+    "manufacturer": "light",
+    "releaseDate": "2005-12-16",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145013814001",
+      "メーカー": "light",
+      "発売日": "2005/12/16",
+      "定価": "9,680円",
+      "原画": "くすくす",
+      "シナリオ": "正田崇\nNYAON",
+      "声優": "ルネッサンス山田\nかわしまりの\n九条信乃\n西田こむぎ\n一色ヒカル\n金田まひる\n高岡政人\n桜川未央\n緒田マリ",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 500,
+    "latestRegularSalePrice": 500,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:49:09.139Z"
+  },
+  "histories": [
+    {
+      "id": 160733,
+      "productId": 160719,
+      "salePrice": 500,
+      "regularSalePrice": 500,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:49:09.139Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498038,
+      "productId": 160719,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/通常",
+      "price": 1580,
+      "checkedAt": "2026-12-20T04:49:09.000Z"
+    },
+    {
+      "id": 498037,
+      "productId": 160719,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:49:09.000Z"
+    },
+    {
+      "id": 498036,
+      "productId": 160719,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 511,
+      "checkedAt": "2026-12-20T04:49:09.000Z"
+    },
+    {
+      "id": 498035,
+      "productId": 160719,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 500,
+      "checkedAt": "2026-12-20T04:49:09.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Dear My Friend Complete version [通常版]",
+    "manufacturer": "light",
+    "releaseDate": "2005-12-16",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145013814",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145013814",
+    "capturedAt": "2026-12-20T04:49:09.139Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 511
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/通常",
+        "price": 1580
+      }
+    ],
+    "path": "data/other-shops/145013814.json"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 163624,
+    "title": "Cyc Fan!Disk vol.1 闇の声[体験版ほか]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145028276",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145028276.jpg",
+    "manufacturer": "Black Cyc",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "CYC-D03",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145028276001",
+      "メーカー": "Black Cyc",
+      "型番": "CYC-D03",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2050,
+    "latestRegularSalePrice": 2050,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:20:53.721Z"
+  },
+  "histories": [
+    {
+      "id": 163638,
+      "productId": 163624,
+      "salePrice": 2050,
+      "regularSalePrice": 2050,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:20:53.721Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499087,
+      "productId": 163624,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2050,
+      "checkedAt": "2026-12-20T05:20:54.000Z"
+    },
+    {
+      "id": 499086,
+      "productId": 163624,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2011,
+      "checkedAt": "2026-12-20T05:20:54.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Cyc Fan!Disk vol.1 闇の声[体験版ほか]",
+    "manufacturer": "Black Cyc",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145028276",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145028276",
+    "capturedAt": "2026-12-20T05:20:53.721Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2050
+      }
+    ],
+    "path": "data/other-shops/145028276.json"
+  }
+}

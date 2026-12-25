@@ -1,0 +1,128 @@
+{
+  "product": {
+    "id": 160638,
+    "title": "Tick!Tack!-Standard Edition-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145013609",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145013609.jpg",
+    "manufacturer": "Navel",
+    "releaseDate": "2005-10-21",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145013609001",
+      "メーカー": "Navel",
+      "発売日": "2005/10/21",
+      "定価": "8,580円",
+      "原画": "鈴平ひろ",
+      "シナリオ": "あごバリア",
+      "声優": "香取那須巳\n青山ゆかり\n三村祥子\n松永雪希\nほうでん亭ガツ\n赤白杏奈\nほうでん亭ノドガシラ\n小池竹蔵",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 950,
+    "latestRegularSalePrice": 950,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:48:07.944Z"
+  },
+  "histories": [
+    {
+      "id": 160652,
+      "productId": 160638,
+      "salePrice": 950,
+      "regularSalePrice": 950,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:48:07.944Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497943,
+      "productId": 160638,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古発送遅延中 展示品のため外箱を中心に色あせや痛み有り",
+      "price": 1014,
+      "checkedAt": "2026-12-20T04:48:08.000Z"
+    },
+    {
+      "id": 497942,
+      "productId": 160638,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:48:08.000Z"
+    },
+    {
+      "id": 497941,
+      "productId": 160638,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 950,
+      "checkedAt": "2026-12-20T04:48:08.000Z"
+    },
+    {
+      "id": 497940,
+      "productId": 160638,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 890,
+      "checkedAt": "2026-12-20T04:48:08.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Tick!Tack!-Standard Edition-",
+    "manufacturer": "Navel",
+    "releaseDate": "2005-10-21",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145013609",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145013609",
+    "capturedAt": "2026-12-20T04:48:07.944Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 890
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 950
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古発送遅延中 展示品のため外箱を中心に色あせや痛み有り",
+        "price": 1014
+      }
+    ],
+    "path": "data/other-shops/145013609.json"
+  }
+}

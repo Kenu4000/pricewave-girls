@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 160724,
+    "title": "MEMORIES～記憶のすべてを…～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145013839",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145013839.jpg",
+    "manufacturer": "スクアドラ・ディ",
+    "releaseDate": "2005-12-22",
+    "listPrice": 2200,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145013839001",
+      "メーカー": "スクアドラ・ディ",
+      "発売日": "2005/12/22",
+      "定価": "2,200円",
+      "原画": "ちゃ☆ぺる",
+      "原画/シナリオ": "あるなーじゅ",
+      "声優": "唯川みき\n篁瑞帆\n桜井薔子",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "シナリオ": "あるなーじゅ",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 750,
+    "latestRegularSalePrice": 750,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:49:10.118Z"
+  },
+  "histories": [
+    {
+      "id": 160738,
+      "productId": 160724,
+      "salePrice": 750,
+      "regularSalePrice": 750,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:49:10.118Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498040,
+      "productId": 160724,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1200,
+      "checkedAt": "2026-12-20T04:49:11.000Z"
+    },
+    {
+      "id": 498039,
+      "productId": 160724,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 750,
+      "checkedAt": "2026-12-20T04:49:11.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "MEMORIES～記憶のすべてを…～",
+    "manufacturer": "スクアドラ・ディ",
+    "releaseDate": "2005-12-22",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145013839",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145013839",
+    "capturedAt": "2026-12-20T04:49:10.118Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 750
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1200
+      }
+    ],
+    "path": "data/other-shops/145013839.json"
+  }
+}

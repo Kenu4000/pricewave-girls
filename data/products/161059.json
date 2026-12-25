@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 161059,
+    "title": "クィンティアロード2[5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/125000012",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/125000012.jpg",
+    "manufacturer": "グレイト",
+    "releaseDate": null,
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：125000012001",
+      "メーカー": "グレイト",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "4680",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3970,
+    "latestRegularSalePrice": 4680,
+    "latestBuyPrice": 2300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:52:44.656Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:52:43.962Z"
+  },
+  "histories": [
+    {
+      "id": 161073,
+      "productId": 161059,
+      "salePrice": 3970,
+      "regularSalePrice": 4680,
+      "buyPrice": 2300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:52:43.962Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498189,
+      "productId": 161059,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4580,
+      "checkedAt": "2026-12-20T04:52:44.000Z"
+    },
+    {
+      "id": 498188,
+      "productId": 161059,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3970,
+      "checkedAt": "2026-12-20T04:52:44.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "クィンティアロード2[5インチ版]",
+    "manufacturer": "グレイト",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "125000012",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/125000012",
+    "capturedAt": "2026-12-20T04:52:43.962Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3970
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4580
+      }
+    ],
+    "path": "data/other-shops/125000012.json"
+  }
+}

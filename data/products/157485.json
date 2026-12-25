@@ -1,0 +1,73 @@
+{
+  "product": {
+    "id": 157485,
+    "title": "雪のにおいと風のいろ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004442",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004442.jpg",
+    "manufacturer": null,
+    "releaseDate": "2001-01-26",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4527120132030",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145004442001",
+      "発売日": "2001/01/26",
+      "定価": "9,680円",
+      "原画": "佐野俊英",
+      "シナリオ": "如月まお",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveRegularSalePrice": "300",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4527120132030"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 290,
+    "latestRegularSalePrice": 300,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:02:37.696Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:02:28.329Z"
+  },
+  "histories": [
+    {
+      "id": 157499,
+      "productId": 157485,
+      "salePrice": 290,
+      "regularSalePrice": 300,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:02:28.329Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "雪のにおいと風のいろ",
+    "manufacturer": null,
+    "releaseDate": "2001-01-26",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 915,
+    "sourceTitle": "雪のにおいと風のいろ",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001742.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=hteac_0006/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/915.json",
+  "otherShopSnapshot": null
+}

@@ -1,0 +1,128 @@
+{
+  "product": {
+    "id": 157308,
+    "title": "麻雀幻想曲II -2001 EDITION-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004391",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004391.jpg",
+    "manufacturer": "アクティブ",
+    "releaseDate": "2000-12-15",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4988672307343",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145004391001",
+      "メーカー": "アクティブ",
+      "発売日": "2000/12/15",
+      "定価": "9,680円",
+      "原画": "羽津樹\n聖少女\nしぃけんしゃる\n風上旬",
+      "シナリオ": "STARLESS",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4988672307343"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2150,
+    "latestRegularSalePrice": 2150,
+    "latestBuyPrice": 900,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:58:05.927Z"
+  },
+  "histories": [
+    {
+      "id": 157322,
+      "productId": 157308,
+      "salePrice": 2150,
+      "regularSalePrice": 2150,
+      "buyPrice": 900,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:58:05.927Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495822,
+      "productId": 157308,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2150,
+      "checkedAt": "2026-12-20T03:58:19.000Z"
+    },
+    {
+      "id": 495821,
+      "productId": 157308,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1912,
+      "checkedAt": "2026-12-20T03:58:19.000Z"
+    },
+    {
+      "id": 495820,
+      "productId": 157308,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・ジャケット・ケース不備（中）",
+      "price": 1630,
+      "checkedAt": "2026-12-20T03:58:19.000Z"
+    },
+    {
+      "id": 495819,
+      "productId": 157308,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 箱・ジャケット・ケース不備（中）",
+      "price": 1630,
+      "checkedAt": "2026-12-20T03:58:19.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "麻雀幻想曲II -2001 EDITION-",
+    "manufacturer": "アクティブ",
+    "releaseDate": "2000-12-15",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1031,
+    "sourceTitle": "麻雀幻想曲II ～2001 EDITION～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001150.html"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145004391",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004391",
+    "capturedAt": "2026-12-20T03:58:05.927Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・ジャケット・ケース不備（中）",
+        "price": 1630
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1912
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2150
+      }
+    ],
+    "path": "data/other-shops/145004391.json"
+  }
+}

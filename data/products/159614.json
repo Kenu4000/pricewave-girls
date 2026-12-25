@@ -1,0 +1,138 @@
+{
+  "product": {
+    "id": 159614,
+    "title": "放課後 ～濡れた制服～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145010240",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145010240.jpg",
+    "manufacturer": "BISHOP",
+    "releaseDate": "2004-02-13",
+    "listPrice": 9680,
+    "modelNumber": "BSP-008",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145010240001",
+      "メーカー": "BISHOP",
+      "発売日": "2004/02/13",
+      "定価": "9,680円",
+      "型番": "BSP-008",
+      "原画": "DOH250R",
+      "シナリオ": "麿\n神門武士",
+      "声優": "歌織\n長崎みなみ\n岩泉まい\nカンザキカナリ\n西田こむぎ\n紫苑みやび\n富樫ケイ",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2150,
+    "latestRegularSalePrice": 2150,
+    "latestBuyPrice": 800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:36:37.258Z"
+  },
+  "histories": [
+    {
+      "id": 159628,
+      "productId": 159614,
+      "salePrice": 2150,
+      "regularSalePrice": 2150,
+      "buyPrice": 800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:36:37.258Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497103,
+      "productId": 159614,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2150,
+      "checkedAt": "2026-12-20T04:36:38.000Z"
+    },
+    {
+      "id": 497102,
+      "productId": 159614,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古：状態の良い中古商品です♪【2日以内にスピード発送！】",
+      "price": 1650,
+      "checkedAt": "2026-12-20T04:36:38.000Z"
+    },
+    {
+      "id": 497101,
+      "productId": 159614,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1500,
+      "checkedAt": "2026-12-20T04:36:38.000Z"
+    },
+    {
+      "id": 497100,
+      "productId": 159614,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古【箱不備（小）（汚れ等イタミ有り）】",
+      "price": 1175,
+      "checkedAt": "2026-12-20T04:36:38.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "放課後 ～濡れた制服～",
+    "manufacturer": "BISHOP",
+    "releaseDate": "2004-02-13",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3293,
+    "sourceTitle": "放課後 ～濡れた制服～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ011840.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=bishop_0041/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145010240",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145010240",
+    "capturedAt": "2026-12-20T04:36:37.258Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古【箱不備（小）（汚れ等イタミ有り）】",
+        "price": 1175
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古：状態の良い中古商品です♪【2日以内にスピード発送！】",
+        "price": 1650
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2150
+      }
+    ],
+    "path": "data/other-shops/145010240.json"
+  }
+}

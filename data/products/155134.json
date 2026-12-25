@@ -1,0 +1,152 @@
+{
+  "product": {
+    "id": 155134,
+    "title": "将軍様はお年頃 ふぁんでぃすく -御三家だヨ! 全員集合-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145064108",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145064108.jpg",
+    "manufacturer": "ALcot",
+    "releaseDate": "2019-03-29",
+    "listPrice": 6380,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 10",
+    "details": {
+      "管理番号": "中古 ：145064108001",
+      "メーカー": "ALcot",
+      "発売日": "2019/03/29",
+      "定価": "6,380円",
+      "原画": "真崎ケイ\n庄名泉石\n蟹屋しく",
+      "SD原画": "あおなまさお",
+      "シナリオ": "宮蔵\n空下元",
+      "声優": "月野きいろ\n花澤さくら\n渚しろな\n上原あおい\nほたる",
+      "カテゴリ": "アダルト Windows Windows 10",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": 2250,
+    "latestRegularSalePrice": 2250,
+    "latestBuyPrice": 1200,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-18T17:45:00.524Z"
+  },
+  "histories": [
+    {
+      "id": 155148,
+      "productId": 155134,
+      "salePrice": 2250,
+      "regularSalePrice": 2250,
+      "buyPrice": 1200,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-18T17:45:00.524Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494606,
+      "productId": 155134,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2250,
+      "checkedAt": "2026-12-18T17:45:01.000Z"
+    },
+    {
+      "id": 494605,
+      "productId": 155134,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2211,
+      "checkedAt": "2026-12-18T17:45:01.000Z"
+    },
+    {
+      "id": 494604,
+      "productId": 155134,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1701,
+      "checkedAt": "2026-12-18T17:45:01.000Z"
+    },
+    {
+      "id": 494603,
+      "productId": 155134,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1500,
+      "checkedAt": "2026-12-18T17:45:01.000Z"
+    },
+    {
+      "id": 494602,
+      "productId": 155134,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1499,
+      "checkedAt": "2026-12-18T17:45:01.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "将軍様はお年頃 ふぁんでぃすく -御三家だヨ! 全員集合-",
+    "manufacturer": "ALcot",
+    "releaseDate": "2019-03-29",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 27060,
+    "sourceTitle": "将軍様はお年頃 ふぁんでぃすく -御三家だヨ! 全員集合-",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ012567.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=views_0622/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/27060.json",
+  "otherShopSnapshot": {
+    "productCode": "145064108",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145064108",
+    "capturedAt": "2026-12-18T17:45:00.524Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1499
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1701
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2211
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2250
+      }
+    ],
+    "path": "data/other-shops/145064108.json"
+  }
+}

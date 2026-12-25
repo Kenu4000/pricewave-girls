@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 161359,
+    "title": "OL操作網 HD専用",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/125002195",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/125002195.jpg",
+    "manufacturer": "WITCH’S",
+    "releaseDate": null,
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：125002195001",
+      "メーカー": "WITCH’S",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "2790",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2370,
+    "latestRegularSalePrice": 2790,
+    "latestBuyPrice": 1300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:56:02.380Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:56:01.237Z"
+  },
+  "histories": [
+    {
+      "id": 161373,
+      "productId": 161359,
+      "salePrice": 2370,
+      "regularSalePrice": 2790,
+      "buyPrice": 1300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:56:01.237Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498380,
+      "productId": 161359,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2370,
+      "checkedAt": "2026-12-20T04:56:02.000Z"
+    },
+    {
+      "id": 498379,
+      "productId": 161359,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1840,
+      "checkedAt": "2026-12-20T04:56:02.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "OL操作網 HD専用",
+    "manufacturer": "WITCH’S",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "125002195",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/125002195",
+    "capturedAt": "2026-12-20T04:56:01.237Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1840
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2370
+      }
+    ],
+    "path": "data/other-shops/125002195.json"
+  }
+}

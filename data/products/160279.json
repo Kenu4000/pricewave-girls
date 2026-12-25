@@ -1,0 +1,110 @@
+{
+  "product": {
+    "id": 160279,
+    "title": "姦獄 ～淫辱の実験棟～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012504",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012504.jpg",
+    "manufacturer": "BLACK PACKAGE TRY",
+    "releaseDate": "2005-02-10",
+    "listPrice": 9680,
+    "modelNumber": "BP0043",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012504001",
+      "メーカー": "BLACK PACKAGE TRY",
+      "発売日": "2005/02/10",
+      "定価": "9,680円",
+      "型番": "BP0043",
+      "原画": "十羽織ましゅまろ",
+      "シナリオ": "ONE\nK-TOK",
+      "声優": "片倉つきみ\n柏倉れん\n草柳順子",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1750,
+    "latestRegularSalePrice": 1750,
+    "latestBuyPrice": 800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:43:59.700Z"
+  },
+  "histories": [
+    {
+      "id": 160293,
+      "productId": 160279,
+      "salePrice": 1750,
+      "regularSalePrice": 1750,
+      "buyPrice": 800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:43:59.700Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497579,
+      "productId": 160279,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1750,
+      "checkedAt": "2026-12-20T04:44:00.000Z"
+    },
+    {
+      "id": 497578,
+      "productId": 160279,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1711,
+      "checkedAt": "2026-12-20T04:44:00.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "姦獄 ～淫辱の実験棟～",
+    "manufacturer": "BLACK PACKAGE TRY",
+    "releaseDate": "2005-02-10",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 4567,
+    "sourceTitle": "姦獄 ～淫辱の実験棟～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ007144.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=hobc_0346/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012504",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012504",
+    "capturedAt": "2026-12-20T04:43:59.700Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1711
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1750
+      }
+    ],
+    "path": "data/other-shops/145012504.json"
+  }
+}
