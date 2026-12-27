@@ -3,6 +3,8 @@ const AUTO_UPDATE_RETRY_ALARM = "surugaya-daily-update-retry";
 const LOCAL_ORIGINS = ["http://localhost:3000", "http://127.0.0.1:3000"];
 const UPDATE_INTERVAL_MS = 1_000;
 const PAGE_LOAD_TIMEOUT_MS = 60_000;
+const MIN_CONCURRENT_LOCAL_IMPORTS = 8;
+const MAX_CONCURRENT_LOCAL_IMPORTS = 16;
 const DEFAULT_AUTO_ADD_URL =
   "https://www.suruga-ya.jp/search?category=65204&genre2=%E3%83%93%E3%82%B8%E3%83%A5%E3%82%A2%E3%83%AB%E3%83%8E%E3%83%99%E3%83%AB%28%E7%BE%8E%E5%B0%91%E5%A5%B3%E3%82%B2%E3%83%BC%E3%83%A0%29&search_word=";
 const DEFAULT_AUTO_ADD_LIMIT = 1_000;
@@ -550,23 +552,51 @@ async function captureProductForImport(product, forceMissingJan) {
   }
 }
 
-async function updateOneProduct(product, sessionId = null, forceMissingJan = false) {
+// The limiter bounds local upload/parse/save work; its waiters still occupy
+// their read slots. At most configured reader count + local limit objects can be
+// captured/processing at once, even if SQLite is temporarily slow.
+function createLocalImportLimiter(limit) {
+  let active = 0;
+  const waiters = [];
+  return async function acquire() {
+    if (active < limit) active += 1;
+    else await new Promise(resolve => waiters.push(resolve));
+    let released = false;
+    return () => {
+      if (released) return;
+      released = true;
+      const next = waiters.shift();
+      if (next) next();
+      else active -= 1;
+    };
+  };
+}
+
+async function updateOneProduct(product, sessionId = null, forceMissingJan = false, pipeline = null) {
   // The finally above has already closed the tab before this local request.
   const { page, checkedAt, lookup } = await captureProductForImport(product, forceMissingJan);
-  const buyPageHtml = lookup?.buyPageHtml ?? null;
-  const response = await requestLocal("/api/import", {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ url: page.url, html: page.html, buyPageHtml, janLookupState: lookup?.janLookupState, janLookupHttpStatus: lookup?.httpStatus, checkedAt, sessionId,
-      ...(product.auditExpectedId ? { registrationAuditInStockOnly: true } : {}),
-    }),
-    ...(product.auditExpectedId ? { signal: AbortSignal.timeout(120_000) } : {}),
-  });
-  if (sessionId) await recordJanCrawlOutcome(product, response?.result?.jan);
-  if (product.auditExpectedId) {
-    if (response?.result?.skipped === "out_of_stock") return { skipped: "out_of_stock" };
-    if (response?.result?.skipped === "excluded_title") return { skipped: "excluded_title", keyword: response.result.keyword };
-    if (!Number.isInteger(response?.result?.id)) throw new Error("登録結果を確認できませんでした。");
+  const releaseSaveSlot = pipeline ? await pipeline.acquire() : () => {};
+  try {
+    // A reader can now fetch the next product while this bounded, local-only
+    // operation finishes. Do not release a reader until a save slot is reserved.
+    pipeline?.onReadFinished?.();
+    const buyPageHtml = lookup?.buyPageHtml ?? null;
+    const response = await requestLocal("/api/import", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ url: page.url, html: page.html, buyPageHtml, janLookupState: lookup?.janLookupState, janLookupHttpStatus: lookup?.httpStatus, checkedAt, sessionId,
+        ...(product.auditExpectedId ? { registrationAuditInStockOnly: true } : {}),
+      }),
+      ...(product.auditExpectedId ? { signal: AbortSignal.timeout(120_000) } : {}),
+    });
+    if (sessionId) await recordJanCrawlOutcome(product, response?.result?.jan);
+    if (product.auditExpectedId) {
+      if (response?.result?.skipped === "out_of_stock") return { skipped: "out_of_stock" };
+      if (response?.result?.skipped === "excluded_title") return { skipped: "excluded_title", keyword: response.result.keyword };
+      if (!Number.isInteger(response?.result?.id)) throw new Error("登録結果を確認できませんでした。");
+    }
+  } finally {
+    releaseSaveSlot();
   }
 }
 
@@ -574,6 +604,9 @@ async function processProductsAndCommit(products, requestedParallelTabs, describ
   janCrawlStats = { acquired: 0, stored: 0, deferred: 0, notListed: 0, failed: 0, last: null, issues: [] };
   await chrome.storage.local.set({ janCrawlStats }).catch(() => {});
   const sessionId = crypto.randomUUID();
+  const localImportLimit = Math.min(MAX_CONCURRENT_LOCAL_IMPORTS,
+    Math.max(MIN_CONCURRENT_LOCAL_IMPORTS, Math.floor(Number(requestedParallelTabs)) || 1));
+  const acquireSaveSlot = createLocalImportLimiter(localImportLimit);
   let result = { succeeded: 0, failed: 0 };
   let processingError = null;
 
@@ -582,9 +615,9 @@ async function processProductsAndCommit(products, requestedParallelTabs, describ
       products,
       requestedParallelTabs,
       describeProduct,
-      async (product) => {
+      async (product, onReadFinished) => {
         try {
-          return await updateOneProduct(product, sessionId, forceMissingJan);
+          return await updateOneProduct(product, sessionId, forceMissingJan, { acquire: acquireSaveSlot, onReadFinished });
         } catch (error) {
           await recordJanCrawlOutcome(product, {
             state: "unconfirmed",
@@ -606,7 +639,7 @@ async function processProductsAndCommit(products, requestedParallelTabs, describ
     await setStatus({
       succeeded: result.succeeded,
       failed: result.failed,
-      message: `取得済み${result.succeeded}件の残りをデータベースへ保存しています。`,
+      message: `保存済み${result.succeeded}件の取込結果を確定しています。`,
     });
     try {
       const { result: commitResult } = await requestLocal("/api/import/commit", {
@@ -647,7 +680,35 @@ async function processProductsInParallel(
   let completed = 0;
   let succeeded = 0;
   let failed = 0;
+  let reading = 0;
+  let saving = 0;
   let blockingError = null;
+  const pending = new Set();
+
+  // Coalesce status writes so many workers do not contend for Chrome storage
+  // or overwrite a newer completed counter with an older snapshot.
+  let statusPatch = null;
+  let statusWriter = null;
+  function flushStatus() {
+    if (statusWriter || !statusPatch) return;
+    statusWriter = (async () => {
+      while (statusPatch) {
+        const patch = statusPatch;
+        statusPatch = null;
+        try { await setStatus(patch); } catch {}
+      }
+    })().finally(() => {
+      statusWriter = null;
+      flushStatus();
+    });
+  }
+  function report(message) {
+    statusPatch = {
+      current: completed, succeeded, failed,
+      message: `${message}（読取枠 ${reading}/${workerCount}、保存処理中 ${saving}）`,
+    };
+    flushStatus();
+  }
 
   const worker = async () => {
     while (!cancelRequested && !blockingError) {
@@ -657,29 +718,47 @@ async function processProductsInParallel(
 
       const product = products[index];
       const description = describeProduct(product, index, products.length);
-      await setStatus({
-        current: completed,
-        succeeded,
-        failed,
-        message: `${description}（最大${workerCount}タブ並列）`,
-      });
+      reading += 1;
+      report(description);
 
-      try {
-        await processor(product);
-        succeeded += 1;
-      } catch (error) {
-        failed += 1;
-        if (error instanceof AccessChallengeError) blockingError = error;
-      }
+      // For pipelines, the callback releases the remote reader only after
+      // capture closes its tab and reserves a bounded local save slot.
+      // Legacy processors never call it and retain their original behavior.
+      let resolveReader;
+      const readFinished = new Promise(resolve => { resolveReader = resolve; });
+      let handedOff = false;
+      let finished = false;
+      const onReadFinished = () => {
+        if (handedOff || finished) return;
+        handedOff = true;
+        reading -= 1;
+        saving += 1;
+        report(`${completed}/${products.length}件完了`);
+        resolveReader();
+      };
 
-      completed += 1;
-      await setStatus({
-        current: completed,
-        succeeded,
-        failed,
-        message: `${completed}/${products.length}件完了: 成功${succeeded}件、失敗${failed}件`,
-      });
+      const task = (async () => {
+        try {
+          await processor(product, onReadFinished);
+          succeeded += 1;
+        } catch (error) {
+          failed += 1;
+          if (error instanceof AccessChallengeError && !blockingError) blockingError = error;
+        } finally {
+          finished = true;
+          if (handedOff) saving -= 1;
+          else reading -= 1;
+          completed += 1;
+          report(`${completed}/${products.length}件完了: 成功${succeeded}件、失敗${failed}件`);
+          resolveReader();
+        }
+      })();
+      pending.add(task);
+      void task.then(() => pending.delete(task));
 
+      // Continue the same remote worker as soon as the tab is closed and the
+      // local handoff is accepted, without waiting for database persistence.
+      await readFinished;
       if (
         intervalMs > 0 &&
         !cancelRequested &&
@@ -692,6 +771,10 @@ async function processProductsInParallel(
   };
 
   await Promise.all(Array.from({ length: workerCount }, () => worker()));
+  // A stop or access confirmation cannot drop already-captured snapshots.
+  // The caller commits only after every local import has actually completed.
+  await Promise.all([...pending]);
+  while (statusWriter) await statusWriter;
   if (blockingError) {
     blockingError.succeeded = succeeded;
     blockingError.failed = failed;

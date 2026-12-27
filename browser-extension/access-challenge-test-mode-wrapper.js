@@ -36,9 +36,9 @@
 
     // テストONでも手動確認用に残したタブのエラーは停止する。その他の模擬エラーは失敗扱いで飛ばす。
     // 制限ページの再試行や突破は行わず、巡回処理が最後まで進むかだけを検証する。
-    const processorIgnoringAccessChallenges = async (product) => {
+    const processorIgnoringAccessChallenges = async (product, onReadFinished) => {
       try {
-        return await processor(product);
+        return await processor(product, onReadFinished);
       } catch (error) {
         if (!(error instanceof AccessChallengeError) || error.manualConfirmationRequired) {
           throw error;

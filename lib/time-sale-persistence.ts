@@ -50,15 +50,18 @@ export async function upsertProductSnapshotsWithTimeSale(
 
   const products = await upsertProductSnapshots(inputs, options);
   const productIds = products.map((product) => product.id);
-  const latestHistories = await prisma.priceHistory.findMany({
+  // Fetch only one latest inserted history ID per product. Returning a full
+  // lifetime of observations to Node on every crawl becomes expensive as the
+  // database grows, even though we update only the just-inserted history.
+  const latestHistories = await prisma.priceHistory.groupBy({
+    by: ["productId"],
     where: { productId: { in: productIds } },
-    orderBy: [{ productId: "asc" }, { id: "desc" }],
-    select: { id: true, productId: true },
+    _max: { id: true },
   });
   const latestHistoryIdByProduct = new Map<number, number>();
   for (const history of latestHistories) {
-    if (!latestHistoryIdByProduct.has(history.productId)) {
-      latestHistoryIdByProduct.set(history.productId, history.id);
+    if (history._max.id !== null) {
+      latestHistoryIdByProduct.set(history.productId, history._max.id);
     }
   }
 

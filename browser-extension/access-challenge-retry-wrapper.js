@@ -117,6 +117,9 @@ importScripts("popular-refresh-wrapper.js");
 
     const remainingProducts = products
       .slice(firstIncompleteIndex)
+      // A later reader may already have saved while an earlier tab blocked.
+      // Keep only unfinished indices so resuming does not crawl them again.
+      .filter((_product, offset) => !completedIndices.has(firstIncompleteIndex + offset))
       .map(compactProduct)
       .filter((product) => product.url);
     if (remainingProducts.length === 0) return null;
@@ -146,10 +149,10 @@ importScripts("popular-refresh-wrapper.js");
     const productIndices = new Map(products.map((product, index) => [product, index]));
     let consecutiveAccessChallenges = 0;
 
-    const processorWithChallengePolicy = async (product) => {
+    const processorWithChallengePolicy = async (product, onReadFinished) => {
       const index = productIndices.get(product) ?? products.indexOf(product);
       try {
-        const result = await processor(product);
+        const result = await processor(product, onReadFinished);
         if (index >= 0) completedIndices.add(index);
         consecutiveAccessChallenges = 0;
         return result;
