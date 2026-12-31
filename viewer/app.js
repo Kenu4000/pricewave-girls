@@ -189,6 +189,14 @@ function viewerProductDetails(product) {
   return [['JAN', jan ?? '未取得'], ...Object.entries(details).filter(([key]) =>
     !key.startsWith('__pricewave_') && key !== 'JAN' && key !== 'JANコード')];
 }
+function renderMandarakeListings(listings) {
+  return listings.map(listing => {
+    const latest=listing.histories?.at(-1);
+    if(!latest)return '';
+    const availability=viewerMandarakeAvailabilityLabel(latest.availability);
+    return `<section class="panel block"><h2>まんだらけ（手動記録・試験）</h2><p>${esc(listing.title)} ・ ${esc(listing.shopName)}</p><p>${yen(latest.price)} ・ ${esc(latest.condition)} ・ ${esc(availability)}</p><p class="muted">確認日時: ${esc(dateTime(latest.checkedAt))} ・ 掲載時の価格</p><a class="button" href="${esc(listing.url)}" target="_blank" rel="noreferrer">まんだらけで開く</a></section>`;
+  }).join('');
+}
 async function renderProduct(id) {
   app.innerHTML='<div class="panel loading">商品データを読み込んでいます…</div>';
   try {
@@ -200,10 +208,13 @@ async function renderProduct(id) {
         : Promise.resolve({prices:[],failed:false})
     ]);
     if (location.hash !== `#/products/${id}`) return;
+    const mandarakeListings=Array.isArray(detail.mandarakeListings)?detail.mandarakeListings:[];
+    const mandarakePrices=mandarakeListings.flatMap(l=>(l.histories||[]).map(h=>({...h,listingId:l.id,shopName:l.shopName})));
     const rows=filterHistoryRows(histories);
     const details=viewerProductDetails(p);
     app.innerHTML=`<a class="button" href="#/products">← 商品一覧</a><section class="panel block"><div class="detail-head"><div class="detail-image">${p.imageUrl?`<img src="${esc(p.imageUrl)}" alt="${esc(p.title)}">`:'<span class="muted">No Image</span>'}</div><div><h1 class="detail-title">${esc(p.title)}</h1><div class="detail-prices"><span class="badge">販売 ${yen(p.latestSalePrice)}</span><span class="badge">買取 ${yen(p.latestBuyPrice)}</span>${p.isTimeSale&&p.latestRegularSalePrice!=null?`<span class="badge">通常 ${yen(p.latestRegularSalePrice)}</span>`:''}</div><dl class="facts">${p.manufacturer?`<div><dt>ブランド</dt><dd>${esc(p.manufacturer)}</dd></div>`:''}${p.releaseDate?`<div><dt>発売日</dt><dd>${esc(p.releaseDate)}</dd></div>`:''}${p.listPrice!=null?`<div><dt>定価</dt><dd>${yen(p.listPrice)}</dd></div>`:''}<div><dt>最終取得</dt><dd>${esc(dateTime(p.updatedAt))}</dd></div></dl><div class="detail-actions"><a class="button" href="${esc(p.surugayaUrl)}" target="_blank" rel="noreferrer">駿河屋で開く</a>${renderDownloadEditionLinks(detail.downloadEdition)}</div></div></div></section>
-    <section class="panel block"><div class="section-title"><h2>価格推移</h2><span class="muted">全${histories.length}取得点</span></div>${renderChart(histories,downloadResult.prices)}${downloadResult.failed?'<p class="muted">DL版価格履歴を読み込めませんでした。</p>':''}</section>
+    <section class="panel block"><div class="section-title"><h2>価格推移</h2><span class="muted">全${histories.length}取得点</span></div>${renderChart(histories,downloadResult.prices,mandarakePrices)}${downloadResult.failed?'<p class="muted">DL版価格履歴を読み込めませんでした。</p>':''}</section>
+    ${renderMandarakeListings(mandarakeListings)}
     <section class="panel block"><div class="section-title"><h2>価格履歴</h2><span class="muted">直近10件＋過去の異なる価格</span></div><div class="table-wrap"><table class="data-table"><thead><tr><th>取得日時</th><th>販売</th><th>通常価格</th><th>買取</th><th>状態</th></tr></thead><tbody>${rows.map((h)=>`<tr><td>${esc(dateTime(h.checkedAt))}</td><td>${yen(h.salePrice)}</td><td>${h.regularSalePrice==null?'—':yen(h.regularSalePrice)}</td><td>${yen(h.buyPrice)}</td><td>${h.isTimeSale?'タイムセール':h.conditionRank==='B'?`ランクB${h.condition?`（${esc(h.condition)}）`:''}`:'通常'}</td></tr>`).join('')}</tbody></table></div></section>
     ${detail.junkHistories.length?`<section class="panel block"><div class="section-title"><h2>ジャンク・他ショップ履歴</h2><span class="muted">${detail.junkHistories.length}件</span></div><div class="table-wrap"><table class="data-table"><thead><tr><th>取得日時</th><th>店舗</th><th>状態</th><th>価格</th></tr></thead><tbody>${detail.junkHistories.map((h)=>`<tr><td>${esc(dateTime(h.checkedAt))}</td><td>${esc(h.storeName||'駿河屋')}</td><td>${esc(h.condition)}</td><td>${yen(h.price)}</td></tr>`).join('')}</tbody></table></div></section>`:''}
     <section class="panel block"><h2>駿河屋の商品詳細情報</h2><dl class="details-list">${details.map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></section>`;

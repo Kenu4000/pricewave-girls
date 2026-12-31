@@ -1,0 +1,41 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import vm from "node:vm";
+import {readFileSync} from "node:fs";
+import {mandarakeListingUrl,validateMandarakeRecord,type MandarakePricePoint} from "./mandarake-prices";
+import {mergeMandarakePrices} from "./mandarake-price-chart";
+import {aggregatePriceChartData} from "./price-chart-data";
+
+const url="https://order.mandarake.co.jp/order/detailPage/item?itemCode=999999999999";
+test("手動記録: URL・価格・確認日時を検証",()=>{
+  assert.equal(mandarakeListingUrl(url+"&other=abc#x"),url);
+  assert.throws(()=>mandarakeListingUrl("https://example.com/order/detailPage/item?itemCode=1"));
+  const fixture={productId:1,url,title:"試験用",shopName:"試験店舗",price:1234,condition:"試験状態",availability:"unknown" as const,checkedAt:new Date("2025-01-01T00:00:00Z")};
+  assert.equal(validateMandarakeRecord(fixture).price,1234);
+  assert.throws(()=>validateMandarakeRecord({...fixture,price:-1}));
+  assert.throws(()=>validateMandarakeRecord({...fixture,productId:0}));
+  assert.throws(()=>validateMandarakeRecord({...fixture,checkedAt:new Date("invalid")}));
+});
+test("まんだらけ価格は既存価格から分離し、売り切れは0円にしない。Viewerと一致",()=>{
+  const physical=aggregatePriceChartData([{checkedAt:"2025-01-01T00:00:00Z",salePrice:4000,buyPrice:2000}],"day");
+  const offer:MandarakePricePoint={listingId:1,shopName:"試験店舗",condition:"試験状態",price:3000,checkedAt:"2025-01-01T01:00:00Z",availability:"available"};
+  const offers:MandarakePricePoint[]=[offer,{...offer,checkedAt:"2025-01-02T00:00:00Z",availability:"sold_out"},{...offer,checkedAt:"2025-01-03T00:00:00Z",price:3500}];
+  const points=mergeMandarakePrices(physical,offers,"day");
+  assert.equal(points[0].salePrice,4000);
+  assert.equal(points[1].mandarakePrice,3000);
+  assert.equal(points[2].mandarakePrice,null);
+  assert.equal(points[3].mandarakePrice,3500);
+  assert.equal(mergeMandarakePrices([],offers,"week")[0].mandarakePrice,3500);
+  assert.equal(mergeMandarakePrices([],offers.slice(0,2),"month")[0].mandarakePrice,null);
+  assert.equal(mergeMandarakePrices(physical,[],"day"),physical);
+  const context=vm.createContext({renderChart(){},bindChartTooltips(){},esc:(s:unknown)=>String(s),matchMedia:()=>({matches:false})});
+  vm.runInContext(readFileSync("viewer/mobile-chart.js","utf8"),context);
+  const viewer=vm.runInContext(`viewerMergeMandarakePrices(${JSON.stringify(physical)},${JSON.stringify(offers)},'day')`,context);
+  assert.deepEqual(JSON.parse(JSON.stringify(viewer)),points);
+  const chart=vm.runInContext(`renderChart([],[],${JSON.stringify(offers)})`,context);
+  assert.match(chart,/まんだらけ 掲載価格/);
+  assert.match(chart,/data-viewer-chart-series="mandarakePrice"/);
+  const separated=vm.runInContext(`viewerChartConnectedPath(${JSON.stringify(points)},'mandarakePrice',i=>i,n=>n)`,context);
+  assert.equal(separated,"M1.0,3000.0 M3.0,3500.0");
+  assert.doesNotMatch(vm.runInContext("renderChart([],[],[])",context),/まんだらけ/);
+});
