@@ -1,10 +1,9 @@
 import type { CombinedPriceChartPoint } from "./download-price-chart";
 import type { PriceChartMode } from "./price-chart-data";
-import type { MandarakePricePoint } from "./mandarake-prices";
+import { mandarakeSeriesKey, type MandarakePricePoint, type MandarakeSeriesKey } from "./mandarake-prices";
 
 export type MandarakeChartPoint = CombinedPriceChartPoint & {
-  mandarakePrice?: number | null;
-  mandarakeOffer?: MandarakePricePoint;
+  mandarakeOffers?: Partial<Record<MandarakeSeriesKey, MandarakePricePoint>>;
 };
 
 export function mergeMandarakePrices(points: CombinedPriceChartPoint[], offers: MandarakePricePoint[], mode: PriceChartMode): MandarakeChartPoint[] {
@@ -22,11 +21,17 @@ export function mergeMandarakePrices(points: CombinedPriceChartPoint[], offers: 
       salePrice:null,buyPrice:null,rankBPrice:null,timeSalePrice:null,timeSaleBasePrice:null,
       condition:null,conditionRank:"A",isTimeSale:false,
     };
-    if (!p.mandarakeOffer || time.getTime() >= Date.parse(p.mandarakeOffer.checkedAt)) {
-      p.mandarakeOffer = offer;
-      p.mandarakePrice = offer.availability === "sold_out" ? null : offer.price;
+    const seriesKey = mandarakeSeriesKey(offer.listingId);
+    const prior = p.mandarakeOffers?.[seriesKey];
+    if (!prior || time.getTime() >= Date.parse(prior.checkedAt)) {
+      p.mandarakeOffers = {...p.mandarakeOffers,[seriesKey]:offer};
     }
     map.set(key,p);
   }
   return [...map.values()].sort((a,b)=>mode==="day"?Date.parse(a.checkedAt)-Date.parse(b.checkedAt):a.key.localeCompare(b.key));
+}
+
+export function mandarakeSeriesPrice(point: MandarakeChartPoint, key: MandarakeSeriesKey): number|null {
+  const offer=point.mandarakeOffers?.[key];
+  return offer && offer.availability!=="sold_out" ? offer.price : null;
 }

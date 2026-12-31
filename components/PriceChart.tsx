@@ -8,8 +8,8 @@ import {
 } from "@/lib/price-chart-data";
 import { mergeDownloadPrices, type CombinedPriceChartPoint } from "@/lib/download-price-chart";
 import { DOWNLOAD_SERIES, downloadOfferLabel, type DownloadPricePoint } from "@/lib/download-prices";
-import { mergeMandarakePrices, type MandarakeChartPoint } from "@/lib/mandarake-price-chart";
-import { mandarakePriceLabel, type MandarakePricePoint } from "@/lib/mandarake-prices";
+import { mergeMandarakePrices, mandarakeSeriesPrice, type MandarakeChartPoint } from "@/lib/mandarake-price-chart";
+import { mandarakePriceLabel, mandarakeSeries, type MandarakePricePoint, type MandarakeSeriesKey } from "@/lib/mandarake-prices";
 import styles from "./PriceChart.module.css";
 
 const PERIOD_OPTIONS: Array<{ value: PriceChartMode; label: string }> = [
@@ -23,11 +23,11 @@ const SERIES = [
   { key: "buyPrice", name: "買取価格", color: "#3b82f6" },
   { key: "rankBPrice", name: "ランクB", color: "#16a34a" },
   { key: "timeSalePrice", name: "タイムセール", color: "#eab308" },
-  { key: "mandarakePrice", name: "まんだらけ 掲載価格", color: "#0f766e" },
   ...DOWNLOAD_SERIES.map(s => ({key:s.key,name:s.store+" DL",color:s.color})),
 ] as const;
 
-type SeriesKey = (typeof SERIES)[number]["key"];
+type SeriesKey = (typeof SERIES)[number]["key"] | MandarakeSeriesKey;
+function isMandarakeSeries(key: SeriesKey): key is MandarakeSeriesKey { return key.startsWith("mandarake-"); }
 
 const WIDTH = 960;
 const HEIGHT = 300;
@@ -53,7 +53,7 @@ function compactYen(value: number): string {
 }
 
 function seriesValue(point: MandarakeChartPoint, key: SeriesKey): number | null {
-  return point[key] ?? null;
+  return isMandarakeSeries(key) ? mandarakeSeriesPrice(point,key) : point[key] ?? null;
 }
 
 function linePath(
@@ -67,7 +67,7 @@ function linePath(
   for (let index = 0; index < data.length; index += 1) {
     const value = seriesValue(data[index], key);
     if (value == null) {
-      if (key === "mandarakePrice" && data[index].mandarakeOffer) started = false;
+      if (isMandarakeSeries(key) && data[index].mandarakeOffers?.[key]) started = false;
       continue;
     }
     parts.push(`${started ? "L" : "M"}${xAt(index).toFixed(2)},${yAt(value).toFixed(2)}`);
@@ -89,7 +89,7 @@ export function PriceChart({ histories, downloadPrices = [], mandarakePrices = [
   const [mode, setMode] = useState<PriceChartMode>("day");
   const [selectedKey, setSelectedKey] = useState<string | null>(null);
   const data = useMemo(() => mergeMandarakePrices(mergeDownloadPrices(aggregatePriceChartData(histories, mode), downloadPrices, mode), mandarakePrices, mode), [histories, downloadPrices, mandarakePrices, mode]);
-  const seriesList = SERIES.filter(s => s.key === "mandarakePrice" ? mandarakePrices.length > 0 : !s.key.startsWith("dl") || downloadPrices.some(p => DOWNLOAD_SERIES.some(d => d.key === s.key && d.store === p.store)));
+  const seriesList = [...SERIES.filter(s => !s.key.startsWith("dl") || downloadPrices.some(p => DOWNLOAD_SERIES.some(d => d.key === s.key && d.store === p.store))), ...mandarakeSeries(mandarakePrices)];
 
   const selectedIndex = selectedKey
     ? data.findIndex((point) => point.key === selectedKey)
@@ -103,7 +103,8 @@ export function PriceChart({ histories, downloadPrices = [], mandarakePrices = [
     point.rankBPrice,
     point.timeSalePrice,
     point.timeSaleBasePrice,
-    point.dlFanza, point.dlDlsite, point.dlSteam, point.mandarakePrice,
+    point.dlFanza, point.dlDlsite, point.dlSteam,
+    ...Object.values(point.mandarakeOffers ?? {}).map(offer=>offer?.availability==="sold_out"?null:offer?.price),
   ]).filter((value): value is number => typeof value === "number" && Number.isFinite(value));
 
   if (data.length === 0 || values.length === 0) {
@@ -159,7 +160,7 @@ export function PriceChart({ histories, downloadPrices = [], mandarakePrices = [
             {seriesList.map((series) => (
               <span key={series.key}>
                 <i aria-hidden="true" style={{ backgroundColor: series.color }} />
-                {series.name}: {series.key === "mandarakePrice" && selectedPoint.mandarakeOffer ? mandarakePriceLabel(selectedPoint.mandarakeOffer) : series.key.startsWith("dl") && selectedPoint.downloadOffers?.[series.key as keyof NonNullable<CombinedPriceChartPoint["downloadOffers"]>] ? downloadOfferLabel(selectedPoint.downloadOffers[series.key as keyof NonNullable<CombinedPriceChartPoint["downloadOffers"]>]!) : yen(seriesValue(selectedPoint, series.key))}
+                {series.name}: {isMandarakeSeries(series.key) && selectedPoint.mandarakeOffers?.[series.key] ? mandarakePriceLabel(selectedPoint.mandarakeOffers[series.key]!) : series.key.startsWith("dl") && selectedPoint.downloadOffers?.[series.key as keyof NonNullable<CombinedPriceChartPoint["downloadOffers"]>] ? downloadOfferLabel(selectedPoint.downloadOffers[series.key as keyof NonNullable<CombinedPriceChartPoint["downloadOffers"]>]!) : yen(seriesValue(selectedPoint, series.key))}
               </span>
             ))}
           </div>
