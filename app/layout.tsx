@@ -1,3 +1,4 @@
+import Link, { NavigationPendingProvider } from "@/components/NavigationPendingLink";
 import type { Metadata } from "next";
 import Script from "next/script";
 import "../public/jan-scanner/scanner.css";
@@ -46,31 +47,33 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
         <ViewedProductTracker />
         <BrandFeaturedGroupLabel />
         <ProductCrawlSourceLink />
-        <main className="container">
-          <header className="header">
-            <div style={{ alignItems: "center", display: "flex", flexWrap: "wrap", gap: 12 }}>
-              <a className="brand" href="/products" title="初期画面に戻る">
-                駿河屋価格トラッキング
-              </a>
-              {nearestEndAt !== null ? (
-                <TimeSaleCountdown
-                  endAt={nearestEndAt.toISOString()}
-                  initialNow={now.toISOString()}
-                  multipleEndTimes={anotherEndTime !== null}
-                />
-              ) : null}
-            </div>
-            <nav className="header-nav" aria-label="主要ページ">
-              <a className="button secondary" href="/changes">価格変更</a>
-              <a className="button secondary" href="/history">履歴</a>
-              <a className="button secondary" href="/quiz" aria-label="クイズ" title="クイズ">Q</a>
-              <a className="button secondary" href="/requests">リクエスト</a>
-              <a className="button secondary" href="/crawl-review">周期振り分け</a>
-              <a className="button secondary" href="/crawl-runs">巡回履歴</a>
-            </nav>
-          </header>
-          {children}
-        </main>
+        <NavigationPendingProvider>
+          <main className="container">
+            <header className="header">
+              <div style={{ alignItems: "center", display: "flex", flexWrap: "wrap", gap: 12 }}>
+                <Link className="brand" href="/products" title="初期画面に戻る">
+                  駿河屋価格トラッキング
+                </Link>
+                {nearestEndAt !== null ? (
+                  <TimeSaleCountdown
+                    endAt={nearestEndAt.toISOString()}
+                    initialNow={now.toISOString()}
+                    multipleEndTimes={anotherEndTime !== null}
+                  />
+                ) : null}
+              </div>
+              <nav className="header-nav" aria-label="主要ページ">
+                <Link className="button secondary" href="/changes">価格変更</Link>
+                <Link className="button secondary" href="/history">履歴</Link>
+                <Link className="button secondary" href="/quiz" aria-label="クイズ" title="クイズ">Q</Link>
+                <Link className="button secondary" href="/requests">リクエスト</Link>
+                <Link className="button secondary" href="/crawl-review">周期振り分け</Link>
+                <Link className="button secondary" href="/crawl-runs">巡回履歴</Link>
+              </nav>
+            </header>
+            {children}
+          </main>
+        </NavigationPendingProvider>
       </body>
     </html>
   );

@@ -186,7 +186,7 @@
     const filter = setDetailFilterFromHash(requestedHash);
     if (!filter) return originalRoute();
 
-    app.innerHTML = '<div class="panel loading">商品詳細の絞り込みを読み込んでいます…</div>';
+    app.innerHTML = '<div class="panel loading" role="status" aria-live="polite">読み込み中… 商品詳細の絞り込みを確認しています</div>';
     return loadDetailIndex()
       .then(() => {
         if ((location.hash || '#/products') !== requestedHash) return;

@@ -2,7 +2,7 @@ import { SearchPendingForm, SearchSubmitButton } from "@/components/SearchPendin
 import type { Prisma } from "@prisma/client";
 import { readDownloadSnapshot } from "@/lib/download-edition-snapshot";
 import { downloadLinkStatus, matchesDownloadLinkFilter, snapshotEntry, type DownloadLinkFilter } from "@/lib/download-editions.mjs";
-import Link from "next/link";
+import Link from "@/components/NavigationPendingLink";
 import { ProductGrid } from "@/components/ProductGrid";
 import { ProductListCount } from "@/components/ProductListCount";
 import {

@@ -1,0 +1,39 @@
+/* Existing route-level loading panels remain mounted until the fetch/render
+   finishes. Keep that state visible even when the user navigates from a
+   scrolled list, without blocking another navigation. */
+#app > .panel.loading {
+  align-items: center;
+  background: #fff;
+  border: 1px solid #efd7e7;
+  border-radius: 999px;
+  box-shadow: 0 5px 20px rgb(45 31 47 / 15%);
+  color: #a82070;
+  display: flex;
+  font-size: .88rem;
+  font-weight: 700;
+  gap: 9px;
+  left: 50%;
+  max-width: calc(100vw - 24px);
+  padding: 10px 16px;
+  pointer-events: none;
+  position: fixed;
+  top: max(12px, env(safe-area-inset-top));
+  transform: translateX(-50%);
+  width: max-content;
+  z-index: 1100;
+}
+#app > .panel.loading::before {
+  animation: viewer-navigation-spin .8s linear infinite;
+  border: 2px solid #efd7e7;
+  border-top-color: #a82070;
+  border-radius: 50%;
+  box-sizing: border-box;
+  content: "";
+  flex: 0 0 18px;
+  height: 18px;
+  width: 18px;
+}
+@keyframes viewer-navigation-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) {
+  #app > .panel.loading::before { animation: none; }
+}

@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/NavigationPendingLink";
 import { formatProductDisplayTitle } from "@/lib/product-display-title";
 import type { RelatedGroups, RelatedSource } from "@/lib/related-products-core.mjs";
 import styles from "./RelatedProducts.module.css";

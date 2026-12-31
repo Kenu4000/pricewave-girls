@@ -28,5 +28,5 @@ test("リクエスト画面でIssue本文とGitHubへの導線を表示する", 
 
 test("共通ヘッダーからリクエスト画面へ移動できる", async () => {
   const layout = await source("../app/layout.tsx");
-  assert.match(layout, /href="\/requests">リクエスト<\/a>/u);
+  assert.match(layout, /href="\/requests">リクエスト<\/Link>/u);
 });
