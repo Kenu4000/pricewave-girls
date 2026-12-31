@@ -1,0 +1,31 @@
+.viewer-detail-toolbar {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+.viewer-owned-control {
+  display: flex;
+  align-items: flex-end;
+  flex-direction: column;
+  gap: 4px;
+}
+.viewer-owned-button {
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+  font-size: 14px;
+  color: #1f2933;
+  white-space: nowrap;
+}
+.viewer-owned-button[aria-pressed="true"] {
+  color: #146b3d;
+  background: #e8f6ee;
+  border-color: #a6d7b7;
+}
+.viewer-owned-button:disabled {
+  cursor: not-allowed;
+  opacity: .65;
+}
+.viewer-owned-button span { font-size: 1.15em; }
+.viewer-owned-error { color: #b42318; font-size: 12px; }

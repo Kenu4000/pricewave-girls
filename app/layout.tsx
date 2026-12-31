@@ -64,7 +64,10 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
               </div>
               <nav className="header-nav" aria-label="主要ページ">
                 <Link className="button secondary" href="/changes">価格変更</Link>
-                <Link className="button secondary" href="/history">履歴</Link>
+                <div className="history-nav-group">
+                  <Link className="button secondary" href="/history">履歴</Link>
+                  <Link className="button secondary" href="/owned">所持一覧</Link>
+                </div>
                 <Link className="button secondary" href="/quiz" aria-label="クイズ" title="クイズ">Q</Link>
                 <Link className="button secondary" href="/requests">リクエスト</Link>
                 <Link className="button secondary" href="/crawl-review">周期振り分け</Link>

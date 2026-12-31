@@ -147,9 +147,11 @@
       } else {
         await ensureProducts();
         if ((location.hash || '#/products') !== requestedHash) return;
-        if (state.query?.trim()) await ensureSearchIndex();
+        if (requestedHash !== '#/owned' && state.query?.trim()) await ensureSearchIndex();
         if ((location.hash || '#/products') !== requestedHash) return;
-        if (requestedHash.startsWith('#/history')) {
+        if (requestedHash === '#/owned') {
+          renderOwnedProducts();
+        } else if (requestedHash.startsWith('#/history')) {
           renderHistory();
         } else {
           state.page = 1;
