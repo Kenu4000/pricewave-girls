@@ -53,7 +53,26 @@ img {
 
 .header-nav {
   display: flex;
+  flex-wrap: wrap;
   gap: 10px;
+}
+.history-nav-group {
+  display: flex;
+  gap: 4px;
+  min-width: 0;
+}
+.header-nav .history-nav-group .button {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding-inline: 8px;
+  white-space: nowrap;
+}
+.header-nav .history-nav-group .button:first-child {
+  flex: 1 1 0;
+  padding-inline: 6px;
+}
+.header-nav .history-nav-group .button:last-child {
+  flex: 1.5 1 0;
 }
 
 .button,
@@ -314,10 +333,15 @@ button:disabled {
 .product-detail-page {
   display: grid;
   gap: 14px;
+  grid-template-columns: minmax(0, 1fr);
+  min-width: 0;
 }
 
 .detail-toolbar {
+  align-items: center;
   display: flex;
+  gap: 8px;
+  justify-content: space-between;
 }
 
 .detail-back-link {
@@ -748,3 +772,31 @@ body:has(.navigation-loading-notice[data-navigation-fallback]) .navigation-loadi
 @media (prefers-reduced-motion: reduce) {
   .navigation-loading-spinner { animation: none; }
 }
+
+/* Personal collection controls; the checkbox is independent of price tracking. */
+.owned-product-control {
+  align-items: flex-end;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.button.owned-product-button {
+  font-size: .9rem;
+  min-height: 36px;
+  padding: 7px 12px;
+  white-space: nowrap;
+}
+.button.owned-product-button[aria-pressed="true"] {
+  background: #e8f6ee;
+  border-color: #a6d7b7;
+  color: #146b3d;
+}
+.owned-product-button span { font-size: 1.15em; }
+.owned-product-error { color: var(--danger); font-size: .8rem; }
+.owned-list-summary, .owned-list-pager {
+  align-items: center;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.owned-list-summary { justify-content: space-between; }

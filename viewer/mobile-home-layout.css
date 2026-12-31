@@ -24,3 +24,22 @@
     margin-bottom: 0;
   }
 }
+
+
+/* The former history cell is split between history and the personal collection. */
+.nav .history-nav-group {
+  display: flex;
+  gap: 4px;
+  min-width: 0;
+}
+.nav .history-nav-group a {
+  flex: 1 1 0;
+  min-width: 0;
+  padding-inline: 4px;
+  white-space: nowrap;
+}
+.nav .history-nav-group a:last-child { flex: 1.5 1 0; }
+@media (max-width: 760px) {
+  .nav .history-nav-group { gap: 4px; }
+  .nav .history-nav-group a { font-size: 12px; }
+}

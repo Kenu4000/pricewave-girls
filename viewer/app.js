@@ -31,14 +31,63 @@ function buyClass(change) {
 }
 function stockLabel(value) { return value === 'out_of_stock' ? '在庫なし' : value === 'unknown' || value == null ? '在庫不明' : ''; }
 function addViewed(id) {
-  const key = 'pricewave:pages-viewed';
-  let ids = [];
-  try { ids = JSON.parse(localStorage.getItem(key) || '[]'); } catch {}
-  ids = [id, ...ids.filter((x) => x !== id)].slice(0, 40);
-  localStorage.setItem(key, JSON.stringify(ids));
+  try {
+    const key = 'pricewave:pages-viewed';
+    const parsed = JSON.parse(localStorage.getItem(key) || '[]');
+    const ids = Array.isArray(parsed) ? parsed : [];
+    localStorage.setItem(key, JSON.stringify([id, ...ids.filter(x => x !== id)].slice(0, 40)));
+  } catch { /* The product page remains usable if browser storage is blocked. */ }
 }
 function viewedIds() {
   try { return JSON.parse(localStorage.getItem('pricewave:pages-viewed') || '[]').filter(Number.isInteger).slice(0,40); } catch { return []; }
+}
+const OWNED_PRODUCTS_STORAGE_KEY = 'pricewave:owned-products';
+function parseOwnedIds(raw) {
+  try {
+    const values = JSON.parse(raw ?? '[]');
+    if (!Array.isArray(values)) return [];
+    return [...new Set(values.filter(id => Number.isSafeInteger(id) && id > 0))];
+  } catch { return []; }
+}
+function setOwnedProduct(ids, id, owned) {
+  if (!Number.isSafeInteger(id) || id <= 0) return ids;
+  if (!owned) return ids.filter(value => value !== id);
+  return ids.includes(id) ? ids : [id, ...ids];
+}
+function readOwnedIds() {
+  return parseOwnedIds(localStorage.getItem(OWNED_PRODUCTS_STORAGE_KEY));
+}
+function refreshViewerOwnedButton() {
+  const button = app.querySelector('[data-owned-product]');
+  if (!button) return;
+  const error = app.querySelector('.viewer-owned-error');
+  try {
+    const owned = readOwnedIds().includes(Number(button.dataset.ownedProduct));
+    button.setAttribute('aria-pressed', String(owned));
+    button.querySelector('span').textContent = owned ? '☑' : '☐';
+    button.disabled = false;
+    error.hidden = true;
+  } catch {
+    button.disabled = true;
+    error.textContent = '所持情報を読み込めません。';
+    error.hidden = false;
+  }
+}
+function bindViewerOwnedButton(id) {
+  const button = app.querySelector('[data-owned-product]');
+  if (!button) return;
+  refreshViewerOwnedButton();
+  button.addEventListener('click', () => {
+    try {
+      const ids = readOwnedIds();
+      localStorage.setItem(OWNED_PRODUCTS_STORAGE_KEY, JSON.stringify(setOwnedProduct(ids, id, !ids.includes(id))));
+      refreshViewerOwnedButton();
+    } catch {
+      const error = app.querySelector('.viewer-owned-error');
+      error.textContent = '所持情報を保存できませんでした。';
+      error.hidden = false;
+    }
+  });
 }
 function activeSaleProduct() {
   const now = Date.now();
@@ -93,10 +142,17 @@ function pager(total) {
 }
 function renderProducts(customProducts = null, title = '商品一覧') {
   const brands = [...new Set(state.data.products.map((p)=>p.manufacturer).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'ja'));
-  const items = customProducts || filteredProducts(); const start=(state.page-1)*state.perPage; const visible=items.slice(start,start+state.perPage);
+  const items = customProducts || filteredProducts();
+  state.page = Math.max(1, Math.min(state.page, Math.ceil(items.length/state.perPage) || 1));
+  const start=(state.page-1)*state.perPage; const visible=items.slice(start,start+state.perPage);
+  let missingOwned = 0;
+  if (title === '所持一覧') {
+    try { missingOwned = Math.max(0, readOwnedIds().length - items.length); } catch {}
+  }
   app.innerHTML = `<div class="section-title"><h1>${esc(title)}</h1><span class="muted">${items.length.toLocaleString('ja-JP')}件</span></div>
+  ${missingOwned ? `<p class="muted">所持登録 ${items.length + missingOwned}件（うち${missingOwned}件は現在の商品データに見つかりません）</p>` : ''}
   ${customProducts ? '' : `<div class="toolbar panel"><input class="search" id="q" value="${esc(state.query)}" placeholder="商品名・JAN・型番"><select id="brand"><option value="">全ブランド</option>${brands.map((b)=>`<option ${b===state.brand?'selected':''}>${esc(b)}</option>`).join('')}</select><select id="sort"><option value="updated_desc" ${state.sort==='updated_desc'?'selected':''}>更新が新しい順</option><option value="updated_asc" ${state.sort==='updated_asc'?'selected':''}>更新が古い順</option><option value="sale_asc" ${state.sort==='sale_asc'?'selected':''}>販売価格が安い順</option><option value="sale_desc" ${state.sort==='sale_desc'?'selected':''}>販売価格が高い順</option><option value="release_desc" ${state.sort==='release_desc'?'selected':''}>発売日が新しい順</option><option value="title_asc" ${state.sort==='title_asc'?'selected':''}>商品名順</option></select><select id="per"><option ${state.perPage===24?'selected':''}>24</option><option ${state.perPage===48?'selected':''}>48</option><option ${state.perPage===96?'selected':''}>96</option></select></div>`}
-  ${visible.length?`<div class="grid">${visible.map(productCard).join('')}</div>${pager(items.length)}`:'<div class="panel empty">条件に一致する商品がありません。</div>'}`;
+  ${visible.length?`<div class="grid">${visible.map(productCard).join('')}</div>${pager(items.length)}`:(title==='所持一覧'?'<div class="panel empty">現在の商品データに所持商品がありません。</div>':'<div class="panel empty">条件に一致する商品がありません。</div>')}`;
   if (!customProducts) {
     document.querySelector('#q').addEventListener('input',(e)=>{state.query=e.target.value;state.page=1;renderProducts();});
     document.querySelector('#brand').addEventListener('change',(e)=>{state.brand=e.target.value;state.page=1;renderProducts();});
@@ -214,20 +270,36 @@ async function renderProduct(id) {
     const mandarakePrices=mandarakeListings.flatMap(l=>(l.histories||[]).map(h=>({...h,listingId:l.id,shopName:l.shopName})));
     const rows=filterHistoryRows(histories);
     const details=viewerProductDetails(p);
-    app.innerHTML=`<a class="button" href="#/products">← 商品一覧</a><section class="panel block"><div class="detail-head"><div class="detail-image">${p.imageUrl?`<img src="${esc(p.imageUrl)}" alt="${esc(p.title)}">`:'<span class="muted">No Image</span>'}</div><div><h1 class="detail-title">${esc(p.title)}</h1><div class="detail-prices"><span class="badge">販売 ${yen(p.latestSalePrice)}</span><span class="badge">買取 ${yen(p.latestBuyPrice)}</span>${p.isTimeSale&&p.latestRegularSalePrice!=null?`<span class="badge">通常 ${yen(p.latestRegularSalePrice)}</span>`:''}</div><dl class="facts">${p.manufacturer?`<div><dt>ブランド</dt><dd>${esc(p.manufacturer)}</dd></div>`:''}${p.releaseDate?`<div><dt>発売日</dt><dd>${esc(p.releaseDate)}</dd></div>`:''}${p.listPrice!=null?`<div><dt>定価</dt><dd>${yen(p.listPrice)}</dd></div>`:''}<div><dt>最終取得</dt><dd>${esc(dateTime(p.updatedAt))}</dd></div></dl><div class="detail-actions"><a class="button" href="${esc(p.surugayaUrl)}" target="_blank" rel="noreferrer">駿河屋で開く</a>${renderDownloadEditionLinks(detail.downloadEdition)}</div></div></div></section>
+    app.innerHTML=`<div class="viewer-detail-toolbar"><a class="button" href="#/products">← 商品一覧</a><div class="viewer-owned-control"><button class="button viewer-owned-button" type="button" data-owned-product="${p.id}" aria-pressed="false" disabled>所持済み <span aria-hidden="true">☐</span></button><span class="viewer-owned-error" role="alert" hidden></span></div></div><section class="panel block"><div class="detail-head"><div class="detail-image">${p.imageUrl?`<img src="${esc(p.imageUrl)}" alt="${esc(p.title)}">`:'<span class="muted">No Image</span>'}</div><div><h1 class="detail-title">${esc(p.title)}</h1><div class="detail-prices"><span class="badge">販売 ${yen(p.latestSalePrice)}</span><span class="badge">買取 ${yen(p.latestBuyPrice)}</span>${p.isTimeSale&&p.latestRegularSalePrice!=null?`<span class="badge">通常 ${yen(p.latestRegularSalePrice)}</span>`:''}</div><dl class="facts">${p.manufacturer?`<div><dt>ブランド</dt><dd>${esc(p.manufacturer)}</dd></div>`:''}${p.releaseDate?`<div><dt>発売日</dt><dd>${esc(p.releaseDate)}</dd></div>`:''}${p.listPrice!=null?`<div><dt>定価</dt><dd>${yen(p.listPrice)}</dd></div>`:''}<div><dt>最終取得</dt><dd>${esc(dateTime(p.updatedAt))}</dd></div></dl><div class="detail-actions"><a class="button" href="${esc(p.surugayaUrl)}" target="_blank" rel="noreferrer">駿河屋で開く</a>${renderDownloadEditionLinks(detail.downloadEdition)}</div></div></div></section>
     <section class="panel block"><div class="section-title"><h2>価格推移</h2><span class="muted">全${histories.length}取得点</span></div>${renderChart(histories,downloadResult.prices,mandarakePrices)}${downloadResult.failed?'<p class="muted">DL版価格履歴を読み込めませんでした。</p>':''}</section>
     ${renderMandarakeListings(mandarakeListings)}
     <section class="panel block"><div class="section-title"><h2>価格履歴</h2><span class="muted">直近10件＋過去の異なる価格</span></div><div class="table-wrap"><table class="data-table"><thead><tr><th>取得日時</th><th>販売</th><th>通常価格</th><th>買取</th><th>状態</th></tr></thead><tbody>${rows.map((h)=>`<tr><td>${esc(dateTime(h.checkedAt))}</td><td>${yen(h.salePrice)}</td><td>${h.regularSalePrice==null?'—':yen(h.regularSalePrice)}</td><td>${yen(h.buyPrice)}</td><td>${h.isTimeSale?'タイムセール':h.conditionRank==='B'?`ランクB${h.condition?`（${esc(h.condition)}）`:''}`:'通常'}</td></tr>`).join('')}</tbody></table></div></section>
     ${detail.junkHistories.length?`<section class="panel block"><div class="section-title"><h2>ジャンク・他ショップ履歴</h2><span class="muted">${detail.junkHistories.length}件</span></div><div class="table-wrap"><table class="data-table"><thead><tr><th>取得日時</th><th>店舗</th><th>状態</th><th>価格</th></tr></thead><tbody>${detail.junkHistories.map((h)=>`<tr><td>${esc(dateTime(h.checkedAt))}</td><td>${esc(h.storeName||'駿河屋')}</td><td>${esc(h.condition)}</td><td>${yen(h.price)}</td></tr>`).join('')}</tbody></table></div></section>`:''}
     <section class="panel block"><h2>駿河屋の商品詳細情報</h2><dl class="details-list">${details.map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></section>`;
+    bindViewerOwnedButton(p.id);
     bindChartTooltips();
   } catch { if(location.hash===`#/products/${id}`) app.innerHTML='<div class="panel empty">商品データを読み込めませんでした。</div>'; }
 }
 function renderHistory() {
   const ids=viewedIds();const map=new Map(state.data.products.map((p)=>[p.id,p]));const products=ids.map((id)=>map.get(id)).filter(Boolean);state.page=1;renderProducts(products,'閲覧履歴');
 }
+function renderOwnedProducts() {
+  try {
+    const ids = readOwnedIds();
+    const byId = new Map(state.data.products.map(p => [p.id, p]));
+    const products = ids.map(id => byId.get(id)).filter(Boolean);
+    state.page = 1;
+    if (!ids.length) {
+      app.innerHTML = '<div class="section-title"><h1>所持一覧</h1><span class="muted">0件</span></div><div class="panel empty">まだ所持済みにした商品はありません。</div>';
+      return;
+    }
+    renderProducts(products, '所持一覧');
+  } catch {
+    app.innerHTML = '<div class="section-title"><h1>所持一覧</h1></div><div class="panel empty" role="alert">所持情報を読み込めませんでした。</div>';
+  }
+}
 function route() {
   const hash=location.hash||'#/products'; const match=hash.match(/^#\/products\/(\d+)/);
-  if(match){renderProduct(Number(match[1]));return;} if(hash.startsWith('#/changes')){renderChanges();return;} if(hash.startsWith('#/history')){renderHistory();return;} state.page=1;renderProducts();
+  if(match){renderProduct(Number(match[1]));return;} if(hash.startsWith('#/changes')){renderChanges();return;} if(hash.startsWith('#/history')){renderHistory();return;} if(hash==='#/owned'){renderOwnedProducts();return;} state.page=1;renderProducts();
 }
-fetch('./data/index.json',{cache:'no-store'}).then((r)=>{if(!r.ok)throw new Error();return r.json();}).then((data)=>{state.data=data;generatedAtEl.textContent=`データ更新: ${dateTime(data.generatedAt)}`;updateCountdown();setInterval(updateCountdown,1000);route();window.addEventListener('hashchange',route);}).catch(()=>{app.innerHTML='<div class="panel empty">閲覧用データがありません。メインPCで viewer:publish を実行してください。</div>';});
+fetch('./data/index.json',{cache:'no-store'}).then((r)=>{if(!r.ok)throw new Error();return r.json();}).then((data)=>{state.data=data;generatedAtEl.textContent=`データ更新: ${dateTime(data.generatedAt)}`;updateCountdown();setInterval(updateCountdown,1000);route();window.addEventListener('hashchange',route);window.addEventListener('storage',event=>{if(event.key===OWNED_PRODUCTS_STORAGE_KEY||event.key===null){if(location.hash==='#/owned')route();else refreshViewerOwnedButton();}});}).catch(()=>{app.innerHTML='<div class="panel empty">閲覧用データがありません。メインPCで viewer:publish を実行してください。</div>';});

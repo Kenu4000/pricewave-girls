@@ -1,3 +1,4 @@
+import { OwnedProductButton } from "@/components/OwnedProductButton";
 import { MandarakeListings } from "@/components/MandarakeListings";
 import { loadMandarakeListings } from "@/lib/mandarake-price-db";
 import { mandarakePricePoints } from "@/lib/mandarake-prices";
@@ -322,6 +323,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
     <section className="product-detail-page">
       <div className="detail-toolbar">
         <Link className="detail-back-link" href="/products">← 商品一覧へ</Link>
+        <OwnedProductButton key={product.id} productId={product.id} />
       </div>
 
       <section className="card detail-overview">
