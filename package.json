@@ -26,6 +26,8 @@
     "prisma:migrate": "prisma migrate dev && prisma generate",
     "postinstall": "prisma generate",
     "predownload:sync": "prisma migrate deploy && prisma generate",
+    "premandarake:record": "prisma migrate deploy && prisma generate",
+    "mandarake:record": "node --import tsx scripts/record-mandarake-listing.ts",
     "download:sync": "node --import tsx scripts/sync-download-editions.ts"
   },
   "dependencies": {

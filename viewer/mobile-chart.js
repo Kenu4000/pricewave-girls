@@ -1,6 +1,7 @@
 let viewerChartMode = 'day';
 let viewerChartSourceHistories = [];
 let viewerChartDownloadPrices = [];
+let viewerChartMandarakePrices = [];
 
 const VIEWER_CHART_PERIODS = [
   { value: 'day', label: '日（全期間）' },
@@ -13,13 +14,14 @@ const VIEWER_CHART_SERIES = [
   { key: 'buyPrice', label: '買取価格', className: 'buy', connectNulls: true },
   { key: 'rankBPrice', label: 'ランクB', className: 'rankb', connectNulls: true },
   { key: 'timeSalePrice', label: 'タイムセール', className: 'timesale', connectNulls: false },
+  { key: 'mandarakePrice', label:'まんだらけ 掲載価格', className:'mandarake', connectNulls:true },
   { key: 'dlFanza', store:'FANZA', label:'FANZA DL', className:'dl-fanza', connectNulls:true },
   { key: 'dlDlsite', store:'DLsite', label:'DLsite DL', className:'dl-dlsite', connectNulls:true },
   { key: 'dlSteam', store:'Steam', label:'Steam DL', className:'dl-steam', connectNulls:true },
 ];
 
 function viewerVisibleChartSeries() {
-  return VIEWER_CHART_SERIES.filter(s=>!s.store || viewerChartDownloadPrices.some(p=>p.store===s.store));
+  return VIEWER_CHART_SERIES.filter(s=>s.key==="mandarakePrice"?viewerChartMandarakePrices.length>0:!s.store || viewerChartDownloadPrices.some(p=>p.store===s.store));
 }
 
 function viewerDownloadBucket(date,mode) {
@@ -50,13 +52,37 @@ function viewerMergeDownloadPrices(physical,offers,mode) {
   }
   return [...map.values()].sort((a,b)=>mode==='day'?Date.parse(a.checkedAt)-Date.parse(b.checkedAt):a.key.localeCompare(b.key));
 }
+function viewerMergeMandarakePrices(points,offers,mode) {
+  if(!offers.length)return points;
+  const map=new Map(points.map(p=>[p.key,{...p}]));
+  for(const offer of offers) {
+    const time=Date.parse(offer.checkedAt);
+    if(!Number.isFinite(time)||!Number.isFinite(offer.price))continue;
+    const day=new Date(time+9*3600000).toISOString().slice(0,10);
+    const key=mode==='day'?'mandarake-'+offer.checkedAt:viewerDownloadBucket(day,mode);
+    const p=map.get(key)||{key,label:mode==='day'?day:mode==='week'?key+'週':key,checkedAt:offer.checkedAt,salePrice:null,buyPrice:null,rankBPrice:null,timeSalePrice:null,timeSaleBasePrice:null,condition:null,conditionRank:"A",isTimeSale:false};
+    if(!p.mandarakeOffer||time>=Date.parse(p.mandarakeOffer.checkedAt)) {
+      p.mandarakeOffer=offer;
+      p.mandarakePrice=offer.availability==='sold_out'?null:offer.price;
+    }
+    map.set(key,p);
+  }
+  return [...map.values()].sort((a,b)=>mode==='day'?Date.parse(a.checkedAt)-Date.parse(b.checkedAt):a.key.localeCompare(b.key));
+}
+function viewerMandarakeAvailabilityLabel(value) {
+  return ({available:'通販在庫表示あり',confirmation_required:'在庫要確認',sold_out:'売り切れ表示'})[value]||'在庫未確認';
+}
 function viewerChartMergedData(histories,mode) {
-  return viewerMergeDownloadPrices(viewerAggregatePriceChartData(histories,mode),viewerChartDownloadPrices,mode);
+  return viewerMergeMandarakePrices(viewerMergeDownloadPrices(viewerAggregatePriceChartData(histories,mode),viewerChartDownloadPrices,mode),viewerChartMandarakePrices,mode);
 }
 function viewerDownloadOfferLabel(p) {
   return (p.estimated?'約':'')+viewerChartYen(p.price)+(p.quantity?'（'+p.quantity+'本で'+viewerChartYen(p.total)+'）':'');
 }
 function viewerChartValueLabel(point,key) {
+  if(key==="mandarakePrice"&&point.mandarakeOffer) {
+    const p=point.mandarakeOffer;
+    return (p.availability==="sold_out"?"掲載終了状態":viewerChartYen(p.price))+"（"+p.shopName+"・"+p.condition+"・"+viewerMandarakeAvailabilityLabel(p.availability)+"）";
+  }
   const offer=point.downloadOffers?.[key];
   return offer?viewerDownloadOfferLabel(offer):viewerChartYen(point[key]);
 }
@@ -220,14 +246,17 @@ function viewerChartReadout(point) {
 }
 
 function viewerChartConnectedPath(data, key, x, y) {
-  const points = data
-    .map((point, index) => ({ point, index }))
-    .filter(({ point }) => point[key] != null);
-  return points
-    .map(({ point, index }, pathIndex) =>
-      `${pathIndex === 0 ? 'M' : 'L'}${x(index).toFixed(1)},${y(point[key]).toFixed(1)}`,
-    )
-    .join(' ');
+  const parts=[];
+  let started=false;
+  data.forEach((point,index)=>{
+    if(point[key]==null) {
+      if(key==='mandarakePrice'&&point.mandarakeOffer)started=false;
+      return;
+    }
+    parts.push(`${started?'L':'M'}${x(index).toFixed(1)},${y(point[key]).toFixed(1)}`);
+    started=true;
+  });
+  return parts.join(' ');
 }
 
 function viewerChartSeparatedPaths(data, key, x, y) {
@@ -235,7 +264,7 @@ function viewerChartSeparatedPaths(data, key, x, y) {
   let current = [];
   data.forEach((point, index) => {
     if (point[key] == null) {
-      if (point.key.startsWith("dl-")) return;
+      if (point.key.startsWith("dl-") || point.key.startsWith("mandarake-")) return;
       if (current.length) segments.push(current);
       current = [];
       return;
@@ -263,10 +292,11 @@ function viewerChartTickIndexes(length, compact) {
   return [...indexes].sort((left, right) => left - right);
 }
 
-renderChart = function renderMainBasedViewerChart(histories,downloadPrices=[]) {
+renderChart = function renderMainBasedViewerChart(histories,downloadPrices=[],mandarakePrices=[]) {
   if (viewerChartSourceHistories !== histories) viewerChartMode = 'day';
   viewerChartSourceHistories = histories;
   viewerChartDownloadPrices = downloadPrices;
+  viewerChartMandarakePrices = mandarakePrices;
   const data = viewerChartMergedData(histories, viewerChartMode);
   if (!data.length) return '<div class="panel empty">価格履歴がありません。</div>';
 
@@ -277,7 +307,7 @@ renderChart = function renderMainBasedViewerChart(histories,downloadPrices=[]) {
       point.rankBPrice,
       point.timeSalePrice,
       point.timeSaleBasePrice,
-      point.dlFanza,point.dlDlsite,point.dlSteam,
+      point.dlFanza,point.dlDlsite,point.dlSteam,point.mandarakePrice,
     ])
     .filter((value) => value != null && Number.isFinite(Number(value)))
     .map(Number);
@@ -467,7 +497,7 @@ bindChartTooltips = function bindMainBasedViewerChart() {
       const nextMode = button.dataset.viewerChartMode;
       if (!['day', 'week', 'month'].includes(nextMode) || nextMode === viewerChartMode) return;
       viewerChartMode = nextMode;
-      root.outerHTML = renderChart(viewerChartSourceHistories,viewerChartDownloadPrices);
+      root.outerHTML = renderChart(viewerChartSourceHistories,viewerChartDownloadPrices,viewerChartMandarakePrices);
       bindChartTooltips();
     });
   });

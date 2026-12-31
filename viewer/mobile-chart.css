@@ -371,3 +371,8 @@
 .viewer-chart-tooltip-marker.dl-steam,
 .viewer-chart-readout-item.dl-steam .viewer-chart-readout-marker { background: #ea580c; }
 .viewer-chart-series.dl-steam { color: #ea580c; }
+
+.viewer-chart-legend .mandarake::before,
+.viewer-chart-tooltip-marker.mandarake,
+.viewer-chart-readout-item.mandarake .viewer-chart-readout-marker { background: #0f766e; }
+.viewer-chart-series.mandarake { color: #0f766e; }

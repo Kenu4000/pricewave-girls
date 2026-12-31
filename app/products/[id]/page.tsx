@@ -1,3 +1,5 @@
+import { loadMandarakeListings } from "@/lib/mandarake-price-db";
+import { mandarakePricePoints, mandarakeAvailabilityLabel } from "@/lib/mandarake-prices";
 import { productDetailsWithJanRow } from "@/lib/jan-code";
 import { DownloadEditionLinks } from "@/components/DownloadEditionLinks";
 import { readDownloadEdition } from "@/lib/download-edition-snapshot";
@@ -226,6 +228,9 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
   const downloadEdition = await readDownloadEdition(product);
   const downloadPrices = downloadEdition?.sourceId ? (await loadDownloadPrices(prisma,[downloadEdition.sourceId])).get(downloadEdition.sourceId) ?? [] : [];
 
+  const mandarakeListings = (await loadMandarakeListings(prisma, product.id)).get(product.id) ?? [];
+  const mandarakePrices = mandarakePricePoints(mandarakeListings);
+
   const productSeries = findProductSeries(product.title);
   let seriesPriceLines: SeriesPriceLine[] = [];
   if (productSeries) {
@@ -355,7 +360,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
 
         <section className="detail-chart-panel">
           <h2>価格推移</h2>
-          <PriceChart histories={histories} downloadPrices={downloadPrices} />
+          <PriceChart histories={histories} downloadPrices={downloadPrices} mandarakePrices={mandarakePrices} />
           {productSeries ? (
             <SeriesPriceChart
               definedTitleCount={productSeries.titles.length}
@@ -373,6 +378,18 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
         </div>
       </section>
 
+      {mandarakeListings.map(listing => {
+        const latest = listing.histories.at(-1);
+        return latest ? (
+          <section className="card detail-section" key={listing.id}>
+            <h2>まんだらけ（手動記録・試験）</h2>
+            <p>{listing.title} ・ {listing.shopName}</p>
+            <p>{formatPrice(latest.price)} ・ {latest.condition} ・ {mandarakeAvailabilityLabel(latest.availability)}</p>
+            <p className="muted">確認日時: {new Date(latest.checkedAt).toLocaleString("ja-JP", {timeZone:"Asia/Tokyo"})} ・ 掲載時の価格</p>
+            <a className="button" href={listing.url} target="_blank" rel="noreferrer">まんだらけで開く</a>
+          </section>
+        ) : null;
+      })}
       <RelatedProducts groups={relatedGroups} products={relatedCards} />
 
       <section className="card detail-section">
