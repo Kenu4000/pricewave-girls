@@ -133,21 +133,21 @@
       const summary = productsById.get(Number(change.productId));
       const rankB = summary?.conditionRank === 'B' || Boolean(summary?.condition);
       return `<tr class="${rankB ? 'viewer-change-rank-b' : ''}">
-        <td data-label="変更日時">${esc(dateTime(change.changedAt))}</td>
+        <td class="viewer-change-date-cell" data-label="変更日時"><time datetime="${esc(change.changedAt)}">${esc(dateTime(change.changedAt))}</time></td>
         <td class="viewer-change-product-cell" data-label="商品">
           <a class="viewer-change-product-link" href="#/products/${change.productId}">
             ${change.product?.imageUrl ? `<img loading="lazy" src="${esc(change.product.imageUrl)}" alt="">` : ''}
             <span class="viewer-change-product-title" title="${esc(change.product?.title || '')}">${esc(change.product?.title || '')}</span>
           </a>
         </td>
-        <td data-label="ブランド">${change.product?.manufacturer ? esc(change.product.manufacturer) : '<span class="muted">未取得</span>'}</td>
-        <td data-label="種類">
+        <td class="viewer-change-brand-cell" data-label="ブランド">${change.product?.manufacturer ? esc(change.product.manufacturer) : '<span class="muted">未取得</span>'}</td>
+        <td class="viewer-change-type-cell" data-label="種類">
           <span class="viewer-change-type-with-direction">
             <span class="viewer-change-type-badge ${change.type === 'sale' ? 'sale' : 'buy'}">${change.type === 'sale' ? '販売' : '買取'}</span>
             <span class="viewer-change-direction ${direction}" aria-label="${directionLabel(direction)}" title="${directionLabel(direction)}">${directionArrow(direction)}</span>
           </span>
         </td>
-        <td data-label="変更前">${yen(change.previousPrice)}</td>
+        <td class="viewer-change-previous" data-label="変更前">${yen(change.previousPrice)}</td>
         <td class="viewer-change-current" data-label="変更後">${yen(change.currentPrice)}</td>
       </tr>`;
     }).join('');

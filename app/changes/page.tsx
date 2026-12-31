@@ -201,23 +201,24 @@ export default async function PriceChangesPage({ searchParams }: { searchParams:
                 const directionClass =
                   direction === "up" ? styles.up : direction === "down" ? styles.down : styles.flat;
                 const rankB = event.conditionRank === "B";
+                const displayTitle = formatProductDisplayTitle(event.title);
 
                 return (
-                  <tr className={rankB ? styles.rankBRow : undefined} key={event.id}>
-                    <td data-label="変更日時">{event.changedAt.toLocaleString("ja-JP")}</td>
+                  <tr className={rankB ? `price-change-rank-b ${styles.rankBRow}` : undefined} key={event.id}>
+                    <td className="price-change-date-cell" data-label="変更日時"><time dateTime={event.changedAt.toISOString()}>{event.changedAt.toLocaleString("ja-JP")}</time></td>
                     <td className="price-change-product-cell" data-label="商品">
                       <Link className="change-product-link" href={`/products/${event.productId}`}>
                         {event.imageUrl ? (
                           // eslint-disable-next-line @next/next/no-img-element
-                          <img alt="" src={event.imageUrl} />
+                          <img alt="" loading="lazy" src={event.imageUrl} />
                         ) : null}
-                        <span>{formatProductDisplayTitle(event.title)}</span>
+                        <span title={displayTitle}>{displayTitle}</span>
                       </Link>
                     </td>
-                    <td data-label="ブランド">
+                    <td className="price-change-brand-cell" data-label="ブランド">
                       {event.manufacturer ?? <span className="muted">未取得</span>}
                     </td>
-                    <td data-label="種類">
+                    <td className="price-change-type-cell" data-label="種類">
                       <span className={styles.typeWithDirection}>
                         <span className={`change-type-badge ${event.type}`}>
                           {event.type === "sale" ? "販売" : "買取"}
@@ -231,7 +232,7 @@ export default async function PriceChangesPage({ searchParams }: { searchParams:
                         </span>
                       </span>
                     </td>
-                    <td data-label="変更前">{formatPrice(event.previousPrice)}</td>
+                    <td className="price-change-previous" data-label="変更前">{formatPrice(event.previousPrice)}</td>
                     <td className="price-change-current" data-label="変更後">
                       {formatPrice(event.currentPrice)}
                     </td>

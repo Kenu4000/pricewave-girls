@@ -301,9 +301,12 @@
     width: 100%;
   }
 
+  /* Compact price-change feed: same seven cells as the desktop table,
+     in three tightly spaced lines. The cover occupies the left gutter. */
   .price-change-list-wrap {
-    background: transparent;
-    border: 0;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
     box-shadow: none;
     overflow: visible;
     padding: 0;
@@ -320,59 +323,113 @@
 
   .price-change-table tbody {
     display: grid;
-    gap: 10px;
+    gap: 0;
   }
 
   .price-change-table tr {
-    background: color-mix(in srgb, var(--card) 94%, transparent);
-    border: 1px solid var(--border);
-    border-radius: 15px;
-    box-shadow: 0 8px 22px rgb(168 32 112 / 8%);
-    display: block;
-    overflow: hidden;
-  }
-
-  .price-change-table td {
-    align-items: start;
+    align-items: center;
     border-bottom: 1px solid var(--border);
     display: grid;
-    font-size: 0.84rem;
-    gap: 8px;
-    grid-template-columns: 4.8rem minmax(0, 1fr);
-    padding: 8px 10px;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    min-width: 0;
+    padding: 7px 9px 8px 59px;
+    position: relative;
+    row-gap: 3px;
   }
 
-  .price-change-table td:last-child {
-    border-bottom: 0;
+  .price-change-table tr:first-child { border-radius: 11px 11px 0 0; }
+  .price-change-table tr:last-child { border-bottom: 0; border-radius: 0 0 11px 11px; }
+  .price-change-table tr:only-child { border-radius: 11px; }
+  .price-change-table tr:not(:has(.change-product-link img)) { padding-left: 9px; }
+
+  .price-change-table tr.price-change-rank-b {
+    background: color-mix(in srgb, #16a34a 9%, white);
+    box-shadow: inset 3px 0 0 #16a34a;
   }
 
-  .price-change-table td::before {
+  .price-change-table tr.price-change-rank-b > td:first-child { box-shadow: none; }
+
+  .price-change-table td {
+    border: 0;
+    display: block;
+    font-size: .82rem;
+    min-width: 0;
+    overflow-wrap: anywhere;
+    padding: 0;
+  }
+
+  .price-change-table .price-change-product-cell { grid-area: 1 / 1 / 2 / 10; }
+  .price-change-table .price-change-action-cell { grid-area: 1 / 10 / 2 / 13; align-self: start; }
+  .price-change-table .price-change-brand-cell {
+    grid-area: 2 / 1 / 3 / 6;
     color: var(--muted);
-    content: attr(data-label);
-    font-size: 0.72rem;
+    font-size: .72rem;
+    padding-right: 5px;
+  }
+  .price-change-table .price-change-date-cell {
+    grid-area: 2 / 6 / 3 / 13;
+    color: var(--muted);
+    font-size: .72rem;
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+  }
+  .price-change-table .price-change-type-cell { grid-area: 3 / 1 / 4 / 4; }
+  .price-change-table .price-change-previous {
+    grid-area: 3 / 4 / 4 / 8;
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+  }
+  .price-change-table .price-change-current {
+    grid-area: 3 / 8 / 4 / 13;
+    align-items: baseline;
+    display: flex;
+    font-size: .94rem;
+    font-variant-numeric: tabular-nums;
     font-weight: 800;
+    gap: 5px;
+    justify-content: flex-end;
+  }
+  .price-change-table .price-change-current::before {
+    color: var(--muted);
+    content: "→";
+    flex: 0 0 auto;
+    font-weight: 400;
   }
 
   .change-product-link {
-    gap: 8px;
+    display: block;
     min-width: 0;
+    padding-right: 4px;
   }
 
   .change-product-link img {
-    height: 54px;
-    width: 54px;
+    border-radius: 5px;
+    height: 58px;
+    left: 8px;
+    position: absolute;
+    top: 8px;
+    width: 43px;
   }
 
-  .change-product-link span {
+  .price-change-table .change-product-link span {
+    display: block;
+    -webkit-line-clamp: unset;
+    line-clamp: unset;
+    overflow: visible;
+    font-size: .86rem;
+    line-height: 1.35;
     overflow-wrap: anywhere;
   }
 
-  .price-change-current {
-    font-weight: 800;
+  .price-change-table .change-type-badge {
+    font-size: .73rem;
+    padding: 3px 5px;
   }
 
-  .price-change-action-cell button {
-    justify-self: start;
+  .price-change-delete-control { justify-items: end; }
+  .price-change-delete-button {
+    min-height: 34px;
+    padding: 4px 8px;
   }
 
   .pagination {
@@ -418,4 +475,15 @@
   .change-filter-actions {
     grid-template-columns: 1fr 1fr;
   }
+}
+
+@media (max-width: 360px) {
+  .price-change-table tr { padding-left: 51px; padding-right: 6px; }
+  .price-change-table tr:not(:has(.change-product-link img)) { padding-left: 6px; }
+  .change-product-link img { left: 6px; width: 38px; height: 50px; }
+  .price-change-table .price-change-current { font-size: .8rem; gap: 3px; }
+  .price-change-table .price-change-previous { font-size: .76rem; }
+  .price-change-table .price-change-brand-cell,
+  .price-change-table .price-change-date-cell { font-size: .66rem; }
+  .price-change-table .change-type-badge { padding: 2px 4px; }
 }
