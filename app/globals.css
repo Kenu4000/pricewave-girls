@@ -517,6 +517,25 @@ button:disabled {
   color: #175b8c;
 }
 
+.price-change-delete-control {
+  display: grid;
+  gap: 6px;
+  justify-items: start;
+}
+
+.price-change-delete-button {
+  background: var(--danger);
+  font-size: 0.78rem;
+  padding: 7px 11px;
+  white-space: nowrap;
+}
+
+.price-change-delete-error {
+  color: var(--danger);
+  font-size: 0.72rem;
+  overflow-wrap: anywhere;
+}
+
 .form {
   display: grid;
   gap: 16px;

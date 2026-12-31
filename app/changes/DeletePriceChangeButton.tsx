@@ -46,23 +46,18 @@ export function DeletePriceChangeButton({
   }
 
   return (
-    <div style={{ display: "grid", gap: 6, justifyItems: "start" }}>
+    <div className="price-change-delete-control">
       <button
         aria-label="この価格変更項目を削除"
+        className="price-change-delete-button"
         disabled={deleting}
         onClick={deletePriceChange}
-        style={{
-          background: "var(--danger)",
-          fontSize: "0.78rem",
-          padding: "7px 11px",
-          whiteSpace: "nowrap",
-        }}
         type="button"
       >
         {deleting ? "削除中" : "削除"}
       </button>
       {error ? (
-        <span role="alert" style={{ color: "var(--danger)", fontSize: "0.72rem" }}>
+        <span className="price-change-delete-error" role="alert">
           {error}
         </span>
       ) : null}

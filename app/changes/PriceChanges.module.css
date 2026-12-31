@@ -39,3 +39,13 @@
 .rankBRow > td:first-child {
   box-shadow: inset 3px 0 0 #16a34a;
 }
+
+@media (max-width: 760px) {
+  .typeWithDirection { gap: 2px; }
+  .directionArrow { font-size: .78rem; width: 16px; height: 20px; }
+}
+
+@media (max-width: 360px) {
+  .typeWithDirection { gap: 1px; }
+  .directionArrow { width: 13px; font-size: .72rem; }
+}

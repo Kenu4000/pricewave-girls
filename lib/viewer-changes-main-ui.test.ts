@@ -62,13 +62,13 @@ test("Viewer価格変更は全商品へ切り替えられる", async () => {
 
 test("Viewer価格変更UIは本体統合版だけをindexから読み込む", async () => {
   const html = await text("viewer/index.html");
-  assert.match(html, /changes-main-ui\.css\?v=202608191453/u);
-  assert.match(html, /changes-main-ui\.js\?v=20261219-all-changes/u);
+  assert.match(html, /changes-main-ui\.css\?v=20261231-compact-changes/u);
+  assert.match(html, /changes-main-ui\.js\?v=20261231-compact-changes/u);
   assert.match(html, /changes-focus-filter\.css\?v=202609021424/u);
   assert.doesNotMatch(html, /changes-focus-filter\.js/u);
 });
 
-test("mainとViewerの商品タイトルは最大2行に制限する", async () => {
+test("商品タイトルの通常表示は最大2行、モバイル価格変更は全文表示する", async () => {
   const mainCss = await text("app/title-clamp.css");
   const viewerCss = await text("viewer/changes-main-ui.css");
   const layout = await text("app/layout.tsx");
@@ -80,17 +80,24 @@ test("mainとViewerの商品タイトルは最大2行に制限する", async () 
   assert.match(viewerCss, /\.viewer-change-product-title/u);
   assert.match(viewerCss, /-webkit-line-clamp:\s*2/u);
   assert.match(layout, /\.\/title-clamp\.css/u);
+  const mobile = await text("app/mobile.css");
+  assert.match(mobile, /\.price-change-table \.change-product-link span\s*\{[^}]*-webkit-line-clamp:\s*unset/su);
+  assert.match(viewerCss, /\.viewer-change-table \.viewer-change-product-title\s*\{[^}]*-webkit-line-clamp:\s*unset/su);
 });
 
-test("Viewer価格変更はモバイルで横スクロール不要のカードUIにする", async () => {
+test("Viewer価格変更はモバイルで横スクロール不要の3行コンパクトUIにする", async () => {
   const css = await text("viewer/changes-main-ui.css");
   const scopeCss = await text("viewer/changes-focus-filter.css");
   assert.match(css, /@media \(max-width: 760px\)/u);
   assert.match(css, /\.viewer-change-table-wrap\s*\{[^}]*overflow:\s*visible/su);
   assert.match(css, /\.viewer-change-table\s*\{[^}]*min-width:\s*0/su);
   assert.match(css, /\.viewer-change-table thead\s*\{[^}]*display:\s*none/su);
-  assert.match(css, /\.viewer-change-table tr\s*\{[^}]*display:\s*block/su);
-  assert.match(css, /content:\s*attr\(data-label\)/u);
+  assert.match(css, /\.viewer-change-table tr\s*\{[^}]*display:\s*grid/su);
+  assert.doesNotMatch(css, /content:\s*attr\(data-label\)/u);
+  for (const cell of ["product-cell","brand-cell","date-cell","type-cell","previous","current"]) {
+    assert.match(css, new RegExp(`\\.viewer-change-table \\.viewer-change-${cell}\\s*\\{[^}]*grid-area:`,"su"));
+  }
+  assert.match(css, /\.viewer-change-current::before\s*\{[^}]*content:\s*"→"/su);
   assert.match(css, /@media \(max-width: 480px\)[\s\S]*?grid-template-columns:\s*1fr/u);
   assert.doesNotMatch(css, /@media \(max-width: 760px\)[\s\S]*?overflow-x:\s*auto/u);
   assert.match(scopeCss, /@media \(max-width: 760px\)[\s\S]*grid-template-columns:\s*minmax\(0, 1fr\) minmax\(0, 1fr\)/u);
