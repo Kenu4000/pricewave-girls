@@ -41,7 +41,6 @@
   let productsPromise = null;
   let searchIndexPromise = null;
   let searchIndexLoaded = false;
-  let bypassSearchGuardOnce = false;
 
   async function ensureChanges() {
     if (legacySnapshotAvailable() && Array.isArray(state.data.priceChanges)) {
@@ -179,30 +178,7 @@
     },
   };
 
-  // 検索文字列の巨大索引は、実際に検索ボタンが押されるまで取得しない。
-  // captureでmobile-search.jsのsubmit処理より先に止め、索引読込後に同じsubmitを再送する。
-  document.addEventListener('submit', (event) => {
-    const form = event.target;
-    if (!(form instanceof HTMLFormElement) || form.id !== 'viewer-product-search') return;
-    if (bypassSearchGuardOnce) {
-      bypassSearchGuardOnce = false;
-      return;
-    }
-    const query = form.querySelector('#q')?.value?.trim() || '';
-    if (!query || searchIndexLoaded) return;
 
-    event.preventDefault();
-    event.stopImmediatePropagation();
-    const submitter = event.submitter;
-    void ensureSearchIndex()
-      .then(() => {
-        if (!form.isConnected) return;
-        form.requestSubmit(submitter instanceof HTMLElement ? submitter : undefined);
-      })
-      .catch((error) => {
-        console.error('Viewer検索索引の読み込みに失敗しました。', error);
-        bypassSearchGuardOnce = true;
-        if (form.isConnected) form.requestSubmit(submitter instanceof HTMLElement ? submitter : undefined);
-      });
-  }, true);
+  // mobile-search.js calls ensureSearchIndex only after a real submission.
+  // The form owns the loading state throughout index fetch and filtering.
 })();

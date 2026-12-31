@@ -681,3 +681,32 @@ td {
     grid-template-columns: 1fr;
   }
 }
+
+/* A real in-flight search state; no fixed artificial delay. */
+.search-pending-status[hidden] { display: none; }
+.search-pending-status {
+  align-items: center;
+  background: #fff0f7;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: var(--primary-dark);
+  display: flex;
+  font-size: .84rem;
+  gap: 8px;
+  grid-column: 1 / -1;
+  line-height: 1.4;
+  padding: 8px 10px;
+}
+.search-pending-spinner {
+  animation: search-pending-spin .8s linear infinite;
+  border: 2px solid var(--border);
+  border-top-color: var(--primary-dark);
+  border-radius: 50%;
+  flex: 0 0 16px;
+  height: 16px;
+  width: 16px;
+}
+@keyframes search-pending-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .search-pending-spinner { animation: none; }
+}
