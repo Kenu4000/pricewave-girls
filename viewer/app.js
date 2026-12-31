@@ -190,12 +190,14 @@ function viewerProductDetails(product) {
     !key.startsWith('__pricewave_') && key !== 'JAN' && key !== 'JANコード')];
 }
 function renderMandarakeListings(listings) {
-  return listings.map(listing => {
+  if(!listings.length)return '';
+  const rows=listings.map(listing=>{
     const latest=listing.histories?.at(-1);
     if(!latest)return '';
     const availability=viewerMandarakeAvailabilityLabel(latest.availability);
-    return `<section class="panel block"><h2>まんだらけ（手動記録・試験）</h2><p>${esc(listing.title)} ・ ${esc(listing.shopName)}</p><p>${yen(latest.price)} ・ ${esc(latest.condition)} ・ ${esc(availability)}</p><p class="muted">確認日時: ${esc(dateTime(latest.checkedAt))} ・ 掲載時の価格</p><a class="button" href="${esc(listing.url)}" target="_blank" rel="noreferrer">まんだらけで開く</a></section>`;
+    return `<article class="block"><strong>${esc(listing.shopName)} (#${esc(listing.id)})</strong><p>${esc(listing.title)}</p><p>${latest.availability==="sold_out"?"前回掲載価格: ":"掲載価格: "}${yen(latest.price)} ・ ${esc(latest.condition)} ・ ${esc(availability)}</p><p class="muted">確認日時: ${esc(dateTime(latest.checkedAt))}</p><a class="button" href="${esc(listing.url)}" target="_blank" rel="noreferrer">まんだらけで開く</a><details><summary>記録履歴（${listing.histories.length}件）</summary><div class="table-wrap"><table class="data-table"><thead><tr><th>確認日時</th><th>掲載価格（税込）</th><th>状態</th><th>在庫</th></tr></thead><tbody>${[...listing.histories].reverse().map(h=>`<tr><td>${esc(dateTime(h.checkedAt))}</td><td>${h.availability==="sold_out"?"—":yen(h.price)}</td><td>${esc(h.condition)}</td><td>${esc(viewerMandarakeAvailabilityLabel(h.availability))}</td></tr>`).join('')}</tbody></table></div></details></article>`;
   }).join('');
+  return rows?`<section class="panel block"><h2>まんだらけ</h2>${rows}</section>`:'';
 }
 async function renderProduct(id) {
   app.innerHTML='<div class="panel loading">商品データを読み込んでいます…</div>';

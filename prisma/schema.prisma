@@ -147,7 +147,7 @@ model DownloadCampaignGame {
 }
 
 // A manually verified external retail listing. No retailer requests are made
-// by the trial importer. Preserve external records if a Surugaya product is deleted.
+// by the manual importer. Preserve external records if a Surugaya product is deleted.
 model StoreListing {
   id         Int                 @id @default(autoincrement())
   store      String

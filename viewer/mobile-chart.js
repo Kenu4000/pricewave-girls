@@ -14,14 +14,16 @@ const VIEWER_CHART_SERIES = [
   { key: 'buyPrice', label: '買取価格', className: 'buy', connectNulls: true },
   { key: 'rankBPrice', label: 'ランクB', className: 'rankb', connectNulls: true },
   { key: 'timeSalePrice', label: 'タイムセール', className: 'timesale', connectNulls: false },
-  { key: 'mandarakePrice', label:'まんだらけ 掲載価格', className:'mandarake', connectNulls:true },
   { key: 'dlFanza', store:'FANZA', label:'FANZA DL', className:'dl-fanza', connectNulls:true },
   { key: 'dlDlsite', store:'DLsite', label:'DLsite DL', className:'dl-dlsite', connectNulls:true },
   { key: 'dlSteam', store:'Steam', label:'Steam DL', className:'dl-steam', connectNulls:true },
 ];
 
 function viewerVisibleChartSeries() {
-  return VIEWER_CHART_SERIES.filter(s=>s.key==="mandarakePrice"?viewerChartMandarakePrices.length>0:!s.store || viewerChartDownloadPrices.some(p=>p.store===s.store));
+  const shops=new Map();
+  for(const p of viewerChartMandarakePrices)shops.set(p.listingId,p.shopName);
+  const external=[...shops].sort(([a],[b])=>a-b).map(([id,shop],index)=>({key:'mandarake-'+id,label:'まんだらけ 掲載価格・'+shop+' (#'+id+')',className:'mandarake-'+(index%5),connectNulls:true}));
+  return [...VIEWER_CHART_SERIES.filter(s=>!s.store || viewerChartDownloadPrices.some(p=>p.store===s.store)),...external];
 }
 
 function viewerDownloadBucket(date,mode) {
@@ -61,10 +63,9 @@ function viewerMergeMandarakePrices(points,offers,mode) {
     const day=new Date(time+9*3600000).toISOString().slice(0,10);
     const key=mode==='day'?'mandarake-'+offer.checkedAt:viewerDownloadBucket(day,mode);
     const p=map.get(key)||{key,label:mode==='day'?day:mode==='week'?key+'週':key,checkedAt:offer.checkedAt,salePrice:null,buyPrice:null,rankBPrice:null,timeSalePrice:null,timeSaleBasePrice:null,condition:null,conditionRank:"A",isTimeSale:false};
-    if(!p.mandarakeOffer||time>=Date.parse(p.mandarakeOffer.checkedAt)) {
-      p.mandarakeOffer=offer;
-      p.mandarakePrice=offer.availability==='sold_out'?null:offer.price;
-    }
+    const seriesKey='mandarake-'+offer.listingId;
+    const prior=p.mandarakeOffers?.[seriesKey];
+    if(!prior||time>=Date.parse(prior.checkedAt))p.mandarakeOffers={...p.mandarakeOffers,[seriesKey]:offer};
     map.set(key,p);
   }
   return [...map.values()].sort((a,b)=>mode==='day'?Date.parse(a.checkedAt)-Date.parse(b.checkedAt):a.key.localeCompare(b.key));
@@ -78,13 +79,20 @@ function viewerChartMergedData(histories,mode) {
 function viewerDownloadOfferLabel(p) {
   return (p.estimated?'約':'')+viewerChartYen(p.price)+(p.quantity?'（'+p.quantity+'本で'+viewerChartYen(p.total)+'）':'');
 }
+function viewerChartSeriesValue(point,key) {
+  if(key.startsWith('mandarake-')) {
+    const offer=point.mandarakeOffers?.[key];
+    return offer&&offer.availability!=='sold_out'?offer.price:null;
+  }
+  return point[key];
+}
 function viewerChartValueLabel(point,key) {
-  if(key==="mandarakePrice"&&point.mandarakeOffer) {
-    const p=point.mandarakeOffer;
+  if(key.startsWith('mandarake-')&&point.mandarakeOffers?.[key]) {
+    const p=point.mandarakeOffers[key];
     return (p.availability==="sold_out"?"掲載終了状態":viewerChartYen(p.price))+"（"+p.shopName+"・"+p.condition+"・"+viewerMandarakeAvailabilityLabel(p.availability)+"）";
   }
   const offer=point.downloadOffers?.[key];
-  return offer?viewerDownloadOfferLabel(offer):viewerChartYen(point[key]);
+  return offer?viewerDownloadOfferLabel(offer):viewerChartYen(viewerChartSeriesValue(point,key));
 }
 function viewerDownloadMin() {
   if(!viewerChartDownloadPrices.length)return '';
@@ -231,7 +239,7 @@ function viewerChartControls() {
 
 function viewerChartLegend() {
   return `<div class="viewer-chart-legend" aria-label="価格系列">${viewerVisibleChartSeries().map(
-    (series) => `<span class="${series.className}">${series.label}</span>`,
+    (series) => `<span class="${series.className}">${esc(series.label)}</span>`,
   ).join('')}</div>`;
 }
 
@@ -240,7 +248,7 @@ function viewerChartReadout(point) {
   return `<div class="viewer-chart-readout" aria-live="polite">
     <div class="viewer-chart-readout-label">${esc(current.label || '取得点を選択')}</div>
     <div class="viewer-chart-readout-values">${viewerVisibleChartSeries().map(
-      (series) => `<span class="viewer-chart-readout-item ${series.className}"><span class="viewer-chart-readout-marker"></span><span>${series.label}</span><strong>${esc(viewerChartValueLabel(current,series.key))}</strong></span>`,
+      (series) => `<span class="viewer-chart-readout-item ${series.className}"><span class="viewer-chart-readout-marker"></span><span>${esc(series.label)}</span><strong>${esc(viewerChartValueLabel(current,series.key))}</strong></span>`,
     ).join('')}</div>
   </div>`;
 }
@@ -249,11 +257,11 @@ function viewerChartConnectedPath(data, key, x, y) {
   const parts=[];
   let started=false;
   data.forEach((point,index)=>{
-    if(point[key]==null) {
-      if(key==='mandarakePrice'&&point.mandarakeOffer)started=false;
+    if(viewerChartSeriesValue(point,key)==null) {
+      if(key.startsWith('mandarake-')&&point.mandarakeOffers?.[key])started=false;
       return;
     }
-    parts.push(`${started?'L':'M'}${x(index).toFixed(1)},${y(point[key]).toFixed(1)}`);
+    parts.push(`${started?'L':'M'}${x(index).toFixed(1)},${y(viewerChartSeriesValue(point,key)).toFixed(1)}`);
     started=true;
   });
   return parts.join(' ');
@@ -263,7 +271,7 @@ function viewerChartSeparatedPaths(data, key, x, y) {
   const segments = [];
   let current = [];
   data.forEach((point, index) => {
-    if (point[key] == null) {
+    if (viewerChartSeriesValue(point,key) == null) {
       if (point.key.startsWith("dl-") || point.key.startsWith("mandarake-")) return;
       if (current.length) segments.push(current);
       current = [];
@@ -276,7 +284,7 @@ function viewerChartSeparatedPaths(data, key, x, y) {
   return segments.map((segment) =>
     segment
       .map(({ point, index }, pathIndex) =>
-        `${pathIndex === 0 ? 'M' : 'L'}${x(index).toFixed(1)},${y(point[key]).toFixed(1)}`,
+        `${pathIndex === 0 ? 'M' : 'L'}${x(index).toFixed(1)},${y(viewerChartSeriesValue(point,key)).toFixed(1)}`,
       )
       .join(' '),
   );
@@ -307,7 +315,7 @@ renderChart = function renderMainBasedViewerChart(histories,downloadPrices=[],ma
       point.rankBPrice,
       point.timeSalePrice,
       point.timeSaleBasePrice,
-      point.dlFanza,point.dlDlsite,point.dlSteam,point.mandarakePrice,
+      point.dlFanza,point.dlDlsite,point.dlSteam,...Object.values(point.mandarakeOffers||{}).map(o=>o.availability==="sold_out"?null:o.price),
     ])
     .filter((value) => value != null && Number.isFinite(Number(value)))
     .map(Number);
@@ -376,9 +384,9 @@ renderChart = function renderMainBasedViewerChart(histories,downloadPrices=[],ma
 
     const visibleDots = data
       .map((point, index) => ({ point, index }))
-      .filter(({ point }) => point[series.key] != null)
+      .filter(({ point }) => viewerChartSeriesValue(point,series.key) != null)
       .map(({ point, index }) =>
-        `<circle class="viewer-chart-dot" cx="${x(index)}" cy="${y(point[series.key])}" r="${series.key === 'timeSalePrice' ? (compact ? 3 : 4) : (compact ? 2.5 : 3)}"></circle>`,
+        `<circle class="viewer-chart-dot" cx="${x(index)}" cy="${y(viewerChartSeriesValue(point,series.key))}" r="${series.key === 'timeSalePrice' ? (compact ? 3 : 4) : (compact ? 2.5 : 3)}"></circle>`,
       )
       .join('');
 
@@ -474,7 +482,7 @@ bindChartTooltips = function bindMainBasedViewerChart() {
 
     const rows = viewerVisibleChartSeries().map(
       (series) =>
-        `<div class="viewer-chart-tooltip-row"><span class="viewer-chart-tooltip-marker ${series.className}"></span><span>${series.label}</span><strong>${esc(viewerChartValueLabel(point,series.key))}</strong></div>`,
+        `<div class="viewer-chart-tooltip-row"><span class="viewer-chart-tooltip-marker ${series.className}"></span><span>${esc(series.label)}</span><strong>${esc(viewerChartValueLabel(point,series.key))}</strong></div>`,
     ).join('');
     tooltip.innerHTML = `<div class="viewer-chart-tooltip-label">${esc(point.label)}</div><div class="viewer-chart-tooltip-rows">${rows}</div>`;
     tooltip.hidden = false;

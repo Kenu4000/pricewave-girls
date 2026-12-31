@@ -372,7 +372,27 @@
 .viewer-chart-readout-item.dl-steam .viewer-chart-readout-marker { background: #ea580c; }
 .viewer-chart-series.dl-steam { color: #ea580c; }
 
-.viewer-chart-legend .mandarake::before,
-.viewer-chart-tooltip-marker.mandarake,
-.viewer-chart-readout-item.mandarake .viewer-chart-readout-marker { background: #0f766e; }
-.viewer-chart-series.mandarake { color: #0f766e; }
+.viewer-chart-legend .mandarake-0::before,
+.viewer-chart-tooltip-marker.mandarake-0,
+.viewer-chart-readout-item.mandarake-0 .viewer-chart-readout-marker { background: #0f766e; }
+.viewer-chart-series.mandarake-0 { color: #0f766e; }
+
+.viewer-chart-legend .mandarake-1::before,
+.viewer-chart-tooltip-marker.mandarake-1,
+.viewer-chart-readout-item.mandarake-1 .viewer-chart-readout-marker { background: #475569; }
+.viewer-chart-series.mandarake-1 { color: #475569; }
+
+.viewer-chart-legend .mandarake-2::before,
+.viewer-chart-tooltip-marker.mandarake-2,
+.viewer-chart-readout-item.mandarake-2 .viewer-chart-readout-marker { background: #a16207; }
+.viewer-chart-series.mandarake-2 { color: #a16207; }
+
+.viewer-chart-legend .mandarake-3::before,
+.viewer-chart-tooltip-marker.mandarake-3,
+.viewer-chart-readout-item.mandarake-3 .viewer-chart-readout-marker { background: #be123c; }
+.viewer-chart-series.mandarake-3 { color: #be123c; }
+
+.viewer-chart-legend .mandarake-4::before,
+.viewer-chart-tooltip-marker.mandarake-4,
+.viewer-chart-readout-item.mandarake-4 .viewer-chart-readout-marker { background: #0369a1; }
+.viewer-chart-series.mandarake-4 { color: #0369a1; }
