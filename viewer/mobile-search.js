@@ -442,6 +442,70 @@
     state.page = 1;
   }
 
+  function showSearchStatus(form, message, pending) {
+    if (!form) return;
+    form.dataset.searchPending = pending ? 'true' : 'false';
+    const submit = form.querySelector('.viewer-search-submit');
+    if (submit) {
+      submit.disabled = pending;
+      submit.textContent = pending ? '検索中…' : '検索';
+      submit.setAttribute('aria-busy', String(pending));
+    }
+    const status = form.querySelector('.viewer-search-status');
+    if (status) {
+      status.hidden = !message;
+      status.dataset.pending = pending ? 'true' : 'false';
+      status.textContent = message;
+    }
+  }
+
+  // Let the browser paint the visible loading message before the large
+  // synchronous sort/filter. The fallback also works in a background tab.
+  function waitForSearchPaint() {
+    return new Promise(resolve => {
+      if (typeof requestAnimationFrame !== 'function') { resolve(); return; }
+      const fallback = setTimeout(resolve, 80);
+      requestAnimationFrame(() => requestAnimationFrame(() => {
+        clearTimeout(fallback);
+        resolve();
+      }));
+    });
+  }
+
+  async function submitProductSearch(event) {
+    event.preventDefault();
+    const form = event.currentTarget;
+    if (!form || form.dataset.searchPending === 'true') return;
+    readSearchForm();
+    state.page = 1;
+    const requestedHash = location.hash;
+    showSearchStatus(form, '検索中… 商品データを照合しています', true);
+    let warning = '';
+    try {
+      await waitForSearchPaint();
+      if (!form.isConnected || location.hash !== requestedHash) return;
+      // The index is static Viewer data, not the live SQLite DB; load it
+      // only on a text search and keep the busy state until rendering ends.
+      if (state.query.trim() && globalThis.PricewaveViewerData) {
+        try {
+          await globalThis.PricewaveViewerData.ensureSearchIndex();
+        } catch (error) {
+          console.error('Viewer検索索引の読み込みに失敗しました。', error);
+          // Retain the legacy partial-search fallback, but disclose it.
+          warning = '全文検索データの読み込みに失敗しました。一部の項目のみで検索しています。';
+        }
+      }
+      if (!form.isConnected || location.hash !== requestedHash) return;
+      globalThis.renderProducts();
+      if (warning) showSearchStatus(document.querySelector('#viewer-product-search'), warning, false);
+    } catch (error) {
+      console.error('Viewer検索に失敗しました。', error);
+      showSearchStatus(document.querySelector('#viewer-product-search'), '検索に失敗しました。再度検索してください。', false);
+    } finally {
+      if (form.isConnected && form.dataset.searchPending === 'true') showSearchStatus(form, '', false);
+    }
+  }
+
   function renderProductsStableSearch(customProducts = null, title = '商品一覧') {
     if (customProducts) return originalRenderProducts(customProducts, title);
 
@@ -490,15 +554,11 @@
             <label class="filter-field"><span>タイトルの状態表記</span><select class="select" id="filter-condition-title"><option value="" ${state.conditionTitle ? '' : 'selected'}>すべて</option><option value="exclude" ${state.conditionTitle === 'exclude' ? 'selected' : ''}>「(状態：...)」付き商品を除外</option></select></label>
           </div>
         </details>
+        <div class="viewer-search-status" role="status" aria-live="polite" aria-atomic="true" hidden></div>
       </form>
       <div id="viewer-product-results"></div>`;
 
-    document.querySelector('#viewer-product-search')?.addEventListener('submit', (event) => {
-      event.preventDefault();
-      readSearchForm();
-      state.page = 1;
-      globalThis.renderProducts();
-    });
+    document.querySelector('#viewer-product-search')?.addEventListener('submit', submitProductSearch);
     document.querySelector('#viewer-search-clear')?.addEventListener('click', () => {
       clearSearchFilters();
       const hash = location.hash || '#/products';
@@ -527,7 +587,8 @@
       cachedDetailQuery = '';
       cachedDetailProductIds = new Set();
       const hash = location.hash || '#/products';
-      if (hash === '#/products' || hash.startsWith('#/products?')) globalThis.renderProducts();
+      if ((hash === '#/products' || hash.startsWith('#/products?')) &&
+          !document.querySelector('#viewer-product-search[data-search-pending="true"]')) globalThis.renderProducts();
     })
     .catch(() => {
       detailIndexLoaded = true;

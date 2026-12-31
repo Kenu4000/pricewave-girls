@@ -1,3 +1,4 @@
+import { SearchPendingForm, SearchSubmitButton } from "@/components/SearchPendingForm";
 import type { Prisma } from "@prisma/client";
 import { readDownloadSnapshot } from "@/lib/download-edition-snapshot";
 import { downloadLinkStatus, matchesDownloadLinkFilter, snapshotEntry, type DownloadLinkFilter } from "@/lib/download-editions.mjs";
@@ -584,7 +585,7 @@ export default async function ProductsPage({ searchParams }: { searchParams: Sea
         </div>
       </div>
 
-      <form action="/products" className="card filter-panel">
+      <SearchPendingForm action="/products" className="card filter-panel" key={listUrl(currentPage, sort, perPage, filters)}>
         <input name="crawlInterval" type="hidden" value={filters.crawlInterval} />
         {filters.detailLabel && filters.detailValue ? (
           <div className="linked-detail-filter">
@@ -639,7 +640,7 @@ export default async function ProductsPage({ searchParams }: { searchParams: Sea
               ))}
             </select>
           </label>
-          <button className="primary-search-button" type="submit">検索</button>
+          <SearchSubmitButton className="primary-search-button">検索</SearchSubmitButton>
           <Link className="button secondary primary-clear-button" href="/products">
             クリア
           </Link>
@@ -747,7 +748,7 @@ export default async function ProductsPage({ searchParams }: { searchParams: Sea
             </label>
           </div>
         </details>
-      </form>
+      </SearchPendingForm>
 
       <ProductGrid
         filtersActive={filtersActive}

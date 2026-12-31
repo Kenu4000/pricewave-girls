@@ -55,7 +55,8 @@ test("詳細検索索引と全文検索索引は初期価格変更画面では�
   assert.match(loader, /DETAIL_INDEX_PATTERN/u);
   assert.match(loader, /detailIndexGate\.then/u);
   assert.match(loader, /allowDetailIndex\(\);/u);
-  assert.match(loader, /form\.id !== 'viewer-product-search'/u);
+  assert.match(mobileSearch, /addEventListener\('submit', submitProductSearch\)/u);
+  assert.match(mobileSearch, /await globalThis\.PricewaveViewerData\.ensureSearchIndex\(\)/u);
   assert.match(loader, /ensureSearchIndex\(\)/u);
   assert.match(mobileSearch, /fetch\('\.\/data\/detail-index\.json'/u);
 });

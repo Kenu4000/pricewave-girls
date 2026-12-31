@@ -1,3 +1,4 @@
+import { SearchPendingForm, SearchSubmitButton } from "@/components/SearchPendingForm";
 import Link from "next/link";
 import { ClearSmallPriceChangesButton } from "@/app/changes/ClearSmallPriceChangesButton";
 import { DeletePriceChangeButton } from "@/app/changes/DeletePriceChangeButton";
@@ -127,7 +128,7 @@ export default async function PriceChangesPage({ searchParams }: { searchParams:
         <ClearSmallPriceChangesButton />
       </div>
 
-      <form action="/changes" className="card change-filter-form">
+      <SearchPendingForm action="/changes" className="card change-filter-form" key={pageUrl(currentPage, filters)}>
         <label className="filter-field change-filter-query">
           <span>商品名</span>
           <input
@@ -176,10 +177,10 @@ export default async function PriceChangesPage({ searchParams }: { searchParams:
           </select>
         </label>
         <div className="change-filter-actions">
-          <button type="submit">絞り込む</button>
+          <SearchSubmitButton>絞り込む</SearchSubmitButton>
           <Link className="button secondary" href="/changes">クリア</Link>
         </div>
-      </form>
+      </SearchPendingForm>
 
       {result.events.length > 0 ? (
         <div className="card table-wrap price-change-list-wrap">
