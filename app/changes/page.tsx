@@ -1,5 +1,5 @@
 import { SearchPendingForm, SearchSubmitButton } from "@/components/SearchPendingForm";
-import Link from "next/link";
+import Link from "@/components/NavigationPendingLink";
 import { ClearSmallPriceChangesButton } from "@/app/changes/ClearSmallPriceChangesButton";
 import { DeletePriceChangeButton } from "@/app/changes/DeletePriceChangeButton";
 import {

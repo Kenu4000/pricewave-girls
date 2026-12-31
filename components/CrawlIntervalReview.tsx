@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/NavigationPendingLink";
 import { useState } from "react";
 import { formatProductDisplayTitle } from "@/lib/product-display-title";
 import styles from "./CrawlIntervalReview.module.css";

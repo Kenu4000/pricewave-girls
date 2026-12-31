@@ -1,6 +1,6 @@
 "use client";
 
-import Link from "next/link";
+import Link from "@/components/NavigationPendingLink";
 import { useMemo, useState, type PointerEvent } from "react";
 import {
   aggregatePriceChartData,

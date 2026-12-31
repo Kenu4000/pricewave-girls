@@ -135,7 +135,7 @@
       return;
     }
 
-    app.innerHTML = '<div class="panel loading">データを読み込んでいます…</div>';
+    app.innerHTML = '<div class="panel loading" role="status" aria-live="polite">読み込み中… データを読み込んでいます</div>';
     try {
       if (requestedHash.startsWith('#/changes')) {
         // The default focused filter and the home search form both depend on
@@ -161,6 +161,7 @@
       }
       globalThis.dispatchEvent(new CustomEvent('pricewave:viewer-rendered'));
     } catch (error) {
+      if ((location.hash || '#/products') !== requestedHash) return;
       console.error('Viewer分割データの読み込みに失敗しました。', error);
       app.innerHTML = '<div class="panel empty">Viewerデータを読み込めませんでした。</div>';
     }

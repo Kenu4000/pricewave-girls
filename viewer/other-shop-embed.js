@@ -265,16 +265,20 @@ async function viewerOtherShopSection(detail) {
 }
 
 async function enhanceViewerOtherShopSection(id) {
+  const requestedHash = `#/products/${id}`;
+  if (location.hash !== requestedHash || !app.querySelector('.detail-title')) return;
   try {
     const detail = await fetch(`./data/products/${id}.json`, { cache: 'no-store' }).then((response) => {
       if (!response.ok) throw new Error();
       return response.json();
     });
+    if (location.hash !== requestedHash || !app.querySelector('.detail-title')) return;
     const sections = [...app.querySelectorAll('section.panel.block')];
     const existing = sections.find((section) => section.querySelector('h2')?.textContent === 'ジャンク・他ショップ履歴');
     const productDetails = sections.find((section) => section.querySelector('h2')?.textContent === '駿河屋の商品詳細情報');
     const holder = document.createElement('div');
     holder.innerHTML = await viewerOtherShopSection(detail);
+    if (location.hash !== requestedHash || !app.querySelector('.detail-title')) return;
     const replacement = holder.firstElementChild;
     if (!replacement) return;
     if (existing) existing.replaceWith(replacement);

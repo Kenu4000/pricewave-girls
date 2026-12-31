@@ -200,7 +200,7 @@ function renderMandarakeListings(listings) {
   return rows?`<section class="panel block"><h2>まんだらけ</h2>${rows}</section>`:'';
 }
 async function renderProduct(id) {
-  app.innerHTML='<div class="panel loading">商品データを読み込んでいます…</div>';
+  app.innerHTML='<div class="panel loading" role="status" aria-live="polite">読み込み中… 商品データを取得しています</div>';
   try {
     const detail=await fetch(`./data/products/${id}.json`,{cache:'no-store'}).then((r)=>{if(!r.ok)throw new Error();return r.json();}); const p=detail.product;addViewed(p.id);
     const [histories, downloadResult]=await Promise.all([
@@ -221,7 +221,7 @@ async function renderProduct(id) {
     ${detail.junkHistories.length?`<section class="panel block"><div class="section-title"><h2>ジャンク・他ショップ履歴</h2><span class="muted">${detail.junkHistories.length}件</span></div><div class="table-wrap"><table class="data-table"><thead><tr><th>取得日時</th><th>店舗</th><th>状態</th><th>価格</th></tr></thead><tbody>${detail.junkHistories.map((h)=>`<tr><td>${esc(dateTime(h.checkedAt))}</td><td>${esc(h.storeName||'駿河屋')}</td><td>${esc(h.condition)}</td><td>${yen(h.price)}</td></tr>`).join('')}</tbody></table></div></section>`:''}
     <section class="panel block"><h2>駿河屋の商品詳細情報</h2><dl class="details-list">${details.map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></section>`;
     bindChartTooltips();
-  } catch { app.innerHTML='<div class="panel empty">商品データを読み込めませんでした。</div>'; }
+  } catch { if(location.hash===`#/products/${id}`) app.innerHTML='<div class="panel empty">商品データを読み込めませんでした。</div>'; }
 }
 function renderHistory() {
   const ids=viewedIds();const map=new Map(state.data.products.map((p)=>[p.id,p]));const products=ids.map((id)=>map.get(id)).filter(Boolean);state.page=1;renderProducts(products,'閲覧履歴');

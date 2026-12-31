@@ -4,7 +4,7 @@ import { mandarakePricePoints } from "@/lib/mandarake-prices";
 import { productDetailsWithJanRow } from "@/lib/jan-code";
 import { DownloadEditionLinks } from "@/components/DownloadEditionLinks";
 import { readDownloadEdition } from "@/lib/download-edition-snapshot";
-import Link from "next/link";
+import Link from "@/components/NavigationPendingLink";
 import { RelatedProducts } from "@/components/RelatedProducts";
 import { getRelatedProductGroups } from "@/lib/related-products-server";
 import { notFound } from "next/navigation";
