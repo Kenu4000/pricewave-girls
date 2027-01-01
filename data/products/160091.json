@@ -1,0 +1,80 @@
+{
+  "product": {
+    "id": 160091,
+    "title": "ぷるるんカフェ [通常版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012291",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012291.jpg",
+    "manufacturer": "トラヴュランス",
+    "releaseDate": "2004-12-17",
+    "listPrice": 9680,
+    "modelNumber": "TRB-00322",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "145012291",
+      "メーカー": "トラヴュランス",
+      "発売日": "2004/12/17",
+      "定価": "9,680円",
+      "型番": "TRB-00322",
+      "原画": "すめらぎ琥珀",
+      "声優": "白井綾乃\n幸代彩里\n歌織\nかわしまりの",
+      "シナリオ": "Team N.G.X",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": null,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:41:59.513Z"
+  },
+  "histories": [
+    {
+      "id": 160105,
+      "productId": 160091,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": null,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:41:59.513Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "ぷるるんカフェ [通常版]",
+    "manufacturer": "トラヴュランス",
+    "releaseDate": "2004-12-17",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 4237,
+    "sourceTitle": "ぷるるんカフェ",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001886.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=cdb_0136/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/4237.json",
+  "otherShopSnapshot": {
+    "productCode": "145012291",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012291",
+    "capturedAt": "2026-12-20T04:41:59.513Z",
+    "items": [],
+    "path": "data/other-shops/145012291.json"
+  }
+}

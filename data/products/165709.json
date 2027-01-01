@@ -1,0 +1,119 @@
+{
+  "product": {
+    "id": 165709,
+    "title": "S.A.3",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004481",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004481.jpg",
+    "manufacturer": null,
+    "releaseDate": null,
+    "listPrice": 3080,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004481001",
+      "定価": "3,080円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "1630",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1380,
+    "latestRegularSalePrice": 1630,
+    "latestBuyPrice": 750,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:43:34.579Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:43:33.528Z"
+  },
+  "histories": [
+    {
+      "id": 165723,
+      "productId": 165709,
+      "salePrice": 1380,
+      "regularSalePrice": 1630,
+      "buyPrice": 750,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:43:33.528Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499727,
+      "productId": 165709,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1511,
+      "checkedAt": "2026-12-20T05:43:34.000Z"
+    },
+    {
+      "id": 499726,
+      "productId": 165709,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1380,
+      "checkedAt": "2026-12-20T05:43:34.000Z"
+    },
+    {
+      "id": 499725,
+      "productId": 165709,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 580,
+      "checkedAt": "2026-12-20T05:43:34.000Z"
+    },
+    {
+      "id": 499724,
+      "productId": 165709,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ランクB",
+      "price": 580,
+      "checkedAt": "2026-12-20T05:43:34.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "S.A.3",
+    "manufacturer": null,
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004481",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004481",
+    "capturedAt": "2026-12-20T05:43:33.528Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB",
+        "price": 580
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1380
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1511
+      }
+    ],
+    "path": "data/other-shops/155004481.json"
+  }
+}

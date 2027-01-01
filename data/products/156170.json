@@ -1,0 +1,100 @@
+{
+  "product": {
+    "id": 156170,
+    "title": "狂拳伝説クレイジーナックル2",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145000798",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145000798.jpg",
+    "manufacturer": null,
+    "releaseDate": "1998-02-13",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4946570011519",
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145000798001",
+      "発売日": "1998/02/13",
+      "定価": "9,680円",
+      "原画": "むとうけいじ",
+      "シナリオ": "クレイジーナックルII制作委員会\n荒川工",
+      "声優": "速水陽子",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4946570011519"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 650,
+    "latestRegularSalePrice": 650,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:22:38.749Z"
+  },
+  "histories": [
+    {
+      "id": 156184,
+      "productId": 156170,
+      "salePrice": 650,
+      "regularSalePrice": 650,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:22:38.749Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495329,
+      "productId": 156170,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 650,
+      "checkedAt": "2026-12-20T03:22:48.000Z"
+    },
+    {
+      "id": 495328,
+      "productId": 156170,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 611,
+      "checkedAt": "2026-12-20T03:22:48.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "狂拳伝説クレイジーナックル2",
+    "manufacturer": null,
+    "releaseDate": "1998-02-13",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145000798",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145000798",
+    "capturedAt": "2026-12-20T03:22:38.749Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 611
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 650
+      }
+    ],
+    "path": "data/other-shops/145000798.json"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 158059,
+    "title": "叶わぬ恋の物語 Special Disc",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145029342",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145029342.jpg",
+    "manufacturer": "Foster",
+    "releaseDate": "2001-03-30",
+    "listPrice": null,
+    "modelNumber": "MESSE-012",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145029342001",
+      "メーカー": "Foster",
+      "発売日": "2001/03/30",
+      "型番": "MESSE-012",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 480,
+    "latestRegularSalePrice": 480,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:18:12.105Z"
+  },
+  "histories": [
+    {
+      "id": 158073,
+      "productId": 158059,
+      "salePrice": 480,
+      "regularSalePrice": 480,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:18:12.105Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496180,
+      "productId": 158059,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:18:26.000Z"
+    },
+    {
+      "id": 496179,
+      "productId": 158059,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 480,
+      "checkedAt": "2026-12-20T04:18:26.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "叶わぬ恋の物語 Special Disc",
+    "manufacturer": "Foster",
+    "releaseDate": "2001-03-30",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145029342",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145029342",
+    "capturedAt": "2026-12-20T04:18:12.105Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 480
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145029342.json"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "product": {
+    "id": 158223,
+    "title": "ONE2 永遠の約束 [初回限定版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145006244",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145006244.jpg",
+    "manufacturer": "BaseSon",
+    "releaseDate": "2002-04-26",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145006244001",
+      "メーカー": "BaseSon",
+      "発売日": "2002/04/26",
+      "定価": "9,680円",
+      "原画": "日陰影次\n片桐雛太",
+      "シナリオ": "青山拓也",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "680",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 650,
+    "latestRegularSalePrice": 680,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:21:01.959Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:21:01.139Z"
+  },
+  "histories": [
+    {
+      "id": 158237,
+      "productId": 158223,
+      "salePrice": 650,
+      "regularSalePrice": 680,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:21:01.139Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496260,
+      "productId": 158223,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（ゲームディスクのみ）",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:21:01.000Z"
+    },
+    {
+      "id": 496259,
+      "productId": 158223,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古通常",
+      "price": 980,
+      "checkedAt": "2026-12-20T04:21:01.000Z"
+    },
+    {
+      "id": 496258,
+      "productId": 158223,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 650,
+      "checkedAt": "2026-12-20T04:21:01.000Z"
+    },
+    {
+      "id": 496257,
+      "productId": 158223,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古通販のみ 状態：非良★二営業日以内に発送いたします。",
+      "price": 423,
+      "checkedAt": "2026-12-20T04:21:01.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ONE2 永遠の約束 [初回限定版]",
+    "manufacturer": "BaseSon",
+    "releaseDate": "2002-04-26",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2012,
+    "sourceTitle": "ONE2 ～永遠の約束～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ004652.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=next_0047/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2012.json",
+  "otherShopSnapshot": {
+    "productCode": "145006244",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145006244",
+    "capturedAt": "2026-12-20T04:21:01.139Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古通販のみ 状態：非良★二営業日以内に発送いたします。",
+        "price": 423
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 650
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古通常",
+        "price": 980
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（ゲームディスクのみ）",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145006244.json"
+  }
+}

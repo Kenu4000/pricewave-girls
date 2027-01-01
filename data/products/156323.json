@@ -1,0 +1,69 @@
+{
+  "product": {
+    "id": 156323,
+    "title": "黒い波紋",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001589",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001589.jpg",
+    "manufacturer": "チェリーブラッサム",
+    "releaseDate": "1998-10-09",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4521011000019",
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "145001589",
+      "メーカー": "チェリーブラッサム",
+      "発売日": "1998/10/09",
+      "定価": "8,580円",
+      "原画": "いのの",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4521011000019"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 500,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:26:23.447Z"
+  },
+  "histories": [
+    {
+      "id": 156337,
+      "productId": 156323,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 500,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:26:23.447Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "黒い波紋",
+    "manufacturer": "チェリーブラッサム",
+    "releaseDate": "1998-10-09",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1230,
+    "sourceTitle": "黒い波紋",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145001589",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001589",
+    "capturedAt": "2026-12-20T03:26:23.447Z",
+    "items": [],
+    "path": "data/other-shops/145001589.json"
+  }
+}

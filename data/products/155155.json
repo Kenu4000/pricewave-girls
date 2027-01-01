@@ -1,0 +1,118 @@
+{
+  "product": {
+    "id": 155155,
+    "title": "みだらなマンション",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145018551",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145018551.jpg",
+    "manufacturer": "オーサリングヘヴン",
+    "releaseDate": "2008-10-24",
+    "listPrice": 6285,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145018551001",
+      "メーカー": "オーサリングヘヴン",
+      "発売日": "2008/10/24",
+      "定価": "6,285円",
+      "原画": "TATSU屋",
+      "シナリオ": "日高真一",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 650,
+    "latestRegularSalePrice": 650,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-18T17:45:11.004Z"
+  },
+  "histories": [
+    {
+      "id": 155169,
+      "productId": 155155,
+      "salePrice": 650,
+      "regularSalePrice": 650,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-18T17:45:11.004Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494624,
+      "productId": 155155,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古良い",
+      "price": 6000,
+      "checkedAt": "2026-12-18T17:45:11.000Z"
+    },
+    {
+      "id": 494623,
+      "productId": 155155,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外・内箱難有・マニュアル傷み有",
+      "price": 680,
+      "checkedAt": "2026-12-18T17:45:11.000Z"
+    },
+    {
+      "id": 494622,
+      "productId": 155155,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 650,
+      "checkedAt": "2026-12-18T17:45:11.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "みだらなマンション",
+    "manufacturer": "オーサリングヘヴン",
+    "releaseDate": "2008-10-24",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 11299,
+    "sourceTitle": "みだらなマンション",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ010766.html"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/11299.json",
+  "otherShopSnapshot": {
+    "productCode": "145018551",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145018551",
+    "capturedAt": "2026-12-18T17:45:11.004Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 650
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外・内箱難有・マニュアル傷み有",
+        "price": 680
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古良い",
+        "price": 6000
+      }
+    ],
+    "path": "data/other-shops/145018551.json"
+  }
+}

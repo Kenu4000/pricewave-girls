@@ -1,0 +1,131 @@
+{
+  "product": {
+    "id": 157398,
+    "title": "ディープ・ゼロ THE REAL TRAINING SIMULATOR",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145020546",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145020546.jpg",
+    "manufacturer": "セレン",
+    "releaseDate": "2000-09-30",
+    "listPrice": 4378,
+    "modelNumber": "SLPR-003",
+    "janCode": "4541624020099",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145020546001",
+      "メーカー": "セレン",
+      "発売日": "2000/09/30",
+      "定価": "4,378円",
+      "型番": "SLPR-003",
+      "原画": "奥間まさみ",
+      "シナリオ": "矢獲",
+      "声優": "青山ゆかり\nダイナマイト亜美",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveRegularSalePrice": "400",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4541624020099"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 390,
+    "latestRegularSalePrice": 400,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:00:33.620Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:00:20.047Z"
+  },
+  "histories": [
+    {
+      "id": 157412,
+      "productId": 157398,
+      "salePrice": 390,
+      "regularSalePrice": 400,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:00:20.047Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495842,
+      "productId": 157398,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:00:33.000Z"
+    },
+    {
+      "id": 495841,
+      "productId": 157398,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:00:33.000Z"
+    },
+    {
+      "id": 495840,
+      "productId": 157398,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 411,
+      "checkedAt": "2026-12-20T04:00:33.000Z"
+    },
+    {
+      "id": 495839,
+      "productId": 157398,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 390,
+      "checkedAt": "2026-12-20T04:00:33.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ディープ・ゼロ THE REAL TRAINING SIMULATOR",
+    "manufacturer": "セレン",
+    "releaseDate": "2000-09-30",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145020546",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145020546",
+    "capturedAt": "2026-12-20T04:00:20.047Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 390
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 411
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145020546.json"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 164103,
+    "title": "ToHeart2 XRATED (TECH GIAN 2005年12月号付録)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145033074",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145033074.jpg",
+    "manufacturer": "Leaf/AQUAPLUS",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "DC5I27-8",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145033074001",
+      "メーカー": "Leaf/AQUAPLUS",
+      "型番": "DC5I27-8",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "350",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 340,
+    "latestRegularSalePrice": 350,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:26:11.932Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:26:11.128Z"
+  },
+  "histories": [
+    {
+      "id": 164117,
+      "productId": 164103,
+      "salePrice": 340,
+      "regularSalePrice": 350,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:26:11.128Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499274,
+      "productId": 164103,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 340,
+      "checkedAt": "2026-12-20T05:26:11.000Z"
+    },
+    {
+      "id": 499273,
+      "productId": 164103,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古(ディスクのみ)",
+      "price": 300,
+      "checkedAt": "2026-12-20T05:26:11.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ToHeart2 XRATED (TECH GIAN 2005年12月号付録)",
+    "manufacturer": "Leaf/AQUAPLUS",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145033074",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145033074",
+    "capturedAt": "2026-12-20T05:26:11.128Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古(ディスクのみ)",
+        "price": 300
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 340
+      }
+    ],
+    "path": "data/other-shops/145033074.json"
+  }
+}

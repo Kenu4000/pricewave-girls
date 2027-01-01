@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 163622,
+    "title": "魔法少女沙枝 Vol.1 [体験版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145028106",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145028106.jpg",
+    "manufacturer": "ミルフィーユ",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "OP5X2A",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145028106001",
+      "メーカー": "ミルフィーユ",
+      "型番": "OP5X2A",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 260,
+    "latestRegularSalePrice": 260,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:20:53.600Z"
+  },
+  "histories": [
+    {
+      "id": 163636,
+      "productId": 163622,
+      "salePrice": 260,
+      "regularSalePrice": 260,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:20:53.600Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499083,
+      "productId": 163622,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 260,
+      "checkedAt": "2026-12-20T05:20:54.000Z"
+    },
+    {
+      "id": 499082,
+      "productId": 163622,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古 使用感あり",
+      "price": 240,
+      "checkedAt": "2026-12-20T05:20:54.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "魔法少女沙枝 Vol.1 [体験版]",
+    "manufacturer": "ミルフィーユ",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145028106",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145028106",
+    "capturedAt": "2026-12-20T05:20:53.600Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古 使用感あり",
+        "price": 240
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 260
+      }
+    ],
+    "path": "data/other-shops/145028106.json"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 158568,
+    "title": "壁～ヌキアニメーション Vol.1",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145007311",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145007311.jpg",
+    "manufacturer": "デビルズワーク",
+    "releaseDate": "2002-11-01",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145007311001",
+      "メーカー": "デビルズワーク",
+      "発売日": "2002/11/01",
+      "定価": "9,680円",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 20500,
+    "latestRegularSalePrice": 20500,
+    "latestBuyPrice": 10000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:24:59.434Z"
+  },
+  "histories": [
+    {
+      "id": 158582,
+      "productId": 158568,
+      "salePrice": 20500,
+      "regularSalePrice": 20500,
+      "buyPrice": 10000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:24:59.434Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496501,
+      "productId": 158568,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古【箱不備（小）（汚れ等イタミ有り）】",
+      "price": 29400,
+      "checkedAt": "2026-12-20T04:25:00.000Z"
+    },
+    {
+      "id": 496500,
+      "productId": 158568,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 20500,
+      "checkedAt": "2026-12-20T04:25:00.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "壁～ヌキアニメーション Vol.1",
+    "manufacturer": "デビルズワーク",
+    "releaseDate": "2002-11-01",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145007311",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145007311",
+    "capturedAt": "2026-12-20T04:24:59.434Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 20500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古【箱不備（小）（汚れ等イタミ有り）】",
+        "price": 29400
+      }
+    ],
+    "path": "data/other-shops/145007311.json"
+  }
+}

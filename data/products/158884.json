@@ -1,0 +1,149 @@
+{
+  "product": {
+    "id": 158884,
+    "title": "Danger Angel～異常進化～ [初回限定版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145008501",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145008501.jpg",
+    "manufacturer": "ミンク",
+    "releaseDate": "2003-02-14",
+    "listPrice": 9680,
+    "modelNumber": "MNK-C-87",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145008501001",
+      "メーカー": "ミンク",
+      "発売日": "2003/02/14",
+      "定価": "9,680円",
+      "型番": "MNK-C-87",
+      "原画": "佐々木良和",
+      "シナリオ": "渡中ノ\nすずきみのる",
+      "アーティスト": "MIND ROME",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "2150",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2050,
+    "latestRegularSalePrice": 2150,
+    "latestBuyPrice": 1200,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:28:28.190Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:28:27.280Z"
+  },
+  "histories": [
+    {
+      "id": 158898,
+      "productId": 158884,
+      "salePrice": 2050,
+      "regularSalePrice": 2150,
+      "buyPrice": 1200,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:28:27.280Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496661,
+      "productId": 158884,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2111,
+      "checkedAt": "2026-12-20T04:28:28.000Z"
+    },
+    {
+      "id": 496660,
+      "productId": 158884,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2050,
+      "checkedAt": "2026-12-20T04:28:28.000Z"
+    },
+    {
+      "id": 496659,
+      "productId": 158884,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ゲームディスク・説明書のみ",
+      "price": 1980,
+      "checkedAt": "2026-12-20T04:28:28.000Z"
+    },
+    {
+      "id": 496658,
+      "productId": 158884,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1880,
+      "checkedAt": "2026-12-20T04:28:28.000Z"
+    },
+    {
+      "id": 496657,
+      "productId": 158884,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1800,
+      "checkedAt": "2026-12-20T04:28:28.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Danger Angel～異常進化～ [初回限定版]",
+    "manufacturer": "ミンク",
+    "releaseDate": "2003-02-14",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2577,
+    "sourceTitle": "Danger Angel ～異常進化～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ003799.html"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2577.json",
+  "otherShopSnapshot": {
+    "productCode": "145008501",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145008501",
+    "capturedAt": "2026-12-20T04:28:27.280Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1800
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1880
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ゲームディスク・説明書のみ",
+        "price": 1980
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2050
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2111
+      }
+    ],
+    "path": "data/other-shops/145008501.json"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "product": {
+    "id": 156382,
+    "title": "とらいあんぐるハート",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001775",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001775.jpg",
+    "manufacturer": "JANIS(ジャニス)",
+    "releaseDate": "1998-12-15",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4942886008878",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145001775001",
+      "メーカー": "JANIS(ジャニス)",
+      "発売日": "1998/12/15",
+      "定価": "9,680円",
+      "原画/シナリオ": "都築真紀",
+      "声優": "日向裕羅\n山咲ちはる\nカンザキカナリ\n鳥居花音\n浅野麻理亜\n早乙女かな\n岩城由奈\n音乃菜摘",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "原画": "/",
+      "シナリオ": "都築真紀",
+      "__pricewaveRegularSalePrice": "430",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4942886008878"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 410,
+    "latestRegularSalePrice": 430,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:28:10.517Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:27:55.769Z"
+  },
+  "histories": [
+    {
+      "id": 156396,
+      "productId": 156382,
+      "salePrice": 410,
+      "regularSalePrice": 430,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:27:55.769Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495455,
+      "productId": 156382,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 999,
+      "checkedAt": "2026-12-20T03:28:10.000Z"
+    },
+    {
+      "id": 495454,
+      "productId": 156382,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 410,
+      "checkedAt": "2026-12-20T03:28:10.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "とらいあんぐるハート",
+    "manufacturer": "JANIS(ジャニス)",
+    "releaseDate": "1998-12-15",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145001775",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001775",
+    "capturedAt": "2026-12-20T03:27:55.769Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 410
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 999
+      }
+    ],
+    "path": "data/other-shops/145001775.json"
+  }
+}

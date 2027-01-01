@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 163682,
+    "title": "恋色空模様 体験版スペシャル「そうだ! 神那島へ行こう!」",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145029201",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145029201.jpg",
+    "manufacturer": "すたじお緑茶",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "SRYOK09-002",
+    "janCode": null,
+    "category": "アダルト Windows Windows Vista",
+    "details": {
+      "管理番号": "中古 ：145029201001",
+      "メーカー": "すたじお緑茶",
+      "型番": "SRYOK09-002",
+      "カテゴリ": "アダルト Windows Windows Vista",
+      "__pricewaveRegularSalePrice": "300",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 290,
+    "latestRegularSalePrice": 300,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:21:33.995Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:21:33.338Z"
+  },
+  "histories": [
+    {
+      "id": 163696,
+      "productId": 163682,
+      "salePrice": 290,
+      "regularSalePrice": 300,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:21:33.338Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499116,
+      "productId": 163682,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（正規ケース）",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:21:34.000Z"
+    },
+    {
+      "id": 499115,
+      "productId": 163682,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 290,
+      "checkedAt": "2026-12-20T05:21:34.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "恋色空模様 体験版スペシャル「そうだ! 神那島へ行こう!」",
+    "manufacturer": "すたじお緑茶",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145029201",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145029201",
+    "capturedAt": "2026-12-20T05:21:33.338Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 290
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（正規ケース）",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145029201.json"
+  }
+}

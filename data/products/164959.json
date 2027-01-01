@@ -1,0 +1,110 @@
+{
+  "product": {
+    "id": 164959,
+    "title": "珊海王の円環 パーフェクトガイドブック 購入特典アペンドディスク",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145065302",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145065302.jpg",
+    "manufacturer": "角川書店",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 10",
+    "details": {
+      "管理番号": "中古 ：145065302001",
+      "メーカー": "角川書店",
+      "カテゴリ": "アダルト Windows Windows 10",
+      "__pricewaveRegularSalePrice": "2150",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2050,
+    "latestRegularSalePrice": 2150,
+    "latestBuyPrice": 1000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:35:24.796Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:35:23.868Z"
+  },
+  "histories": [
+    {
+      "id": 164973,
+      "productId": 164959,
+      "salePrice": 2050,
+      "regularSalePrice": 2150,
+      "buyPrice": 1000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:35:23.868Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499464,
+      "productId": 164959,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム・ディスクのみ",
+      "price": 5980,
+      "checkedAt": "2026-12-20T05:35:24.000Z"
+    },
+    {
+      "id": 499463,
+      "productId": 164959,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2200,
+      "checkedAt": "2026-12-20T05:35:24.000Z"
+    },
+    {
+      "id": 499462,
+      "productId": 164959,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2050,
+      "checkedAt": "2026-12-20T05:35:24.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "珊海王の円環 パーフェクトガイドブック 購入特典アペンドディスク",
+    "manufacturer": "角川書店",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145065302",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145065302",
+    "capturedAt": "2026-12-20T05:35:23.868Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2050
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2200
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム・ディスクのみ",
+        "price": 5980
+      }
+    ],
+    "path": "data/other-shops/145065302.json"
+  }
+}

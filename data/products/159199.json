@@ -1,0 +1,104 @@
+{
+  "product": {
+    "id": 159199,
+    "title": "警備員 2[DVD-ROM版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009407",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009407.jpg",
+    "manufacturer": "インターハート",
+    "releaseDate": "2003-09-19",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009407001",
+      "メーカー": "インターハート",
+      "発売日": "2003/09/19",
+      "定価": "9,680円",
+      "原画": "新田",
+      "声優": "桜井あいな\n木村あやか\n深井晴花\n芹園みや\nYuki-Lin\nRuru",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 5980,
+    "latestRegularSalePrice": 5980,
+    "latestBuyPrice": 2800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:31:59.957Z"
+  },
+  "histories": [
+    {
+      "id": 159213,
+      "productId": 159199,
+      "salePrice": 5980,
+      "regularSalePrice": 5980,
+      "buyPrice": 2800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:31:59.957Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496868,
+      "productId": 159199,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5980,
+      "checkedAt": "2026-12-20T04:32:00.000Z"
+    },
+    {
+      "id": 496867,
+      "productId": 159199,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古【箱不備（小）（汚れ等イタミ有り）】",
+      "price": 4740,
+      "checkedAt": "2026-12-20T04:32:00.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "警備員 2[DVD-ROM版]",
+    "manufacturer": "インターハート",
+    "releaseDate": "2003-09-19",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3003,
+    "sourceTitle": "警備員2",
+    "links": [
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=digib_0082/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/3003.json",
+  "otherShopSnapshot": {
+    "productCode": "145009407",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009407",
+    "capturedAt": "2026-12-20T04:31:59.957Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古【箱不備（小）（汚れ等イタミ有り）】",
+        "price": 4740
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5980
+      }
+    ],
+    "path": "data/other-shops/145009407.json"
+  }
+}

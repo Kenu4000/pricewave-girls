@@ -1,0 +1,114 @@
+{
+  "product": {
+    "id": 156263,
+    "title": "Lady Lady：God-damm Might",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001354",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001354.jpg",
+    "manufacturer": "ハイパースペース",
+    "releaseDate": "1998-06-30",
+    "listPrice": 9680,
+    "modelNumber": "HYSP-04",
+    "janCode": "4932961100054",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145001354001",
+      "メーカー": "ハイパースペース",
+      "発売日": "1998/06/30",
+      "定価": "9,680円",
+      "型番": "HYSP-04",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveRegularSalePrice": "6480",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4932961100054"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 6180,
+    "latestRegularSalePrice": 6480,
+    "latestBuyPrice": 3400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:25:08.280Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:24:53.699Z"
+  },
+  "histories": [
+    {
+      "id": 156277,
+      "productId": 156263,
+      "salePrice": 6180,
+      "regularSalePrice": 6480,
+      "buyPrice": 3400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:24:53.699Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495405,
+      "productId": 156263,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6180,
+      "checkedAt": "2026-12-20T03:25:08.000Z"
+    },
+    {
+      "id": 495404,
+      "productId": 156263,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5011,
+      "checkedAt": "2026-12-20T03:25:08.000Z"
+    },
+    {
+      "id": 495403,
+      "productId": 156263,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外・内箱難有",
+      "price": 4680,
+      "checkedAt": "2026-12-20T03:25:08.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Lady Lady：God-damm Might",
+    "manufacturer": "ハイパースペース",
+    "releaseDate": "1998-06-30",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145001354",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001354",
+    "capturedAt": "2026-12-20T03:24:53.699Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外・内箱難有",
+        "price": 4680
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6180
+      }
+    ],
+    "path": "data/other-shops/145001354.json"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 164163,
+    "title": "UNISONSHIFT：BLOSSOM NOIZI SELECTION",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145033332",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145033332.jpg",
+    "manufacturer": "ユニゾンシフト",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "SPUS-21111",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145033332001",
+      "メーカー": "ユニゾンシフト",
+      "型番": "SPUS-21111",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 260,
+    "latestRegularSalePrice": 260,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:26:51.101Z"
+  },
+  "histories": [
+    {
+      "id": 164177,
+      "productId": 164163,
+      "salePrice": 260,
+      "regularSalePrice": 260,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:26:51.101Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499301,
+      "productId": 164163,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:26:51.000Z"
+    },
+    {
+      "id": 499300,
+      "productId": 164163,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 260,
+      "checkedAt": "2026-12-20T05:26:51.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "UNISONSHIFT：BLOSSOM NOIZI SELECTION",
+    "manufacturer": "ユニゾンシフト",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145033332",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145033332",
+    "capturedAt": "2026-12-20T05:26:51.101Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 260
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145033332.json"
+  }
+}

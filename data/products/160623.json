@@ -1,0 +1,138 @@
+{
+  "product": {
+    "id": 160623,
+    "title": "恋もも",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145013591",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145013591.jpg",
+    "manufacturer": "Fizz feat.GIGA",
+    "releaseDate": "2005-11-25",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145013591001",
+      "メーカー": "Fizz feat.GIGA",
+      "発売日": "2005/11/25",
+      "定価": "9,680円",
+      "原画": "闇野ケンジ",
+      "シナリオ": "雪村戌",
+      "声優": "杏\n手塚まき\n三咲里奈\n茶谷やすら\n星野みく\n春乃いちご\n森野花梨",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "5300",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 4780,
+    "latestRegularSalePrice": 5300,
+    "latestBuyPrice": 3300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:47:58.479Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:47:57.848Z"
+  },
+  "histories": [
+    {
+      "id": 160637,
+      "productId": 160623,
+      "salePrice": 4780,
+      "regularSalePrice": 5300,
+      "buyPrice": 3300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:47:57.848Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497933,
+      "productId": 160623,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4780,
+      "checkedAt": "2026-12-20T04:47:58.000Z"
+    },
+    {
+      "id": 497932,
+      "productId": 160623,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古通常",
+      "price": 3251,
+      "checkedAt": "2026-12-20T04:47:58.000Z"
+    },
+    {
+      "id": 497931,
+      "productId": 160623,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・ジャケット・ケース不備（中）",
+      "price": 2950,
+      "checkedAt": "2026-12-20T04:47:58.000Z"
+    },
+    {
+      "id": 497930,
+      "productId": 160623,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ディスクのみ",
+      "price": 2120,
+      "checkedAt": "2026-12-20T04:47:58.000Z"
+    },
+    {
+      "id": 497929,
+      "productId": 160623,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ディスクのみ",
+      "price": 2120,
+      "checkedAt": "2026-12-20T04:47:58.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "恋もも",
+    "manufacturer": "Fizz feat.GIGA",
+    "releaseDate": "2005-11-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145013591",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145013591",
+    "capturedAt": "2026-12-20T04:47:57.848Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ディスクのみ",
+        "price": 2120
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・ジャケット・ケース不備（中）",
+        "price": 2950
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古通常",
+        "price": 3251
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4780
+      }
+    ],
+    "path": "data/other-shops/145013591.json"
+  }
+}

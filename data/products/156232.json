@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 156232,
+    "title": "錬金術の娘[初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001098",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001098.jpg",
+    "manufacturer": "BLACK PACKAGE",
+    "releaseDate": "1998-05-27",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4959459600063",
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145001098001",
+      "メーカー": "BLACK PACKAGE",
+      "発売日": "1998/05/27",
+      "定価": "9,680円",
+      "原画": "あきよしよしあき",
+      "音楽": "ミリオンバンブー",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveRegularSalePrice": "300",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4959459600063"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 270,
+    "latestRegularSalePrice": 300,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:24:23.874Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:24:09.804Z"
+  },
+  "histories": [
+    {
+      "id": 156246,
+      "productId": 156232,
+      "salePrice": 270,
+      "regularSalePrice": 300,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:24:09.804Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495386,
+      "productId": 156232,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古品です。多少の事はご容赦下さい",
+      "price": 900,
+      "checkedAt": "2026-12-20T03:24:23.000Z"
+    },
+    {
+      "id": 495385,
+      "productId": 156232,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 270,
+      "checkedAt": "2026-12-20T03:24:23.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "錬金術の娘[初回版]",
+    "manufacturer": "BLACK PACKAGE",
+    "releaseDate": "1998-05-27",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145001098",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001098",
+    "capturedAt": "2026-12-20T03:24:09.804Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 270
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古品です。多少の事はご容赦下さい",
+        "price": 900
+      }
+    ],
+    "path": "data/other-shops/145001098.json"
+  }
+}

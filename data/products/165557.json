@@ -1,0 +1,111 @@
+{
+  "product": {
+    "id": 165557,
+    "title": "こうかん日記2[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004072",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004072.jpg",
+    "manufacturer": "フェアリーダスト",
+    "releaseDate": null,
+    "listPrice": 10780,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004072001",
+      "メーカー": "フェアリーダスト",
+      "定価": "10,780円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "1010",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 850,
+    "latestRegularSalePrice": 1010,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:41:50.933Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:41:49.922Z"
+  },
+  "histories": [
+    {
+      "id": 165571,
+      "productId": 165557,
+      "salePrice": 850,
+      "regularSalePrice": 1010,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:41:49.922Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499543,
+      "productId": 165557,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:41:50.000Z"
+    },
+    {
+      "id": 499542,
+      "productId": 165557,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 850,
+      "checkedAt": "2026-12-20T05:41:50.000Z"
+    },
+    {
+      "id": 499541,
+      "productId": 165557,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 840,
+      "checkedAt": "2026-12-20T05:41:50.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "こうかん日記2[3.5インチ版]",
+    "manufacturer": "フェアリーダスト",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004072",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004072",
+    "capturedAt": "2026-12-20T05:41:49.922Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 840
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 850
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/155004072.json"
+  }
+}

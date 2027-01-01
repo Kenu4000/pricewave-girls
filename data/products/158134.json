@@ -1,0 +1,112 @@
+{
+  "product": {
+    "id": 158134,
+    "title": "麻雀オール K’Night!シスターズ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145005946",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145005946.jpg",
+    "manufacturer": "k’Night!",
+    "releaseDate": "2002-02-08",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145005946001",
+      "メーカー": "k’Night!",
+      "発売日": "2002/02/08",
+      "定価": "8,580円",
+      "原画": "かすみ草\n佐伯達也",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 7080,
+    "latestRegularSalePrice": 7080,
+    "latestBuyPrice": 5100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:19:56.692Z"
+  },
+  "histories": [
+    {
+      "id": 158148,
+      "productId": 158134,
+      "salePrice": 7080,
+      "regularSalePrice": 7080,
+      "buyPrice": 5100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:19:56.692Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496206,
+      "productId": 158134,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 7080,
+      "checkedAt": "2026-12-20T04:20:08.000Z"
+    },
+    {
+      "id": 496205,
+      "productId": 158134,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5301,
+      "checkedAt": "2026-12-20T04:20:08.000Z"
+    },
+    {
+      "id": 496204,
+      "productId": 158134,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4000,
+      "checkedAt": "2026-12-20T04:20:08.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "麻雀オール K’Night!シスターズ",
+    "manufacturer": "k’Night!",
+    "releaseDate": "2002-02-08",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3613,
+    "sourceTitle": "麻雀 オール k’Night! シスターズ",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145005946",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145005946",
+    "capturedAt": "2026-12-20T04:19:56.692Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5301
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 7080
+      }
+    ],
+    "path": "data/other-shops/145005946.json"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "product": {
+    "id": 166174,
+    "title": "聖白薔薇学園ぷちMAHJONG～松崎真奈美の巻～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145003498",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145003498.jpg",
+    "manufacturer": "iris",
+    "releaseDate": "2000-06-15",
+    "listPrice": 2728,
+    "modelNumber": "FIVD-001",
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145003498001",
+      "メーカー": "iris",
+      "発売日": "2000/06/15",
+      "定価": "2,728円",
+      "型番": "FIVD-001",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 850,
+    "latestRegularSalePrice": 850,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:48:45.758Z"
+  },
+  "histories": [
+    {
+      "id": 166188,
+      "productId": 166174,
+      "salePrice": 850,
+      "regularSalePrice": 850,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:48:45.758Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 500009,
+      "productId": 166174,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:48:46.000Z"
+    },
+    {
+      "id": 500008,
+      "productId": 166174,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 850,
+      "checkedAt": "2026-12-20T05:48:46.000Z"
+    },
+    {
+      "id": 500007,
+      "productId": 166174,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 811,
+      "checkedAt": "2026-12-20T05:48:46.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "聖白薔薇学園ぷちMAHJONG～松崎真奈美の巻～",
+    "manufacturer": "iris",
+    "releaseDate": "2000-06-15",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145003498",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145003498",
+    "capturedAt": "2026-12-20T05:48:45.758Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 811
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 850
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145003498.json"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "product": {
+    "id": 156530,
+    "title": "LOVE FOREVER [初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145002139",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145002139.jpg",
+    "manufacturer": null,
+    "releaseDate": "1999-04-15",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145002139001",
+      "発売日": "1999/04/15",
+      "定価": "9,680円",
+      "原画": "佐藤淳",
+      "シナリオ": "脇元康晃",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveRegularSalePrice": "680",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 600,
+    "latestRegularSalePrice": 680,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:30:41.246Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:30:37.555Z"
+  },
+  "histories": [
+    {
+      "id": 156544,
+      "productId": 156530,
+      "salePrice": 600,
+      "regularSalePrice": 680,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:30:37.555Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495506,
+      "productId": 156530,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 811,
+      "checkedAt": "2026-12-20T03:30:41.000Z"
+    },
+    {
+      "id": 495505,
+      "productId": 156530,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 600,
+      "checkedAt": "2026-12-20T03:30:41.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "LOVE FOREVER [初回版]",
+    "manufacturer": null,
+    "releaseDate": "1999-04-15",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 828,
+    "sourceTitle": "Love Forever",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145002139",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145002139",
+    "capturedAt": "2026-12-20T03:30:37.555Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 600
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 811
+      }
+    ],
+    "path": "data/other-shops/145002139.json"
+  }
+}

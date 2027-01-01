@@ -1,0 +1,126 @@
+{
+  "product": {
+    "id": 156576,
+    "title": "バナナ倶楽部まにあ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145002272",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145002272.jpg",
+    "manufacturer": "エクシング",
+    "releaseDate": "1999-06-04",
+    "listPrice": 7480,
+    "modelNumber": "MHB-6076",
+    "janCode": null,
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145002272001",
+      "メーカー": "エクシング",
+      "発売日": "1999/06/04",
+      "定価": "7,480円",
+      "型番": "MHB-6076",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 4000,
+    "latestRegularSalePrice": 4000,
+    "latestBuyPrice": 1400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:31:15.356Z"
+  },
+  "histories": [
+    {
+      "id": 156590,
+      "productId": 156576,
+      "salePrice": 4000,
+      "regularSalePrice": 4000,
+      "buyPrice": 1400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:31:15.356Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495548,
+      "productId": 156576,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古品です。多少の事はご容赦下さい",
+      "price": 4700,
+      "checkedAt": "2026-12-20T03:31:18.000Z"
+    },
+    {
+      "id": 495547,
+      "productId": 156576,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4000,
+      "checkedAt": "2026-12-20T03:31:18.000Z"
+    },
+    {
+      "id": 495546,
+      "productId": 156576,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3611,
+      "checkedAt": "2026-12-20T03:31:18.000Z"
+    },
+    {
+      "id": 495545,
+      "productId": 156576,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 2600,
+      "checkedAt": "2026-12-20T03:31:18.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "バナナ倶楽部まにあ",
+    "manufacturer": "エクシング",
+    "releaseDate": "1999-06-04",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 29776,
+    "sourceTitle": "バナナ倶楽部まにあ",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145002272",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145002272",
+    "capturedAt": "2026-12-20T03:31:15.356Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB",
+        "price": 2600
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3611
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古品です。多少の事はご容赦下さい",
+        "price": 4700
+      }
+    ],
+    "path": "data/other-shops/145002272.json"
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "product": {
+    "id": 156638,
+    "title": "プレゼントプレイ 華劇",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145002436",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145002436.jpg",
+    "manufacturer": null,
+    "releaseDate": "1999-06-24",
+    "listPrice": 9680,
+    "modelNumber": "DEGIANIME-PRE",
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145002436001",
+      "発売日": "1999/06/24",
+      "定価": "9,680円",
+      "型番": "DEGIANIME-PRE",
+      "原画": "田島直",
+      "シナリオ": "菅野ひろゆき",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 580,
+    "latestRegularSalePrice": 580,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:32:01.390Z"
+  },
+  "histories": [
+    {
+      "id": 156652,
+      "productId": 156638,
+      "salePrice": 580,
+      "regularSalePrice": 580,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:32:01.390Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495585,
+      "productId": 156638,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古品です。多少の事はご容赦下さい",
+      "price": 1500,
+      "checkedAt": "2026-12-20T03:32:04.000Z"
+    },
+    {
+      "id": 495584,
+      "productId": 156638,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T03:32:04.000Z"
+    },
+    {
+      "id": 495583,
+      "productId": 156638,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 580,
+      "checkedAt": "2026-12-20T03:32:04.000Z"
+    },
+    {
+      "id": 495582,
+      "productId": 156638,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 511,
+      "checkedAt": "2026-12-20T03:32:04.000Z"
+    },
+    {
+      "id": 495581,
+      "productId": 156638,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外・内箱難有・ディスクキズ有",
+      "price": 280,
+      "checkedAt": "2026-12-20T03:32:04.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "プレゼントプレイ 華劇",
+    "manufacturer": null,
+    "releaseDate": "1999-06-24",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145002436",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145002436",
+    "capturedAt": "2026-12-20T03:32:01.390Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外・内箱難有・ディスクキズ有",
+        "price": 280
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 511
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 580
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古品です。多少の事はご容赦下さい",
+        "price": 1500
+      }
+    ],
+    "path": "data/other-shops/145002436.json"
+  }
+}

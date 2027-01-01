@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 168637,
+    "title": "Mewism -ミユイズム- 三枝美憂",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145033879",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145033879.jpg",
+    "manufacturer": "TMA",
+    "releaseDate": null,
+    "listPrice": 6380,
+    "modelNumber": "6GH-038",
+    "janCode": null,
+    "category": "アダルト Windows Windows 7",
+    "details": {
+      "管理番号": "145033879",
+      "メーカー": "TMA",
+      "定価": "6,380円",
+      "型番": "6GH-038",
+      "カテゴリ": "アダルト Windows Windows 7",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": null,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T11:51:59.846Z"
+  },
+  "histories": [
+    {
+      "id": 168651,
+      "productId": 168637,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": null,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T11:51:59.846Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 500062,
+      "productId": 168637,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古通常",
+      "price": 4980,
+      "checkedAt": "2026-12-20T11:52:00.000Z"
+    },
+    {
+      "id": 500061,
+      "productId": 168637,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ケース傷みあり",
+      "price": 3980,
+      "checkedAt": "2026-12-20T11:52:00.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Mewism -ミユイズム- 三枝美憂",
+    "manufacturer": "TMA",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145033879",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145033879",
+    "capturedAt": "2026-12-20T11:51:59.846Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ケース傷みあり",
+        "price": 3980
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古通常",
+        "price": 4980
+      }
+    ],
+    "path": "data/other-shops/145033879.json"
+  }
+}

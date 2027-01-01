@@ -1,0 +1,112 @@
+{
+  "product": {
+    "id": 156834,
+    "title": "傀儡の辱めを君に (CDサイズ)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004596",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004596.jpg",
+    "manufacturer": null,
+    "releaseDate": "1999-09-10",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145004596001",
+      "発売日": "1999/09/10",
+      "定価": "8,580円",
+      "原画": "園田逸明",
+      "シナリオ": "無頼寿あさむ",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 5880,
+    "latestRegularSalePrice": 5880,
+    "latestBuyPrice": 1500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:34:22.690Z"
+  },
+  "histories": [
+    {
+      "id": 156848,
+      "productId": 156834,
+      "salePrice": 5880,
+      "regularSalePrice": 5880,
+      "buyPrice": 1500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:34:22.690Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495643,
+      "productId": 156834,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5880,
+      "checkedAt": "2026-12-20T03:34:26.000Z"
+    },
+    {
+      "id": 495642,
+      "productId": 156834,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5301,
+      "checkedAt": "2026-12-20T03:34:26.000Z"
+    },
+    {
+      "id": 495641,
+      "productId": 156834,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3770,
+      "checkedAt": "2026-12-20T03:34:26.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "傀儡の辱めを君に (CDサイズ)",
+    "manufacturer": null,
+    "releaseDate": "1999-09-10",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145004596",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004596",
+    "capturedAt": "2026-12-20T03:34:22.690Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3770
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5301
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5880
+      }
+    ],
+    "path": "data/other-shops/145004596.json"
+  }
+}

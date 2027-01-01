@@ -1,0 +1,124 @@
+{
+  "product": {
+    "id": 164897,
+    "title": "ユニオリヒロインズ・バニーガールコレクション・ユリナver. 「バニーなユリ姫と甘々エッチなサウンドドラマ」",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145060930",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145060930.jpg",
+    "manufacturer": "CLIP☆CRAFT",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "CCG1701C",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145060930001",
+      "メーカー": "CLIP☆CRAFT",
+      "型番": "CCG1701C",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1250,
+    "latestRegularSalePrice": 1250,
+    "latestBuyPrice": 600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:34:44.727Z"
+  },
+  "histories": [
+    {
+      "id": 164911,
+      "productId": 164897,
+      "salePrice": 1250,
+      "regularSalePrice": 1250,
+      "buyPrice": 600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:34:44.727Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499434,
+      "productId": 164897,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（正規ケース・未開封品）",
+      "price": 2980,
+      "checkedAt": "2026-12-20T05:34:45.000Z"
+    },
+    {
+      "id": 499433,
+      "productId": 164897,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1660,
+      "checkedAt": "2026-12-20T05:34:45.000Z"
+    },
+    {
+      "id": 499432,
+      "productId": 164897,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1250,
+      "checkedAt": "2026-12-20T05:34:45.000Z"
+    },
+    {
+      "id": 499431,
+      "productId": 164897,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1200,
+      "checkedAt": "2026-12-20T05:34:45.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ユニオリヒロインズ・バニーガールコレクション・ユリナver. 「バニーなユリ姫と甘々エッチなサウンドドラマ」",
+    "manufacturer": "CLIP☆CRAFT",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145060930",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145060930",
+    "capturedAt": "2026-12-20T05:34:44.727Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1200
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1250
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1660
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（正規ケース・未開封品）",
+        "price": 2980
+      }
+    ],
+    "path": "data/other-shops/145060930.json"
+  }
+}

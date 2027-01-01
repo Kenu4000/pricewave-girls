@@ -1,0 +1,73 @@
+{
+  "product": {
+    "id": 157951,
+    "title": "新体操(仮) [通常版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145006102",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145006102.jpg",
+    "manufacturer": null,
+    "releaseDate": "2001-12-20",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4520424100026",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145006102001",
+      "発売日": "2001/12/20",
+      "定価": "9,680円",
+      "原画": "ZATOU",
+      "シナリオ": "渡部雅弘\n岡田桃子\nみっちぃ",
+      "声優": "渋谷ひな\n大波こなみ\n岩泉まい\n宇佐美桃香\n三島由紀",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4520424100026"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 750,
+    "latestRegularSalePrice": 750,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:15:41.678Z"
+  },
+  "histories": [
+    {
+      "id": 157965,
+      "productId": 157951,
+      "salePrice": 750,
+      "regularSalePrice": 750,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:15:41.678Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "新体操(仮) [通常版]",
+    "manufacturer": null,
+    "releaseDate": "2001-12-20",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1796,
+    "sourceTitle": "新体操(仮)",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001703.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=panda_0003/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/1796.json",
+  "otherShopSnapshot": null
+}

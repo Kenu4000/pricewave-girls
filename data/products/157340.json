@@ -1,0 +1,142 @@
+{
+  "product": {
+    "id": 157340,
+    "title": "脱衣補完計画/シンジと愉快な仲間たち セレクトCD-ROM",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004807",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004807.jpg",
+    "manufacturer": "ガイナックス",
+    "releaseDate": "2000-09-20",
+    "listPrice": 3300,
+    "modelNumber": "GIX-SELECT",
+    "janCode": "4984841014524",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145004807001",
+      "メーカー": "ガイナックス",
+      "発売日": "2000/09/20",
+      "定価": "3,300円",
+      "型番": "GIX-SELECT",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveRegularSalePrice": "3100",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4984841014524"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2800,
+    "latestRegularSalePrice": 3100,
+    "latestBuyPrice": 1800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:59:06.125Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:58:53.203Z"
+  },
+  "histories": [
+    {
+      "id": 157354,
+      "productId": 157340,
+      "salePrice": 2800,
+      "regularSalePrice": 3100,
+      "buyPrice": 1800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:58:53.203Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495836,
+      "productId": 157340,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3011,
+      "checkedAt": "2026-12-20T03:59:06.000Z"
+    },
+    {
+      "id": 495835,
+      "productId": 157340,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2800,
+      "checkedAt": "2026-12-20T03:59:06.000Z"
+    },
+    {
+      "id": 495834,
+      "productId": 157340,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2401,
+      "checkedAt": "2026-12-20T03:59:06.000Z"
+    },
+    {
+      "id": 495833,
+      "productId": 157340,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2211,
+      "checkedAt": "2026-12-20T03:59:06.000Z"
+    },
+    {
+      "id": 495832,
+      "productId": 157340,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/状態:良い(帯付き)",
+      "price": 2200,
+      "checkedAt": "2026-12-20T03:59:06.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "脱衣補完計画/シンジと愉快な仲間たち セレクトCD-ROM",
+    "manufacturer": "ガイナックス",
+    "releaseDate": "2000-09-20",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145004807",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004807",
+    "capturedAt": "2026-12-20T03:58:53.203Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/状態:良い(帯付き)",
+        "price": 2200
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2211
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2401
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2800
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3011
+      }
+    ],
+    "path": "data/other-shops/145004807.json"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "product": {
+    "id": 164944,
+    "title": "ユニオリヒロインズ・バニーガールコレクション・セルフィver. サウンドドラマDISK",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145064019",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145064019.jpg",
+    "manufacturer": "CLIP☆CRAFT",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "CCG1801C",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145064019001",
+      "メーカー": "CLIP☆CRAFT",
+      "型番": "CCG1801C",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveRegularSalePrice": "2350",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2250,
+    "latestRegularSalePrice": 2350,
+    "latestBuyPrice": 1300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:35:14.695Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:35:13.766Z"
+  },
+  "histories": [
+    {
+      "id": 164958,
+      "productId": 164944,
+      "salePrice": 2250,
+      "regularSalePrice": 2350,
+      "buyPrice": 1300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:35:13.766Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499457,
+      "productId": 164944,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2311,
+      "checkedAt": "2026-12-20T05:35:14.000Z"
+    },
+    {
+      "id": 499456,
+      "productId": 164944,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2250,
+      "checkedAt": "2026-12-20T05:35:14.000Z"
+    },
+    {
+      "id": 499455,
+      "productId": 164944,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2011,
+      "checkedAt": "2026-12-20T05:35:14.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ユニオリヒロインズ・バニーガールコレクション・セルフィver. サウンドドラマDISK",
+    "manufacturer": "CLIP☆CRAFT",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145064019",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145064019",
+    "capturedAt": "2026-12-20T05:35:13.766Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2250
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2311
+      }
+    ],
+    "path": "data/other-shops/145064019.json"
+  }
+}

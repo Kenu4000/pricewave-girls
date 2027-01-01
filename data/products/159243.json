@@ -1,0 +1,110 @@
+{
+  "product": {
+    "id": 159243,
+    "title": "ねがいの魔法。",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009601",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009601.jpg",
+    "manufacturer": "タルト",
+    "releaseDate": "2003-07-25",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009601001",
+      "メーカー": "タルト",
+      "発売日": "2003/07/25",
+      "定価": "9,680円",
+      "原画": "こほうまさき",
+      "シナリオ": "春崎弥生",
+      "声優": "鵜乃瀬朱香\n草柳順子\n吉川華生\n楠鈴音\n北都南\n乃田あす実\n理多\n鳩野比奈\n中瀬ひな\n児玉さとみ",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "1250",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1150,
+    "latestRegularSalePrice": 1250,
+    "latestBuyPrice": 600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:32:30.617Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:32:29.873Z"
+  },
+  "histories": [
+    {
+      "id": 159257,
+      "productId": 159243,
+      "salePrice": 1150,
+      "regularSalePrice": 1250,
+      "buyPrice": 600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:32:29.873Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496882,
+      "productId": 159243,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1150,
+      "checkedAt": "2026-12-20T04:32:30.000Z"
+    },
+    {
+      "id": 496881,
+      "productId": 159243,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外箱難有",
+      "price": 880,
+      "checkedAt": "2026-12-20T04:32:30.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ねがいの魔法。",
+    "manufacturer": "タルト",
+    "releaseDate": "2003-07-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2906,
+    "sourceTitle": "ねがいの魔法。",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ003663.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=ggs_0216/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145009601",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009601",
+    "capturedAt": "2026-12-20T04:32:29.873Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外箱難有",
+        "price": 880
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1150
+      }
+    ],
+    "path": "data/other-shops/145009601.json"
+  }
+}

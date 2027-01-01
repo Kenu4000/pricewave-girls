@@ -1,0 +1,110 @@
+{
+  "product": {
+    "id": 160092,
+    "title": "凌辱ゲリラ狩り2",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012304",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012304.jpg",
+    "manufacturer": "Liquid(リキッド)",
+    "releaseDate": "2004-12-24",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012304001",
+      "メーカー": "Liquid(リキッド)",
+      "発売日": "2004/12/24",
+      "定価": "9,680円",
+      "原画": "INO",
+      "シナリオ": "三波雄",
+      "声優": "山咲真紀\n榎津まお\n如月葵\nこのかなみ\n北条明日香\n茶谷やすら\nカンザキカナリ\n瑞希早苗\n八緒きょう\n真宮鈴\n平田ゆき乃\n伊藤瞳子\n南見ちはる\n児玉さとみ\n萌原ぷりん\n小林和実",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "3080",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2950,
+    "latestRegularSalePrice": 3080,
+    "latestBuyPrice": 1600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:42:00.967Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:42:00.354Z"
+  },
+  "histories": [
+    {
+      "id": 160106,
+      "productId": 160092,
+      "salePrice": 2950,
+      "regularSalePrice": 3080,
+      "buyPrice": 1600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:42:00.354Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497463,
+      "productId": 160092,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2950,
+      "checkedAt": "2026-12-20T04:42:01.000Z"
+    },
+    {
+      "id": 497462,
+      "productId": 160092,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1660,
+      "checkedAt": "2026-12-20T04:42:01.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "凌辱ゲリラ狩り2",
+    "manufacturer": "Liquid(リキッド)",
+    "releaseDate": "2004-12-24",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 4208,
+    "sourceTitle": "凌辱ゲリラ狩り2",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ002245.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=next_0010/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/4208.json",
+  "otherShopSnapshot": {
+    "productCode": "145012304",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012304",
+    "capturedAt": "2026-12-20T04:42:00.354Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1660
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2950
+      }
+    ],
+    "path": "data/other-shops/145012304.json"
+  }
+}

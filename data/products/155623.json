@@ -1,0 +1,168 @@
+{
+  "product": {
+    "id": 155623,
+    "title": "舞夢 -MIME-[3.5インチFD版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004036",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004036.jpg",
+    "manufacturer": "スタジオ・トゥインクル",
+    "releaseDate": "1995-10-31",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4959459300017",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004036001",
+      "メーカー": "スタジオ・トゥインクル",
+      "発売日": "1995/10/31",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "3800",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4959459300017"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3570,
+    "latestRegularSalePrice": 3800,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:55:00.844Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:54:47.091Z"
+  },
+  "histories": [
+    {
+      "id": 155637,
+      "productId": 155623,
+      "salePrice": 3570,
+      "regularSalePrice": 3800,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:54:47.091Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495007,
+      "productId": 155623,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3711,
+      "checkedAt": "2026-12-20T02:55:00.000Z"
+    },
+    {
+      "id": 495006,
+      "productId": 155623,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3570,
+      "checkedAt": "2026-12-20T02:55:00.000Z"
+    },
+    {
+      "id": 495005,
+      "productId": 155623,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古音楽CD欠品、パッケージ状態難",
+      "price": 1200,
+      "checkedAt": "2026-12-20T02:55:00.000Z"
+    },
+    {
+      "id": 495004,
+      "productId": 155623,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古音楽CD欠品",
+      "price": 1000,
+      "checkedAt": "2026-12-20T02:55:00.000Z"
+    },
+    {
+      "id": 495003,
+      "productId": 155623,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ディスクのみ",
+      "price": 540,
+      "checkedAt": "2026-12-20T02:55:00.000Z"
+    },
+    {
+      "id": 495002,
+      "productId": 155623,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ディスクのみ",
+      "price": 540,
+      "checkedAt": "2026-12-20T02:55:00.000Z"
+    },
+    {
+      "id": 495001,
+      "productId": 155623,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 音楽CD欠品",
+      "price": 1000,
+      "checkedAt": "2026-12-20T02:55:00.000Z"
+    },
+    {
+      "id": 495000,
+      "productId": 155623,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 音楽CD欠品、パッケージ状態難",
+      "price": 1200,
+      "checkedAt": "2026-12-20T02:55:00.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "舞夢 -MIME-[3.5インチFD版]",
+    "manufacturer": "スタジオ・トゥインクル",
+    "releaseDate": "1995-10-31",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004036",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004036",
+    "capturedAt": "2026-12-20T02:54:47.091Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ディスクのみ",
+        "price": 540
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古音楽CD欠品",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古音楽CD欠品、パッケージ状態難",
+        "price": 1200
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3570
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3711
+      }
+    ],
+    "path": "data/other-shops/155004036.json"
+  }
+}

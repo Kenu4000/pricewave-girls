@@ -1,0 +1,99 @@
+{
+  "product": {
+    "id": 155278,
+    "title": "きゃんきゃんバニープルミエール",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/124000022",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/124000022.jpg",
+    "manufacturer": "カクテル・ソフト",
+    "releaseDate": "1992-07-30",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4988715002235",
+    "category": "パソコンソフト アダルト X68000",
+    "details": {
+      "管理番号": "中古 ：124000022001",
+      "メーカー": "カクテル・ソフト",
+      "発売日": "1992/07/30",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト X68000",
+      "__pricewaveRegularSalePrice": "4510",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4988715002235"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3830,
+    "latestRegularSalePrice": 4510,
+    "latestBuyPrice": 2300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:44:19.432Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:44:06.414Z"
+  },
+  "histories": [
+    {
+      "id": 155292,
+      "productId": 155278,
+      "salePrice": 3830,
+      "regularSalePrice": 4510,
+      "buyPrice": 2300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:44:06.414Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494731,
+      "productId": 155278,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3830,
+      "checkedAt": "2026-12-20T02:44:19.000Z"
+    },
+    {
+      "id": 494730,
+      "productId": 155278,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2750,
+      "checkedAt": "2026-12-20T02:44:19.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "きゃんきゃんバニープルミエール",
+    "manufacturer": "カクテル・ソフト",
+    "releaseDate": "1992-07-30",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3112,
+    "sourceTitle": "きゃんきゃんバニープルミエール",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "124000022",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/124000022",
+    "capturedAt": "2026-12-20T02:44:06.414Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2750
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3830
+      }
+    ],
+    "path": "data/other-shops/124000022.json"
+  }
+}

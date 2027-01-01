@@ -1,0 +1,123 @@
+{
+  "product": {
+    "id": 162422,
+    "title": "Sexyビーチ3 通販特典DISC ムフフめがね",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145016505",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145016505.jpg",
+    "manufacturer": "ILLUSION",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145016505001",
+      "メーカー": "ILLUSION",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1680,
+    "latestRegularSalePrice": 1680,
+    "latestBuyPrice": 400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:07:42.035Z"
+  },
+  "histories": [
+    {
+      "id": 162436,
+      "productId": 162422,
+      "salePrice": 1680,
+      "regularSalePrice": 1680,
+      "buyPrice": 400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:07:42.035Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498719,
+      "productId": 162422,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1680,
+      "checkedAt": "2026-12-20T05:07:42.000Z"
+    },
+    {
+      "id": 498718,
+      "productId": 162422,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1611,
+      "checkedAt": "2026-12-20T05:07:42.000Z"
+    },
+    {
+      "id": 498717,
+      "productId": 162422,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:07:42.000Z"
+    },
+    {
+      "id": 498716,
+      "productId": 162422,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 911,
+      "checkedAt": "2026-12-20T05:07:42.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Sexyビーチ3 通販特典DISC ムフフめがね",
+    "manufacturer": "ILLUSION",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145016505",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145016505",
+    "capturedAt": "2026-12-20T05:07:42.035Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 911
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1611
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1680
+      }
+    ],
+    "path": "data/other-shops/145016505.json"
+  }
+}

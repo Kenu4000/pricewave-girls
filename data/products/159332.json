@@ -1,0 +1,141 @@
+{
+  "product": {
+    "id": 159332,
+    "title": "犠母姉妹/真・兄嫁ミニファンディスク",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009843",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009843.jpg",
+    "manufacturer": "セレンアドバンス",
+    "releaseDate": "2003-11-14",
+    "listPrice": 2750,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009843001",
+      "メーカー": "セレンアドバンス",
+      "発売日": "2003/11/14",
+      "定価": "2,750円",
+      "原画": "タカツキノボル\n奥間まさみ",
+      "シナリオ": "矢獲",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2250,
+    "latestRegularSalePrice": 2250,
+    "latestBuyPrice": 900,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:33:31.136Z"
+  },
+  "histories": [
+    {
+      "id": 159346,
+      "productId": 159332,
+      "salePrice": 2250,
+      "regularSalePrice": 2250,
+      "buyPrice": 900,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:33:31.136Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496949,
+      "productId": 159332,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2250,
+      "checkedAt": "2026-12-20T04:33:32.000Z"
+    },
+    {
+      "id": 496948,
+      "productId": 159332,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1950,
+      "checkedAt": "2026-12-20T04:33:32.000Z"
+    },
+    {
+      "id": 496947,
+      "productId": 159332,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1611,
+      "checkedAt": "2026-12-20T04:33:32.000Z"
+    },
+    {
+      "id": 496946,
+      "productId": 159332,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古：状態の良い中古商品です♪【2日以内にスピード発送！】",
+      "price": 1540,
+      "checkedAt": "2026-12-20T04:33:32.000Z"
+    },
+    {
+      "id": 496945,
+      "productId": 159332,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古汚れ等イタミ有り（併売品等理由で品切れの場合あり）",
+      "price": 875,
+      "checkedAt": "2026-12-20T04:33:32.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "犠母姉妹/真・兄嫁ミニファンディスク",
+    "manufacturer": "セレンアドバンス",
+    "releaseDate": "2003-11-14",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145009843",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009843",
+    "capturedAt": "2026-12-20T04:33:31.136Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古汚れ等イタミ有り（併売品等理由で品切れの場合あり）",
+        "price": 875
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古：状態の良い中古商品です♪【2日以内にスピード発送！】",
+        "price": 1540
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1611
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1950
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2250
+      }
+    ],
+    "path": "data/other-shops/145009843.json"
+  }
+}

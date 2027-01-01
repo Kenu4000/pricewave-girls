@@ -1,0 +1,100 @@
+{
+  "product": {
+    "id": 155204,
+    "title": "天使たちの午後[3.5インチ版](SOFBOXシリーズ)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155006831",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155006831.jpg",
+    "manufacturer": "双葉社",
+    "releaseDate": "1990-11-01",
+    "listPrice": 2934,
+    "modelNumber": "P9G-06",
+    "janCode": "9784575410068",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155006831001",
+      "メーカー": "双葉社",
+      "発売日": "1990/11/01",
+      "定価": "2,934円",
+      "型番": "P9G-06",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "15200",
+      "__pricewaveTimeSale": "true",
+      "JAN": "9784575410068"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 12900,
+    "latestRegularSalePrice": 15200,
+    "latestBuyPrice": 7000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:42:40.159Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:42:39.633Z"
+  },
+  "histories": [
+    {
+      "id": 155218,
+      "productId": 155204,
+      "salePrice": 12900,
+      "regularSalePrice": 15200,
+      "buyPrice": 7000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:42:39.633Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494688,
+      "productId": 155204,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 12900,
+      "checkedAt": "2026-12-20T02:42:40.000Z"
+    },
+    {
+      "id": 494687,
+      "productId": 155204,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 8050,
+      "checkedAt": "2026-12-20T02:42:40.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "天使たちの午後[3.5インチ版](SOFBOXシリーズ)",
+    "manufacturer": "双葉社",
+    "releaseDate": "1990-11-01",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155006831",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155006831",
+    "capturedAt": "2026-12-20T02:42:39.633Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 8050
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 12900
+      }
+    ],
+    "path": "data/other-shops/155006831.json"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "product": {
+    "id": 162274,
+    "title": "しょんぼりファンクラブ おかえしCD5.5/ねこねこソフト 2004 春",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145011489",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145011489.jpg",
+    "manufacturer": "ねこねこソフト",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "NEKO2-016",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145011489001",
+      "メーカー": "ねこねこソフト",
+      "型番": "NEKO2-016",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "300",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 270,
+    "latestRegularSalePrice": 300,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:06:04.437Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:06:03.441Z"
+  },
+  "histories": [
+    {
+      "id": 162288,
+      "productId": 162274,
+      "salePrice": 270,
+      "regularSalePrice": 300,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:06:03.441Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498673,
+      "productId": 162274,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:06:04.000Z"
+    },
+    {
+      "id": 498672,
+      "productId": 162274,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:06:04.000Z"
+    },
+    {
+      "id": 498671,
+      "productId": 162274,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 411,
+      "checkedAt": "2026-12-20T05:06:04.000Z"
+    },
+    {
+      "id": 498670,
+      "productId": 162274,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 270,
+      "checkedAt": "2026-12-20T05:06:04.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "しょんぼりファンクラブ おかえしCD5.5/ねこねこソフト 2004 春",
+    "manufacturer": "ねこねこソフト",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145011489",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145011489",
+    "capturedAt": "2026-12-20T05:06:03.441Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 270
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 411
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145011489.json"
+  }
+}

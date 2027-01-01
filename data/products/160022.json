@@ -1,0 +1,122 @@
+{
+  "product": {
+    "id": 160022,
+    "title": "宵待姫 ～大正淫猥吸血姫譚～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012088",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012088.jpg",
+    "manufacturer": null,
+    "releaseDate": "2004-11-26",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012088001",
+      "発売日": "2004/11/26",
+      "定価": "9,680円",
+      "原画": "瑞井鹿央",
+      "シナリオ": "そのだまさき",
+      "声優": "野神奈々\n北都南\n木葉楓\n青山ゆかり\n白井綾乃",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 650,
+    "latestRegularSalePrice": 650,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:41:09.777Z"
+  },
+  "histories": [
+    {
+      "id": 160036,
+      "productId": 160022,
+      "salePrice": 650,
+      "regularSalePrice": 650,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:41:09.777Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497423,
+      "productId": 160022,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（ゲームディスクのみ）",
+      "price": 1200,
+      "checkedAt": "2026-12-20T04:41:10.000Z"
+    },
+    {
+      "id": 497422,
+      "productId": 160022,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 650,
+      "checkedAt": "2026-12-20T04:41:10.000Z"
+    },
+    {
+      "id": 497421,
+      "productId": 160022,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ゲームディスクのみです。ご注意ください。",
+      "price": 550,
+      "checkedAt": "2026-12-20T04:41:10.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "宵待姫 ～大正淫猥吸血姫譚～",
+    "manufacturer": null,
+    "releaseDate": "2004-11-26",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 4151,
+    "sourceTitle": "宵待姫 ～大正淫猥吸血姫譚～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ004188.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=mgold_0018/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/4151.json",
+  "otherShopSnapshot": {
+    "productCode": "145012088",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012088",
+    "capturedAt": "2026-12-20T04:41:09.777Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ゲームディスクのみです。ご注意ください。",
+        "price": 550
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 650
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（ゲームディスクのみ）",
+        "price": 1200
+      }
+    ],
+    "path": "data/other-shops/145012088.json"
+  }
+}

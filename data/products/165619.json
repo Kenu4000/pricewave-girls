@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 165619,
+    "title": "夢幻夜想曲[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004265",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004265.jpg",
+    "manufacturer": "アプリコット",
+    "releaseDate": null,
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004265001",
+      "メーカー": "アプリコット",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "3820",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3590,
+    "latestRegularSalePrice": 3820,
+    "latestBuyPrice": 1700,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:42:32.065Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:42:31.114Z"
+  },
+  "histories": [
+    {
+      "id": 165633,
+      "productId": 165619,
+      "salePrice": 3590,
+      "regularSalePrice": 3820,
+      "buyPrice": 1700,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:42:31.114Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499621,
+      "productId": 165619,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3711,
+      "checkedAt": "2026-12-20T05:42:32.000Z"
+    },
+    {
+      "id": 499620,
+      "productId": 165619,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3590,
+      "checkedAt": "2026-12-20T05:42:32.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "夢幻夜想曲[3.5インチ版]",
+    "manufacturer": "アプリコット",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004265",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004265",
+    "capturedAt": "2026-12-20T05:42:31.114Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3590
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3711
+      }
+    ],
+    "path": "data/other-shops/155004265.json"
+  }
+}

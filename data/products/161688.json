@@ -1,0 +1,125 @@
+{
+  "product": {
+    "id": 161688,
+    "title": "まじかるバニー",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001159",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001159.jpg",
+    "manufacturer": null,
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145001159001",
+      "定価": "8,580円",
+      "原画": "園田逸明\nくまだがお",
+      "声優": "いのうえかよ\n木葉楓\nみき",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 580,
+    "latestRegularSalePrice": 580,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:59:38.435Z"
+  },
+  "histories": [
+    {
+      "id": 161702,
+      "productId": 161688,
+      "salePrice": 580,
+      "regularSalePrice": 580,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:59:38.435Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498504,
+      "productId": 161688,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1050,
+      "checkedAt": "2026-12-20T04:59:39.000Z"
+    },
+    {
+      "id": 498503,
+      "productId": 161688,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1040,
+      "checkedAt": "2026-12-20T04:59:39.000Z"
+    },
+    {
+      "id": 498502,
+      "productId": 161688,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:59:39.000Z"
+    },
+    {
+      "id": 498501,
+      "productId": 161688,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 580,
+      "checkedAt": "2026-12-20T04:59:39.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "まじかるバニー",
+    "manufacturer": null,
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145001159",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001159",
+    "capturedAt": "2026-12-20T04:59:38.435Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 580
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1040
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1050
+      }
+    ],
+    "path": "data/other-shops/145001159.json"
+  }
+}

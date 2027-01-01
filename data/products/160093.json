@@ -1,0 +1,114 @@
+{
+  "product": {
+    "id": 160093,
+    "title": "マブラヴ サプリメント[通常版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012300",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012300.jpg",
+    "manufacturer": "アージュ",
+    "releaseDate": "2004-12-24",
+    "listPrice": 6380,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012300001",
+      "メーカー": "アージュ",
+      "発売日": "2004/12/24",
+      "定価": "6,380円",
+      "原画": "Bou",
+      "声優": "川本大樹\n北都南\n海原エレナ\n藤原理加\n奥田秋\n吉野なつき\n高柳香帆\n野中真澄\n鈴原なつみ\n関智一\n笠井律子\n阪口あや\n岬友美\n松浦チエ\n上原ともみ\n南綾香\n野神奈々\nうすいたかやす\n風霧瞬\nプログレス\n北村拳\n福島隆志\n藤田進一\n沢木淳也",
+      "シナリオ": "まふまふ仔犬ちゃん\n鬼畜人タムー\n反重力生命マー",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 850,
+    "latestRegularSalePrice": 850,
+    "latestBuyPrice": 300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:42:00.363Z"
+  },
+  "histories": [
+    {
+      "id": 160107,
+      "productId": 160093,
+      "salePrice": 850,
+      "regularSalePrice": 850,
+      "buyPrice": 300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:42:00.363Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497466,
+      "productId": 160093,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 850,
+      "checkedAt": "2026-12-20T04:42:02.000Z"
+    },
+    {
+      "id": 497465,
+      "productId": 160093,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 811,
+      "checkedAt": "2026-12-20T04:42:02.000Z"
+    },
+    {
+      "id": 497464,
+      "productId": 160093,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/通常",
+      "price": 780,
+      "checkedAt": "2026-12-20T04:42:02.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "マブラヴ サプリメント[通常版]",
+    "manufacturer": "アージュ",
+    "releaseDate": "2004-12-24",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012300",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012300",
+    "capturedAt": "2026-12-20T04:42:00.363Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/通常",
+        "price": 780
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 811
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 850
+      }
+    ],
+    "path": "data/other-shops/145012300.json"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "product": {
+    "id": 162602,
+    "title": "君が呼ぶ、メギドの丘で Premium Disc",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145019554",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145019554.jpg",
+    "manufacturer": "Leaf",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "LFWD-08010",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145019554001",
+      "メーカー": "Leaf",
+      "型番": "LFWD-08010",
+      "原画": "なかむらたけし\nKaren\nみつみ美里\nカワタヒサシ\n甘露樹",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveRegularSalePrice": "300",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 290,
+    "latestRegularSalePrice": 300,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:09:43.841Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:09:43.066Z"
+  },
+  "histories": [
+    {
+      "id": 162616,
+      "productId": 162602,
+      "salePrice": 290,
+      "regularSalePrice": 300,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:09:43.066Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498829,
+      "productId": 162602,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 299,
+      "checkedAt": "2026-12-20T05:09:43.000Z"
+    },
+    {
+      "id": 498828,
+      "productId": 162602,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 290,
+      "checkedAt": "2026-12-20T05:09:43.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "君が呼ぶ、メギドの丘で Premium Disc",
+    "manufacturer": "Leaf",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145019554",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145019554",
+    "capturedAt": "2026-12-20T05:09:43.066Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 290
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 299
+      }
+    ],
+    "path": "data/other-shops/145019554.json"
+  }
+}

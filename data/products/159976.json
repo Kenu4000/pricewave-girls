@@ -1,0 +1,116 @@
+{
+  "product": {
+    "id": 159976,
+    "title": "姫騎士リリア ～魔触の王城に堕つ～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145011925",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145011925.jpg",
+    "manufacturer": "BlackLilit",
+    "releaseDate": "2004-09-17",
+    "listPrice": 2178,
+    "modelNumber": "LBK-00012",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145011925001",
+      "メーカー": "BlackLilit",
+      "発売日": "2004/09/17",
+      "定価": "2,178円",
+      "型番": "LBK-00012",
+      "原画": "ZOL",
+      "シナリオ": "さんきち",
+      "声優": "カンザキカナリ\n上戸琉\n紫苑みやび",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "350",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 340,
+    "latestRegularSalePrice": 350,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:40:40.684Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:40:39.766Z"
+  },
+  "histories": [
+    {
+      "id": 159990,
+      "productId": 159976,
+      "salePrice": 340,
+      "regularSalePrice": 350,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:40:39.766Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497402,
+      "productId": 159976,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:40:40.000Z"
+    },
+    {
+      "id": 497401,
+      "productId": 159976,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外箱に日焼け有",
+      "price": 380,
+      "checkedAt": "2026-12-20T04:40:40.000Z"
+    },
+    {
+      "id": 497400,
+      "productId": 159976,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 340,
+      "checkedAt": "2026-12-20T04:40:40.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "姫騎士リリア ～魔触の王城に堕つ～",
+    "manufacturer": "BlackLilit",
+    "releaseDate": "2004-09-17",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145011925",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145011925",
+    "capturedAt": "2026-12-20T04:40:39.766Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 340
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外箱に日焼け有",
+        "price": 380
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145011925.json"
+  }
+}

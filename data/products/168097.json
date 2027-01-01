@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 168097,
+    "title": "X Change Alternative2 -キミノヒトミニウツルキミ- [デモムービー]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145025026",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145025026.jpg",
+    "manufacturer": "クラウド",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "CD-701",
+    "janCode": null,
+    "category": "アダルト Windows Windows Vista",
+    "details": {
+      "管理番号": "中古 ：145025026001",
+      "メーカー": "クラウド",
+      "型番": "CD-701",
+      "カテゴリ": "アダルト Windows Windows Vista",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 260,
+    "latestRegularSalePrice": 260,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T11:46:21.020Z"
+  },
+  "histories": [
+    {
+      "id": 168111,
+      "productId": 168097,
+      "salePrice": 260,
+      "regularSalePrice": 260,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T11:46:21.020Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 500052,
+      "productId": 168097,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 260,
+      "checkedAt": "2026-12-20T11:46:21.000Z"
+    },
+    {
+      "id": 500051,
+      "productId": 168097,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 249,
+      "checkedAt": "2026-12-20T11:46:21.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "X Change Alternative2 -キミノヒトミニウツルキミ- [デモムービー]",
+    "manufacturer": "クラウド",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145025026",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145025026",
+    "capturedAt": "2026-12-20T11:46:21.020Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 249
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 260
+      }
+    ],
+    "path": "data/other-shops/145025026.json"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 163848,
+    "title": "エルフオールスターズ 本格的 脱衣雀 アクセサリーディスク",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145030525",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145030525.jpg",
+    "manufacturer": "エルフ",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "ELFC016",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145030525001",
+      "メーカー": "エルフ",
+      "型番": "ELFC016",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 550,
+    "latestRegularSalePrice": 550,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:23:23.303Z"
+  },
+  "histories": [
+    {
+      "id": 163862,
+      "productId": 163848,
+      "salePrice": 550,
+      "regularSalePrice": 550,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:23:23.303Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499194,
+      "productId": 163848,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 550,
+      "checkedAt": "2026-12-20T05:23:24.000Z"
+    },
+    {
+      "id": 499193,
+      "productId": 163848,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 480,
+      "checkedAt": "2026-12-20T05:23:24.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "エルフオールスターズ 本格的 脱衣雀 アクセサリーディスク",
+    "manufacturer": "エルフ",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145030525",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145030525",
+    "capturedAt": "2026-12-20T05:23:23.303Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 480
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 550
+      }
+    ],
+    "path": "data/other-shops/145030525.json"
+  }
+}

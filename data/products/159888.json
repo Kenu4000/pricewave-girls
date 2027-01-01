@@ -1,0 +1,111 @@
+{
+  "product": {
+    "id": 159888,
+    "title": "そらのいろ、みずのいろ[初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145011511",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145011511.jpg",
+    "manufacturer": "Ciel",
+    "releaseDate": "2004-06-25",
+    "listPrice": 9680,
+    "modelNumber": "RCL-019",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145011511001",
+      "メーカー": "Ciel",
+      "発売日": "2004/06/25",
+      "定価": "9,680円",
+      "型番": "RCL-019",
+      "原画": "Tony",
+      "シナリオ": "嘘屋佐々木酒人",
+      "声優": "みる\n芹園みや",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "2950",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2800,
+    "latestRegularSalePrice": 2950,
+    "latestBuyPrice": 1600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:39:40.134Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:39:38.644Z"
+  },
+  "histories": [
+    {
+      "id": 159902,
+      "productId": 159888,
+      "salePrice": 2800,
+      "regularSalePrice": 2950,
+      "buyPrice": 1600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:39:38.644Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497337,
+      "productId": 159888,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2900,
+      "checkedAt": "2026-12-20T04:39:40.000Z"
+    },
+    {
+      "id": 497336,
+      "productId": 159888,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2800,
+      "checkedAt": "2026-12-20T04:39:40.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "そらのいろ、みずのいろ[初回版]",
+    "manufacturer": "Ciel",
+    "releaseDate": "2004-06-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3693,
+    "sourceTitle": "そらのいろ、みずのいろ",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ002474.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=spacep_0018/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/3693.json",
+  "otherShopSnapshot": {
+    "productCode": "145011511",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145011511",
+    "capturedAt": "2026-12-20T04:39:38.644Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2800
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2900
+      }
+    ],
+    "path": "data/other-shops/145011511.json"
+  }
+}

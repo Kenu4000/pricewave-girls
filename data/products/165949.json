@@ -1,0 +1,98 @@
+{
+  "product": {
+    "id": 165949,
+    "title": "スクールデイズ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155005507",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155005507.jpg",
+    "manufacturer": "MISTY",
+    "releaseDate": null,
+    "listPrice": 7480,
+    "modelNumber": "MTY-9523",
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155005507001",
+      "メーカー": "MISTY",
+      "定価": "7,480円",
+      "型番": "MTY-9523",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "3730",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3500,
+    "latestRegularSalePrice": 3730,
+    "latestBuyPrice": 1900,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:46:18.206Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:46:17.349Z"
+  },
+  "histories": [
+    {
+      "id": 165963,
+      "productId": 165949,
+      "salePrice": 3500,
+      "regularSalePrice": 3730,
+      "buyPrice": 1900,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:46:17.349Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499952,
+      "productId": 165949,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3544,
+      "checkedAt": "2026-12-20T05:46:18.000Z"
+    },
+    {
+      "id": 499951,
+      "productId": 165949,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3500,
+      "checkedAt": "2026-12-20T05:46:18.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "スクールデイズ",
+    "manufacturer": "MISTY",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155005507",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155005507",
+    "capturedAt": "2026-12-20T05:46:17.349Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3544
+      }
+    ],
+    "path": "data/other-shops/155005507.json"
+  }
+}

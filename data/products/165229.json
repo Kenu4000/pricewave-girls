@@ -1,0 +1,138 @@
+{
+  "product": {
+    "id": 165229,
+    "title": "もっと!孕ませ!炎のおっぱい異世界 おっぱいバニー学園! アペンドディスク＆萌美奈ドラマCD",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145083764",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145083764.jpg",
+    "manufacturer": "みるくふぁくとりー",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "MILK-G110",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145083764001",
+      "メーカー": "みるくふぁくとりー",
+      "型番": "MILK-G110",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1800,
+    "latestRegularSalePrice": 1800,
+    "latestBuyPrice": 900,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:38:19.900Z"
+  },
+  "histories": [
+    {
+      "id": 165243,
+      "productId": 165229,
+      "salePrice": 1800,
+      "regularSalePrice": 1800,
+      "buyPrice": 900,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:38:19.900Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499506,
+      "productId": 165229,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1800,
+      "checkedAt": "2026-12-20T05:38:20.000Z"
+    },
+    {
+      "id": 499505,
+      "productId": 165229,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1711,
+      "checkedAt": "2026-12-20T05:38:20.000Z"
+    },
+    {
+      "id": 499504,
+      "productId": 165229,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1700,
+      "checkedAt": "2026-12-20T05:38:20.000Z"
+    },
+    {
+      "id": 499503,
+      "productId": 165229,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1611,
+      "checkedAt": "2026-12-20T05:38:20.000Z"
+    },
+    {
+      "id": 499502,
+      "productId": 165229,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1380,
+      "checkedAt": "2026-12-20T05:38:20.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "もっと!孕ませ!炎のおっぱい異世界 おっぱいバニー学園! アペンドディスク＆萌美奈ドラマCD",
+    "manufacturer": "みるくふぁくとりー",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145083764",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145083764",
+    "capturedAt": "2026-12-20T05:38:19.900Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1380
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1611
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1700
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1711
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1800
+      }
+    ],
+    "path": "data/other-shops/145083764.json"
+  }
+}

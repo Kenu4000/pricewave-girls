@@ -1,0 +1,99 @@
+{
+  "product": {
+    "id": 155501,
+    "title": "ゴイス Goice[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004691",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004691.jpg",
+    "manufacturer": "天津堂",
+    "releaseDate": "1994-12-15",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4989061100163",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004691001",
+      "メーカー": "天津堂",
+      "発売日": "1994/12/15",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "1070",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4989061100163"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 900,
+    "latestRegularSalePrice": 1070,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:50:13.669Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:50:01.326Z"
+  },
+  "histories": [
+    {
+      "id": 155515,
+      "productId": 155501,
+      "salePrice": 900,
+      "regularSalePrice": 1070,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:50:01.326Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494934,
+      "productId": 155501,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古品です。多少の事はご容赦下さい",
+      "price": 1500,
+      "checkedAt": "2026-12-20T02:50:13.000Z"
+    },
+    {
+      "id": 494933,
+      "productId": 155501,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 900,
+      "checkedAt": "2026-12-20T02:50:13.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ゴイス Goice[3.5インチ版]",
+    "manufacturer": "天津堂",
+    "releaseDate": "1994-12-15",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004691",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004691",
+    "capturedAt": "2026-12-20T02:50:01.326Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 900
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古品です。多少の事はご容赦下さい",
+        "price": 1500
+      }
+    ],
+    "path": "data/other-shops/155004691.json"
+  }
+}

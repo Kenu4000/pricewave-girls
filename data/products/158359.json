@@ -1,0 +1,99 @@
+{
+  "product": {
+    "id": 158359,
+    "title": "Deep Fantasy Mini Fan Disc ”priere” [初回限定版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145006615",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145006615.jpg",
+    "manufacturer": "Selen",
+    "releaseDate": "2002-06-28",
+    "listPrice": 2200,
+    "modelNumber": "SLPR006F",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145006615001",
+      "メーカー": "Selen",
+      "発売日": "2002/06/28",
+      "定価": "2,200円",
+      "型番": "SLPR006F",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "1750",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1580,
+    "latestRegularSalePrice": 1750,
+    "latestBuyPrice": 1000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:22:35.992Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:22:35.051Z"
+  },
+  "histories": [
+    {
+      "id": 158373,
+      "productId": 158359,
+      "salePrice": 1580,
+      "regularSalePrice": 1750,
+      "buyPrice": 1000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:22:35.051Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496385,
+      "productId": 158359,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1700,
+      "checkedAt": "2026-12-20T04:22:35.000Z"
+    },
+    {
+      "id": 496384,
+      "productId": 158359,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1580,
+      "checkedAt": "2026-12-20T04:22:35.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Deep Fantasy Mini Fan Disc ”priere” [初回限定版]",
+    "manufacturer": "Selen",
+    "releaseDate": "2002-06-28",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145006615",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145006615",
+    "capturedAt": "2026-12-20T04:22:35.051Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1580
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1700
+      }
+    ],
+    "path": "data/other-shops/145006615.json"
+  }
+}

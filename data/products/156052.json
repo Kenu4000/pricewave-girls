@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 156052,
+    "title": "緋色の姉妹",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001068",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001068.jpg",
+    "manufacturer": "ジャニス",
+    "releaseDate": "1997-08-23",
+    "listPrice": 6380,
+    "modelNumber": "JAR-0501",
+    "janCode": "4942886004924",
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145001068001",
+      "メーカー": "ジャニス",
+      "発売日": "1997/08/23",
+      "定価": "6,380円",
+      "型番": "JAR-0501",
+      "原画": "藤原秋久",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveRegularSalePrice": "2250",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4942886004924"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2150,
+    "latestRegularSalePrice": 2250,
+    "latestBuyPrice": 800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:19:55.618Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:19:43.309Z"
+  },
+  "histories": [
+    {
+      "id": 156066,
+      "productId": 156052,
+      "salePrice": 2150,
+      "regularSalePrice": 2250,
+      "buyPrice": 800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:19:43.309Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495288,
+      "productId": 156052,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2150,
+      "checkedAt": "2026-12-20T03:19:55.000Z"
+    },
+    {
+      "id": 495287,
+      "productId": 156052,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古説明書不備",
+      "price": 1920,
+      "checkedAt": "2026-12-20T03:19:55.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "緋色の姉妹",
+    "manufacturer": "ジャニス",
+    "releaseDate": "1997-08-23",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145001068",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001068",
+    "capturedAt": "2026-12-20T03:19:43.309Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古説明書不備",
+        "price": 1920
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2150
+      }
+    ],
+    "path": "data/other-shops/145001068.json"
+  }
+}

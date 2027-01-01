@@ -1,0 +1,115 @@
+{
+  "product": {
+    "id": 157939,
+    "title": "恋時雨 ～八百八町夢物語～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145006041",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145006041.jpg",
+    "manufacturer": "マリンハート",
+    "releaseDate": "2001-11-09",
+    "listPrice": 7480,
+    "modelNumber": null,
+    "janCode": "4527865000199",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145006041001",
+      "メーカー": "マリンハート",
+      "発売日": "2001/11/09",
+      "定価": "7,480円",
+      "原画": "RENO",
+      "シナリオ": "朝香\n二階堂弥生",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "11800",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4527865000199"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 11000,
+    "latestRegularSalePrice": 11800,
+    "latestBuyPrice": 7000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:15:34.586Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:15:20.181Z"
+  },
+  "histories": [
+    {
+      "id": 157953,
+      "productId": 157939,
+      "salePrice": 11000,
+      "regularSalePrice": 11800,
+      "buyPrice": 7000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:15:20.181Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496160,
+      "productId": 157939,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 11000,
+      "checkedAt": "2026-12-20T04:15:34.000Z"
+    },
+    {
+      "id": 496159,
+      "productId": 157939,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 9901,
+      "checkedAt": "2026-12-20T04:15:34.000Z"
+    },
+    {
+      "id": 496158,
+      "productId": 157939,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 8500,
+      "checkedAt": "2026-12-20T04:15:34.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "恋時雨 ～八百八町夢物語～",
+    "manufacturer": "マリンハート",
+    "releaseDate": "2001-11-09",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145006041",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145006041",
+    "capturedAt": "2026-12-20T04:15:20.181Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 8500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 9901
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 11000
+      }
+    ],
+    "path": "data/other-shops/145006041.json"
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "product": {
+    "id": 161013,
+    "title": "妖獣クラブ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/124000239",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/124000239.jpg",
+    "manufacturer": "ディーオー",
+    "releaseDate": null,
+    "listPrice": 7480,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト X68000",
+    "details": {
+      "管理番号": "中古 ：124000239001",
+      "メーカー": "ディーオー",
+      "定価": "7,480円",
+      "カテゴリ": "パソコンソフト アダルト X68000",
+      "__pricewaveRegularSalePrice": "2430",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2220,
+    "latestRegularSalePrice": 2430,
+    "latestBuyPrice": 1100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:52:15.075Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:52:14.257Z"
+  },
+  "histories": [
+    {
+      "id": 161027,
+      "productId": 161013,
+      "salePrice": 2220,
+      "regularSalePrice": 2430,
+      "buyPrice": 1100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:52:14.257Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498161,
+      "productId": 161013,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2311,
+      "checkedAt": "2026-12-20T04:52:15.000Z"
+    },
+    {
+      "id": 498160,
+      "productId": 161013,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2220,
+      "checkedAt": "2026-12-20T04:52:15.000Z"
+    },
+    {
+      "id": 498159,
+      "productId": 161013,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1600,
+      "checkedAt": "2026-12-20T04:52:15.000Z"
+    },
+    {
+      "id": 498158,
+      "productId": 161013,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古外箱欠品",
+      "price": 1520,
+      "checkedAt": "2026-12-20T04:52:15.000Z"
+    },
+    {
+      "id": 498157,
+      "productId": 161013,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 外箱欠品",
+      "price": 1520,
+      "checkedAt": "2026-12-20T04:52:15.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "妖獣クラブ",
+    "manufacturer": "ディーオー",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "124000239",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/124000239",
+    "capturedAt": "2026-12-20T04:52:14.257Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古外箱欠品",
+        "price": 1520
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1600
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2220
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2311
+      }
+    ],
+    "path": "data/other-shops/124000239.json"
+  }
+}

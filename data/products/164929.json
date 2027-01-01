@@ -1,0 +1,111 @@
+{
+  "product": {
+    "id": 164929,
+    "title": "癒しの女神の実験台 バイノーラル体験CD",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145062424",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145062424.jpg",
+    "manufacturer": "しろくまだんご",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "MEGAMI-03",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145062424001",
+      "メーカー": "しろくまだんご",
+      "型番": "MEGAMI-03",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveRegularSalePrice": "360",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 340,
+    "latestRegularSalePrice": 360,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:35:04.548Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:35:03.874Z"
+  },
+  "histories": [
+    {
+      "id": 164943,
+      "productId": 164929,
+      "salePrice": 340,
+      "regularSalePrice": 360,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:35:03.874Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499446,
+      "productId": 164929,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:35:04.000Z"
+    },
+    {
+      "id": 499445,
+      "productId": 164929,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:35:04.000Z"
+    },
+    {
+      "id": 499444,
+      "productId": 164929,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 340,
+      "checkedAt": "2026-12-20T05:35:04.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "癒しの女神の実験台 バイノーラル体験CD",
+    "manufacturer": "しろくまだんご",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145062424",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145062424",
+    "capturedAt": "2026-12-20T05:35:03.874Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 340
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145062424.json"
+  }
+}

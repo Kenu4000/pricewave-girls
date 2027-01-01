@@ -1,0 +1,100 @@
+{
+  "product": {
+    "id": 157668,
+    "title": "メイドふぁいなる",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004883",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004883.jpg",
+    "manufacturer": null,
+    "releaseDate": "2001-07-19",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4934029000726",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145004883001",
+      "発売日": "2001/07/19",
+      "定価": "9,680円",
+      "原画": "ジェネラル渡辺",
+      "シナリオ": "佐藤亜紀子\n長友慎也",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "300",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4934029000726"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 270,
+    "latestRegularSalePrice": 300,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:08:45.202Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:08:32.373Z"
+  },
+  "histories": [
+    {
+      "id": 157682,
+      "productId": 157668,
+      "salePrice": 270,
+      "regularSalePrice": 300,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:08:32.373Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495990,
+      "productId": 157668,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古品 【非常に良い】 研磨済み",
+      "price": 500,
+      "checkedAt": "2026-12-20T04:08:45.000Z"
+    },
+    {
+      "id": 495989,
+      "productId": 157668,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 270,
+      "checkedAt": "2026-12-20T04:08:45.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "メイドふぁいなる",
+    "manufacturer": null,
+    "releaseDate": "2001-07-19",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1520,
+    "sourceTitle": "メイドふぁいなる",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145004883",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004883",
+    "capturedAt": "2026-12-20T04:08:32.373Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 270
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古品 【非常に良い】 研磨済み",
+        "price": 500
+      }
+    ],
+    "path": "data/other-shops/145004883.json"
+  }
+}

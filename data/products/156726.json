@@ -1,0 +1,98 @@
+{
+  "product": {
+    "id": 156726,
+    "title": "想い出のフォトグラフ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145002801",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145002801.jpg",
+    "manufacturer": null,
+    "releaseDate": "1999-11-26",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "145002801",
+      "発売日": "1999/11/26",
+      "定価": "9,680円",
+      "原画": "吉野恵子",
+      "声優": "池亜希子\n滝沢貴美子\n永田ゆみ\n皆川裕美\n野口純子\n神北圭児\n西田弥生\n岡田浩章\n木村俊明",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 1000,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:33:12.257Z"
+  },
+  "histories": [
+    {
+      "id": 156740,
+      "productId": 156726,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 1000,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:33:12.257Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495617,
+      "productId": 156726,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1570,
+      "checkedAt": "2026-12-20T03:33:15.000Z"
+    },
+    {
+      "id": 495616,
+      "productId": 156726,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・ジャケット・ケース不備（中）",
+      "price": 1450,
+      "checkedAt": "2026-12-20T03:33:15.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "想い出のフォトグラフ",
+    "manufacturer": null,
+    "releaseDate": "1999-11-26",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145002801",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145002801",
+    "capturedAt": "2026-12-20T03:33:12.257Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・ジャケット・ケース不備（中）",
+        "price": 1450
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1570
+      }
+    ],
+    "path": "data/other-shops/145002801.json"
+  }
+}

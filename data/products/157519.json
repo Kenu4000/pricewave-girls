@@ -1,0 +1,172 @@
+{
+  "product": {
+    "id": 157519,
+    "title": "鬼作",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004518",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004518.jpg",
+    "manufacturer": "エルフ",
+    "releaseDate": "2001-03-30",
+    "listPrice": 10780,
+    "modelNumber": "ELFC-003",
+    "janCode": "4988720891749",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145004518001",
+      "メーカー": "エルフ",
+      "発売日": "2001/03/30",
+      "定価": "10,780円",
+      "型番": "ELFC-003",
+      "原画": "堀部秀郎",
+      "シナリオ": "蛭田昌人",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "4700",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4988720891749"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 4480,
+    "latestRegularSalePrice": 4700,
+    "latestBuyPrice": 2800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:03:24.312Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:03:12.325Z"
+  },
+  "histories": [
+    {
+      "id": 157533,
+      "productId": 157519,
+      "salePrice": 4480,
+      "regularSalePrice": 4700,
+      "buyPrice": 2800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:03:12.325Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495891,
+      "productId": 157519,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4480,
+      "checkedAt": "2026-12-20T04:03:24.000Z"
+    },
+    {
+      "id": 495890,
+      "productId": 157519,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3700,
+      "checkedAt": "2026-12-20T04:03:24.000Z"
+    },
+    {
+      "id": 495889,
+      "productId": 157519,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2950,
+      "checkedAt": "2026-12-20T04:03:24.000Z"
+    },
+    {
+      "id": 495888,
+      "productId": 157519,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 2870,
+      "checkedAt": "2026-12-20T04:03:24.000Z"
+    },
+    {
+      "id": 495887,
+      "productId": 157519,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2711,
+      "checkedAt": "2026-12-20T04:03:24.000Z"
+    },
+    {
+      "id": 495886,
+      "productId": 157519,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古【箱不備（小）（汚れ等イタミ有り）】",
+      "price": 2681,
+      "checkedAt": "2026-12-20T04:03:24.000Z"
+    },
+    {
+      "id": 495885,
+      "productId": 157519,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ランクB",
+      "price": 2870,
+      "checkedAt": "2026-12-20T04:03:24.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "鬼作",
+    "manufacturer": "エルフ",
+    "releaseDate": "2001-03-30",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1243,
+    "sourceTitle": "鬼作",
+    "links": [
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=elf_0042/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/1243.json",
+  "otherShopSnapshot": {
+    "productCode": "145004518",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004518",
+    "capturedAt": "2026-12-20T04:03:12.325Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古【箱不備（小）（汚れ等イタミ有り）】",
+        "price": 2681
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2711
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB",
+        "price": 2870
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2950
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3700
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4480
+      }
+    ],
+    "path": "data/other-shops/145004518.json"
+  }
+}

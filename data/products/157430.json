@@ -1,0 +1,98 @@
+{
+  "product": {
+    "id": 157430,
+    "title": "Color of GREEN オマケDISK「GREENHORN(GREEN外伝)」",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145035938",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145035938.jpg",
+    "manufacturer": "Jellyfish（ジェリーフィッシュ）",
+    "releaseDate": "2000-11-24",
+    "listPrice": null,
+    "modelNumber": "TDE-1319",
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145035938001",
+      "メーカー": "Jellyfish（ジェリーフィッシュ）",
+      "発売日": "2000/11/24",
+      "型番": "TDE-1319",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveRegularSalePrice": "880",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 850,
+    "latestRegularSalePrice": 880,
+    "latestBuyPrice": 300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:01:17.218Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:01:04.188Z"
+  },
+  "histories": [
+    {
+      "id": 157444,
+      "productId": 157430,
+      "salePrice": 850,
+      "regularSalePrice": 880,
+      "buyPrice": 300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:01:04.188Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495847,
+      "productId": 157430,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム・ディスクのみ",
+      "price": 1500,
+      "checkedAt": "2026-12-20T04:01:17.000Z"
+    },
+    {
+      "id": 495846,
+      "productId": 157430,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 850,
+      "checkedAt": "2026-12-20T04:01:17.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Color of GREEN オマケDISK「GREENHORN(GREEN外伝)」",
+    "manufacturer": "Jellyfish（ジェリーフィッシュ）",
+    "releaseDate": "2000-11-24",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145035938",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145035938",
+    "capturedAt": "2026-12-20T04:01:04.188Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 850
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム・ディスクのみ",
+        "price": 1500
+      }
+    ],
+    "path": "data/other-shops/145035938.json"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "product": {
+    "id": 157549,
+    "title": "ぷりずむ・ぼっくす [初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004621",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004621.jpg",
+    "manufacturer": null,
+    "releaseDate": "2001-04-27",
+    "listPrice": 6380,
+    "modelNumber": null,
+    "janCode": "4543480000055",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145004621001",
+      "発売日": "2001/04/27",
+      "定価": "6,380円",
+      "原画": "かんなぎれい\n大野哲也",
+      "シナリオ": "丸谷秀人\n水橋真琴",
+      "アーティスト": "桃井はるこ",
+      "声優": "岩田由貴\n村井静代",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "410",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4543480000055"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 370,
+    "latestRegularSalePrice": 410,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:04:07.505Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:03:54.791Z"
+  },
+  "histories": [
+    {
+      "id": 157563,
+      "productId": 157549,
+      "salePrice": 370,
+      "regularSalePrice": 410,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:03:54.791Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495915,
+      "productId": 157549,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:04:07.000Z"
+    },
+    {
+      "id": 495914,
+      "productId": 157549,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（ゲームディスクのみ）",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:04:07.000Z"
+    },
+    {
+      "id": 495913,
+      "productId": 157549,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 370,
+      "checkedAt": "2026-12-20T04:04:07.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ぷりずむ・ぼっくす [初回版]",
+    "manufacturer": null,
+    "releaseDate": "2001-04-27",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1394,
+    "sourceTitle": "ぷりずむ・ぼっくす",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145004621",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004621",
+    "capturedAt": "2026-12-20T04:03:54.791Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 370
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（ゲームディスクのみ）",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145004621.json"
+  }
+}

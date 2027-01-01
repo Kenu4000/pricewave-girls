@@ -1,0 +1,148 @@
+{
+  "product": {
+    "id": 165858,
+    "title": "Frontier フロンティア[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155005037",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155005037.jpg",
+    "manufacturer": "フロンティア",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155005037001",
+      "メーカー": "フロンティア",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "1480",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1300,
+    "latestRegularSalePrice": 1480,
+    "latestBuyPrice": 650,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:45:17.552Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:45:16.579Z"
+  },
+  "histories": [
+    {
+      "id": 165872,
+      "productId": 165858,
+      "salePrice": 1300,
+      "regularSalePrice": 1480,
+      "buyPrice": 650,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:45:16.579Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499879,
+      "productId": 165858,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2570,
+      "checkedAt": "2026-12-20T05:45:17.000Z"
+    },
+    {
+      "id": 499878,
+      "productId": 165858,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2060,
+      "checkedAt": "2026-12-20T05:45:17.000Z"
+    },
+    {
+      "id": 499877,
+      "productId": 165858,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1300,
+      "checkedAt": "2026-12-20T05:45:17.000Z"
+    },
+    {
+      "id": 499876,
+      "productId": 165858,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・ジャケット・ケース不備（中）",
+      "price": 710,
+      "checkedAt": "2026-12-20T05:45:17.000Z"
+    },
+    {
+      "id": 499875,
+      "productId": 165858,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・ジャケット・ケース不備（中）",
+      "price": 630,
+      "checkedAt": "2026-12-20T05:45:17.000Z"
+    },
+    {
+      "id": 499874,
+      "productId": 165858,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 箱・ジャケット・ケース不備（中）",
+      "price": 630,
+      "checkedAt": "2026-12-20T05:45:17.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Frontier フロンティア[3.5インチ版]",
+    "manufacturer": "フロンティア",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155005037",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155005037",
+    "capturedAt": "2026-12-20T05:45:16.579Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・ジャケット・ケース不備（中）",
+        "price": 630
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・ジャケット・ケース不備（中）",
+        "price": 710
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1300
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2060
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2570
+      }
+    ],
+    "path": "data/other-shops/155005037.json"
+  }
+}

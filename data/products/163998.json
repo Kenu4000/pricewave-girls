@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 163998,
+    "title": "グランリブラ アカデミー 予約キャンペーン特典DISC 非攻略対象ヒロイン 「かおりパッチ」",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145032355",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145032355.jpg",
+    "manufacturer": "FOUNDATION",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "FOU-001P",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145032355001",
+      "メーカー": "FOUNDATION",
+      "型番": "FOU-001P",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1380,
+    "latestRegularSalePrice": 1380,
+    "latestBuyPrice": 350,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:25:00.944Z"
+  },
+  "histories": [
+    {
+      "id": 164012,
+      "productId": 163998,
+      "salePrice": 1380,
+      "regularSalePrice": 1380,
+      "buyPrice": 350,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:25:00.944Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499229,
+      "productId": 163998,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1380,
+      "checkedAt": "2026-12-20T05:25:01.000Z"
+    },
+    {
+      "id": 499228,
+      "productId": 163998,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 911,
+      "checkedAt": "2026-12-20T05:25:01.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "グランリブラ アカデミー 予約キャンペーン特典DISC 非攻略対象ヒロイン 「かおりパッチ」",
+    "manufacturer": "FOUNDATION",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145032355",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145032355",
+    "capturedAt": "2026-12-20T05:25:00.944Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 911
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1380
+      }
+    ],
+    "path": "data/other-shops/145032355.json"
+  }
+}

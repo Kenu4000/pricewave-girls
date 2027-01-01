@@ -1,0 +1,95 @@
+{
+  "product": {
+    "id": 164089,
+    "title": "WHITE ALBUM 2 (TECH GIAN 2009年1月号付録)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145033056",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145033056.jpg",
+    "manufacturer": "Leaf/AQUAPLUS",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows Vista",
+    "details": {
+      "管理番号": "中古 ：145033056001",
+      "メーカー": "Leaf/AQUAPLUS",
+      "カテゴリ": "アダルト Windows Windows Vista",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 7580,
+    "latestRegularSalePrice": 7580,
+    "latestBuyPrice": 5200,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:26:00.880Z"
+  },
+  "histories": [
+    {
+      "id": 164103,
+      "productId": 164089,
+      "salePrice": 7580,
+      "regularSalePrice": 7580,
+      "buyPrice": 5200,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:26:00.880Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499267,
+      "productId": 164089,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 7580,
+      "checkedAt": "2026-12-20T05:26:01.000Z"
+    },
+    {
+      "id": 499266,
+      "productId": 164089,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6111,
+      "checkedAt": "2026-12-20T05:26:01.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "WHITE ALBUM 2 (TECH GIAN 2009年1月号付録)",
+    "manufacturer": "Leaf/AQUAPLUS",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145033056",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145033056",
+    "capturedAt": "2026-12-20T05:26:00.880Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6111
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 7580
+      }
+    ],
+    "path": "data/other-shops/145033056.json"
+  }
+}

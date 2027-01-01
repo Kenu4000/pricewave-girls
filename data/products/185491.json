@@ -1,0 +1,135 @@
+{
+  "product": {
+    "id": 185491,
+    "title": "その横顔を見つめてしまう ～A Profile 完全版～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145014043",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145014043.jpg",
+    "manufacturer": "あかべぇそふとつぅ",
+    "releaseDate": "2006-03-24",
+    "listPrice": 7480,
+    "modelNumber": "AKA-0008",
+    "janCode": "4560210740067",
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145014043001",
+      "メーカー": "あかべぇそふとつぅ",
+      "発売日": "2006/03/24",
+      "定価": "7,480円",
+      "型番": "AKA-0008",
+      "原画": "こんぺいとう\n有葉\n呉マサヒロ",
+      "シナリオ": "るーすぼーい",
+      "声優": "春乃伊吹\n西田こむぎ\n芹園みや\n水野明夜\n春野伊吹\n神月あおい\n倉田まりや\n越智悠\n富士山一番\n三原椎名\n藤月もか\n伊藤涼",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4560210740067"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1950,
+    "latestRegularSalePrice": 1950,
+    "latestBuyPrice": 800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-30T14:49:54.401Z"
+  },
+  "histories": [
+    {
+      "id": 185505,
+      "productId": 185491,
+      "salePrice": 1950,
+      "regularSalePrice": 1950,
+      "buyPrice": 800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-30T14:49:54.401Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 535626,
+      "productId": 185491,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2011,
+      "checkedAt": "2026-12-30T14:50:14.000Z"
+    },
+    {
+      "id": 535625,
+      "productId": 185491,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1950,
+      "checkedAt": "2026-12-30T14:50:14.000Z"
+    },
+    {
+      "id": 535624,
+      "productId": 185491,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1801,
+      "checkedAt": "2026-12-30T14:50:14.000Z"
+    },
+    {
+      "id": 535623,
+      "productId": 185491,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1712,
+      "checkedAt": "2026-12-30T14:50:14.000Z"
+    },
+    {
+      "id": 535622,
+      "productId": 185491,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（ゲームディスクのみ）",
+      "price": 1000,
+      "checkedAt": "2026-12-30T14:50:14.000Z"
+    }
+  ],
+  "downloadEdition": null,
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145014043",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145014043",
+    "capturedAt": "2026-12-30T14:49:54.401Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（ゲームディスクのみ）",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1712
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1801
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1950
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2011
+      }
+    ],
+    "path": "data/other-shops/145014043.json"
+  }
+}

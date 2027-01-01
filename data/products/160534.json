@@ -1,0 +1,157 @@
+{
+  "product": {
+    "id": 160534,
+    "title": "秋色謳華-秋色恋華ファンディスク-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145013291",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145013291.jpg",
+    "manufacturer": "パープルソフトウェア",
+    "releaseDate": "2005-08-12",
+    "listPrice": 5028,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145013291001",
+      "メーカー": "パープルソフトウェア",
+      "発売日": "2005/08/12",
+      "定価": "5,028円",
+      "原画": "悠樹真琴\n月杜尋",
+      "シナリオ": "山田光一郎",
+      "アーティスト": "橋本みゆき",
+      "声優": "広野大地\n木村あやか\n佐々留美子\nAYA\n美咲ゆうか\n大花どん\n文月かな\n如月美琴\n深井晴花",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 750,
+    "latestRegularSalePrice": 750,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:46:55.199Z"
+  },
+  "histories": [
+    {
+      "id": 160548,
+      "productId": 160534,
+      "salePrice": 750,
+      "regularSalePrice": 750,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:46:55.199Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497827,
+      "productId": 160534,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:46:56.000Z"
+    },
+    {
+      "id": 497826,
+      "productId": 160534,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古通常",
+      "price": 750,
+      "checkedAt": "2026-12-20T04:46:56.000Z"
+    },
+    {
+      "id": 497825,
+      "productId": 160534,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 750,
+      "checkedAt": "2026-12-20T04:46:56.000Z"
+    },
+    {
+      "id": 497824,
+      "productId": 160534,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 711,
+      "checkedAt": "2026-12-20T04:46:56.000Z"
+    },
+    {
+      "id": 497823,
+      "productId": 160534,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古：状態の良い中古商品です♪【2日以内にスピード発送！】",
+      "price": 550,
+      "checkedAt": "2026-12-20T04:46:56.000Z"
+    },
+    {
+      "id": 497822,
+      "productId": 160534,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 530,
+      "checkedAt": "2026-12-20T04:46:56.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "秋色謳華-秋色恋華ファンディスク-",
+    "manufacturer": "パープルソフトウェア",
+    "releaseDate": "2005-08-12",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145013291",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145013291",
+    "capturedAt": "2026-12-20T04:46:55.199Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 530
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古：状態の良い中古商品です♪【2日以内にスピード発送！】",
+        "price": 550
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 711
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 750
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古通常",
+        "price": 750
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145013291.json"
+  }
+}

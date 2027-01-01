@@ -1,0 +1,151 @@
+{
+  "product": {
+    "id": 158479,
+    "title": "DALK外伝",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145006991",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145006991.jpg",
+    "manufacturer": "ALICESOFT",
+    "releaseDate": "2002-09-27",
+    "listPrice": 3080,
+    "modelNumber": "ALS-0047",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145006991001",
+      "メーカー": "ALICESOFT",
+      "発売日": "2002/09/27",
+      "定価": "3,080円",
+      "型番": "ALS-0047",
+      "原画": "むつみまさと",
+      "シナリオ": "イマーム",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 450,
+    "latestRegularSalePrice": 450,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:23:58.045Z"
+  },
+  "histories": [
+    {
+      "id": 158493,
+      "productId": 158479,
+      "salePrice": 450,
+      "regularSalePrice": 450,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:23:58.045Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496440,
+      "productId": 158479,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:23:59.000Z"
+    },
+    {
+      "id": 496439,
+      "productId": 158479,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古(非常に良い)",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:23:59.000Z"
+    },
+    {
+      "id": 496438,
+      "productId": 158479,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:23:59.000Z"
+    },
+    {
+      "id": 496437,
+      "productId": 158479,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 511,
+      "checkedAt": "2026-12-20T04:23:59.000Z"
+    },
+    {
+      "id": 496436,
+      "productId": 158479,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 450,
+      "checkedAt": "2026-12-20T04:23:59.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "DALK外伝",
+    "manufacturer": "ALICESOFT",
+    "releaseDate": "2002-09-27",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2285,
+    "sourceTitle": "DALK外伝 -supplementary story-",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ009202.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=alice_0030/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2285.json",
+  "otherShopSnapshot": {
+    "productCode": "145006991",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145006991",
+    "capturedAt": "2026-12-20T04:23:58.045Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 450
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 511
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古(非常に良い)",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145006991.json"
+  }
+}

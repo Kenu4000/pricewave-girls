@@ -1,0 +1,129 @@
+{
+  "product": {
+    "id": 158673,
+    "title": "そよかぜのおくりもの-Wind Plesurable Box-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145008166",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145008166.jpg",
+    "manufacturer": "ミノリ",
+    "releaseDate": "2002-12-27",
+    "listPrice": 6380,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145008166001",
+      "メーカー": "ミノリ",
+      "発売日": "2002/12/27",
+      "定価": "6,380円",
+      "原画": "庄名泉石\n結城辰也",
+      "シナリオ": "向井正哉",
+      "声優": "春野日和\n阿谷ほのか\n理多\n児玉さとみ\nありす\n桜井美鈴",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "650",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 600,
+    "latestRegularSalePrice": 650,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:26:11.358Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:26:10.354Z"
+  },
+  "histories": [
+    {
+      "id": 158687,
+      "productId": 158673,
+      "salePrice": 600,
+      "regularSalePrice": 650,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:26:10.354Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496585,
+      "productId": 158673,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:26:11.000Z"
+    },
+    {
+      "id": 496584,
+      "productId": 158673,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 999,
+      "checkedAt": "2026-12-20T04:26:11.000Z"
+    },
+    {
+      "id": 496583,
+      "productId": 158673,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 600,
+      "checkedAt": "2026-12-20T04:26:11.000Z"
+    },
+    {
+      "id": 496582,
+      "productId": 158673,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ディスクのみ",
+      "price": 399,
+      "checkedAt": "2026-12-20T04:26:11.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "そよかぜのおくりもの-Wind Plesurable Box-",
+    "manufacturer": "ミノリ",
+    "releaseDate": "2002-12-27",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145008166",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145008166",
+    "capturedAt": "2026-12-20T04:26:10.354Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ディスクのみ",
+        "price": 399
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 600
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 999
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145008166.json"
+  }
+}

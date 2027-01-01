@@ -1,0 +1,67 @@
+{
+  "product": {
+    "id": 155258,
+    "title": "ELLE(エル)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/127000157",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/127000157.jpg",
+    "manufacturer": "エルフ",
+    "releaseDate": "1991-06-13",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4988720890827",
+    "category": "パソコンソフト アダルト FM-TOWNS",
+    "details": {
+      "管理番号": "127000157",
+      "メーカー": "エルフ",
+      "発売日": "1991/06/13",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト FM-TOWNS",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4988720890827"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 500,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:43:45.955Z"
+  },
+  "histories": [
+    {
+      "id": 155272,
+      "productId": 155258,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 500,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:43:45.955Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "ELLE(エル)",
+    "manufacturer": "エルフ",
+    "releaseDate": "1991-06-13",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 8303,
+    "sourceTitle": "ELLE",
+    "links": [
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=dmmgames_0039/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/8303.json",
+  "otherShopSnapshot": null
+}

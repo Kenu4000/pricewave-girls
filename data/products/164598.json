@@ -1,0 +1,110 @@
+{
+  "product": {
+    "id": 164598,
+    "title": "戦女神VERITA アペンドディスク",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145042346",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145042346.jpg",
+    "manufacturer": "エウシュリー",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "1011393",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145042346001",
+      "メーカー": "エウシュリー",
+      "型番": "1011393",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 4900,
+    "latestRegularSalePrice": 4900,
+    "latestBuyPrice": 2300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:31:33.088Z"
+  },
+  "histories": [
+    {
+      "id": 164612,
+      "productId": 164598,
+      "salePrice": 4900,
+      "regularSalePrice": 4900,
+      "buyPrice": 2300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:31:33.088Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499397,
+      "productId": 164598,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4900,
+      "checkedAt": "2026-12-20T05:31:34.000Z"
+    },
+    {
+      "id": 499396,
+      "productId": 164598,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4811,
+      "checkedAt": "2026-12-20T05:31:34.000Z"
+    },
+    {
+      "id": 499395,
+      "productId": 164598,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4800,
+      "checkedAt": "2026-12-20T05:31:34.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "戦女神VERITA アペンドディスク",
+    "manufacturer": "エウシュリー",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 20330,
+    "sourceTitle": "戦女神VERITAアペンドディスク",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145042346",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145042346",
+    "capturedAt": "2026-12-20T05:31:33.088Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4800
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4811
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4900
+      }
+    ],
+    "path": "data/other-shops/145042346.json"
+  }
+}

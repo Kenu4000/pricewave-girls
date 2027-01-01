@@ -1,0 +1,75 @@
+{
+  "product": {
+    "id": 159864,
+    "title": "いじってプリンセス～もう!またこんなところで～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145011451",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145011451.jpg",
+    "manufacturer": "ビタミン",
+    "releaseDate": "2004-07-23",
+    "listPrice": 9680,
+    "modelNumber": "SBT-003",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145011451001",
+      "メーカー": "ビタミン",
+      "発売日": "2004/07/23",
+      "定価": "9,680円",
+      "型番": "SBT-003",
+      "原画": "坂下吹雪",
+      "シナリオ": "ピーナツ太郎\n清瀬源五郎\n慈恩大",
+      "声優": "どてら4号\nみすみ\nまりもりん\n金田めい\n森藍子",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "450",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 410,
+    "latestRegularSalePrice": 450,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:39:28.236Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:39:27.536Z"
+  },
+  "histories": [
+    {
+      "id": 159878,
+      "productId": 159864,
+      "salePrice": 410,
+      "regularSalePrice": 450,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:39:27.536Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "いじってプリンセス～もう!またこんなところで～",
+    "manufacturer": "ビタミン",
+    "releaseDate": "2004-07-23",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3770,
+    "sourceTitle": "いじってプリンセス ～もう!またこんなところで～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ002155.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=discovery_0013/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/3770.json",
+  "otherShopSnapshot": null
+}

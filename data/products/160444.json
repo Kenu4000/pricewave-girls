@@ -1,0 +1,115 @@
+{
+  "product": {
+    "id": 160444,
+    "title": "咎狗の血[通常版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012973",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012973.jpg",
+    "manufacturer": "Nitro+CHiRAL",
+    "releaseDate": "2005-03-25",
+    "listPrice": 8250,
+    "modelNumber": "SKR-037",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012973001",
+      "メーカー": "Nitro+CHiRAL",
+      "発売日": "2005/03/25",
+      "定価": "8,250円",
+      "型番": "SKR-037",
+      "声優": "滑川菊太郎\n先割れスプーン\n何武者\n鬼龍院隼人\n一条和矢\n菱勝\n緑川光\n奥田香織\n富士爆発\n杉崎和哉",
+      "原画": "倉花千夏(たたなかな)",
+      "シナリオ": "淵井鏑",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 650,
+    "latestRegularSalePrice": 650,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:45:54.397Z"
+  },
+  "histories": [
+    {
+      "id": 160458,
+      "productId": 160444,
+      "salePrice": 650,
+      "regularSalePrice": 650,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:45:54.397Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497757,
+      "productId": 160444,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:45:55.000Z"
+    },
+    {
+      "id": 497756,
+      "productId": 160444,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 650,
+      "checkedAt": "2026-12-20T04:45:55.000Z"
+    },
+    {
+      "id": 497755,
+      "productId": 160444,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 511,
+      "checkedAt": "2026-12-20T04:45:55.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "咎狗の血[通常版]",
+    "manufacturer": "Nitro+CHiRAL",
+    "releaseDate": "2005-03-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012973",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012973",
+    "capturedAt": "2026-12-20T04:45:54.397Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 511
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 650
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145012973.json"
+  }
+}

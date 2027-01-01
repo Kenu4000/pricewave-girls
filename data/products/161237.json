@@ -1,0 +1,100 @@
+{
+  "product": {
+    "id": 161237,
+    "title": "魔導学院R[5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/125000705",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/125000705.jpg",
+    "manufacturer": "フォーサイト",
+    "releaseDate": null,
+    "listPrice": 9020,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：125000705001",
+      "メーカー": "フォーサイト",
+      "定価": "9,020円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveCondition": "説明書欠け",
+      "__pricewaveConditionRank": "B",
+      "__pricewaveRegularSalePrice": "1440",
+      "__pricewaveTimeSale": "true",
+      "__pricewaveCrawlSourceUrl": "https://www.suruga-ya.jp/product/detail/125000705?branch_number=0016"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1260,
+    "latestRegularSalePrice": 1440,
+    "latestBuyPrice": 1300,
+    "stockStatus": "in_stock",
+    "condition": "説明書欠け",
+    "conditionRank": "B",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:54:44.622Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:54:43.606Z"
+  },
+  "histories": [
+    {
+      "id": 161251,
+      "productId": 161237,
+      "salePrice": 1260,
+      "regularSalePrice": 1440,
+      "buyPrice": 1300,
+      "stockStatus": "in_stock",
+      "condition": "説明書欠け",
+      "conditionRank": "B",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:54:43.606Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498314,
+      "productId": 161237,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2170,
+      "checkedAt": "2026-12-20T04:54:44.000Z"
+    },
+    {
+      "id": 498313,
+      "productId": 161237,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古説明書欠け",
+      "price": 1260,
+      "checkedAt": "2026-12-20T04:54:44.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "魔導学院R[5インチ版]",
+    "manufacturer": "フォーサイト",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "125000705",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/125000705",
+    "capturedAt": "2026-12-20T04:54:43.606Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古説明書欠け",
+        "price": 1260
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2170
+      }
+    ],
+    "path": "data/other-shops/125000705.json"
+  }
+}

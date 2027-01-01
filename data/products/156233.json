@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 156233,
+    "title": "生足くらぶ5×5",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001118",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001118.jpg",
+    "manufacturer": "ストーンヘッズ",
+    "releaseDate": "1998-05-28",
+    "listPrice": 9350,
+    "modelNumber": null,
+    "janCode": "4997047150064",
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145001118001",
+      "メーカー": "ストーンヘッズ",
+      "発売日": "1998/05/28",
+      "定価": "9,350円",
+      "原画": "小林美智",
+      "シナリオ": "みささぎらん",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveRegularSalePrice": "4350",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4997047150064"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 4150,
+    "latestRegularSalePrice": 4350,
+    "latestBuyPrice": 1500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:24:23.874Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:24:09.868Z"
+  },
+  "histories": [
+    {
+      "id": 156247,
+      "productId": 156233,
+      "salePrice": 4150,
+      "regularSalePrice": 4350,
+      "buyPrice": 1500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:24:09.868Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495388,
+      "productId": 156233,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4150,
+      "checkedAt": "2026-12-20T03:24:23.000Z"
+    },
+    {
+      "id": 495387,
+      "productId": 156233,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・ジャケット・ケース不備（中）",
+      "price": 2500,
+      "checkedAt": "2026-12-20T03:24:23.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "生足くらぶ5×5",
+    "manufacturer": "ストーンヘッズ",
+    "releaseDate": "1998-05-28",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145001118",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001118",
+    "capturedAt": "2026-12-20T03:24:09.868Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・ジャケット・ケース不備（中）",
+        "price": 2500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4150
+      }
+    ],
+    "path": "data/other-shops/145001118.json"
+  }
+}

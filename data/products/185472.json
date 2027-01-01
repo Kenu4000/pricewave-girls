@@ -1,0 +1,108 @@
+{
+  "product": {
+    "id": 185472,
+    "title": "いつ空＆ナーサリィ☆ライム デスクトップアクセサリー「しゅが☆ぽ!」",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145016528",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145016528.jpg",
+    "manufacturer": "Lump of Sugar",
+    "releaseDate": "2007-08-17",
+    "listPrice": 4950,
+    "modelNumber": "LOS-003",
+    "janCode": "4571210751038",
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145016528001",
+      "メーカー": "Lump of Sugar",
+      "発売日": "2007/08/17",
+      "定価": "4,950円",
+      "型番": "LOS-003",
+      "原画": "萌木原ふみたけ",
+      "シナリオ": "朱門優",
+      "声優": "松永雪希\n遠井実瑠\n風華\n金田まひる",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "OS": "-003",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4571210751038"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 880,
+    "latestRegularSalePrice": 880,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-30T14:49:35.395Z"
+  },
+  "histories": [
+    {
+      "id": 185486,
+      "productId": 185472,
+      "salePrice": 880,
+      "regularSalePrice": 880,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-30T14:49:35.395Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 535621,
+      "productId": 185472,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 880,
+      "checkedAt": "2026-12-30T14:49:55.000Z"
+    },
+    {
+      "id": 535620,
+      "productId": 185472,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 599,
+      "checkedAt": "2026-12-30T14:49:55.000Z"
+    },
+    {
+      "id": 535619,
+      "productId": 185472,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 350,
+      "checkedAt": "2026-12-30T14:49:55.000Z"
+    }
+  ],
+  "downloadEdition": null,
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145016528",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145016528",
+    "capturedAt": "2026-12-30T14:49:35.395Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 350
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 599
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 880
+      }
+    ],
+    "path": "data/other-shops/145016528.json"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "product": {
+    "id": 165019,
+    "title": "ユニオリヒロインズ・バニーガールコレクション・シルヴェリアver. 「ハニーシルヴェリアと甘蜜えっちなサウンドドラマ」",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145068315",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145068315.jpg",
+    "manufacturer": "CLIP☆CRAFT",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "CCG1901C",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145068315001",
+      "メーカー": "CLIP☆CRAFT",
+      "型番": "CCG1901C",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2450,
+    "latestRegularSalePrice": 2450,
+    "latestBuyPrice": 1100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:36:03.566Z"
+  },
+  "histories": [
+    {
+      "id": 165033,
+      "productId": 165019,
+      "salePrice": 2450,
+      "regularSalePrice": 2450,
+      "buyPrice": 1100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:36:03.566Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499479,
+      "productId": 165019,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（正規ケース・未開封品）",
+      "price": 3980,
+      "checkedAt": "2026-12-20T05:36:04.000Z"
+    },
+    {
+      "id": 499478,
+      "productId": 165019,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2450,
+      "checkedAt": "2026-12-20T05:36:04.000Z"
+    },
+    {
+      "id": 499477,
+      "productId": 165019,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2330,
+      "checkedAt": "2026-12-20T05:36:04.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ユニオリヒロインズ・バニーガールコレクション・シルヴェリアver. 「ハニーシルヴェリアと甘蜜えっちなサウンドドラマ」",
+    "manufacturer": "CLIP☆CRAFT",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145068315",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145068315",
+    "capturedAt": "2026-12-20T05:36:03.566Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2330
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2450
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（正規ケース・未開封品）",
+        "price": 3980
+      }
+    ],
+    "path": "data/other-shops/145068315.json"
+  }
+}

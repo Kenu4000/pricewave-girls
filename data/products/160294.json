@@ -1,0 +1,114 @@
+{
+  "product": {
+    "id": 160294,
+    "title": "MERI+DIA(マリアディアナ) [初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012552",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012552.jpg",
+    "manufacturer": "ぱれっと",
+    "releaseDate": "2005-03-25",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012552001",
+      "メーカー": "ぱれっと",
+      "発売日": "2005/03/25",
+      "定価": "9,680円",
+      "原画": "たまひよ",
+      "シナリオ": "ん。",
+      "声優": "狭山恭司\n夏野こおり\n赤白杏奈\n青山ゆかり\n九条信乃\nみる\n仁科雅美\n宝恵子",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 750,
+    "latestRegularSalePrice": 750,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:44:09.802Z"
+  },
+  "histories": [
+    {
+      "id": 160308,
+      "productId": 160294,
+      "salePrice": 750,
+      "regularSalePrice": 750,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:44:09.802Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497588,
+      "productId": 160294,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:44:10.000Z"
+    },
+    {
+      "id": 497587,
+      "productId": 160294,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 800,
+      "checkedAt": "2026-12-20T04:44:10.000Z"
+    },
+    {
+      "id": 497586,
+      "productId": 160294,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 750,
+      "checkedAt": "2026-12-20T04:44:10.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "MERI+DIA(マリアディアナ) [初回版]",
+    "manufacturer": "ぱれっと",
+    "releaseDate": "2005-03-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 4514,
+    "sourceTitle": "MERI+DIA ～マリアディアナ～",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012552",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012552",
+    "capturedAt": "2026-12-20T04:44:09.802Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 750
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 800
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145012552.json"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "product": {
+    "id": 159634,
+    "title": "ドキドキしすたぁパラダイス [DVD-ROM版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145010276",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145010276.jpg",
+    "manufacturer": "light",
+    "releaseDate": "2004-02-13",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145010276001",
+      "メーカー": "light",
+      "発売日": "2004/02/13",
+      "定価": "9,680円",
+      "原画": "泉まひる",
+      "シナリオ": "渡部真也\nはっと",
+      "声優": "鳩野比奈\n長崎みなみ\n歌織\n金田まひる\nYUKI\n草柳順子\n中瀬ひな",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 850,
+    "latestRegularSalePrice": 850,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:36:47.825Z"
+  },
+  "histories": [
+    {
+      "id": 159648,
+      "productId": 159634,
+      "salePrice": 850,
+      "regularSalePrice": 850,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:36:47.825Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497132,
+      "productId": 159634,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 850,
+      "checkedAt": "2026-12-20T04:36:48.000Z"
+    },
+    {
+      "id": 497131,
+      "productId": 159634,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古汚れ等イタミ有り（併売品等理由で品切れの場合あり）",
+      "price": 740,
+      "checkedAt": "2026-12-20T04:36:48.000Z"
+    },
+    {
+      "id": 497130,
+      "productId": 159634,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 611,
+      "checkedAt": "2026-12-20T04:36:48.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ドキドキしすたぁパラダイス [DVD-ROM版]",
+    "manufacturer": "light",
+    "releaseDate": "2004-02-13",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145010276",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145010276",
+    "capturedAt": "2026-12-20T04:36:47.825Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 611
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古汚れ等イタミ有り（併売品等理由で品切れの場合あり）",
+        "price": 740
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 850
+      }
+    ],
+    "path": "data/other-shops/145010276.json"
+  }
+}

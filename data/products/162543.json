@@ -1,0 +1,140 @@
+{
+  "product": {
+    "id": 162543,
+    "title": "機動娼艦ヴィクトワール 機動娼艦招待ディスク",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145018683",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145018683.jpg",
+    "manufacturer": "Liquid(リキッド)",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "FS614G",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145018683001",
+      "メーカー": "Liquid(リキッド)",
+      "型番": "FS614G",
+      "原画": "黒石りんご",
+      "シナリオ": "まえだ絵馬",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 4300,
+    "latestRegularSalePrice": 4300,
+    "latestBuyPrice": 2500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:09:03.269Z"
+  },
+  "histories": [
+    {
+      "id": 162557,
+      "productId": 162543,
+      "salePrice": 4300,
+      "regularSalePrice": 4300,
+      "buyPrice": 2500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:09:03.269Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498801,
+      "productId": 162543,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4311,
+      "checkedAt": "2026-12-20T05:09:04.000Z"
+    },
+    {
+      "id": 498800,
+      "productId": 162543,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4300,
+      "checkedAt": "2026-12-20T05:09:04.000Z"
+    },
+    {
+      "id": 498799,
+      "productId": 162543,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4211,
+      "checkedAt": "2026-12-20T05:09:04.000Z"
+    },
+    {
+      "id": 498798,
+      "productId": 162543,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4111,
+      "checkedAt": "2026-12-20T05:09:04.000Z"
+    },
+    {
+      "id": 498797,
+      "productId": 162543,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3011,
+      "checkedAt": "2026-12-20T05:09:04.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "機動娼艦ヴィクトワール 機動娼艦招待ディスク",
+    "manufacturer": "Liquid(リキッド)",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145018683",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145018683",
+    "capturedAt": "2026-12-20T05:09:03.269Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4111
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4211
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4300
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4311
+      }
+    ],
+    "path": "data/other-shops/145018683.json"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "product": {
+    "id": 159828,
+    "title": "ヤミと帽子と本の旅人 タイピングトラベラー",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145011265",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145011265.jpg",
+    "manufacturer": "ライブドア",
+    "releaseDate": "2004-06-25",
+    "listPrice": 5720,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145011265001",
+      "メーカー": "ライブドア",
+      "発売日": "2004/06/25",
+      "定価": "5,720円",
+      "声優": "清水愛\n小林沙苗\n能登麻美子",
+      "原画": "CARNELIAN\n天宮ぽらん",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 850,
+    "latestRegularSalePrice": 850,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:38:59.246Z"
+  },
+  "histories": [
+    {
+      "id": 159842,
+      "productId": 159828,
+      "salePrice": 850,
+      "regularSalePrice": 850,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:38:59.246Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497294,
+      "productId": 159828,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/状態:良い",
+      "price": 3500,
+      "checkedAt": "2026-12-20T04:39:00.000Z"
+    },
+    {
+      "id": 497293,
+      "productId": 159828,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:39:00.000Z"
+    },
+    {
+      "id": 497292,
+      "productId": 159828,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 850,
+      "checkedAt": "2026-12-20T04:39:00.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ヤミと帽子と本の旅人 タイピングトラベラー",
+    "manufacturer": "ライブドア",
+    "releaseDate": "2004-06-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 10072,
+    "sourceTitle": "ヤミと帽子と本の旅人 タイピングトラベラー",
+    "links": [
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=hobc_0114/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145011265",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145011265",
+    "capturedAt": "2026-12-20T04:38:59.246Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 850
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/状態:良い",
+        "price": 3500
+      }
+    ],
+    "path": "data/other-shops/145011265.json"
+  }
+}

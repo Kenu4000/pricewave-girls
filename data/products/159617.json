@@ -1,0 +1,131 @@
+{
+  "product": {
+    "id": 159617,
+    "title": "夜勤病棟・弐",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145010250",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145010250.jpg",
+    "manufacturer": "M no VIOLET",
+    "releaseDate": "2004-01-15",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145010250001",
+      "メーカー": "M no VIOLET",
+      "発売日": "2004/01/15",
+      "定価": "9,680円",
+      "声優": "大野勝人\n野神奈々\n御影由宇\n浅野麻理亜\n岩田由貴\n須本彩奈\n北条明日香\n郷野三郎\n星置薫\n水代悠也\n大和谷康介",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "2100",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1900,
+    "latestRegularSalePrice": 2100,
+    "latestBuyPrice": 1300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:36:38.550Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:36:37.326Z"
+  },
+  "histories": [
+    {
+      "id": 159631,
+      "productId": 159617,
+      "salePrice": 1900,
+      "regularSalePrice": 2100,
+      "buyPrice": 1300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:36:37.326Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497116,
+      "productId": 159617,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2011,
+      "checkedAt": "2026-12-20T04:36:38.000Z"
+    },
+    {
+      "id": 497115,
+      "productId": 159617,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1900,
+      "checkedAt": "2026-12-20T04:36:38.000Z"
+    },
+    {
+      "id": 497114,
+      "productId": 159617,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 1380,
+      "checkedAt": "2026-12-20T04:36:38.000Z"
+    },
+    {
+      "id": 497113,
+      "productId": 159617,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ランクB",
+      "price": 1380,
+      "checkedAt": "2026-12-20T04:36:38.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "夜勤病棟・弐",
+    "manufacturer": "M no VIOLET",
+    "releaseDate": "2004-01-15",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3235,
+    "sourceTitle": "夜勤病棟・弐",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ002561.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=ggsm_0002/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/3235.json",
+  "otherShopSnapshot": {
+    "productCode": "145010250",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145010250",
+    "capturedAt": "2026-12-20T04:36:37.326Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB",
+        "price": 1380
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1900
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2011
+      }
+    ],
+    "path": "data/other-shops/145010250.json"
+  }
+}

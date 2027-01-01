@@ -1,0 +1,110 @@
+{
+  "product": {
+    "id": 162467,
+    "title": "春色☆こみゅにけーしょん♪ -椿とあやめの母娘でDon!-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145018323",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145018323.jpg",
+    "manufacturer": "テリオス",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows Vista",
+    "details": {
+      "管理番号": "中古 ：145018323001",
+      "メーカー": "テリオス",
+      "原画": "横田守",
+      "カテゴリ": "アダルト Windows Windows Vista",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 470,
+    "latestRegularSalePrice": 470,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:08:12.712Z"
+  },
+  "histories": [
+    {
+      "id": 162481,
+      "productId": 162467,
+      "salePrice": 470,
+      "regularSalePrice": 470,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:08:12.712Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498756,
+      "productId": 162467,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:08:13.000Z"
+    },
+    {
+      "id": 498755,
+      "productId": 162467,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 470,
+      "checkedAt": "2026-12-20T05:08:13.000Z"
+    },
+    {
+      "id": 498754,
+      "productId": 162467,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 411,
+      "checkedAt": "2026-12-20T05:08:13.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "春色☆こみゅにけーしょん♪ -椿とあやめの母娘でDon!-",
+    "manufacturer": "テリオス",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145018323",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145018323",
+    "capturedAt": "2026-12-20T05:08:12.712Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 411
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 470
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145018323.json"
+  }
+}

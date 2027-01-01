@@ -1,0 +1,123 @@
+{
+  "product": {
+    "id": 160249,
+    "title": "揺れるバスガイド ～おっぱいがいっぱい～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012168",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012168.jpg",
+    "manufacturer": "WAFFLE",
+    "releaseDate": "2005-01-28",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012168001",
+      "メーカー": "WAFFLE",
+      "発売日": "2005/01/28",
+      "定価": "9,680円",
+      "原画": "龍牙翔",
+      "シナリオ": "聖\n仁村紳志",
+      "声優": "岬友美\nまきいづみ\n北都南\n夏野こおり\n一色ヒカル",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1350,
+    "latestRegularSalePrice": 1350,
+    "latestBuyPrice": 500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:43:38.982Z"
+  },
+  "histories": [
+    {
+      "id": 160263,
+      "productId": 160249,
+      "salePrice": 1350,
+      "regularSalePrice": 1350,
+      "buyPrice": 500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:43:38.982Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497548,
+      "productId": 160249,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1350,
+      "checkedAt": "2026-12-20T04:43:39.000Z"
+    },
+    {
+      "id": 497547,
+      "productId": 160249,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1311,
+      "checkedAt": "2026-12-20T04:43:39.000Z"
+    },
+    {
+      "id": 497546,
+      "productId": 160249,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（ゲームディスクのみ）",
+      "price": 1200,
+      "checkedAt": "2026-12-20T04:43:39.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "揺れるバスガイド ～おっぱいがいっぱい～",
+    "manufacturer": "WAFFLE",
+    "releaseDate": "2005-01-28",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 4161,
+    "sourceTitle": "揺れるバスガイド ～おっぱいがいっぱい～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001488.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=waffle_0019/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/4161.json",
+  "otherShopSnapshot": {
+    "productCode": "145012168",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012168",
+    "capturedAt": "2026-12-20T04:43:38.982Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（ゲームディスクのみ）",
+        "price": 1200
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1311
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1350
+      }
+    ],
+    "path": "data/other-shops/145012168.json"
+  }
+}

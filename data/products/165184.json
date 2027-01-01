@@ -1,0 +1,124 @@
+{
+  "product": {
+    "id": 165184,
+    "title": "はじめるセカイの理想論 -goodbye world index- ソフマップ応援キャンペーン特典音源データディスク",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145081111",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145081111.jpg",
+    "manufacturer": "Whirlpool",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "HSR-SF",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145081111001",
+      "メーカー": "Whirlpool",
+      "型番": "HSR-SF",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2580,
+    "latestRegularSalePrice": 2580,
+    "latestBuyPrice": 1500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:37:50.216Z"
+  },
+  "histories": [
+    {
+      "id": 165198,
+      "productId": 165184,
+      "salePrice": 2580,
+      "regularSalePrice": 2580,
+      "buyPrice": 1500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:37:50.216Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499495,
+      "productId": 165184,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2580,
+      "checkedAt": "2026-12-20T05:37:51.000Z"
+    },
+    {
+      "id": 499494,
+      "productId": 165184,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2511,
+      "checkedAt": "2026-12-20T05:37:51.000Z"
+    },
+    {
+      "id": 499493,
+      "productId": 165184,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2000,
+      "checkedAt": "2026-12-20T05:37:51.000Z"
+    },
+    {
+      "id": 499492,
+      "productId": 165184,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1850,
+      "checkedAt": "2026-12-20T05:37:51.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "はじめるセカイの理想論 -goodbye world index- ソフマップ応援キャンペーン特典音源データディスク",
+    "manufacturer": "Whirlpool",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145081111",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145081111",
+    "capturedAt": "2026-12-20T05:37:50.216Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1850
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2511
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2580
+      }
+    ],
+    "path": "data/other-shops/145081111.json"
+  }
+}

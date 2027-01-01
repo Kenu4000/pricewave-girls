@@ -1,0 +1,117 @@
+{
+  "product": {
+    "id": 156203,
+    "title": "Nineteen ナインティーン",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145000941",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145000941.jpg",
+    "manufacturer": "BELL・DA",
+    "releaseDate": "1998-04-03",
+    "listPrice": 7480,
+    "modelNumber": "SKM-898",
+    "janCode": "4935907800117",
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145000941001",
+      "メーカー": "BELL・DA",
+      "発売日": "1998/04/03",
+      "定価": "7,480円",
+      "型番": "SKM-898",
+      "原画": "八月薫",
+      "シナリオ": "鏡裕之(和泉時彦)",
+      "声優": "鮎川健太郎\n水野綾子\n桜千春\n漆原しのぶ\n如月美智子\n田中公平",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveRegularSalePrice": "950",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4935907800117"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 900,
+    "latestRegularSalePrice": 950,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:23:37.063Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:23:22.762Z"
+  },
+  "histories": [
+    {
+      "id": 156217,
+      "productId": 156203,
+      "salePrice": 900,
+      "regularSalePrice": 950,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:23:22.762Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495364,
+      "productId": 156203,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古品です。多少の事はご容赦下さい",
+      "price": 1200,
+      "checkedAt": "2026-12-20T03:23:37.000Z"
+    },
+    {
+      "id": 495363,
+      "productId": 156203,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・ジャケット・ケース不備（中）",
+      "price": 1190,
+      "checkedAt": "2026-12-20T03:23:37.000Z"
+    },
+    {
+      "id": 495362,
+      "productId": 156203,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 900,
+      "checkedAt": "2026-12-20T03:23:37.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Nineteen ナインティーン",
+    "manufacturer": "BELL・DA",
+    "releaseDate": "1998-04-03",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145000941",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145000941",
+    "capturedAt": "2026-12-20T03:23:22.762Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 900
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・ジャケット・ケース不備（中）",
+        "price": 1190
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古品です。多少の事はご容赦下さい",
+        "price": 1200
+      }
+    ],
+    "path": "data/other-shops/145000941.json"
+  }
+}

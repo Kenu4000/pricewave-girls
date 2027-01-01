@@ -1,0 +1,108 @@
+{
+  "product": {
+    "id": 158869,
+    "title": "Stay ～あなたのとなりに～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145008474",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145008474.jpg",
+    "manufacturer": "オカリナ",
+    "releaseDate": "2003-02-07",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145008474001",
+      "メーカー": "オカリナ",
+      "発売日": "2003/02/07",
+      "定価": "9,680円",
+      "原画": "みけおう\n左",
+      "声優": "南見ちはる\nかわしまりの\n長崎みなみ",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 750,
+    "latestRegularSalePrice": 750,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:28:16.310Z"
+  },
+  "histories": [
+    {
+      "id": 158883,
+      "productId": 158869,
+      "salePrice": 750,
+      "regularSalePrice": 750,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:28:16.310Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496649,
+      "productId": 158869,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:28:17.000Z"
+    },
+    {
+      "id": 496648,
+      "productId": 158869,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 750,
+      "checkedAt": "2026-12-20T04:28:17.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Stay ～あなたのとなりに～",
+    "manufacturer": "オカリナ",
+    "releaseDate": "2003-02-07",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2567,
+    "sourceTitle": "Stay ～あなたのとなりに～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001515.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=ktf_0003/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145008474",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145008474",
+    "capturedAt": "2026-12-20T04:28:16.310Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 750
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145008474.json"
+  }
+}

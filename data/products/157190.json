@@ -1,0 +1,77 @@
+{
+  "product": {
+    "id": 157190,
+    "title": "風輪の詩",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004051",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004051.jpg",
+    "manufacturer": null,
+    "releaseDate": "2000-06-30",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4948072156019",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "145004051",
+      "発売日": "2000/06/30",
+      "定価": "9,680円",
+      "原画": "雅舞罹-L",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4948072156019"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 300,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:50:45.121Z"
+  },
+  "histories": [
+    {
+      "id": 157204,
+      "productId": 157190,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 300,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:50:45.121Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "風輪の詩",
+    "manufacturer": null,
+    "releaseDate": "2000-06-30",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1698,
+    "sourceTitle": "風輪の詩",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001263.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=soubi_01/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/1698.json",
+  "otherShopSnapshot": {
+    "productCode": "145004051",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004051",
+    "capturedAt": "2026-12-20T03:50:45.121Z",
+    "items": [],
+    "path": "data/other-shops/145004051.json"
+  }
+}

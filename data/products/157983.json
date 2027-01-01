@@ -1,0 +1,99 @@
+{
+  "product": {
+    "id": 157983,
+    "title": "NAKED BLUE (コミケ・イベント販売版)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145007219",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145007219.jpg",
+    "manufacturer": null,
+    "releaseDate": "2001-08-16",
+    "listPrice": 5237,
+    "modelNumber": null,
+    "janCode": "4988715006059",
+    "category": "アダルト Windows Windows 2000",
+    "details": {
+      "管理番号": "中古 ：145007219001",
+      "発売日": "2001/08/16",
+      "定価": "5,237円",
+      "原画": "☆画野朗",
+      "カテゴリ": "アダルト Windows Windows 2000",
+      "__pricewaveRegularSalePrice": "320",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4988715006059"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 290,
+    "latestRegularSalePrice": 320,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:16:39.347Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:16:25.701Z"
+  },
+  "histories": [
+    {
+      "id": 157997,
+      "productId": 157983,
+      "salePrice": 290,
+      "regularSalePrice": 320,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:16:25.701Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496165,
+      "productId": 157983,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 411,
+      "checkedAt": "2026-12-20T04:16:39.000Z"
+    },
+    {
+      "id": 496164,
+      "productId": 157983,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 290,
+      "checkedAt": "2026-12-20T04:16:39.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "NAKED BLUE (コミケ・イベント販売版)",
+    "manufacturer": null,
+    "releaseDate": "2001-08-16",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145007219",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145007219",
+    "capturedAt": "2026-12-20T04:16:25.701Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 290
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 411
+      }
+    ],
+    "path": "data/other-shops/145007219.json"
+  }
+}

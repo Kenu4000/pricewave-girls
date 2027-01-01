@@ -1,0 +1,111 @@
+{
+  "product": {
+    "id": 163767,
+    "title": "PP ピアニッシモ DRAMATIC DVD",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145029833",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145029833.jpg",
+    "manufacturer": "Innocent Grey",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "HIME0610",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145029833001",
+      "メーカー": "Innocent Grey",
+      "型番": "HIME0610",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveRegularSalePrice": "350",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 320,
+    "latestRegularSalePrice": 350,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:22:34.484Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:22:33.893Z"
+  },
+  "histories": [
+    {
+      "id": 163781,
+      "productId": 163767,
+      "salePrice": 320,
+      "regularSalePrice": 350,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:22:33.893Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499149,
+      "productId": 163767,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:22:34.000Z"
+    },
+    {
+      "id": 499148,
+      "productId": 163767,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古品です。多少の事はご容赦下さい",
+      "price": 450,
+      "checkedAt": "2026-12-20T05:22:34.000Z"
+    },
+    {
+      "id": 499147,
+      "productId": 163767,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 320,
+      "checkedAt": "2026-12-20T05:22:34.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "PP ピアニッシモ DRAMATIC DVD",
+    "manufacturer": "Innocent Grey",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145029833",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145029833",
+    "capturedAt": "2026-12-20T05:22:33.893Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 320
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古品です。多少の事はご容赦下さい",
+        "price": 450
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145029833.json"
+  }
+}

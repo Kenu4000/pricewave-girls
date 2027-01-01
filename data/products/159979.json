@@ -1,0 +1,156 @@
+{
+  "product": {
+    "id": 159979,
+    "title": "MinDeaD BlooD (マインデッド・ブラッド) ～麻由と麻奈の輸血箱～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012009",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012009.jpg",
+    "manufacturer": "Black Cyc",
+    "releaseDate": "2004-10-08",
+    "listPrice": 6380,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012009001",
+      "メーカー": "Black Cyc",
+      "発売日": "2004/10/08",
+      "定価": "6,380円",
+      "原画": "椎咲雛樹",
+      "シナリオ": "和泉万夜",
+      "声優": "相模真\nみすみ\n木村あやか\n須本綾奈\n金田めい\nJ・ベロア\n細田なな\nYuki-Lin",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 5000,
+    "latestRegularSalePrice": 5000,
+    "latestBuyPrice": 3100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:40:39.833Z"
+  },
+  "histories": [
+    {
+      "id": 159993,
+      "productId": 159979,
+      "salePrice": 5000,
+      "regularSalePrice": 5000,
+      "buyPrice": 3100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:40:39.833Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497412,
+      "productId": 159979,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5000,
+      "checkedAt": "2026-12-20T04:40:40.000Z"
+    },
+    {
+      "id": 497411,
+      "productId": 159979,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4712,
+      "checkedAt": "2026-12-20T04:40:40.000Z"
+    },
+    {
+      "id": 497410,
+      "productId": 159979,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3711,
+      "checkedAt": "2026-12-20T04:40:40.000Z"
+    },
+    {
+      "id": 497409,
+      "productId": 159979,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3650,
+      "checkedAt": "2026-12-20T04:40:40.000Z"
+    },
+    {
+      "id": 497408,
+      "productId": 159979,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3111,
+      "checkedAt": "2026-12-20T04:40:40.000Z"
+    },
+    {
+      "id": 497407,
+      "productId": 159979,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外箱日焼け（大）・外・内箱難有",
+      "price": 2280,
+      "checkedAt": "2026-12-20T04:40:40.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "MinDeaD BlooD (マインデッド・ブラッド) ～麻由と麻奈の輸血箱～",
+    "manufacturer": "Black Cyc",
+    "releaseDate": "2004-10-08",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012009",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012009",
+    "capturedAt": "2026-12-20T04:40:39.833Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外箱日焼け（大）・外・内箱難有",
+        "price": 2280
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3111
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3650
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3711
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4712
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5000
+      }
+    ],
+    "path": "data/other-shops/145012009.json"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "product": {
+    "id": 185377,
+    "title": "紫幻華は淫祀の夜に嗤う -倖せの村へようこそ-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145085121",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145085121.jpg",
+    "manufacturer": "Guilty’Dash",
+    "releaseDate": "2026-12-25",
+    "listPrice": 9680,
+    "modelNumber": "WILL-495",
+    "janCode": "4517451019735",
+    "category": "アダルト Windows Windows 11",
+    "details": {
+      "管理番号": "新品 ：145085121000",
+      "メーカー": "Guilty’Dash",
+      "発売日": "2026/12/25",
+      "定価": "9,680円",
+      "型番": "WILL-495",
+      "原画": "COR\nティータ.J\nみわうに",
+      "シナリオ": "JUN",
+      "声優": "波野夏花\n花月さや\nくどう彩織\n森元ゆい\n梅宮ここ",
+      "カテゴリ": "アダルト Windows Windows 11",
+      "__pricewaveRegularSalePrice": "7780",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4517451019735"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 7600,
+    "latestRegularSalePrice": 7780,
+    "latestBuyPrice": 3300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-30T14:48:19.939Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-30T14:48:16.396Z"
+  },
+  "histories": [
+    {
+      "id": 185391,
+      "productId": 185377,
+      "salePrice": 7600,
+      "regularSalePrice": 7780,
+      "buyPrice": 3300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-30T14:48:16.396Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 535553,
+      "productId": 185377,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 8100,
+      "checkedAt": "2026-12-30T14:48:19.000Z"
+    },
+    {
+      "id": 535552,
+      "productId": 185377,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "新品",
+      "price": 7600,
+      "checkedAt": "2026-12-30T14:48:19.000Z"
+    },
+    {
+      "id": 535551,
+      "productId": 185377,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6800,
+      "checkedAt": "2026-12-30T14:48:19.000Z"
+    }
+  ],
+  "downloadEdition": null,
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145085121",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145085121",
+    "capturedAt": "2026-12-30T14:48:16.396Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6800
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "新品",
+        "price": 7600
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 8100
+      }
+    ],
+    "path": "data/other-shops/145085121.json"
+  }
+}

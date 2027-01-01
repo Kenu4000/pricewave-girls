@@ -1,0 +1,120 @@
+{
+  "product": {
+    "id": 165978,
+    "title": "花よりダンゴ2[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155005789",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155005789.jpg",
+    "manufacturer": "アクティブ",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155005789001",
+      "メーカー": "アクティブ",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "2790",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2590,
+    "latestRegularSalePrice": 2790,
+    "latestBuyPrice": 1300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:46:38.740Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:46:37.538Z"
+  },
+  "histories": [
+    {
+      "id": 165992,
+      "productId": 165978,
+      "salePrice": 2590,
+      "regularSalePrice": 2790,
+      "buyPrice": 1300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:46:37.538Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499964,
+      "productId": 165978,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2680,
+      "checkedAt": "2026-12-20T05:46:38.000Z"
+    },
+    {
+      "id": 499963,
+      "productId": 165978,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2590,
+      "checkedAt": "2026-12-20T05:46:38.000Z"
+    },
+    {
+      "id": 499962,
+      "productId": 165978,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古説明書不備",
+      "price": 1300,
+      "checkedAt": "2026-12-20T05:46:38.000Z"
+    },
+    {
+      "id": 499961,
+      "productId": 165978,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 説明書不備",
+      "price": 1300,
+      "checkedAt": "2026-12-20T05:46:38.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "花よりダンゴ2[3.5インチ版]",
+    "manufacturer": "アクティブ",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155005789",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155005789",
+    "capturedAt": "2026-12-20T05:46:37.538Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古説明書不備",
+        "price": 1300
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2590
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2680
+      }
+    ],
+    "path": "data/other-shops/155005789.json"
+  }
+}

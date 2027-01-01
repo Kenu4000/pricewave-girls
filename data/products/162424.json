@@ -1,0 +1,111 @@
+{
+  "product": {
+    "id": 162424,
+    "title": "C.D. Christmas Days Sofmap Original Special Disk Sofmap特典 これでどーだ!16人のシステムボイスCD!略してC.D.CD!",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145016495",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145016495.jpg",
+    "manufacturer": "CIRCUS",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "CAN-007",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145016495001",
+      "メーカー": "CIRCUS",
+      "型番": "CAN-007",
+      "原画": "みつまむ\nたにはらなつき\n八重樫南\n秋蕎麦\nかゆらゆか",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 300,
+    "latestRegularSalePrice": 300,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:07:42.085Z"
+  },
+  "histories": [
+    {
+      "id": 162438,
+      "productId": 162424,
+      "salePrice": 300,
+      "regularSalePrice": 300,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:07:42.085Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498726,
+      "productId": 162424,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:07:42.000Z"
+    },
+    {
+      "id": 498725,
+      "productId": 162424,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 300,
+      "checkedAt": "2026-12-20T05:07:42.000Z"
+    },
+    {
+      "id": 498724,
+      "productId": 162424,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 299,
+      "checkedAt": "2026-12-20T05:07:42.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "C.D. Christmas Days Sofmap Original Special Disk Sofmap特典 これでどーだ!16人のシステムボイスCD!略してC.D.CD!",
+    "manufacturer": "CIRCUS",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145016495",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145016495",
+    "capturedAt": "2026-12-20T05:07:42.085Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 299
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 300
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145016495.json"
+  }
+}

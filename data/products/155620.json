@@ -1,0 +1,136 @@
+{
+  "product": {
+    "id": 155620,
+    "title": "トゥルーラブ 純愛物語",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004047",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004047.jpg",
+    "manufacturer": "ソフトウェアハウスぱせり",
+    "releaseDate": "1995-06-09",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4984328355218",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004047001",
+      "メーカー": "ソフトウェアハウスぱせり",
+      "発売日": "1995/06/09",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "2260",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4984328355218"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2060,
+    "latestRegularSalePrice": 2260,
+    "latestBuyPrice": 800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:54:58.431Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:54:47.027Z"
+  },
+  "histories": [
+    {
+      "id": 155634,
+      "productId": 155620,
+      "salePrice": 2060,
+      "regularSalePrice": 2260,
+      "buyPrice": 800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:54:47.027Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494995,
+      "productId": 155620,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2260,
+      "checkedAt": "2026-12-20T02:54:58.000Z"
+    },
+    {
+      "id": 494994,
+      "productId": 155620,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2060,
+      "checkedAt": "2026-12-20T02:54:58.000Z"
+    },
+    {
+      "id": 494993,
+      "productId": 155620,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2040,
+      "checkedAt": "2026-12-20T02:54:58.000Z"
+    },
+    {
+      "id": 494992,
+      "productId": 155620,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古説明書欠け",
+      "price": 810,
+      "checkedAt": "2026-12-20T02:54:58.000Z"
+    },
+    {
+      "id": 494991,
+      "productId": 155620,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 説明書欠け",
+      "price": 810,
+      "checkedAt": "2026-12-20T02:54:58.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "トゥルーラブ 純愛物語",
+    "manufacturer": "ソフトウェアハウスぱせり",
+    "releaseDate": "1995-06-09",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004047",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004047",
+    "capturedAt": "2026-12-20T02:54:47.027Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古説明書欠け",
+        "price": 810
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2040
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2060
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2260
+      }
+    ],
+    "path": "data/other-shops/155004047.json"
+  }
+}

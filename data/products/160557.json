@@ -1,0 +1,99 @@
+{
+  "product": {
+    "id": 160557,
+    "title": "月面基地前プレミアムBOX Vol.1 ロケットの夏編",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145013348",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145013348.jpg",
+    "manufacturer": "月面基地前",
+    "releaseDate": "2005-09-22",
+    "listPrice": 8580,
+    "modelNumber": "PRM1-RSDVD",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145013348001",
+      "メーカー": "月面基地前",
+      "発売日": "2005/09/22",
+      "定価": "8,580円",
+      "型番": "PRM1-RSDVD",
+      "原画": "キミヲ",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 6880,
+    "latestRegularSalePrice": 6880,
+    "latestBuyPrice": 4300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:47:16.620Z"
+  },
+  "histories": [
+    {
+      "id": 160571,
+      "productId": 160557,
+      "salePrice": 6880,
+      "regularSalePrice": 6880,
+      "buyPrice": 4300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:47:16.620Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497855,
+      "productId": 160557,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（外箱付き）",
+      "price": 8888,
+      "checkedAt": "2026-12-20T04:47:17.000Z"
+    },
+    {
+      "id": 497854,
+      "productId": 160557,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6880,
+      "checkedAt": "2026-12-20T04:47:17.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "月面基地前プレミアムBOX Vol.1 ロケットの夏編",
+    "manufacturer": "月面基地前",
+    "releaseDate": "2005-09-22",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 4898,
+    "sourceTitle": "月面基地前プレミアムBOX vol.1 『ロケットの夏』編",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145013348",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145013348",
+    "capturedAt": "2026-12-20T04:47:16.620Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6880
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（外箱付き）",
+        "price": 8888
+      }
+    ],
+    "path": "data/other-shops/145013348.json"
+  }
+}

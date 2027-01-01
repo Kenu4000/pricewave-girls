@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 165902,
+    "title": "麻雀エレガンス[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155005316",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155005316.jpg",
+    "manufacturer": "C-CLLAS",
+    "releaseDate": null,
+    "listPrice": 6380,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155005316001",
+      "メーカー": "C-CLLAS",
+      "定価": "6,380円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "2460",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2090,
+    "latestRegularSalePrice": 2460,
+    "latestBuyPrice": 1100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:45:47.951Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:45:47.024Z"
+  },
+  "histories": [
+    {
+      "id": 165916,
+      "productId": 165902,
+      "salePrice": 2090,
+      "regularSalePrice": 2460,
+      "buyPrice": 1100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:45:47.024Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499910,
+      "productId": 165902,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（正規ケース）",
+      "price": 3500,
+      "checkedAt": "2026-12-20T05:45:47.000Z"
+    },
+    {
+      "id": 499909,
+      "productId": 165902,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2090,
+      "checkedAt": "2026-12-20T05:45:47.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "麻雀エレガンス[3.5インチ版]",
+    "manufacturer": "C-CLLAS",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155005316",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155005316",
+    "capturedAt": "2026-12-20T05:45:47.024Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2090
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（正規ケース）",
+        "price": 3500
+      }
+    ],
+    "path": "data/other-shops/155005316.json"
+  }
+}

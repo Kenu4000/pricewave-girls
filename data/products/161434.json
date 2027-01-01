@@ -1,0 +1,114 @@
+{
+  "product": {
+    "id": 161434,
+    "title": "夜の天使たち-私鉄沿線殺人事件-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/126000248",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/126000248.jpg",
+    "manufacturer": "ジャスト",
+    "releaseDate": null,
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-8801",
+    "details": {
+      "管理番号": "中古 ：126000248001",
+      "メーカー": "ジャスト",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-8801",
+      "__pricewaveCondition": "説明書不備",
+      "__pricewaveConditionRank": "B",
+      "__pricewaveRegularSalePrice": "44000",
+      "__pricewaveTimeSale": "true",
+      "__pricewaveCrawlSourceUrl": "https://www.suruga-ya.jp/product/detail/126000248?branch_number=0015"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 35200,
+    "latestRegularSalePrice": 44000,
+    "latestBuyPrice": 35600,
+    "stockStatus": "in_stock",
+    "condition": "説明書不備",
+    "conditionRank": "B",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:56:51.717Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:56:50.800Z"
+  },
+  "histories": [
+    {
+      "id": 161448,
+      "productId": 161434,
+      "salePrice": 35200,
+      "regularSalePrice": 44000,
+      "buyPrice": 35600,
+      "stockStatus": "in_stock",
+      "condition": "説明書不備",
+      "conditionRank": "B",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:56:50.800Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498410,
+      "productId": 161434,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 74907,
+      "checkedAt": "2026-12-20T04:56:51.000Z"
+    },
+    {
+      "id": 498409,
+      "productId": 161434,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 71940,
+      "checkedAt": "2026-12-20T04:56:51.000Z"
+    },
+    {
+      "id": 498408,
+      "productId": 161434,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古説明書不備",
+      "price": 35200,
+      "checkedAt": "2026-12-20T04:56:51.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "夜の天使たち-私鉄沿線殺人事件-",
+    "manufacturer": "ジャスト",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "126000248",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/126000248",
+    "capturedAt": "2026-12-20T04:56:50.800Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古説明書不備",
+        "price": 35200
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 71940
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 74907
+      }
+    ],
+    "path": "data/other-shops/126000248.json"
+  }
+}

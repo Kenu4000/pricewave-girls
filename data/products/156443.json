@@ -1,0 +1,100 @@
+{
+  "product": {
+    "id": 156443,
+    "title": "水木マリ for JANIS",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145022383",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145022383.jpg",
+    "manufacturer": "ジャニス",
+    "releaseDate": "1998-01-01",
+    "listPrice": 5280,
+    "modelNumber": "JSMW-10",
+    "janCode": null,
+    "category": "アダルト Windows Windows 7",
+    "details": {
+      "管理番号": "中古 ：145022383001",
+      "メーカー": "ジャニス",
+      "発売日": "1998/01/01",
+      "定価": "5,280円",
+      "型番": "JSMW-10",
+      "カテゴリ": "アダルト Windows Windows 7",
+      "OS": "7.0.1以降 CDソフト MARI MISATO for",
+      "__pricewaveRegularSalePrice": "2500",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2380,
+    "latestRegularSalePrice": 2500,
+    "latestBuyPrice": 1200,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:29:27.009Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:29:23.677Z"
+  },
+  "histories": [
+    {
+      "id": 156457,
+      "productId": 156443,
+      "salePrice": 2380,
+      "regularSalePrice": 2500,
+      "buyPrice": 1200,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:29:23.677Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495467,
+      "productId": 156443,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古 帯有り、多少の事はご容赦下さい。",
+      "price": 2900,
+      "checkedAt": "2026-12-20T03:29:27.000Z"
+    },
+    {
+      "id": 495466,
+      "productId": 156443,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2380,
+      "checkedAt": "2026-12-20T03:29:27.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "水木マリ for JANIS",
+    "manufacturer": "ジャニス",
+    "releaseDate": "1998-01-01",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145022383",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145022383",
+    "capturedAt": "2026-12-20T03:29:23.677Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2380
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古 帯有り、多少の事はご容赦下さい。",
+        "price": 2900
+      }
+    ],
+    "path": "data/other-shops/145022383.json"
+  }
+}

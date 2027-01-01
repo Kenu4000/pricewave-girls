@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 159919,
+    "title": "学園Prince ～学園征服宣言～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145011726",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145011726.jpg",
+    "manufacturer": "ボーイズソフトウ",
+    "releaseDate": "2004-07-30",
+    "listPrice": 7480,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145011726001",
+      "メーカー": "ボーイズソフトウ",
+      "発売日": "2004/07/30",
+      "定価": "7,480円",
+      "原画": "Dr.天",
+      "シナリオ": "バーバラ片桐",
+      "声優": "黒田崇矢\n鉄仮面\n三木眞一郎\n松涛エルサ\n緑川光\n松野太紀\nほうでん亭ノドガシラ\n福山潤\n伊藤健太郎\n小倉結衣\n山口勝平\n波多野和俊\n間寺司\n吉野裕行\n白鳥飛鳥",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "35800",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 34000,
+    "latestRegularSalePrice": 35800,
+    "latestBuyPrice": 22000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:40:01.086Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:40:00.046Z"
+  },
+  "histories": [
+    {
+      "id": 159933,
+      "productId": 159919,
+      "salePrice": 34000,
+      "regularSalePrice": 35800,
+      "buyPrice": 22000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:40:00.046Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497370,
+      "productId": 159919,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 34000,
+      "checkedAt": "2026-12-20T04:40:01.000Z"
+    },
+    {
+      "id": 497369,
+      "productId": 159919,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/通常",
+      "price": 29800,
+      "checkedAt": "2026-12-20T04:40:01.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "学園Prince ～学園征服宣言～",
+    "manufacturer": "ボーイズソフトウ",
+    "releaseDate": "2004-07-30",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145011726",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145011726",
+    "capturedAt": "2026-12-20T04:40:00.046Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/通常",
+        "price": 29800
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 34000
+      }
+    ],
+    "path": "data/other-shops/145011726.json"
+  }
+}

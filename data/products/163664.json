@@ -1,0 +1,110 @@
+{
+  "product": {
+    "id": 163664,
+    "title": "雨芳恋歌 ソフマップ限定特典ディスク",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145028992",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145028992.jpg",
+    "manufacturer": "キャラメルBOX ミルク味",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "SKR248",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145028992001",
+      "メーカー": "キャラメルBOX ミルク味",
+      "型番": "SKR248",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 340,
+    "latestRegularSalePrice": 340,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:21:23.413Z"
+  },
+  "histories": [
+    {
+      "id": 163678,
+      "productId": 163664,
+      "salePrice": 340,
+      "regularSalePrice": 340,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:21:23.413Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499103,
+      "productId": 163664,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:21:24.000Z"
+    },
+    {
+      "id": 499102,
+      "productId": 163664,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 411,
+      "checkedAt": "2026-12-20T05:21:24.000Z"
+    },
+    {
+      "id": 499101,
+      "productId": 163664,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 340,
+      "checkedAt": "2026-12-20T05:21:24.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "雨芳恋歌 ソフマップ限定特典ディスク",
+    "manufacturer": "キャラメルBOX ミルク味",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145028992",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145028992",
+    "capturedAt": "2026-12-20T05:21:23.413Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 340
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 411
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145028992.json"
+  }
+}

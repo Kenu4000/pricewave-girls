@@ -1,0 +1,110 @@
+{
+  "product": {
+    "id": 159048,
+    "title": "優遇接待 ～孤島の楽園へようこそ～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009070",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009070.jpg",
+    "manufacturer": "WAFFLE",
+    "releaseDate": "2003-05-30",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009070001",
+      "メーカー": "WAFFLE",
+      "発売日": "2003/05/30",
+      "定価": "9,680円",
+      "原画": "緋色雪",
+      "声優": "成瀬未亜\n葦沢モモ美\n鈴木みやび\n松永亜夜\n関口なつみ",
+      "シナリオ": "月☆姫\n天哀",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "500",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 450,
+    "latestRegularSalePrice": 500,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:30:19.291Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:30:18.632Z"
+  },
+  "histories": [
+    {
+      "id": 159062,
+      "productId": 159048,
+      "salePrice": 450,
+      "regularSalePrice": 500,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:30:18.632Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496754,
+      "productId": 159048,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:30:19.000Z"
+    },
+    {
+      "id": 496753,
+      "productId": 159048,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 450,
+      "checkedAt": "2026-12-20T04:30:19.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "優遇接待 ～孤島の楽園へようこそ～",
+    "manufacturer": "WAFFLE",
+    "releaseDate": "2003-05-30",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2782,
+    "sourceTitle": "優遇接待 ～孤島の楽園へようこそ～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001651.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=waffle_0012/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2782.json",
+  "otherShopSnapshot": {
+    "productCode": "145009070",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009070",
+    "capturedAt": "2026-12-20T04:30:18.632Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 450
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145009070.json"
+  }
+}

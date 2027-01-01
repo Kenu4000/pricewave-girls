@@ -1,0 +1,122 @@
+{
+  "product": {
+    "id": 155485,
+    "title": "Libido7 リビドー7[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004536",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004536.jpg",
+    "manufacturer": "リビドー",
+    "releaseDate": "1994-06-03",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4909861194063",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004536001",
+      "メーカー": "リビドー",
+      "発売日": "1994/06/03",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "1630",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4909861194063"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1430,
+    "latestRegularSalePrice": 1630,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:49:48.422Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:49:37.442Z"
+  },
+  "histories": [
+    {
+      "id": 155499,
+      "productId": 155485,
+      "salePrice": 1430,
+      "regularSalePrice": 1630,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:49:37.442Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494899,
+      "productId": 155485,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1550,
+      "checkedAt": "2026-12-20T02:49:48.000Z"
+    },
+    {
+      "id": 494898,
+      "productId": 155485,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1430,
+      "checkedAt": "2026-12-20T02:49:48.000Z"
+    },
+    {
+      "id": 494897,
+      "productId": 155485,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古説明書欠け",
+      "price": 680,
+      "checkedAt": "2026-12-20T02:49:48.000Z"
+    },
+    {
+      "id": 494896,
+      "productId": 155485,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 説明書欠け",
+      "price": 680,
+      "checkedAt": "2026-12-20T02:49:48.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Libido7 リビドー7[3.5インチ版]",
+    "manufacturer": "リビドー",
+    "releaseDate": "1994-06-03",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004536",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004536",
+    "capturedAt": "2026-12-20T02:49:37.442Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古説明書欠け",
+        "price": 680
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1430
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1550
+      }
+    ],
+    "path": "data/other-shops/155004536.json"
+  }
+}

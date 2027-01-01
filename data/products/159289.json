@@ -1,0 +1,174 @@
+{
+  "product": {
+    "id": 159289,
+    "title": "星の王女",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009708",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009708.jpg",
+    "manufacturer": "美蕾（みらい）",
+    "releaseDate": "2003-08-25",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009708001",
+      "メーカー": "美蕾（みらい）",
+      "発売日": "2003/08/25",
+      "定価": "8,580円",
+      "声優": "名古屋竜太\n紫花薫\nプログレス\n一条和矢\n堀畑靖\nかわの亜衣\n瓶野良夢音\n桜坂幸平\n富士爆発\n大谷美鈴",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "3080",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2950,
+    "latestRegularSalePrice": 3080,
+    "latestBuyPrice": 1600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:33:01.988Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:33:00.894Z"
+  },
+  "histories": [
+    {
+      "id": 159303,
+      "productId": 159289,
+      "salePrice": 2950,
+      "regularSalePrice": 3080,
+      "buyPrice": 1600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:33:00.894Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496923,
+      "productId": 159289,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3011,
+      "checkedAt": "2026-12-20T04:33:01.000Z"
+    },
+    {
+      "id": 496922,
+      "productId": 159289,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2950,
+      "checkedAt": "2026-12-20T04:33:01.000Z"
+    },
+    {
+      "id": 496921,
+      "productId": 159289,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/通常",
+      "price": 2780,
+      "checkedAt": "2026-12-20T04:33:01.000Z"
+    },
+    {
+      "id": 496920,
+      "productId": 159289,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2501,
+      "checkedAt": "2026-12-20T04:33:01.000Z"
+    },
+    {
+      "id": 496919,
+      "productId": 159289,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2450,
+      "checkedAt": "2026-12-20T04:33:01.000Z"
+    },
+    {
+      "id": 496918,
+      "productId": 159289,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2011,
+      "checkedAt": "2026-12-20T04:33:01.000Z"
+    },
+    {
+      "id": 496917,
+      "productId": 159289,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2000,
+      "checkedAt": "2026-12-20T04:33:01.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "星の王女",
+    "manufacturer": "美蕾（みらい）",
+    "releaseDate": "2003-08-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2938,
+    "sourceTitle": "星の王女",
+    "links": [
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=stone_0016/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2938.json",
+  "otherShopSnapshot": {
+    "productCode": "145009708",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009708",
+    "capturedAt": "2026-12-20T04:33:00.894Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2450
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2501
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/通常",
+        "price": 2780
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2950
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3011
+      }
+    ],
+    "path": "data/other-shops/145009708.json"
+  }
+}

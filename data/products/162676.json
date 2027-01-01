@@ -1,0 +1,111 @@
+{
+  "product": {
+    "id": 162676,
+    "title": "萌えろダウンヒルナイト BLAZE 炎の特典DISK",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145020189",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145020189.jpg",
+    "manufacturer": "TOP",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "ALC-070",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145020189001",
+      "メーカー": "TOP",
+      "型番": "ALC-070",
+      "原画": "emily",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 33500,
+    "latestRegularSalePrice": 33500,
+    "latestBuyPrice": 16000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:10:32.950Z"
+  },
+  "histories": [
+    {
+      "id": 162690,
+      "productId": 162676,
+      "salePrice": 33500,
+      "regularSalePrice": 33500,
+      "buyPrice": 16000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:10:32.950Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498862,
+      "productId": 162676,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 33511,
+      "checkedAt": "2026-12-20T05:10:33.000Z"
+    },
+    {
+      "id": 498861,
+      "productId": 162676,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 33500,
+      "checkedAt": "2026-12-20T05:10:33.000Z"
+    },
+    {
+      "id": 498860,
+      "productId": 162676,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 33411,
+      "checkedAt": "2026-12-20T05:10:33.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "萌えろダウンヒルナイト BLAZE 炎の特典DISK",
+    "manufacturer": "TOP",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145020189",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145020189",
+    "capturedAt": "2026-12-20T05:10:32.950Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 33411
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 33500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 33511
+      }
+    ],
+    "path": "data/other-shops/145020189.json"
+  }
+}

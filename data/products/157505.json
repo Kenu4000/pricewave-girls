@@ -1,0 +1,123 @@
+{
+  "product": {
+    "id": 157505,
+    "title": "椿色のプリジオーネ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004504",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004504.jpg",
+    "manufacturer": null,
+    "releaseDate": "2001-03-16",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4940733003410",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145004504001",
+      "発売日": "2001/03/16",
+      "定価": "9,680円",
+      "原画": "Hide18",
+      "シナリオ": "まこりら",
+      "声優": "高岡政人\n一色ヒカル\n北都南\n岡田未央\n天音凛\n永瀬江美弥",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4940733003410"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 750,
+    "latestRegularSalePrice": 750,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:02:50.943Z"
+  },
+  "histories": [
+    {
+      "id": 157519,
+      "productId": 157505,
+      "salePrice": 750,
+      "regularSalePrice": 750,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:02:50.943Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495882,
+      "productId": 157505,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:03:04.000Z"
+    },
+    {
+      "id": 495881,
+      "productId": 157505,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:03:04.000Z"
+    },
+    {
+      "id": 495880,
+      "productId": 157505,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 750,
+      "checkedAt": "2026-12-20T04:03:04.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "椿色のプリジオーネ",
+    "manufacturer": null,
+    "releaseDate": "2001-03-16",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1133,
+    "sourceTitle": "椿色のプリジオーネ",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ004874.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=ggs_0354/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/1133.json",
+  "otherShopSnapshot": {
+    "productCode": "145004504",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004504",
+    "capturedAt": "2026-12-20T04:02:50.943Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 750
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145004504.json"
+  }
+}

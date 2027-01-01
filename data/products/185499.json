@@ -1,0 +1,108 @@
+{
+  "product": {
+    "id": 185499,
+    "title": "ネコっかわいがり! ～クレインイヌネコ病院診察中～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145014024",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145014024.jpg",
+    "manufacturer": "13cm",
+    "releaseDate": "2006-02-24",
+    "listPrice": 7480,
+    "modelNumber": null,
+    "janCode": "4933032003779",
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145014024001",
+      "メーカー": "13cm",
+      "発売日": "2006/02/24",
+      "定価": "7,480円",
+      "原画": "なつめえり\n戌角柾",
+      "シナリオ": "西空康誠\nうつろあくた",
+      "アーティスト": "理多",
+      "声優": "杏露花梨\nあさり☆\n森川陽子\n涼森ちさと",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "7280",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4933032003779"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 6580,
+    "latestRegularSalePrice": 7280,
+    "latestBuyPrice": 4100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-30T14:50:22.597Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-30T14:50:03.393Z"
+  },
+  "histories": [
+    {
+      "id": 185513,
+      "productId": 185499,
+      "salePrice": 6580,
+      "regularSalePrice": 7280,
+      "buyPrice": 4100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-30T14:50:03.393Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 535637,
+      "productId": 185499,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古【箱不備（小）（汚れ等イタミ有り）】",
+      "price": 6590,
+      "checkedAt": "2026-12-30T14:50:22.000Z"
+    },
+    {
+      "id": 535636,
+      "productId": 185499,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6580,
+      "checkedAt": "2026-12-30T14:50:22.000Z"
+    },
+    {
+      "id": 535635,
+      "productId": 185499,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/状態:ディスクのみ",
+      "price": 3000,
+      "checkedAt": "2026-12-30T14:50:22.000Z"
+    }
+  ],
+  "downloadEdition": null,
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145014024",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145014024",
+    "capturedAt": "2026-12-30T14:50:03.393Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/状態:ディスクのみ",
+        "price": 3000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6580
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古【箱不備（小）（汚れ等イタミ有り）】",
+        "price": 6590
+      }
+    ],
+    "path": "data/other-shops/145014024.json"
+  }
+}

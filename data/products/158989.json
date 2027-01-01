@@ -1,0 +1,140 @@
+{
+  "product": {
+    "id": 158989,
+    "title": "The Darkness Again",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145008867",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145008867.jpg",
+    "manufacturer": "リンガーベル",
+    "releaseDate": "2003-05-23",
+    "listPrice": 7480,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145008867001",
+      "メーカー": "リンガーベル",
+      "発売日": "2003/05/23",
+      "定価": "7,480円",
+      "原画": "梶山弘",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2180,
+    "latestRegularSalePrice": 2180,
+    "latestBuyPrice": 1200,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:29:37.729Z"
+  },
+  "histories": [
+    {
+      "id": 159003,
+      "productId": 158989,
+      "salePrice": 2180,
+      "regularSalePrice": 2180,
+      "buyPrice": 1200,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:29:37.729Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496712,
+      "productId": 158989,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2180,
+      "checkedAt": "2026-12-20T04:29:38.000Z"
+    },
+    {
+      "id": 496711,
+      "productId": 158989,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2111,
+      "checkedAt": "2026-12-20T04:29:38.000Z"
+    },
+    {
+      "id": 496710,
+      "productId": 158989,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1880,
+      "checkedAt": "2026-12-20T04:29:38.000Z"
+    },
+    {
+      "id": 496709,
+      "productId": 158989,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1701,
+      "checkedAt": "2026-12-20T04:29:38.000Z"
+    },
+    {
+      "id": 496708,
+      "productId": 158989,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・ジャケット・ケース不備（中）",
+      "price": 1161,
+      "checkedAt": "2026-12-20T04:29:38.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "The Darkness Again",
+    "manufacturer": "リンガーベル",
+    "releaseDate": "2003-05-23",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2836,
+    "sourceTitle": "THE DARKNESS AGAIN",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145008867",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145008867",
+    "capturedAt": "2026-12-20T04:29:37.729Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・ジャケット・ケース不備（中）",
+        "price": 1161
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1701
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1880
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2111
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2180
+      }
+    ],
+    "path": "data/other-shops/145008867.json"
+  }
+}

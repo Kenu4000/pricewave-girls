@@ -1,0 +1,113 @@
+{
+  "product": {
+    "id": 157310,
+    "title": "女づり ～あぁ、伝説の人魚を求めて～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004360",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004360.jpg",
+    "manufacturer": "ゼノス",
+    "releaseDate": "2000-12-25",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4526081300052",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145004360001",
+      "メーカー": "ゼノス",
+      "発売日": "2000/12/25",
+      "定価": "9,680円",
+      "原画": "冬名七都\n黒木雅弘",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4526081300052"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3050,
+    "latestRegularSalePrice": 3050,
+    "latestBuyPrice": 700,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:58:06.000Z"
+  },
+  "histories": [
+    {
+      "id": 157324,
+      "productId": 157310,
+      "salePrice": 3050,
+      "regularSalePrice": 3050,
+      "buyPrice": 700,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:58:06.000Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495827,
+      "productId": 157310,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3111,
+      "checkedAt": "2026-12-20T03:58:22.000Z"
+    },
+    {
+      "id": 495826,
+      "productId": 157310,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3050,
+      "checkedAt": "2026-12-20T03:58:22.000Z"
+    },
+    {
+      "id": 495825,
+      "productId": 157310,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3000,
+      "checkedAt": "2026-12-20T03:58:22.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "女づり ～あぁ、伝説の人魚を求めて～",
+    "manufacturer": "ゼノス",
+    "releaseDate": "2000-12-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145004360",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004360",
+    "capturedAt": "2026-12-20T03:58:06.000Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3050
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3111
+      }
+    ],
+    "path": "data/other-shops/145004360.json"
+  }
+}

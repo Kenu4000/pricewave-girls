@@ -1,0 +1,143 @@
+{
+  "product": {
+    "id": 165903,
+    "title": "桃源境",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155005310",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155005310.jpg",
+    "manufacturer": "SWAT",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155005310001",
+      "メーカー": "SWAT",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "3230",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3000,
+    "latestRegularSalePrice": 3230,
+    "latestBuyPrice": 1500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:45:48.123Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:45:47.069Z"
+  },
+  "histories": [
+    {
+      "id": 165917,
+      "productId": 165903,
+      "salePrice": 3000,
+      "regularSalePrice": 3230,
+      "buyPrice": 1500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:45:47.069Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499916,
+      "productId": 165903,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4000,
+      "checkedAt": "2026-12-20T05:45:48.000Z"
+    },
+    {
+      "id": 499915,
+      "productId": 165903,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3000,
+      "checkedAt": "2026-12-20T05:45:48.000Z"
+    },
+    {
+      "id": 499914,
+      "productId": 165903,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 1470,
+      "checkedAt": "2026-12-20T05:45:48.000Z"
+    },
+    {
+      "id": 499913,
+      "productId": 165903,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古説明書不備",
+      "price": 1320,
+      "checkedAt": "2026-12-20T05:45:48.000Z"
+    },
+    {
+      "id": 499912,
+      "productId": 165903,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 説明書不備",
+      "price": 1320,
+      "checkedAt": "2026-12-20T05:45:48.000Z"
+    },
+    {
+      "id": 499911,
+      "productId": 165903,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ランクB",
+      "price": 1470,
+      "checkedAt": "2026-12-20T05:45:48.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "桃源境",
+    "manufacturer": "SWAT",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155005310",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155005310",
+    "capturedAt": "2026-12-20T05:45:47.069Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古説明書不備",
+        "price": 1320
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB",
+        "price": 1470
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4000
+      }
+    ],
+    "path": "data/other-shops/155005310.json"
+  }
+}

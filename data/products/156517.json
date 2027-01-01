@@ -1,0 +1,98 @@
+{
+  "product": {
+    "id": 156517,
+    "title": "BRIGANTY(ブリガンティ)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145002009",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145002009.jpg",
+    "manufacturer": "戯画",
+    "releaseDate": "1999-02-26",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145002009001",
+      "メーカー": "戯画",
+      "発売日": "1999/02/26",
+      "定価": "8,580円",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveRegularSalePrice": "7780",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 7400,
+    "latestRegularSalePrice": 7780,
+    "latestBuyPrice": 4600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:30:28.461Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:30:21.023Z"
+  },
+  "histories": [
+    {
+      "id": 156531,
+      "productId": 156517,
+      "salePrice": 7400,
+      "regularSalePrice": 7780,
+      "buyPrice": 4600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:30:21.023Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495494,
+      "productId": 156517,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/未開封品（状態に難有）",
+      "price": 8980,
+      "checkedAt": "2026-12-20T03:30:28.000Z"
+    },
+    {
+      "id": 495493,
+      "productId": 156517,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 7400,
+      "checkedAt": "2026-12-20T03:30:28.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "BRIGANTY(ブリガンティ)",
+    "manufacturer": "戯画",
+    "releaseDate": "1999-02-26",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3437,
+    "sourceTitle": "BRIGANTY ブリガンティ",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145002009",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145002009",
+    "capturedAt": "2026-12-20T03:30:21.023Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 7400
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/未開封品（状態に難有）",
+        "price": 8980
+      }
+    ],
+    "path": "data/other-shops/145002009.json"
+  }
+}

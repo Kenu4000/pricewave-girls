@@ -1,0 +1,114 @@
+{
+  "product": {
+    "id": 152189,
+    "title": "PIL3800 仏蘭西少女 ーUne fille blancheー",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145032411",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145032411.jpg",
+    "manufacturer": "PIL",
+    "releaseDate": "2012-07-06",
+    "listPrice": 4180,
+    "modelNumber": null,
+    "janCode": "4997047050470",
+    "category": "アダルト Windows Windows 7",
+    "details": {
+      "管理番号": "中古 ：145032411001",
+      "メーカー": "PIL",
+      "発売日": "2012/07/06",
+      "定価": "4,180円",
+      "原画": "Tony",
+      "シナリオ": "丸谷秀人",
+      "声優": "鈴木達央\nまきいづみ\nかわしまりの\n海原エレナ\n皇帝\n一条和矢\n波多野和俊\n岡田まみ\n空野太陽",
+      "カテゴリ": "アダルト Windows Windows 7",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4997047050470"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": 5050,
+    "latestRegularSalePrice": 5050,
+    "latestBuyPrice": 2600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-24T16:11:47.974Z"
+  },
+  "histories": [
+    {
+      "id": 152203,
+      "productId": 152189,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 2600,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-16T11:54:27.231Z"
+    },
+    {
+      "id": 177400,
+      "productId": 152189,
+      "salePrice": 5050,
+      "regularSalePrice": 5050,
+      "buyPrice": 2600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-24T16:11:47.974Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 517934,
+      "productId": 152189,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5050,
+      "checkedAt": "2026-12-24T16:12:07.000Z"
+    },
+    {
+      "id": 517933,
+      "productId": 152189,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4511,
+      "checkedAt": "2026-12-24T16:12:07.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "PIL3800 仏蘭西少女 ーUne fille blancheー",
+    "manufacturer": "PIL",
+    "releaseDate": "2012-07-06",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145032411",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145032411",
+    "capturedAt": "2026-12-24T16:11:47.974Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4511
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5050
+      }
+    ],
+    "path": "data/other-shops/145032411.json"
+  }
+}

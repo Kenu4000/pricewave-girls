@@ -1,0 +1,127 @@
+{
+  "product": {
+    "id": 159613,
+    "title": "尾行3 [DVD-ROM版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145010259",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145010259.jpg",
+    "manufacturer": "ILLUSION",
+    "releaseDate": "2004-01-30",
+    "listPrice": 10120,
+    "modelNumber": "ILN-064",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145010259001",
+      "メーカー": "ILLUSION",
+      "発売日": "2004/01/30",
+      "定価": "10,120円",
+      "型番": "ILN-064",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "6680",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 6000,
+    "latestRegularSalePrice": 6680,
+    "latestBuyPrice": 4000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:36:38.187Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:36:37.202Z"
+  },
+  "histories": [
+    {
+      "id": 159627,
+      "productId": 159613,
+      "salePrice": 6000,
+      "regularSalePrice": 6680,
+      "buyPrice": 4000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:36:37.202Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497099,
+      "productId": 159613,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6700,
+      "checkedAt": "2026-12-20T04:36:38.000Z"
+    },
+    {
+      "id": 497098,
+      "productId": 159613,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6611,
+      "checkedAt": "2026-12-20T04:36:38.000Z"
+    },
+    {
+      "id": 497097,
+      "productId": 159613,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6100,
+      "checkedAt": "2026-12-20T04:36:38.000Z"
+    },
+    {
+      "id": 497096,
+      "productId": 159613,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6000,
+      "checkedAt": "2026-12-20T04:36:38.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "尾行3 [DVD-ROM版]",
+    "manufacturer": "ILLUSION",
+    "releaseDate": "2004-01-30",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3260,
+    "sourceTitle": "尾行3",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145010259",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145010259",
+    "capturedAt": "2026-12-20T04:36:37.202Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6100
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6611
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6700
+      }
+    ],
+    "path": "data/other-shops/145010259.json"
+  }
+}

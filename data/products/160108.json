@@ -1,0 +1,100 @@
+{
+  "product": {
+    "id": 160108,
+    "title": "Slow Step ～初めての恋愛～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012376",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012376.jpg",
+    "manufacturer": "イメージクラフト",
+    "releaseDate": "2004-12-24",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012376001",
+      "メーカー": "イメージクラフト",
+      "発売日": "2004/12/24",
+      "定価": "9,680円",
+      "原画": "しゃりふら",
+      "シナリオ": "モーリー",
+      "声優": "天天\n佐々木あかり\n田中美智\n南菜実\n佐倉凛",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 780,
+    "latestRegularSalePrice": 780,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:42:12.071Z"
+  },
+  "histories": [
+    {
+      "id": 160122,
+      "productId": 160108,
+      "salePrice": 780,
+      "regularSalePrice": 780,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:42:12.071Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497505,
+      "productId": 160108,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（ゲームディスクのみ）",
+      "price": 1800,
+      "checkedAt": "2026-12-20T04:42:13.000Z"
+    },
+    {
+      "id": 497504,
+      "productId": 160108,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 780,
+      "checkedAt": "2026-12-20T04:42:13.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Slow Step ～初めての恋愛～",
+    "manufacturer": "イメージクラフト",
+    "releaseDate": "2004-12-24",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 4117,
+    "sourceTitle": "SlowStep 初めての恋愛",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012376",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012376",
+    "capturedAt": "2026-12-20T04:42:12.071Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 780
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（ゲームディスクのみ）",
+        "price": 1800
+      }
+    ],
+    "path": "data/other-shops/145012376.json"
+  }
+}

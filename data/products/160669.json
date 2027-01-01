@@ -1,0 +1,115 @@
+{
+  "product": {
+    "id": 160669,
+    "title": "AM2：00 ー猫と月夜のブランコー",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145013691",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145013691.jpg",
+    "manufacturer": "あまなっとう",
+    "releaseDate": "2005-11-25",
+    "listPrice": 5280,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145013691001",
+      "メーカー": "あまなっとう",
+      "発売日": "2005/11/25",
+      "定価": "5,280円",
+      "シナリオ": "ゆうま",
+      "原画": "ヤマ・びっこ",
+      "声優": "松園ルイ\nゆきまさゆき\n皇帝\nアマミヤミツル\nまきいづみ\n紫陽花",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "12500",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 11500,
+    "latestRegularSalePrice": 12500,
+    "latestBuyPrice": 2800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:48:29.595Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:48:28.739Z"
+  },
+  "histories": [
+    {
+      "id": 160683,
+      "productId": 160669,
+      "salePrice": 11500,
+      "regularSalePrice": 12500,
+      "buyPrice": 2800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:48:28.739Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497976,
+      "productId": 160669,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 13000,
+      "checkedAt": "2026-12-20T04:48:29.000Z"
+    },
+    {
+      "id": 497975,
+      "productId": 160669,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 12411,
+      "checkedAt": "2026-12-20T04:48:29.000Z"
+    },
+    {
+      "id": 497974,
+      "productId": 160669,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 11500,
+      "checkedAt": "2026-12-20T04:48:29.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "AM2：00 ー猫と月夜のブランコー",
+    "manufacturer": "あまなっとう",
+    "releaseDate": "2005-11-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145013691",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145013691",
+    "capturedAt": "2026-12-20T04:48:28.739Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 11500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 12411
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 13000
+      }
+    ],
+    "path": "data/other-shops/145013691.json"
+  }
+}

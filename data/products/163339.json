@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 163339,
+    "title": "秘蹟神姫アルカナセイバーデジタル原画集[通販特典]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145024135",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145024135.jpg",
+    "manufacturer": "Liquid-Touchable",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "LIQ019-T",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145024135001",
+      "メーカー": "Liquid-Touchable",
+      "型番": "LIQ019-T",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1050,
+    "latestRegularSalePrice": 1050,
+    "latestBuyPrice": 500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:17:38.508Z"
+  },
+  "histories": [
+    {
+      "id": 163353,
+      "productId": 163339,
+      "salePrice": 1050,
+      "regularSalePrice": 1050,
+      "buyPrice": 500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:17:38.508Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499033,
+      "productId": 163339,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1050,
+      "checkedAt": "2026-12-20T05:17:39.000Z"
+    },
+    {
+      "id": 499032,
+      "productId": 163339,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:17:39.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "秘蹟神姫アルカナセイバーデジタル原画集[通販特典]",
+    "manufacturer": "Liquid-Touchable",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145024135",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145024135",
+    "capturedAt": "2026-12-20T05:17:38.508Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1050
+      }
+    ],
+    "path": "data/other-shops/145024135.json"
+  }
+}

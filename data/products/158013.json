@@ -1,0 +1,98 @@
+{
+  "product": {
+    "id": 158013,
+    "title": "CAST! プライベ-トヒロイン SPECIAL DISK",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145021326",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145021326.jpg",
+    "manufacturer": "BELL-DA",
+    "releaseDate": "2001-08-02",
+    "listPrice": null,
+    "modelNumber": "MESSE-009",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145021326001",
+      "メーカー": "BELL-DA",
+      "発売日": "2001/08/02",
+      "型番": "MESSE-009",
+      "原画": "鳴瀬ひろふみ",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 260,
+    "latestRegularSalePrice": 260,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:17:08.824Z"
+  },
+  "histories": [
+    {
+      "id": 158027,
+      "productId": 158013,
+      "salePrice": 260,
+      "regularSalePrice": 260,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:17:08.824Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496173,
+      "productId": 158013,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:17:20.000Z"
+    },
+    {
+      "id": 496172,
+      "productId": 158013,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 260,
+      "checkedAt": "2026-12-20T04:17:20.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "CAST! プライベ-トヒロイン SPECIAL DISK",
+    "manufacturer": "BELL-DA",
+    "releaseDate": "2001-08-02",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145021326",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145021326",
+    "capturedAt": "2026-12-20T04:17:08.824Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 260
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145021326.json"
+  }
+}

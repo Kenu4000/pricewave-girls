@@ -1,0 +1,74 @@
+{
+  "product": {
+    "id": 161404,
+    "title": "COSMO ANGEL",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/126000026",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/126000026.jpg",
+    "manufacturer": "PSK",
+    "releaseDate": null,
+    "listPrice": 5280,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-8801",
+    "details": {
+      "管理番号": "中古 ：126000026001",
+      "メーカー": "PSK",
+      "定価": "5,280円",
+      "カテゴリ": "パソコンソフト アダルト PC-8801",
+      "__pricewaveCondition": "説明書不備",
+      "__pricewaveConditionRank": "B",
+      "__pricewaveRegularSalePrice": "116000",
+      "__pricewaveTimeSale": "true",
+      "__pricewaveCrawlSourceUrl": "https://www.suruga-ya.jp/product/detail/126000026?branch_number=0015"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 81200,
+    "latestRegularSalePrice": 116000,
+    "latestBuyPrice": 66000,
+    "stockStatus": "in_stock",
+    "condition": "説明書不備",
+    "conditionRank": "B",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:56:31.608Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:56:31.121Z"
+  },
+  "histories": [
+    {
+      "id": 161418,
+      "productId": 161404,
+      "salePrice": 81200,
+      "regularSalePrice": 116000,
+      "buyPrice": 66000,
+      "stockStatus": "in_stock",
+      "condition": "説明書不備",
+      "conditionRank": "B",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:56:31.121Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498391,
+      "productId": 161404,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 動作不良品(カビ)/ディスクのみ",
+      "price": 7200,
+      "checkedAt": "2026-12-20T04:56:31.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "COSMO ANGEL",
+    "manufacturer": "PSK",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": null
+}

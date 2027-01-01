@@ -1,0 +1,100 @@
+{
+  "product": {
+    "id": 162287,
+    "title": "さんかく祭 Vol.1",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012111",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012111.jpg",
+    "manufacturer": "トライアングル",
+    "releaseDate": null,
+    "listPrice": 3143,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012111001",
+      "メーカー": "トライアングル",
+      "定価": "3,143円",
+      "原画": "斎藤なつき",
+      "シナリオ": "薗崎晶\n反事象桂林",
+      "声優": "木村あやか\n木葉楓\n島香麗子",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "390",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 350,
+    "latestRegularSalePrice": 390,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:06:14.239Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:06:13.474Z"
+  },
+  "histories": [
+    {
+      "id": 162301,
+      "productId": 162287,
+      "salePrice": 350,
+      "regularSalePrice": 390,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:06:13.474Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498675,
+      "productId": 162287,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/未開封品",
+      "price": 1400,
+      "checkedAt": "2026-12-20T05:06:14.000Z"
+    },
+    {
+      "id": 498674,
+      "productId": 162287,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 350,
+      "checkedAt": "2026-12-20T05:06:14.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "さんかく祭 Vol.1",
+    "manufacturer": "トライアングル",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012111",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012111",
+    "capturedAt": "2026-12-20T05:06:13.474Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 350
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/未開封品",
+        "price": 1400
+      }
+    ],
+    "path": "data/other-shops/145012111.json"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "product": {
+    "id": 155168,
+    "title": "DE・JA(デジャ)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/123000008",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/123000008.jpg",
+    "manufacturer": "エルフ",
+    "releaseDate": "1990-06-15",
+    "listPrice": 7480,
+    "modelNumber": null,
+    "janCode": "4988720890490",
+    "category": "パソコンソフト アダルト MSX",
+    "details": {
+      "管理番号": "123000008",
+      "メーカー": "エルフ",
+      "発売日": "1990/06/15",
+      "定価": "7,480円",
+      "カテゴリ": "パソコンソフト アダルト MSX",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4988720890490"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 4000,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:41:36.371Z"
+  },
+  "histories": [
+    {
+      "id": 155182,
+      "productId": 155168,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 4000,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:41:36.371Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "DE・JA(デジャ)",
+    "manufacturer": "エルフ",
+    "releaseDate": "1990-06-15",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 8306,
+    "sourceTitle": "DE・JA",
+    "links": [
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=dmmgames_0035/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/8306.json",
+  "otherShopSnapshot": null
+}

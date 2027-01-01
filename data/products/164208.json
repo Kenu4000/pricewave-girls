@@ -1,0 +1,124 @@
+{
+  "product": {
+    "id": 164208,
+    "title": "こいびとどうしですることぜんぶ おたのしみデータディスク",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145033704",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145033704.jpg",
+    "manufacturer": "シリウス",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145033704001",
+      "メーカー": "シリウス",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveRegularSalePrice": "3780",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3600,
+    "latestRegularSalePrice": 3780,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:27:21.024Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:27:20.304Z"
+  },
+  "histories": [
+    {
+      "id": 164222,
+      "productId": 164208,
+      "salePrice": 3600,
+      "regularSalePrice": 3780,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:27:20.304Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499317,
+      "productId": 164208,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3711,
+      "checkedAt": "2026-12-20T05:27:21.000Z"
+    },
+    {
+      "id": 499316,
+      "productId": 164208,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3600,
+      "checkedAt": "2026-12-20T05:27:21.000Z"
+    },
+    {
+      "id": 499315,
+      "productId": 164208,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2650,
+      "checkedAt": "2026-12-20T05:27:21.000Z"
+    },
+    {
+      "id": 499314,
+      "productId": 164208,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2611,
+      "checkedAt": "2026-12-20T05:27:21.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "こいびとどうしですることぜんぶ おたのしみデータディスク",
+    "manufacturer": "シリウス",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145033704",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145033704",
+    "capturedAt": "2026-12-20T05:27:20.304Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2611
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2650
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3600
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3711
+      }
+    ],
+    "path": "data/other-shops/145033704.json"
+  }
+}

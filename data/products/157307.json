@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 157307,
+    "title": "Canvas～セピア色のモチーフ～ [通常版] (F＆Cカード無)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004366",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004366.jpg",
+    "manufacturer": null,
+    "releaseDate": "2000-12-10",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4988715005748",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145004366001",
+      "発売日": "2000/12/10",
+      "定価": "9,680円",
+      "原画": "ぽん酢\n☆画野朗\n魚",
+      "シナリオ": "雨城弘明\n宮村優\nトノイケダイスケ",
+      "声優": "桜井みき\n倖月美和\n友永朱音\n藤咲かおり\n本山友美\n原西希京\n静木亜美",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "600",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4988715005748"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 580,
+    "latestRegularSalePrice": 600,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:58:18.846Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:58:05.894Z"
+  },
+  "histories": [
+    {
+      "id": 157321,
+      "productId": 157307,
+      "salePrice": 580,
+      "regularSalePrice": 600,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:58:05.894Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495818,
+      "productId": 157307,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古 良い",
+      "price": 1900,
+      "checkedAt": "2026-12-20T03:58:18.000Z"
+    },
+    {
+      "id": 495817,
+      "productId": 157307,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 580,
+      "checkedAt": "2026-12-20T03:58:18.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Canvas～セピア色のモチーフ～ [通常版] (F＆Cカード無)",
+    "manufacturer": null,
+    "releaseDate": "2000-12-10",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145004366",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004366",
+    "capturedAt": "2026-12-20T03:58:05.894Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 580
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古 良い",
+        "price": 1900
+      }
+    ],
+    "path": "data/other-shops/145004366.json"
+  }
+}

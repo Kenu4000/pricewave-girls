@@ -1,0 +1,122 @@
+{
+  "product": {
+    "id": 155497,
+    "title": "鬼頭島女子刑務所",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004681",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004681.jpg",
+    "manufacturer": "イリュージョン",
+    "releaseDate": "1994-11-02",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4988641100135",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004681001",
+      "メーカー": "イリュージョン",
+      "発売日": "1994/11/02",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "4180",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4988641100135"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3920,
+    "latestRegularSalePrice": 4180,
+    "latestBuyPrice": 2100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:50:10.533Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:50:01.237Z"
+  },
+  "histories": [
+    {
+      "id": 155511,
+      "productId": 155497,
+      "salePrice": 3920,
+      "regularSalePrice": 4180,
+      "buyPrice": 2100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:50:01.237Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494919,
+      "productId": 155497,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4180,
+      "checkedAt": "2026-12-20T02:50:10.000Z"
+    },
+    {
+      "id": 494918,
+      "productId": 155497,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3920,
+      "checkedAt": "2026-12-20T02:50:10.000Z"
+    },
+    {
+      "id": 494917,
+      "productId": 155497,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 2620,
+      "checkedAt": "2026-12-20T02:50:10.000Z"
+    },
+    {
+      "id": 494916,
+      "productId": 155497,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ランクB",
+      "price": 2620,
+      "checkedAt": "2026-12-20T02:50:10.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "鬼頭島女子刑務所",
+    "manufacturer": "イリュージョン",
+    "releaseDate": "1994-11-02",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 8903,
+    "sourceTitle": "鬼頭島女子刑務所",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004681",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004681",
+    "capturedAt": "2026-12-20T02:50:01.237Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB",
+        "price": 2620
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3920
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4180
+      }
+    ],
+    "path": "data/other-shops/155004681.json"
+  }
+}

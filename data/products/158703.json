@@ -1,0 +1,119 @@
+{
+  "product": {
+    "id": 158703,
+    "title": "PRIVATE ROOM 完全版 [DVD-ROM版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145008303",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145008303.jpg",
+    "manufacturer": "JELLYBEAN",
+    "releaseDate": "2002-12-06",
+    "listPrice": 7480,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145008303001",
+      "メーカー": "JELLYBEAN",
+      "発売日": "2002/12/06",
+      "定価": "7,480円",
+      "原画": "気世乱",
+      "シナリオ": "ドリルドクターD",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "350",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 340,
+    "latestRegularSalePrice": 350,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:26:32.966Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:26:31.550Z"
+  },
+  "histories": [
+    {
+      "id": 158717,
+      "productId": 158703,
+      "salePrice": 340,
+      "regularSalePrice": 350,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:26:31.550Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496609,
+      "productId": 158703,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:26:32.000Z"
+    },
+    {
+      "id": 496608,
+      "productId": 158703,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（ゲームディスクのみ）",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:26:32.000Z"
+    },
+    {
+      "id": 496607,
+      "productId": 158703,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 340,
+      "checkedAt": "2026-12-20T04:26:32.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "PRIVATE ROOM 完全版 [DVD-ROM版]",
+    "manufacturer": "JELLYBEAN",
+    "releaseDate": "2002-12-06",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2510,
+    "sourceTitle": "PRIVATE ROOM 完全版",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001389.html"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2510.json",
+  "otherShopSnapshot": {
+    "productCode": "145008303",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145008303",
+    "capturedAt": "2026-12-20T04:26:31.550Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 340
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（ゲームディスクのみ）",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145008303.json"
+  }
+}

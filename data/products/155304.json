@@ -1,0 +1,69 @@
+{
+  "product": {
+    "id": 155304,
+    "title": "DE・JA II",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/127000074",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/127000074.jpg",
+    "manufacturer": "エルフ",
+    "releaseDate": "1992-06-25",
+    "listPrice": 9680,
+    "modelNumber": "AOBA-8",
+    "janCode": "4988720891015",
+    "category": "パソコンソフト アダルト FM-TOWNS",
+    "details": {
+      "管理番号": "127000074",
+      "メーカー": "エルフ",
+      "発売日": "1992/06/25",
+      "定価": "9,680円",
+      "型番": "AOBA-8",
+      "カテゴリ": "パソコンソフト アダルト FM-TOWNS",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4988720891015"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 1800,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:44:50.656Z"
+  },
+  "histories": [
+    {
+      "id": 155318,
+      "productId": 155304,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 1800,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:44:50.656Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "DE・JA II",
+    "manufacturer": "エルフ",
+    "releaseDate": "1992-06-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "127000074",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/127000074",
+    "capturedAt": "2026-12-20T02:44:50.656Z",
+    "items": [],
+    "path": "data/other-shops/127000074.json"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "product": {
+    "id": 159961,
+    "title": "Noel",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145011898",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145011898.jpg",
+    "manufacturer": "フライングシャイン",
+    "releaseDate": "2004-09-24",
+    "listPrice": 9680,
+    "modelNumber": "FS-004",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "145011898",
+      "メーカー": "フライングシャイン",
+      "発売日": "2004/09/24",
+      "定価": "9,680円",
+      "型番": "FS-004",
+      "キャラクターデザイン": "マルベル",
+      "シナリオ": "竹宮ゆゆこ",
+      "声優": "植木亨\n榎津まお\n理多\n児玉さとみ\n大波こなみ\n七生みこと\n金松由花\n神崎ちひろ\n岩泉まい\n紫苑みやび\n原田友貴\n三島由紀\n畠山亮二\n田原晃\n氷室省吾\n立花十四朗\n堀内理恵\n野ノ宮恋",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 900,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:40:29.718Z"
+  },
+  "histories": [
+    {
+      "id": 159975,
+      "productId": 159961,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 900,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:40:29.718Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497381,
+      "productId": 159961,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1711,
+      "checkedAt": "2026-12-20T04:40:30.000Z"
+    },
+    {
+      "id": 497380,
+      "productId": 159961,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外箱難（大）・内箱難有",
+      "price": 980,
+      "checkedAt": "2026-12-20T04:40:30.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Noel",
+    "manufacturer": "フライングシャイン",
+    "releaseDate": "2004-09-24",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3953,
+    "sourceTitle": "Noel",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/maniax/work/=/product_id/RJ050165.html"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145011898",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145011898",
+    "capturedAt": "2026-12-20T04:40:29.718Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外箱難（大）・内箱難有",
+        "price": 980
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1711
+      }
+    ],
+    "path": "data/other-shops/145011898.json"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "product": {
+    "id": 160909,
+    "title": "グラムキャッツ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/123000007",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/123000007.jpg",
+    "manufacturer": "ドット企画",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト MSX",
+    "details": {
+      "管理番号": "中古 ：123000007001",
+      "メーカー": "ドット企画",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト MSX",
+      "__pricewaveRegularSalePrice": "17300",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 14700,
+    "latestRegularSalePrice": 17300,
+    "latestBuyPrice": 8000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:51:05.231Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:51:04.425Z"
+  },
+  "histories": [
+    {
+      "id": 160923,
+      "productId": 160909,
+      "salePrice": 14700,
+      "regularSalePrice": 17300,
+      "buyPrice": 8000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:51:04.425Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498092,
+      "productId": 160909,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古美品",
+      "price": 16400,
+      "checkedAt": "2026-12-20T04:51:05.000Z"
+    },
+    {
+      "id": 498091,
+      "productId": 160909,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 14700,
+      "checkedAt": "2026-12-20T04:51:05.000Z"
+    },
+    {
+      "id": 498090,
+      "productId": 160909,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 11430,
+      "checkedAt": "2026-12-20T04:51:05.000Z"
+    },
+    {
+      "id": 498089,
+      "productId": 160909,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 美品",
+      "price": 16400,
+      "checkedAt": "2026-12-20T04:51:05.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "グラムキャッツ",
+    "manufacturer": "ドット企画",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 14967,
+    "sourceTitle": "グラムキャッツ",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "123000007",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/123000007",
+    "capturedAt": "2026-12-20T04:51:04.425Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 11430
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 14700
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古美品",
+        "price": 16400
+      }
+    ],
+    "path": "data/other-shops/123000007.json"
+  }
+}

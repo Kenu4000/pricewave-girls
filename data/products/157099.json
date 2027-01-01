@@ -1,0 +1,109 @@
+{
+  "product": {
+    "id": 157099,
+    "title": "カナリア ～この想いを歌に乗せて～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145003800",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145003800.jpg",
+    "manufacturer": "フロントウイング",
+    "releaseDate": "2000-08-04",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4935066300152",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145003800001",
+      "メーカー": "フロントウイング",
+      "発売日": "2000/08/04",
+      "定価": "9,680円",
+      "原画": "杜若かきこ\n片倉真二",
+      "シナリオ": "和音\n桑島由一\nヤマグチノボル",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4935066300152"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 780,
+    "latestRegularSalePrice": 780,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:47:06.722Z"
+  },
+  "histories": [
+    {
+      "id": 157113,
+      "productId": 157099,
+      "salePrice": 780,
+      "regularSalePrice": 780,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:47:06.722Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495717,
+      "productId": 157099,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム・ディスクのみ",
+      "price": 2500,
+      "checkedAt": "2026-12-20T03:47:16.000Z"
+    },
+    {
+      "id": 495716,
+      "productId": 157099,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 780,
+      "checkedAt": "2026-12-20T03:47:16.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "カナリア ～この想いを歌に乗せて～",
+    "manufacturer": "フロントウイング",
+    "releaseDate": "2000-08-04",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 185,
+    "sourceTitle": "カナリア ～この想いを歌に乗せて～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ004809.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=fwing_0002/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/185.json",
+  "otherShopSnapshot": {
+    "productCode": "145003800",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145003800",
+    "capturedAt": "2026-12-20T03:47:06.722Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 780
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム・ディスクのみ",
+        "price": 2500
+      }
+    ],
+    "path": "data/other-shops/145003800.json"
+  }
+}

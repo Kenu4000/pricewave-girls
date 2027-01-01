@@ -1,0 +1,138 @@
+{
+  "product": {
+    "id": 162476,
+    "title": "EVE～new generation X～ 氷室ディスク",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145018438",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145018438.jpg",
+    "manufacturer": "TYRELL LAB.",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145018438001",
+      "メーカー": "TYRELL LAB.",
+      "原画": "橋本タカシ",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1100,
+    "latestRegularSalePrice": 1100,
+    "latestBuyPrice": 400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:08:23.072Z"
+  },
+  "histories": [
+    {
+      "id": 162490,
+      "productId": 162476,
+      "salePrice": 1100,
+      "regularSalePrice": 1100,
+      "buyPrice": 400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:08:23.072Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498767,
+      "productId": 162476,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム・ディスクのみ",
+      "price": 1500,
+      "checkedAt": "2026-12-20T05:08:23.000Z"
+    },
+    {
+      "id": 498766,
+      "productId": 162476,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1100,
+      "checkedAt": "2026-12-20T05:08:23.000Z"
+    },
+    {
+      "id": 498765,
+      "productId": 162476,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:08:23.000Z"
+    },
+    {
+      "id": 498764,
+      "productId": 162476,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 950,
+      "checkedAt": "2026-12-20T05:08:23.000Z"
+    },
+    {
+      "id": 498763,
+      "productId": 162476,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 899,
+      "checkedAt": "2026-12-20T05:08:23.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "EVE～new generation X～ 氷室ディスク",
+    "manufacturer": "TYRELL LAB.",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 9172,
+    "sourceTitle": "EVE new generation X 氷室ディスク",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145018438",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145018438",
+    "capturedAt": "2026-12-20T05:08:23.072Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 899
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 950
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1100
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム・ディスクのみ",
+        "price": 1500
+      }
+    ],
+    "path": "data/other-shops/145018438.json"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 160744,
+    "title": "隣り妻 ミニファンディスク Featuring 早川裕美・国府津涼子",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145013895",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145013895.jpg",
+    "manufacturer": "CALIGULA",
+    "releaseDate": "2005-12-29",
+    "listPrice": 3300,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145013895001",
+      "メーカー": "CALIGULA",
+      "発売日": "2005/12/29",
+      "定価": "3,300円",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 650,
+    "latestRegularSalePrice": 650,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:49:20.295Z"
+  },
+  "histories": [
+    {
+      "id": 160758,
+      "productId": 160744,
+      "salePrice": 650,
+      "regularSalePrice": 650,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:49:20.295Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498057,
+      "productId": 160744,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB）背表紙日焼け",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:49:21.000Z"
+    },
+    {
+      "id": 498056,
+      "productId": 160744,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 650,
+      "checkedAt": "2026-12-20T04:49:21.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "隣り妻 ミニファンディスク Featuring 早川裕美・国府津涼子",
+    "manufacturer": "CALIGULA",
+    "releaseDate": "2005-12-29",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145013895",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145013895",
+    "capturedAt": "2026-12-20T04:49:20.295Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 650
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB）背表紙日焼け",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145013895.json"
+  }
+}

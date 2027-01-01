@@ -1,0 +1,123 @@
+{
+  "product": {
+    "id": 157757,
+    "title": "淫獄病棟～秘められた罠～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145005114",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145005114.jpg",
+    "manufacturer": "ガールズソフトウェア",
+    "releaseDate": "2001-10-05",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4545905000039",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145005114001",
+      "メーカー": "ガールズソフトウェア",
+      "発売日": "2001/10/05",
+      "定価": "9,680円",
+      "原画": "吉野恵子",
+      "シナリオ": "水町留歌\n九頭竜坂瞬\n卯月春香",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4545905000039"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1250,
+    "latestRegularSalePrice": 1250,
+    "latestBuyPrice": 350,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:10:40.394Z"
+  },
+  "histories": [
+    {
+      "id": 157771,
+      "productId": 157757,
+      "salePrice": 1250,
+      "regularSalePrice": 1250,
+      "buyPrice": 350,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:10:40.394Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496056,
+      "productId": 157757,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1250,
+      "checkedAt": "2026-12-20T04:10:51.000Z"
+    },
+    {
+      "id": 496055,
+      "productId": 157757,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/ディスクのみ",
+      "price": 660,
+      "checkedAt": "2026-12-20T04:10:51.000Z"
+    },
+    {
+      "id": 496054,
+      "productId": 157757,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 580,
+      "checkedAt": "2026-12-20T04:10:51.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "淫獄病棟～秘められた罠～",
+    "manufacturer": "ガールズソフトウェア",
+    "releaseDate": "2001-10-05",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1624,
+    "sourceTitle": "淫獄病棟 ～秘められた罠～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001845.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=views_0028/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/1624.json",
+  "otherShopSnapshot": {
+    "productCode": "145005114",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145005114",
+    "capturedAt": "2026-12-20T04:10:40.394Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 580
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/ディスクのみ",
+        "price": 660
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1250
+      }
+    ],
+    "path": "data/other-shops/145005114.json"
+  }
+}

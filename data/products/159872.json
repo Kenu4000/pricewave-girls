@@ -1,0 +1,100 @@
+{
+  "product": {
+    "id": 159872,
+    "title": "えちぇろす",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145011493",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145011493.jpg",
+    "manufacturer": "ぷちゆーみ",
+    "releaseDate": "2004-08-27",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145011493001",
+      "メーカー": "ぷちゆーみ",
+      "発売日": "2004/08/27",
+      "定価": "9,680円",
+      "原画": "津軽産りんご",
+      "声優": "堀川忍\n芹園みや\n木野花さわ\n桜ちえり\n寺沢えみり\n咲倉あい\n榊若葉",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "340",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 330,
+    "latestRegularSalePrice": 340,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:39:29.338Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:39:28.492Z"
+  },
+  "histories": [
+    {
+      "id": 159886,
+      "productId": 159872,
+      "salePrice": 330,
+      "regularSalePrice": 340,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:39:28.492Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497309,
+      "productId": 159872,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:39:29.000Z"
+    },
+    {
+      "id": 497308,
+      "productId": 159872,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 330,
+      "checkedAt": "2026-12-20T04:39:29.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "えちぇろす",
+    "manufacturer": "ぷちゆーみ",
+    "releaseDate": "2004-08-27",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145011493",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145011493",
+    "capturedAt": "2026-12-20T04:39:28.492Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 330
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145011493.json"
+  }
+}

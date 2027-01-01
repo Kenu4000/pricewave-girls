@@ -1,0 +1,125 @@
+{
+  "product": {
+    "id": 162934,
+    "title": "ドキドキまふまふおひめちゃま4コマ てぃありゃ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145021596",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145021596.jpg",
+    "manufacturer": "Symphony",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "DAI-090716",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145021596001",
+      "メーカー": "Symphony",
+      "型番": "DAI-090716",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveRegularSalePrice": "300",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 290,
+    "latestRegularSalePrice": 300,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:13:18.984Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:13:18.021Z"
+  },
+  "histories": [
+    {
+      "id": 162948,
+      "productId": 162934,
+      "salePrice": 290,
+      "regularSalePrice": 300,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:13:18.021Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498933,
+      "productId": 162934,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:13:18.000Z"
+    },
+    {
+      "id": 498932,
+      "productId": 162934,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 411,
+      "checkedAt": "2026-12-20T05:13:18.000Z"
+    },
+    {
+      "id": 498931,
+      "productId": 162934,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 290,
+      "checkedAt": "2026-12-20T05:13:18.000Z"
+    },
+    {
+      "id": 498930,
+      "productId": 162934,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古 使用感あり",
+      "price": 250,
+      "checkedAt": "2026-12-20T05:13:18.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ドキドキまふまふおひめちゃま4コマ てぃありゃ",
+    "manufacturer": "Symphony",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145021596",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145021596",
+    "capturedAt": "2026-12-20T05:13:18.021Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古 使用感あり",
+        "price": 250
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 290
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 411
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145021596.json"
+  }
+}

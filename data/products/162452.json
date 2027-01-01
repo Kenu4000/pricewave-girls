@@ -1,0 +1,126 @@
+{
+  "product": {
+    "id": 162452,
+    "title": "桃華月憚 サンクスディスク",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145017989",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145017989.jpg",
+    "manufacturer": "ROOT",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "ROOT-0018",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145017989001",
+      "メーカー": "ROOT",
+      "型番": "ROOT-0018",
+      "原画": "天宮ぽらん\nCARNELIAN",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "950",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 850,
+    "latestRegularSalePrice": 950,
+    "latestBuyPrice": 350,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:08:03.685Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:08:02.668Z"
+  },
+  "histories": [
+    {
+      "id": 162466,
+      "productId": 162452,
+      "salePrice": 850,
+      "regularSalePrice": 950,
+      "buyPrice": 350,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:08:02.668Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498749,
+      "productId": 162452,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（ジュエルサイズ）",
+      "price": 1500,
+      "checkedAt": "2026-12-20T05:08:03.000Z"
+    },
+    {
+      "id": 498748,
+      "productId": 162452,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:08:03.000Z"
+    },
+    {
+      "id": 498747,
+      "productId": 162452,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 911,
+      "checkedAt": "2026-12-20T05:08:03.000Z"
+    },
+    {
+      "id": 498746,
+      "productId": 162452,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 850,
+      "checkedAt": "2026-12-20T05:08:03.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "桃華月憚 サンクスディスク",
+    "manufacturer": "ROOT",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 9621,
+    "sourceTitle": "桃華月憚・サンクスディスク",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145017989",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145017989",
+    "capturedAt": "2026-12-20T05:08:02.668Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 850
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 911
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（ジュエルサイズ）",
+        "price": 1500
+      }
+    ],
+    "path": "data/other-shops/145017989.json"
+  }
+}

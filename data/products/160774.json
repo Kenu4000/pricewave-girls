@@ -1,0 +1,125 @@
+{
+  "product": {
+    "id": 160774,
+    "title": "義母の吐息 ～背徳心に漂う母の色香～ お返しディスク",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145018325",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145018325.jpg",
+    "manufacturer": "TinkerBell",
+    "releaseDate": "2005-07-15",
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145018325001",
+      "メーカー": "TinkerBell",
+      "発売日": "2005/07/15",
+      "原画": "天野雨乃",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 980,
+    "latestRegularSalePrice": 980,
+    "latestBuyPrice": 350,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:49:39.426Z"
+  },
+  "histories": [
+    {
+      "id": 160788,
+      "productId": 160774,
+      "salePrice": 980,
+      "regularSalePrice": 980,
+      "buyPrice": 350,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:49:39.426Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498066,
+      "productId": 160774,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:49:39.000Z"
+    },
+    {
+      "id": 498065,
+      "productId": 160774,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:49:39.000Z"
+    },
+    {
+      "id": 498064,
+      "productId": 160774,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 980,
+      "checkedAt": "2026-12-20T04:49:39.000Z"
+    },
+    {
+      "id": 498063,
+      "productId": 160774,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 911,
+      "checkedAt": "2026-12-20T04:49:39.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "義母の吐息 ～背徳心に漂う母の色香～ お返しディスク",
+    "manufacturer": "TinkerBell",
+    "releaseDate": "2005-07-15",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145018325",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145018325",
+    "capturedAt": "2026-12-20T04:49:39.426Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 911
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 980
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145018325.json"
+  }
+}

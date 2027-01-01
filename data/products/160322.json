@@ -1,0 +1,134 @@
+{
+  "product": {
+    "id": 160322,
+    "title": "ゆのはな [通常版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012599",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012599.jpg",
+    "manufacturer": "PULLTOP",
+    "releaseDate": "2005-03-25",
+    "listPrice": 8250,
+    "modelNumber": "WILL-121B",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012599001",
+      "メーカー": "PULLTOP",
+      "発売日": "2005/03/25",
+      "定価": "8,250円",
+      "型番": "WILL-121B",
+      "原画": "藤原々々",
+      "シナリオ": "J・さいろー\n丸谷秀人",
+      "声優": "紫原遥\n七原ことみ\n一色ヒカル\n萌原ぷりん\n生田香織\n木葉楓\n茶谷やすら\n福島梨亜\n楠鈴音\n棟方一志",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "1800",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1700,
+    "latestRegularSalePrice": 1800,
+    "latestBuyPrice": 400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:44:31.540Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:44:30.659Z"
+  },
+  "histories": [
+    {
+      "id": 160336,
+      "productId": 160322,
+      "salePrice": 1700,
+      "regularSalePrice": 1800,
+      "buyPrice": 400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:44:30.659Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497606,
+      "productId": 160322,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1700,
+      "checkedAt": "2026-12-20T04:44:31.000Z"
+    },
+    {
+      "id": 497605,
+      "productId": 160322,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 800,
+      "checkedAt": "2026-12-20T04:44:31.000Z"
+    },
+    {
+      "id": 497604,
+      "productId": 160322,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ディスクのみ",
+      "price": 760,
+      "checkedAt": "2026-12-20T04:44:31.000Z"
+    },
+    {
+      "id": 497603,
+      "productId": 160322,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ディスクのみ",
+      "price": 760,
+      "checkedAt": "2026-12-20T04:44:31.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ゆのはな [通常版]",
+    "manufacturer": "PULLTOP",
+    "releaseDate": "2005-03-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 4497,
+    "sourceTitle": "ゆのはな",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ010837.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=will_0156/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/4497.json",
+  "otherShopSnapshot": {
+    "productCode": "145012599",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012599",
+    "capturedAt": "2026-12-20T04:44:30.659Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ディスクのみ",
+        "price": 760
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 800
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1700
+      }
+    ],
+    "path": "data/other-shops/145012599.json"
+  }
+}

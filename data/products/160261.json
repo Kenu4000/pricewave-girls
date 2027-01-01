@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 160261,
+    "title": "オンリーワン2 召しませ恵のすい～とエプロン",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012489",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012489.jpg",
+    "manufacturer": "グローブGLOB",
+    "releaseDate": "2005-01-28",
+    "listPrice": 5280,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012489001",
+      "メーカー": "グローブGLOB",
+      "発売日": "2005/01/28",
+      "定価": "5,280円",
+      "原画": "ジェントル佐々木",
+      "シナリオ": "上原聖\n大塚超太郎",
+      "声優": "青山ゆかり\n春日アン",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "350",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 340,
+    "latestRegularSalePrice": 350,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:43:50.273Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:43:49.285Z"
+  },
+  "histories": [
+    {
+      "id": 160275,
+      "productId": 160261,
+      "salePrice": 340,
+      "regularSalePrice": 350,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:43:49.285Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497552,
+      "productId": 160261,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（トールケース）",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:43:50.000Z"
+    },
+    {
+      "id": 497551,
+      "productId": 160261,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 340,
+      "checkedAt": "2026-12-20T04:43:50.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "オンリーワン2 召しませ恵のすい～とエプロン",
+    "manufacturer": "グローブGLOB",
+    "releaseDate": "2005-01-28",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012489",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012489",
+    "capturedAt": "2026-12-20T04:43:49.285Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 340
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（トールケース）",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145012489.json"
+  }
+}

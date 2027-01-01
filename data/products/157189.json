@@ -1,0 +1,75 @@
+{
+  "product": {
+    "id": 157189,
+    "title": "密猟区2",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004070",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004070.jpg",
+    "manufacturer": "ZERO",
+    "releaseDate": "2000-10-27",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4933032001720",
+    "category": "アダルト Windows Windows 2000",
+    "details": {
+      "管理番号": "145004070",
+      "メーカー": "ZERO",
+      "発売日": "2000/10/27",
+      "定価": "9,680円",
+      "シナリオ": "出羽月",
+      "声優": "南菜実\n櫻レオナ\n比未子\n佐々木あかり\n田中美智\nめぐりぐり",
+      "カテゴリ": "アダルト Windows Windows 2000",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4933032001720"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 2000,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:50:45.098Z"
+  },
+  "histories": [
+    {
+      "id": 157203,
+      "productId": 157189,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 2000,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:50:45.098Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "密猟区2",
+    "manufacturer": "ZERO",
+    "releaseDate": "2000-10-27",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 747,
+    "sourceTitle": "密猟区2",
+    "links": [
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=vsat_0009/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145004070",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004070",
+    "capturedAt": "2026-12-20T03:50:45.098Z",
+    "items": [],
+    "path": "data/other-shops/145004070.json"
+  }
+}

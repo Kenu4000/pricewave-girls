@@ -1,0 +1,130 @@
+{
+  "product": {
+    "id": 157173,
+    "title": "Angel Halo メモリアルセレクションAIS009",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004030",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004030.jpg",
+    "manufacturer": "エーアイ・システム",
+    "releaseDate": "2000-09-14",
+    "listPrice": 4180,
+    "modelNumber": "AIS-009",
+    "janCode": "4988672307329",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145004030001",
+      "メーカー": "エーアイ・システム",
+      "発売日": "2000/09/14",
+      "定価": "4,180円",
+      "型番": "AIS-009",
+      "原画": "聖少女",
+      "シナリオ": "ぱか",
+      "声優": "中村忍\n山下朝子\n臼井久子\n島田令子\n皆川由美子\n笹原ゆみ",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4988672307329"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 650,
+    "latestRegularSalePrice": 650,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:50:23.349Z"
+  },
+  "histories": [
+    {
+      "id": 157187,
+      "productId": 157173,
+      "salePrice": 650,
+      "regularSalePrice": 650,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:50:23.349Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495756,
+      "productId": 157173,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（トールケース）",
+      "price": 1200,
+      "checkedAt": "2026-12-20T03:50:34.000Z"
+    },
+    {
+      "id": 495755,
+      "productId": 157173,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T03:50:34.000Z"
+    },
+    {
+      "id": 495754,
+      "productId": 157173,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 650,
+      "checkedAt": "2026-12-20T03:50:34.000Z"
+    },
+    {
+      "id": 495753,
+      "productId": 157173,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ゲームディスクのみです。ご注意ください。",
+      "price": 600,
+      "checkedAt": "2026-12-20T03:50:34.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Angel Halo メモリアルセレクションAIS009",
+    "manufacturer": "エーアイ・システム",
+    "releaseDate": "2000-09-14",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145004030",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004030",
+    "capturedAt": "2026-12-20T03:50:23.349Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ゲームディスクのみです。ご注意ください。",
+        "price": 600
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 650
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（トールケース）",
+        "price": 1200
+      }
+    ],
+    "path": "data/other-shops/145004030.json"
+  }
+}

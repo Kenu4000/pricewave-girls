@@ -1,0 +1,117 @@
+{
+  "product": {
+    "id": 157572,
+    "title": "うつくしひめ ～魔法調教物語～[初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004683",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004683.jpg",
+    "manufacturer": "rouge",
+    "releaseDate": "2001-05-25",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4517451000573",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145004683001",
+      "メーカー": "rouge",
+      "発売日": "2001/05/25",
+      "定価": "9,680円",
+      "原画": "由良",
+      "シナリオ": "朝凪軽\n米倉俵",
+      "アーティスト": "Marica",
+      "声優": "桜井翔子\n白井綾乃\nAKIRA",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "700",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4517451000573"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 680,
+    "latestRegularSalePrice": 700,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:04:43.727Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:04:37.202Z"
+  },
+  "histories": [
+    {
+      "id": 157586,
+      "productId": 157572,
+      "salePrice": 680,
+      "regularSalePrice": 700,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:04:37.202Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495926,
+      "productId": 157572,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:04:43.000Z"
+    },
+    {
+      "id": 495925,
+      "productId": 157572,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:04:43.000Z"
+    },
+    {
+      "id": 495924,
+      "productId": 157572,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 680,
+      "checkedAt": "2026-12-20T04:04:43.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "うつくしひめ ～魔法調教物語～[初回版]",
+    "manufacturer": "rouge",
+    "releaseDate": "2001-05-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1434,
+    "sourceTitle": "うつくしひめ ～魔法調教物語～",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145004683",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004683",
+    "capturedAt": "2026-12-20T04:04:37.202Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 680
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145004683.json"
+  }
+}

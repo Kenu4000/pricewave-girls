@@ -1,0 +1,102 @@
+{
+  "product": {
+    "id": 157608,
+    "title": "独占 [通常版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004765",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004765.jpg",
+    "manufacturer": "ruf",
+    "releaseDate": "2001-06-08",
+    "listPrice": 9680,
+    "modelNumber": "WILL-046A",
+    "janCode": "4517451000597",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145004765001",
+      "メーカー": "ruf",
+      "発売日": "2001/06/08",
+      "定価": "9,680円",
+      "型番": "WILL-046A",
+      "原画": "烏有あつの",
+      "シナリオ": "下原正\n椎原旬",
+      "声優": "桜井翔子\n北都南",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4517451000597"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2650,
+    "latestRegularSalePrice": 2650,
+    "latestBuyPrice": 1200,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:05:20.750Z"
+  },
+  "histories": [
+    {
+      "id": 157622,
+      "productId": 157608,
+      "salePrice": 2650,
+      "regularSalePrice": 2650,
+      "buyPrice": 1200,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:05:20.750Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495964,
+      "productId": 157608,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2650,
+      "checkedAt": "2026-12-20T04:05:32.000Z"
+    },
+    {
+      "id": 495963,
+      "productId": 157608,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2011,
+      "checkedAt": "2026-12-20T04:05:32.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "独占 [通常版]",
+    "manufacturer": "ruf",
+    "releaseDate": "2001-06-08",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145004765",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004765",
+    "capturedAt": "2026-12-20T04:05:20.750Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2650
+      }
+    ],
+    "path": "data/other-shops/145004765.json"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "product": {
+    "id": 160024,
+    "title": "星の王女3 ～天・地・人の創世記～ 18禁版追加ディスク",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012090",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012090.jpg",
+    "manufacturer": "美蕾(みらい)",
+    "releaseDate": "2004-10-31",
+    "listPrice": 2934,
+    "modelNumber": "HOSHI3-004",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012090001",
+      "メーカー": "美蕾(みらい)",
+      "発売日": "2004/10/31",
+      "定価": "2,934円",
+      "型番": "HOSHI3-004",
+      "声優": "池田秀一\n紫華薫\n風霧瞬\n杉崎和哉\n神楽飛鳥\n高橋広樹\nセルゲイ・パパチョノフ\n川椰珱\n霜月亮平\n山口勝平\n氷河流\n紀之\n小次郎\n青島刃",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "OS": "HI3-004",
+      "__pricewaveRegularSalePrice": "2280",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2050,
+    "latestRegularSalePrice": 2280,
+    "latestBuyPrice": 800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:41:10.428Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:41:09.836Z"
+  },
+  "histories": [
+    {
+      "id": 160038,
+      "productId": 160024,
+      "salePrice": 2050,
+      "regularSalePrice": 2280,
+      "buyPrice": 800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:41:09.836Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497428,
+      "productId": 160024,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/通常",
+      "price": 2280,
+      "checkedAt": "2026-12-20T04:41:10.000Z"
+    },
+    {
+      "id": 497427,
+      "productId": 160024,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2050,
+      "checkedAt": "2026-12-20T04:41:10.000Z"
+    },
+    {
+      "id": 497426,
+      "productId": 160024,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1400,
+      "checkedAt": "2026-12-20T04:41:10.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "星の王女3 ～天・地・人の創世記～ 18禁版追加ディスク",
+    "manufacturer": "美蕾(みらい)",
+    "releaseDate": "2004-10-31",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012090",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012090",
+    "capturedAt": "2026-12-20T04:41:09.836Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1400
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2050
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/通常",
+        "price": 2280
+      }
+    ],
+    "path": "data/other-shops/145012090.json"
+  }
+}

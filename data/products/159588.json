@@ -1,0 +1,134 @@
+{
+  "product": {
+    "id": 159588,
+    "title": "凌姫 ～淫らに響く復讐の輪舞曲～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145010096",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145010096.jpg",
+    "manufacturer": "Psy-chs",
+    "releaseDate": "2004-01-30",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145010096001",
+      "メーカー": "Psy-chs",
+      "発売日": "2004/01/30",
+      "定価": "9,680円",
+      "原画": "藤井一葉",
+      "シナリオ": "三頭獣",
+      "声優": "松永雪希\n長崎みなみ\n夏川菜々美\n国生桜\n春瀬みき\nYUKI\n上戸琉\n西田こむぎ\n歌織\nみる",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "850",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 800,
+    "latestRegularSalePrice": 850,
+    "latestBuyPrice": 300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:36:18.005Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:36:17.037Z"
+  },
+  "histories": [
+    {
+      "id": 159602,
+      "productId": 159588,
+      "salePrice": 800,
+      "regularSalePrice": 850,
+      "buyPrice": 300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:36:17.037Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497085,
+      "productId": 159588,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（ゲームディスクのみ）",
+      "price": 1850,
+      "checkedAt": "2026-12-20T04:36:18.000Z"
+    },
+    {
+      "id": 497084,
+      "productId": 159588,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1100,
+      "checkedAt": "2026-12-20T04:36:18.000Z"
+    },
+    {
+      "id": 497083,
+      "productId": 159588,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱不備（小）（汚れ等イタミ有り） （品切れの場合あり）",
+      "price": 1050,
+      "checkedAt": "2026-12-20T04:36:18.000Z"
+    },
+    {
+      "id": 497082,
+      "productId": 159588,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 800,
+      "checkedAt": "2026-12-20T04:36:18.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "凌姫 ～淫らに響く復讐の輪舞曲～",
+    "manufacturer": "Psy-chs",
+    "releaseDate": "2004-01-30",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3259,
+    "sourceTitle": "凌姫 ～淫らに響く復讐の輪舞曲～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ004121.html"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/3259.json",
+  "otherShopSnapshot": {
+    "productCode": "145010096",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145010096",
+    "capturedAt": "2026-12-20T04:36:17.037Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 800
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱不備（小）（汚れ等イタミ有り） （品切れの場合あり）",
+        "price": 1050
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1100
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（ゲームディスクのみ）",
+        "price": 1850
+      }
+    ],
+    "path": "data/other-shops/145010096.json"
+  }
+}

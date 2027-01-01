@@ -1,0 +1,100 @@
+{
+  "product": {
+    "id": 157143,
+    "title": "ナチュラル (Natural) Premium Package ナチュラルぷち付",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145003934",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145003934.jpg",
+    "manufacturer": null,
+    "releaseDate": "2000-04-14",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4988715005533",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145003934001",
+      "発売日": "2000/04/14",
+      "定価": "8,580円",
+      "原画": "たもりただぢ",
+      "シナリオ": "石弓達也",
+      "声優": "近藤夢大\n歌織\n長崎みなみ\n鳩野比奈\n美都いずみ\n児玉さとみ\n夏野蛍",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4988715005533"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 350,
+    "latestRegularSalePrice": 350,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:49:40.258Z"
+  },
+  "histories": [
+    {
+      "id": 157157,
+      "productId": 157143,
+      "salePrice": 350,
+      "regularSalePrice": 350,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:49:40.258Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495740,
+      "productId": 157143,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T03:49:51.000Z"
+    },
+    {
+      "id": 495739,
+      "productId": 157143,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 350,
+      "checkedAt": "2026-12-20T03:49:51.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ナチュラル (Natural) Premium Package ナチュラルぷち付",
+    "manufacturer": null,
+    "releaseDate": "2000-04-14",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145003934",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145003934",
+    "capturedAt": "2026-12-20T03:49:40.258Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 350
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145003934.json"
+  }
+}

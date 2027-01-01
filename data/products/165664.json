@@ -1,0 +1,98 @@
+{
+  "product": {
+    "id": 165664,
+    "title": "けっこう仮面2[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004374",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004374.jpg",
+    "manufacturer": "ダイナミックプロ",
+    "releaseDate": null,
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004374001",
+      "メーカー": "ダイナミックプロ",
+      "定価": "9,680円",
+      "原作": "永井豪",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "9100",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 7730,
+    "latestRegularSalePrice": 9100,
+    "latestBuyPrice": 4400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:43:04.066Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:43:02.724Z"
+  },
+  "histories": [
+    {
+      "id": 165678,
+      "productId": 165664,
+      "salePrice": 7730,
+      "regularSalePrice": 9100,
+      "buyPrice": 4400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:43:02.724Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499681,
+      "productId": 165664,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 7730,
+      "checkedAt": "2026-12-20T05:43:04.000Z"
+    },
+    {
+      "id": 499680,
+      "productId": 165664,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古品です。付録欠品。多少の事はご容赦ください。",
+      "price": 6800,
+      "checkedAt": "2026-12-20T05:43:04.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "けっこう仮面2[3.5インチ版]",
+    "manufacturer": "ダイナミックプロ",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004374",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004374",
+    "capturedAt": "2026-12-20T05:43:02.724Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古品です。付録欠品。多少の事はご容赦ください。",
+        "price": 6800
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 7730
+      }
+    ],
+    "path": "data/other-shops/155004374.json"
+  }
+}

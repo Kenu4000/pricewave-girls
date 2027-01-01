@@ -1,0 +1,116 @@
+{
+  "product": {
+    "id": 159363,
+    "title": "傷モノの学園2 ～Case of saint spica～ [通常版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009909",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009909.jpg",
+    "manufacturer": "RaSeN",
+    "releaseDate": "2003-11-21",
+    "listPrice": 7480,
+    "modelNumber": "RAS009",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009909001",
+      "メーカー": "RaSeN",
+      "発売日": "2003/11/21",
+      "定価": "7,480円",
+      "型番": "RAS009",
+      "原画": "ユキヲ\n浅賀葵\n八葉香南\n爛柯白",
+      "シナリオ": "assault\n有島悠也\n三毛猫",
+      "声優": "芹園みや\n柘翁そのか\n長崎みなみ\n北都南\n音乃菜摘\n児玉さとみ\n内村みるく\n日下千鶴\n西田こむぎ\nRuru",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "680",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 650,
+    "latestRegularSalePrice": 680,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:33:53.251Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:33:51.988Z"
+  },
+  "histories": [
+    {
+      "id": 159377,
+      "productId": 159363,
+      "salePrice": 650,
+      "regularSalePrice": 680,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:33:51.988Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496991,
+      "productId": 159363,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:33:53.000Z"
+    },
+    {
+      "id": 496990,
+      "productId": 159363,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 711,
+      "checkedAt": "2026-12-20T04:33:53.000Z"
+    },
+    {
+      "id": 496989,
+      "productId": 159363,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 650,
+      "checkedAt": "2026-12-20T04:33:53.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "傷モノの学園2 ～Case of saint spica～ [通常版]",
+    "manufacturer": "RaSeN",
+    "releaseDate": "2003-11-21",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145009909",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009909",
+    "capturedAt": "2026-12-20T04:33:51.988Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 650
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 711
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145009909.json"
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "product": {
+    "id": 158252,
+    "title": "エルフィーナ ～淫夜へと売られた王国で…～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145006366",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145006366.jpg",
+    "manufacturer": "アイル【チーム・Riva】",
+    "releaseDate": "2002-05-03",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145006366001",
+      "メーカー": "アイル【チーム・Riva】",
+      "発売日": "2002/05/03",
+      "定価": "9,680円",
+      "原画/シナリオ": "リバ原あき",
+      "シナリオ": "樋口和真",
+      "声優": "奥田香織\n風華\nダイナマイト亜美\nAYA\n山崎千景\n大波こなみ",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "原画": "/",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 900,
+    "latestRegularSalePrice": 900,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:21:21.824Z"
+  },
+  "histories": [
+    {
+      "id": 158266,
+      "productId": 158252,
+      "salePrice": 900,
+      "regularSalePrice": 900,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:21:21.824Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496304,
+      "productId": 158252,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:21:24.000Z"
+    },
+    {
+      "id": 496303,
+      "productId": 158252,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:21:24.000Z"
+    },
+    {
+      "id": 496302,
+      "productId": 158252,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 900,
+      "checkedAt": "2026-12-20T04:21:24.000Z"
+    },
+    {
+      "id": 496301,
+      "productId": 158252,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ディスクのみ",
+      "price": 620,
+      "checkedAt": "2026-12-20T04:21:24.000Z"
+    },
+    {
+      "id": 496300,
+      "productId": 158252,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱不備（小）（汚れ等イタミ有り） （品切れの場合あり）",
+      "price": 570,
+      "checkedAt": "2026-12-20T04:21:24.000Z"
+    },
+    {
+      "id": 496299,
+      "productId": 158252,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ディスクのみ",
+      "price": 620,
+      "checkedAt": "2026-12-20T04:21:24.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "エルフィーナ ～淫夜へと売られた王国で…～",
+    "manufacturer": "アイル【チーム・Riva】",
+    "releaseDate": "2002-05-03",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145006366",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145006366",
+    "capturedAt": "2026-12-20T04:21:21.824Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱不備（小）（汚れ等イタミ有り） （品切れの場合あり）",
+        "price": 570
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ディスクのみ",
+        "price": 620
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 900
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145006366.json"
+  }
+}

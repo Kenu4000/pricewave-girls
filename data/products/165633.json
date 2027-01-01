@@ -1,0 +1,111 @@
+{
+  "product": {
+    "id": 165633,
+    "title": "晴れのち胸さわぎ[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004293",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004293.jpg",
+    "manufacturer": "カクテル・ソフト",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004293001",
+      "メーカー": "カクテル・ソフト",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "730",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 620,
+    "latestRegularSalePrice": 730,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:42:42.012Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:42:41.315Z"
+  },
+  "histories": [
+    {
+      "id": 165647,
+      "productId": 165633,
+      "salePrice": 620,
+      "regularSalePrice": 730,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:42:41.315Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499630,
+      "productId": 165633,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2000,
+      "checkedAt": "2026-12-20T05:42:42.000Z"
+    },
+    {
+      "id": 499629,
+      "productId": 165633,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1390,
+      "checkedAt": "2026-12-20T05:42:42.000Z"
+    },
+    {
+      "id": 499628,
+      "productId": 165633,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 620,
+      "checkedAt": "2026-12-20T05:42:42.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "晴れのち胸さわぎ[3.5インチ版]",
+    "manufacturer": "カクテル・ソフト",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004293",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004293",
+    "capturedAt": "2026-12-20T05:42:41.315Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 620
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1390
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2000
+      }
+    ],
+    "path": "data/other-shops/155004293.json"
+  }
+}

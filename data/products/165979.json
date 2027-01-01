@@ -1,0 +1,121 @@
+{
+  "product": {
+    "id": 165979,
+    "title": "ピンクソックス3",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155005872",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155005872.jpg",
+    "manufacturer": "ウェンディマガジン",
+    "releaseDate": null,
+    "listPrice": 3080,
+    "modelNumber": "WDM-9033",
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155005872001",
+      "メーカー": "ウェンディマガジン",
+      "定価": "3,080円",
+      "型番": "WDM-9033",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "2340",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2140,
+    "latestRegularSalePrice": 2340,
+    "latestBuyPrice": 1100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:46:38.740Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:46:37.543Z"
+  },
+  "histories": [
+    {
+      "id": 165993,
+      "productId": 165979,
+      "salePrice": 2140,
+      "regularSalePrice": 2340,
+      "buyPrice": 1100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:46:37.543Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499968,
+      "productId": 165979,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2180,
+      "checkedAt": "2026-12-20T05:46:38.000Z"
+    },
+    {
+      "id": 499967,
+      "productId": 165979,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2140,
+      "checkedAt": "2026-12-20T05:46:38.000Z"
+    },
+    {
+      "id": 499966,
+      "productId": 165979,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 1240,
+      "checkedAt": "2026-12-20T05:46:38.000Z"
+    },
+    {
+      "id": 499965,
+      "productId": 165979,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ランクB",
+      "price": 1240,
+      "checkedAt": "2026-12-20T05:46:38.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ピンクソックス3",
+    "manufacturer": "ウェンディマガジン",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 15801,
+    "sourceTitle": "ピンクソックス3",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155005872",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155005872",
+    "capturedAt": "2026-12-20T05:46:37.543Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB",
+        "price": 1240
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2140
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2180
+      }
+    ],
+    "path": "data/other-shops/155005872.json"
+  }
+}

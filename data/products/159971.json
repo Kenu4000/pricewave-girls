@@ -1,0 +1,73 @@
+{
+  "product": {
+    "id": 159971,
+    "title": "Silhouette [通常版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145011933",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145011933.jpg",
+    "manufacturer": "CDPA",
+    "releaseDate": "2004-10-01",
+    "listPrice": 9680,
+    "modelNumber": "CDP-00031",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "145011933",
+      "メーカー": "CDPA",
+      "発売日": "2004/10/01",
+      "定価": "9,680円",
+      "型番": "CDP-00031",
+      "原画": "MILKCOW",
+      "シナリオ": "林達永",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 2200,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:40:39.047Z"
+  },
+  "histories": [
+    {
+      "id": 159985,
+      "productId": 159971,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 2200,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:40:39.047Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "Silhouette [通常版]",
+    "manufacturer": "CDPA",
+    "releaseDate": "2004-10-01",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3916,
+    "sourceTitle": "Silhouette",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001914.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=cdb_0293/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/3916.json",
+  "otherShopSnapshot": null
+}

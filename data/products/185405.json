@@ -1,0 +1,107 @@
+{
+  "product": {
+    "id": 185405,
+    "title": "マジック＆スラッシュ -見習い冒険者リルのHな大冒険-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145062877",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145062877.jpg",
+    "manufacturer": "ルナソフト",
+    "releaseDate": "2018-09-28",
+    "listPrice": 2860,
+    "modelNumber": "LUS007",
+    "janCode": "4589620600020",
+    "category": "アダルト Windows Windows 10",
+    "details": {
+      "管理番号": "中古 ：145062877001",
+      "メーカー": "ルナソフト",
+      "発売日": "2018/09/28",
+      "定価": "2,860円",
+      "型番": "LUS007",
+      "原画": "桜衣まいり\n古川れもん\n遊月ことな\n白家ミカ",
+      "シナリオ": "犬狂い\n堀井真城",
+      "声優": "綾瀬あかり\n南十字いっせい\n綾音まこ\n夢野ぼたん",
+      "カテゴリ": "アダルト Windows Windows 10",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4589620600020"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 5000,
+    "latestRegularSalePrice": 5000,
+    "latestBuyPrice": 2600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-30T14:48:27.429Z"
+  },
+  "histories": [
+    {
+      "id": 185419,
+      "productId": 185405,
+      "salePrice": 5000,
+      "regularSalePrice": 5000,
+      "buyPrice": 2600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-30T14:48:27.429Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 535581,
+      "productId": 185405,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5000,
+      "checkedAt": "2026-12-30T14:48:48.000Z"
+    },
+    {
+      "id": 535580,
+      "productId": 185405,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4510,
+      "checkedAt": "2026-12-30T14:48:48.000Z"
+    },
+    {
+      "id": 535579,
+      "productId": 185405,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3555,
+      "checkedAt": "2026-12-30T14:48:48.000Z"
+    }
+  ],
+  "downloadEdition": null,
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145062877",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145062877",
+    "capturedAt": "2026-12-30T14:48:27.429Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3555
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4510
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5000
+      }
+    ],
+    "path": "data/other-shops/145062877.json"
+  }
+}

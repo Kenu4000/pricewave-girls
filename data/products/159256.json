@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 159256,
+    "title": "黒の図書館 [初回限定版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009623",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009623.jpg",
+    "manufacturer": "ふぉ～ちゅ",
+    "releaseDate": "2003-08-28",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009623001",
+      "メーカー": "ふぉ～ちゅ",
+      "発売日": "2003/08/28",
+      "定価": "9,680円",
+      "原画": "朴晟佑",
+      "声優": "滑川菊太郎\n西田こむぎ\n本山美奈\n青山ゆかり\n島香麗子\n須本綾奈\n岬友美\n菱勝\n空野太陽\n丈司\n有原信太郎",
+      "シナリオ": "伊藤ヒロ\n日野亘\n万場拳\n麻生慧\n合資会社リサイト\n岡橋大\n廣田皓\n銀河大皇帝\nRecite",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "1050",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1000,
+    "latestRegularSalePrice": 1050,
+    "latestBuyPrice": 500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:32:41.044Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:32:40.109Z"
+  },
+  "histories": [
+    {
+      "id": 159270,
+      "productId": 159256,
+      "salePrice": 1000,
+      "regularSalePrice": 1050,
+      "buyPrice": 500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:32:40.109Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496888,
+      "productId": 159256,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:32:41.000Z"
+    },
+    {
+      "id": 496887,
+      "productId": 159256,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:32:41.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "黒の図書館 [初回限定版]",
+    "manufacturer": "ふぉ～ちゅ",
+    "releaseDate": "2003-08-28",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145009623",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009623",
+    "capturedAt": "2026-12-20T04:32:40.109Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145009623.json"
+  }
+}

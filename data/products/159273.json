@@ -1,0 +1,118 @@
+{
+  "product": {
+    "id": 159273,
+    "title": "らいむいろ雀奇譚 ～明治日本、乙女先ヅモス。～ [DVD-ROM版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009652",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009652.jpg",
+    "manufacturer": "エルフ",
+    "releaseDate": "2003-08-29",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009652001",
+      "メーカー": "エルフ",
+      "発売日": "2003/08/29",
+      "定価": "9,680円",
+      "原画": "本田直樹",
+      "シナリオ": "あかほりさとる",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 980,
+    "latestRegularSalePrice": 980,
+    "latestBuyPrice": 350,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:32:50.308Z"
+  },
+  "histories": [
+    {
+      "id": 159287,
+      "productId": 159273,
+      "salePrice": 980,
+      "regularSalePrice": 980,
+      "buyPrice": 350,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:32:50.308Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496902,
+      "productId": 159273,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:32:51.000Z"
+    },
+    {
+      "id": 496901,
+      "productId": 159273,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古説明書等、付属品イタミ有り （品切れの場合あり）",
+      "price": 981,
+      "checkedAt": "2026-12-20T04:32:51.000Z"
+    },
+    {
+      "id": 496900,
+      "productId": 159273,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 980,
+      "checkedAt": "2026-12-20T04:32:51.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "らいむいろ雀奇譚 ～明治日本、乙女先ヅモス。～ [DVD-ROM版]",
+    "manufacturer": "エルフ",
+    "releaseDate": "2003-08-29",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2939,
+    "sourceTitle": "らいむいろ雀奇譚 ～明治日本、乙女先ヅモス。～",
+    "links": [
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=dmmgames_0030/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2939.json",
+  "otherShopSnapshot": {
+    "productCode": "145009652",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009652",
+    "capturedAt": "2026-12-20T04:32:50.308Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 980
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古説明書等、付属品イタミ有り （品切れの場合あり）",
+        "price": 981
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145009652.json"
+  }
+}

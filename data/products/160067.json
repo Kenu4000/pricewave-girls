@@ -1,0 +1,100 @@
+{
+  "product": {
+    "id": 160067,
+    "title": "夜勤病棟・参 [ダイエット版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012231",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012231.jpg",
+    "manufacturer": "エム・ヴァイオレッ",
+    "releaseDate": "2004-12-10",
+    "listPrice": 7480,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012231001",
+      "メーカー": "エム・ヴァイオレッ",
+      "発売日": "2004/12/10",
+      "定価": "7,480円",
+      "声優": "芳幸末\n木村あやか\n倉沢はるか\n高倉美流\n柏倉れん\n緒田マリ\n三園あすか\n生稲誓子\n細田なな\nKOHIRO",
+      "原画": "森田和明",
+      "シナリオ": "メリケン",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 980,
+    "latestRegularSalePrice": 980,
+    "latestBuyPrice": 350,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:41:40.359Z"
+  },
+  "histories": [
+    {
+      "id": 160081,
+      "productId": 160067,
+      "salePrice": 980,
+      "regularSalePrice": 980,
+      "buyPrice": 350,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:41:40.359Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497450,
+      "productId": 160067,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外箱難有",
+      "price": 2380,
+      "checkedAt": "2026-12-20T04:41:40.000Z"
+    },
+    {
+      "id": 497449,
+      "productId": 160067,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 980,
+      "checkedAt": "2026-12-20T04:41:40.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "夜勤病棟・参 [ダイエット版]",
+    "manufacturer": "エム・ヴァイオレッ",
+    "releaseDate": "2004-12-10",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012231",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012231",
+    "capturedAt": "2026-12-20T04:41:40.359Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 980
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外箱難有",
+        "price": 2380
+      }
+    ],
+    "path": "data/other-shops/145012231.json"
+  }
+}

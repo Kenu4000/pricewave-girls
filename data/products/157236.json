@@ -1,0 +1,99 @@
+{
+  "product": {
+    "id": 157236,
+    "title": "凌辱同窓会",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004159",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004159.jpg",
+    "manufacturer": "ZERO",
+    "releaseDate": "2000-11-17",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4933032001768",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145004159001",
+      "メーカー": "ZERO",
+      "発売日": "2000/11/17",
+      "定価": "9,680円",
+      "声優": "杏露花梨\n佐々木あかり\n櫻レオナ\n涼森ちさと\nあさり☆\n紬叶慧\n比未子\n天天",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4933032001768"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1750,
+    "latestRegularSalePrice": 1750,
+    "latestBuyPrice": 700,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:51:49.909Z"
+  },
+  "histories": [
+    {
+      "id": 157250,
+      "productId": 157236,
+      "salePrice": 1750,
+      "regularSalePrice": 1750,
+      "buyPrice": 700,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:51:49.909Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495790,
+      "productId": 157236,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1750,
+      "checkedAt": "2026-12-20T03:52:04.000Z"
+    },
+    {
+      "id": 495789,
+      "productId": 157236,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古【箱不備（小）（汚れ等イタミ有り）】",
+      "price": 1665,
+      "checkedAt": "2026-12-20T03:52:04.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "凌辱同窓会",
+    "manufacturer": "ZERO",
+    "releaseDate": "2000-11-17",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1103,
+    "sourceTitle": "凌辱同窓会",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145004159",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004159",
+    "capturedAt": "2026-12-20T03:51:49.909Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古【箱不備（小）（汚れ等イタミ有り）】",
+        "price": 1665
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1750
+      }
+    ],
+    "path": "data/other-shops/145004159.json"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "product": {
+    "id": 163547,
+    "title": "ブラッディロンド[体験版]+妹ぱらだいす![OPデモムービー+Hシーンアニメーション]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145027091",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145027091.jpg",
+    "manufacturer": null,
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "CARNIVAL-TRY",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145027091001",
+      "型番": "CARNIVAL-TRY",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 260,
+    "latestRegularSalePrice": 260,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:19:52.459Z"
+  },
+  "histories": [
+    {
+      "id": 163561,
+      "productId": 163547,
+      "salePrice": 260,
+      "regularSalePrice": 260,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:19:52.459Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499069,
+      "productId": 163547,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:19:53.000Z"
+    },
+    {
+      "id": 499068,
+      "productId": 163547,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 260,
+      "checkedAt": "2026-12-20T05:19:53.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ブラッディロンド[体験版]+妹ぱらだいす![OPデモムービー+Hシーンアニメーション]",
+    "manufacturer": null,
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145027091",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145027091",
+    "capturedAt": "2026-12-20T05:19:52.459Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 260
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145027091.json"
+  }
+}

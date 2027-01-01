@@ -1,0 +1,110 @@
+{
+  "product": {
+    "id": 163788,
+    "title": "What’s New? F ＆ C 新作ゲーム情報 Vol.2[デモンストレーション]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145029976",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145029976.jpg",
+    "manufacturer": "F＆C",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "FC-087",
+    "janCode": null,
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145029976001",
+      "メーカー": "F＆C",
+      "型番": "FC-087",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 260,
+    "latestRegularSalePrice": 260,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:22:44.494Z"
+  },
+  "histories": [
+    {
+      "id": 163802,
+      "productId": 163788,
+      "salePrice": 260,
+      "regularSalePrice": 260,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:22:44.494Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499175,
+      "productId": 163788,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:22:45.000Z"
+    },
+    {
+      "id": 499174,
+      "productId": 163788,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:22:45.000Z"
+    },
+    {
+      "id": 499173,
+      "productId": 163788,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 260,
+      "checkedAt": "2026-12-20T05:22:45.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "What’s New? F ＆ C 新作ゲーム情報 Vol.2[デモンストレーション]",
+    "manufacturer": "F＆C",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145029976",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145029976",
+    "capturedAt": "2026-12-20T05:22:44.494Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 260
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145029976.json"
+  }
+}

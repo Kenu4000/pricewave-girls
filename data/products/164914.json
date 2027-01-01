@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 164914,
+    "title": "真剣で私に恋しなさい!シリーズ スターターセットディスク",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145062053",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145062053.jpg",
+    "manufacturer": "みなとそふと",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "MINATO-CD16004",
+    "janCode": null,
+    "category": "アダルト Windows Windows 10",
+    "details": {
+      "管理番号": "中古 ：145062053001",
+      "メーカー": "みなとそふと",
+      "型番": "MINATO-CD16004",
+      "カテゴリ": "アダルト Windows Windows 10",
+      "__pricewaveRegularSalePrice": "800",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 750,
+    "latestRegularSalePrice": 800,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:34:55.034Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:34:54.304Z"
+  },
+  "histories": [
+    {
+      "id": 164928,
+      "productId": 164914,
+      "salePrice": 750,
+      "regularSalePrice": 800,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:34:54.304Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499443,
+      "productId": 164914,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 911,
+      "checkedAt": "2026-12-20T05:34:55.000Z"
+    },
+    {
+      "id": 499442,
+      "productId": 164914,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 750,
+      "checkedAt": "2026-12-20T05:34:55.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "真剣で私に恋しなさい!シリーズ スターターセットディスク",
+    "manufacturer": "みなとそふと",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145062053",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145062053",
+    "capturedAt": "2026-12-20T05:34:54.304Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 750
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 911
+      }
+    ],
+    "path": "data/other-shops/145062053.json"
+  }
+}

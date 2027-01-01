@@ -1,0 +1,110 @@
+{
+  "product": {
+    "id": 158432,
+    "title": "僕のあたらしい先生 [限定版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145006898",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145006898.jpg",
+    "manufacturer": "Guilty N",
+    "releaseDate": "2002-07-19",
+    "listPrice": 9680,
+    "modelNumber": "will-065A",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145006898001",
+      "メーカー": "Guilty N",
+      "発売日": "2002/07/19",
+      "定価": "9,680円",
+      "型番": "will-065A",
+      "原画": "宇宙帝王",
+      "シナリオ": "櫻木充",
+      "声優": "木葉楓\n金田まひる\n海原エレナ\n夏野向日葵",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1250,
+    "latestRegularSalePrice": 1250,
+    "latestBuyPrice": 500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:23:26.744Z"
+  },
+  "histories": [
+    {
+      "id": 158446,
+      "productId": 158432,
+      "salePrice": 1250,
+      "regularSalePrice": 1250,
+      "buyPrice": 500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:23:26.744Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496413,
+      "productId": 158432,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/通常",
+      "price": 1680,
+      "checkedAt": "2026-12-20T04:23:28.000Z"
+    },
+    {
+      "id": 496412,
+      "productId": 158432,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1250,
+      "checkedAt": "2026-12-20T04:23:28.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "僕のあたらしい先生 [限定版]",
+    "manufacturer": "Guilty N",
+    "releaseDate": "2002-07-19",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2144,
+    "sourceTitle": "僕のあたらしい先生",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001636.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=will_0028/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2144.json",
+  "otherShopSnapshot": {
+    "productCode": "145006898",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145006898",
+    "capturedAt": "2026-12-20T04:23:26.744Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1250
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/通常",
+        "price": 1680
+      }
+    ],
+    "path": "data/other-shops/145006898.json"
+  }
+}

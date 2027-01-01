@@ -1,0 +1,122 @@
+{
+  "product": {
+    "id": 155650,
+    "title": "DORADORAエモーション～聖牌伝～[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004712",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004712.jpg",
+    "manufacturer": "カクテル・ソフト",
+    "releaseDate": "1995-07-21",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4988715004352",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004712001",
+      "メーカー": "カクテル・ソフト",
+      "発売日": "1995/07/21",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "1370",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4988715004352"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1160,
+    "latestRegularSalePrice": 1370,
+    "latestBuyPrice": 500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:58:38.813Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:58:26.384Z"
+  },
+  "histories": [
+    {
+      "id": 155664,
+      "productId": 155650,
+      "salePrice": 1160,
+      "regularSalePrice": 1370,
+      "buyPrice": 500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:58:26.384Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495042,
+      "productId": 155650,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古品です。多少の事はご容赦下さい",
+      "price": 1700,
+      "checkedAt": "2026-12-20T02:58:39.000Z"
+    },
+    {
+      "id": 495041,
+      "productId": 155650,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1160,
+      "checkedAt": "2026-12-20T02:58:39.000Z"
+    },
+    {
+      "id": 495040,
+      "productId": 155650,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ゲームディスク欠品",
+      "price": 380,
+      "checkedAt": "2026-12-20T02:58:39.000Z"
+    },
+    {
+      "id": 495039,
+      "productId": 155650,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ゲームディスク欠品",
+      "price": 380,
+      "checkedAt": "2026-12-20T02:58:39.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "DORADORAエモーション～聖牌伝～[3.5インチ版]",
+    "manufacturer": "カクテル・ソフト",
+    "releaseDate": "1995-07-21",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004712",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004712",
+    "capturedAt": "2026-12-20T02:58:26.384Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ゲームディスク欠品",
+        "price": 380
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1160
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古品です。多少の事はご容赦下さい",
+        "price": 1700
+      }
+    ],
+    "path": "data/other-shops/155004712.json"
+  }
+}

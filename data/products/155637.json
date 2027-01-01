@@ -1,0 +1,145 @@
+{
+  "product": {
+    "id": 155637,
+    "title": "五月倶楽部(メイクラブ)[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004266",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004266.jpg",
+    "manufacturer": "デザイアー",
+    "releaseDate": "1995-08-25",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4948201200217",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004266001",
+      "メーカー": "デザイアー",
+      "発売日": "1995/08/25",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "5010",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4948201200217"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 4750,
+    "latestRegularSalePrice": 5010,
+    "latestBuyPrice": 2400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:55:21.458Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:55:09.209Z"
+  },
+  "histories": [
+    {
+      "id": 155651,
+      "productId": 155637,
+      "salePrice": 4750,
+      "regularSalePrice": 5010,
+      "buyPrice": 2400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:55:09.209Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495025,
+      "productId": 155637,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4911,
+      "checkedAt": "2026-12-20T02:55:21.000Z"
+    },
+    {
+      "id": 495024,
+      "productId": 155637,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4750,
+      "checkedAt": "2026-12-20T02:55:21.000Z"
+    },
+    {
+      "id": 495023,
+      "productId": 155637,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古外箱欠品",
+      "price": 1580,
+      "checkedAt": "2026-12-20T02:55:21.000Z"
+    },
+    {
+      "id": 495022,
+      "productId": 155637,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古説明書欠け",
+      "price": 1360,
+      "checkedAt": "2026-12-20T02:55:21.000Z"
+    },
+    {
+      "id": 495021,
+      "productId": 155637,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 説明書欠け",
+      "price": 1360,
+      "checkedAt": "2026-12-20T02:55:21.000Z"
+    },
+    {
+      "id": 495020,
+      "productId": 155637,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 外箱欠品",
+      "price": 1580,
+      "checkedAt": "2026-12-20T02:55:21.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "五月倶楽部(メイクラブ)[3.5インチ版]",
+    "manufacturer": "デザイアー",
+    "releaseDate": "1995-08-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004266",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004266",
+    "capturedAt": "2026-12-20T02:55:09.209Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古説明書欠け",
+        "price": 1360
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古外箱欠品",
+        "price": 1580
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4750
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4911
+      }
+    ],
+    "path": "data/other-shops/155004266.json"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 160365,
+    "title": "おねだりミルキーパイ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012732",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012732.jpg",
+    "manufacturer": "せ・き・ら・",
+    "releaseDate": "2005-05-27",
+    "listPrice": 9680,
+    "modelNumber": "SEK-00181",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012732001",
+      "メーカー": "せ・き・ら・",
+      "発売日": "2005/05/27",
+      "定価": "9,680円",
+      "型番": "SEK-00181",
+      "原画": "池田靖宏",
+      "声優": "永倉仁八\nかわしまりの\n楠鈴音\n桜川未央\n椿",
+      "シナリオ": "LONE GUY",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 580,
+    "latestRegularSalePrice": 580,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:45:01.517Z"
+  },
+  "histories": [
+    {
+      "id": 160379,
+      "productId": 160365,
+      "salePrice": 580,
+      "regularSalePrice": 580,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:45:01.517Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497646,
+      "productId": 160365,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム・ディスクのみ",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:45:02.000Z"
+    },
+    {
+      "id": 497645,
+      "productId": 160365,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 580,
+      "checkedAt": "2026-12-20T04:45:02.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "おねだりミルキーパイ",
+    "manufacturer": "せ・き・ら・",
+    "releaseDate": "2005-05-27",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012732",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012732",
+    "capturedAt": "2026-12-20T04:45:01.517Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 580
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム・ディスクのみ",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145012732.json"
+  }
+}

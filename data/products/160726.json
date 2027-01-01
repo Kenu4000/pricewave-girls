@@ -1,0 +1,114 @@
+{
+  "product": {
+    "id": 160726,
+    "title": "しすたー☆すきーむ～お姉ちゃんとのシかたについて～ [ダイエット版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145013835",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145013835.jpg",
+    "manufacturer": "M de Pink",
+    "releaseDate": "2005-12-29",
+    "listPrice": 6380,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145013835001",
+      "メーカー": "M de Pink",
+      "発売日": "2005/12/29",
+      "定価": "6,380円",
+      "声優": "土門熱\nもえはらぶり\n榊るな\n桜井みほ\n本多啓吾\n青源坊櫻花齋\n伽紗鈴\n事務台車\n真琴のあ\n岡崎夕\n小山菜月\n佐野赤\n桜維のあ\n真理輪\n川角一本松\n秋山正輝\n落野茉莉花\n神城優斗\n雛宮さくら",
+      "原画": "M\nINO\n雛咲\nsaxasa",
+      "シナリオ": "堀ノ内遊女",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 650,
+    "latestRegularSalePrice": 650,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:49:10.177Z"
+  },
+  "histories": [
+    {
+      "id": 160740,
+      "productId": 160726,
+      "salePrice": 650,
+      "regularSalePrice": 650,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:49:10.177Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498045,
+      "productId": 160726,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古通常",
+      "price": 1650,
+      "checkedAt": "2026-12-20T04:49:11.000Z"
+    },
+    {
+      "id": 498044,
+      "productId": 160726,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:49:11.000Z"
+    },
+    {
+      "id": 498043,
+      "productId": 160726,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 650,
+      "checkedAt": "2026-12-20T04:49:11.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "しすたー☆すきーむ～お姉ちゃんとのシかたについて～ [ダイエット版]",
+    "manufacturer": "M de Pink",
+    "releaseDate": "2005-12-29",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145013835",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145013835",
+    "capturedAt": "2026-12-20T04:49:10.177Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 650
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古通常",
+        "price": 1650
+      }
+    ],
+    "path": "data/other-shops/145013835.json"
+  }
+}

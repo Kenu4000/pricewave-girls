@@ -1,0 +1,70 @@
+{
+  "product": {
+    "id": 160291,
+    "title": "STEEL-スティール-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012554",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012554.jpg",
+    "manufacturer": "グラビトン",
+    "releaseDate": "2005-02-11",
+    "listPrice": 9680,
+    "modelNumber": "GRV-001",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "145012554",
+      "メーカー": "グラビトン",
+      "発売日": "2005/02/11",
+      "定価": "9,680円",
+      "型番": "GRV-001",
+      "原画": "ヘルハウンド",
+      "シナリオ": "味塩ロケッツwith企画屋",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 3200,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:44:09.358Z"
+  },
+  "histories": [
+    {
+      "id": 160305,
+      "productId": 160291,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 3200,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:44:09.358Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "STEEL-スティール-",
+    "manufacturer": "グラビトン",
+    "releaseDate": "2005-02-11",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012554",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012554",
+    "capturedAt": "2026-12-20T04:44:09.358Z",
+    "items": [],
+    "path": "data/other-shops/145012554.json"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "product": {
+    "id": 157221,
+    "title": "ハコてん雀 G-set2同梱版[DVD-ROM版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004116",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004116.jpg",
+    "manufacturer": "ZYX",
+    "releaseDate": "2000-09-29",
+    "listPrice": 9680,
+    "modelNumber": "ZYX-00234",
+    "janCode": "4946570012349",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145004116001",
+      "メーカー": "ZYX",
+      "発売日": "2000/09/29",
+      "定価": "9,680円",
+      "型番": "ZYX-00234",
+      "原画": "むとうけいじ",
+      "声優": "岬友美",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4946570012349"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2150,
+    "latestRegularSalePrice": 2150,
+    "latestBuyPrice": 1000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:51:28.125Z"
+  },
+  "histories": [
+    {
+      "id": 157235,
+      "productId": 157221,
+      "salePrice": 2150,
+      "regularSalePrice": 2150,
+      "buyPrice": 1000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:51:28.125Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495782,
+      "productId": 157221,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2150,
+      "checkedAt": "2026-12-20T03:51:41.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ハコてん雀 G-set2同梱版[DVD-ROM版]",
+    "manufacturer": "ZYX",
+    "releaseDate": "2000-09-29",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145004116",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004116",
+    "capturedAt": "2026-12-20T03:51:28.125Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2150
+      }
+    ],
+    "path": "data/other-shops/145004116.json"
+  }
+}

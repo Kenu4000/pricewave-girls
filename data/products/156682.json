@@ -1,0 +1,141 @@
+{
+  "product": {
+    "id": 156682,
+    "title": "うぃずゆーTOYBOX",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145002669",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145002669.jpg",
+    "manufacturer": null,
+    "releaseDate": "1999-09-17",
+    "listPrice": 6380,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145002669001",
+      "発売日": "1999/09/17",
+      "定価": "6,380円",
+      "原画": "橋本タカシ",
+      "シナリオ": "KAZUMA\nうらわ\nいかそーめん",
+      "声優": "手塚美南子\n長崎みなみ\n藤咲かおり\n倖月美和\n冴月まりあ\n美都いずみ\n鳩野比奈",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 680,
+    "latestRegularSalePrice": 680,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:32:35.649Z"
+  },
+  "histories": [
+    {
+      "id": 156696,
+      "productId": 156682,
+      "salePrice": 680,
+      "regularSalePrice": 680,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:32:35.649Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495601,
+      "productId": 156682,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T03:32:37.000Z"
+    },
+    {
+      "id": 495600,
+      "productId": 156682,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 680,
+      "checkedAt": "2026-12-20T03:32:37.000Z"
+    },
+    {
+      "id": 495599,
+      "productId": 156682,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古発送遅延中 展示品のため外箱を中心に色あせや痛み有り",
+      "price": 650,
+      "checkedAt": "2026-12-20T03:32:37.000Z"
+    },
+    {
+      "id": 495598,
+      "productId": 156682,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 550,
+      "checkedAt": "2026-12-20T03:32:37.000Z"
+    },
+    {
+      "id": 495597,
+      "productId": 156682,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外・内箱難有",
+      "price": 380,
+      "checkedAt": "2026-12-20T03:32:37.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "うぃずゆーTOYBOX",
+    "manufacturer": null,
+    "releaseDate": "1999-09-17",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 77,
+    "sourceTitle": "うぃずゆー TOYBOX",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145002669",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145002669",
+    "capturedAt": "2026-12-20T03:32:35.649Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外・内箱難有",
+        "price": 380
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 550
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古発送遅延中 展示品のため外箱を中心に色あせや痛み有り",
+        "price": 650
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 680
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145002669.json"
+  }
+}

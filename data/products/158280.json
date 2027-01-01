@@ -1,0 +1,79 @@
+{
+  "product": {
+    "id": 158280,
+    "title": "Nursery Song",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145006390",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145006390.jpg",
+    "manufacturer": "クロノス",
+    "releaseDate": "2002-05-24",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "145006390",
+      "メーカー": "クロノス",
+      "発売日": "2002/05/24",
+      "定価": "9,680円",
+      "原画": "葵羽鳥",
+      "シナリオ": "富樫つか沙",
+      "声優": "飯田空",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 700,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:21:42.736Z"
+  },
+  "histories": [
+    {
+      "id": 158294,
+      "productId": 158280,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 700,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:21:42.736Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "Nursery Song",
+    "manufacturer": "クロノス",
+    "releaseDate": "2002-05-24",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2063,
+    "sourceTitle": "Nursery Song",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ004934.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=ggs_0361/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2063.json",
+  "otherShopSnapshot": {
+    "productCode": "145006390",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145006390",
+    "capturedAt": "2026-12-20T04:21:42.736Z",
+    "items": [],
+    "path": "data/other-shops/145006390.json"
+  }
+}

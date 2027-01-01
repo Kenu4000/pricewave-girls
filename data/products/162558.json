@@ -1,0 +1,98 @@
+{
+  "product": {
+    "id": 162558,
+    "title": "マジカルハッピー ～魔法はHのてほどき!～ アイぴょんはホワイト☆バニー～禁断の追加特訓!～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145018892",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145018892.jpg",
+    "manufacturer": "TOMATO",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows Vista",
+    "details": {
+      "管理番号": "中古 ：145018892001",
+      "メーカー": "TOMATO",
+      "原画": "かみやまねき\n止田卓史\nくろねこ",
+      "シナリオ": "慈恩大",
+      "カテゴリ": "アダルト Windows Windows Vista",
+      "__pricewaveRegularSalePrice": "300",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 270,
+    "latestRegularSalePrice": 300,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:09:13.844Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:09:12.952Z"
+  },
+  "histories": [
+    {
+      "id": 162572,
+      "productId": 162558,
+      "salePrice": 270,
+      "regularSalePrice": 300,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:09:12.952Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498805,
+      "productId": 162558,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:09:13.000Z"
+    },
+    {
+      "id": 498804,
+      "productId": 162558,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 270,
+      "checkedAt": "2026-12-20T05:09:13.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "マジカルハッピー ～魔法はHのてほどき!～ アイぴょんはホワイト☆バニー～禁断の追加特訓!～",
+    "manufacturer": "TOMATO",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145018892",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145018892",
+    "capturedAt": "2026-12-20T05:09:12.952Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 270
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145018892.json"
+  }
+}

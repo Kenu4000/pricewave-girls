@@ -1,0 +1,159 @@
+{
+  "product": {
+    "id": 155665,
+    "title": "セクスプレス[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004883",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004883.jpg",
+    "manufacturer": "アンジェ",
+    "releaseDate": "1995-05-12",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4932242212100",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004883001",
+      "メーカー": "アンジェ",
+      "発売日": "1995/05/12",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "6970",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4932242212100"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 5920,
+    "latestRegularSalePrice": 6970,
+    "latestBuyPrice": 3500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:59:25.440Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:59:11.943Z"
+  },
+  "histories": [
+    {
+      "id": 155679,
+      "productId": 155665,
+      "salePrice": 5920,
+      "regularSalePrice": 6970,
+      "buyPrice": 3500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:59:11.943Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495069,
+      "productId": 155665,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6911,
+      "checkedAt": "2026-12-20T02:59:25.000Z"
+    },
+    {
+      "id": 495068,
+      "productId": 155665,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古美品",
+      "price": 6880,
+      "checkedAt": "2026-12-20T02:59:25.000Z"
+    },
+    {
+      "id": 495067,
+      "productId": 155665,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5920,
+      "checkedAt": "2026-12-20T02:59:25.000Z"
+    },
+    {
+      "id": 495066,
+      "productId": 155665,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4350,
+      "checkedAt": "2026-12-20T02:59:25.000Z"
+    },
+    {
+      "id": 495065,
+      "productId": 155665,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古外箱欠品",
+      "price": 3400,
+      "checkedAt": "2026-12-20T02:59:25.000Z"
+    },
+    {
+      "id": 495064,
+      "productId": 155665,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 外箱欠品",
+      "price": 3400,
+      "checkedAt": "2026-12-20T02:59:25.000Z"
+    },
+    {
+      "id": 495063,
+      "productId": 155665,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 美品",
+      "price": 6880,
+      "checkedAt": "2026-12-20T02:59:25.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "セクスプレス[3.5インチ版]",
+    "manufacturer": "アンジェ",
+    "releaseDate": "1995-05-12",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004883",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004883",
+    "capturedAt": "2026-12-20T02:59:11.943Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古外箱欠品",
+        "price": 3400
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4350
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5920
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古美品",
+        "price": 6880
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6911
+      }
+    ],
+    "path": "data/other-shops/155004883.json"
+  }
+}

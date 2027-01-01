@@ -1,0 +1,108 @@
+{
+  "product": {
+    "id": 156277,
+    "title": "きずな",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001395",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001395.jpg",
+    "manufacturer": null,
+    "releaseDate": "1998-08-07",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4533710200010",
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145001395001",
+      "発売日": "1998/08/07",
+      "定価": "8,580円",
+      "原画": "金目鯛ぴんく",
+      "シナリオ": "よしお",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4533710200010"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 950,
+    "latestRegularSalePrice": 950,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:25:17.458Z"
+  },
+  "histories": [
+    {
+      "id": 156291,
+      "productId": 156277,
+      "salePrice": 950,
+      "regularSalePrice": 950,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:25:17.458Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495409,
+      "productId": 156277,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古 良い",
+      "price": 1600,
+      "checkedAt": "2026-12-20T03:25:30.000Z"
+    },
+    {
+      "id": 495408,
+      "productId": 156277,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 950,
+      "checkedAt": "2026-12-20T03:25:30.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "きずな",
+    "manufacturer": null,
+    "releaseDate": "1998-08-07",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 199,
+    "sourceTitle": "き・ず・な",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ005531.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=actress_0013/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/199.json",
+  "otherShopSnapshot": {
+    "productCode": "145001395",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001395",
+    "capturedAt": "2026-12-20T03:25:17.458Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 950
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古 良い",
+        "price": 1600
+      }
+    ],
+    "path": "data/other-shops/145001395.json"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "product": {
+    "id": 159902,
+    "title": "JACKIN -ジャックイン-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145011599",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145011599.jpg",
+    "manufacturer": "アイン",
+    "releaseDate": "2004-08-13",
+    "listPrice": 7480,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145011599001",
+      "メーカー": "アイン",
+      "発売日": "2004/08/13",
+      "定価": "7,480円",
+      "声優": "土師孝也\n野島裕史\n高嶺悠賀\n高橋広樹\nうえだゆうじ(上田祐司)\n小次郎",
+      "原画": "天王寺あすか",
+      "シナリオ": "鷹匠早紀\n高城響",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "2650",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2380,
+    "latestRegularSalePrice": 2650,
+    "latestBuyPrice": 1400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:39:50.661Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:39:49.707Z"
+  },
+  "histories": [
+    {
+      "id": 159916,
+      "productId": 159902,
+      "salePrice": 2380,
+      "regularSalePrice": 2650,
+      "buyPrice": 1400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:39:49.707Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497351,
+      "productId": 159902,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2511,
+      "checkedAt": "2026-12-20T04:39:50.000Z"
+    },
+    {
+      "id": 497350,
+      "productId": 159902,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2380,
+      "checkedAt": "2026-12-20T04:39:50.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "JACKIN -ジャックイン-",
+    "manufacturer": "アイン",
+    "releaseDate": "2004-08-13",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3821,
+    "sourceTitle": "JACKIN",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ004418.html"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145011599",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145011599",
+    "capturedAt": "2026-12-20T04:39:49.707Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2380
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2511
+      }
+    ],
+    "path": "data/other-shops/145011599.json"
+  }
+}

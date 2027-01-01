@@ -1,0 +1,155 @@
+{
+  "product": {
+    "id": 162064,
+    "title": "核融合少女リップルちゃん",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145007016",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145007016.jpg",
+    "manufacturer": "JAM",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145007016001",
+      "メーカー": "JAM",
+      "キャラクターデザイン": "虎井安夫",
+      "原画": "杏世",
+      "シナリオ": "丸谷秀人",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveRegularSalePrice": "29000",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 28800,
+    "latestRegularSalePrice": 29000,
+    "latestBuyPrice": 16000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:03:45.379Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:03:44.401Z"
+  },
+  "histories": [
+    {
+      "id": 162078,
+      "productId": 162064,
+      "salePrice": 28800,
+      "regularSalePrice": 29000,
+      "buyPrice": 16000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:03:44.401Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498611,
+      "productId": 162064,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 40000,
+      "checkedAt": "2026-12-20T05:03:45.000Z"
+    },
+    {
+      "id": 498610,
+      "productId": 162064,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古【箱不備（小）（汚れ等イタミ有り）】",
+      "price": 36860,
+      "checkedAt": "2026-12-20T05:03:45.000Z"
+    },
+    {
+      "id": 498609,
+      "productId": 162064,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 35000,
+      "checkedAt": "2026-12-20T05:03:45.000Z"
+    },
+    {
+      "id": 498608,
+      "productId": 162064,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 29011,
+      "checkedAt": "2026-12-20T05:03:45.000Z"
+    },
+    {
+      "id": 498607,
+      "productId": 162064,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 28800,
+      "checkedAt": "2026-12-20T05:03:45.000Z"
+    },
+    {
+      "id": 498606,
+      "productId": 162064,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 26101,
+      "checkedAt": "2026-12-20T05:03:45.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "核融合少女リップルちゃん",
+    "manufacturer": "JAM",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1082,
+    "sourceTitle": "核融合少女リップルちゃん",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145007016",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145007016",
+    "capturedAt": "2026-12-20T05:03:44.401Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 26101
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 28800
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 29011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 35000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古【箱不備（小）（汚れ等イタミ有り）】",
+        "price": 36860
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 40000
+      }
+    ],
+    "path": "data/other-shops/145007016.json"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "product": {
+    "id": 159034,
+    "title": "サマー・ラディッシュ・バケーション!!",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009048",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009048.jpg",
+    "manufacturer": "オーバーフロー",
+    "releaseDate": "2003-04-01",
+    "listPrice": 3190,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009048001",
+      "メーカー": "オーバーフロー",
+      "発売日": "2003/04/01",
+      "定価": "3,190円",
+      "原画": "華柳影久",
+      "シナリオ": "メイザーズぬまきち",
+      "声優": "蓮香\n紫苑みやび\n長崎みなみ\n松永雪希\n西田こむぎ\n宇佐野陽菜\n佐々留美子",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 580,
+    "latestRegularSalePrice": 580,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:30:08.253Z"
+  },
+  "histories": [
+    {
+      "id": 159048,
+      "productId": 159034,
+      "salePrice": 580,
+      "regularSalePrice": 580,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:30:08.253Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496748,
+      "productId": 159034,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1512,
+      "checkedAt": "2026-12-20T04:30:09.000Z"
+    },
+    {
+      "id": 496747,
+      "productId": 159034,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:30:09.000Z"
+    },
+    {
+      "id": 496746,
+      "productId": 159034,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 580,
+      "checkedAt": "2026-12-20T04:30:09.000Z"
+    },
+    {
+      "id": 496745,
+      "productId": 159034,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 411,
+      "checkedAt": "2026-12-20T04:30:09.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "サマー・ラディッシュ・バケーション!!",
+    "manufacturer": "オーバーフロー",
+    "releaseDate": "2003-04-01",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2733,
+    "sourceTitle": "サマー・ラディッシュ・バケーション!!",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ003871.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=hobe_0132/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2733.json",
+  "otherShopSnapshot": {
+    "productCode": "145009048",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009048",
+    "capturedAt": "2026-12-20T04:30:08.253Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 411
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 580
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1512
+      }
+    ],
+    "path": "data/other-shops/145009048.json"
+  }
+}

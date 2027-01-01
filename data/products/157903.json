@@ -1,0 +1,70 @@
+{
+  "product": {
+    "id": 157903,
+    "title": "IZUMO",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145005852",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145005852.jpg",
+    "manufacturer": null,
+    "releaseDate": "2001-12-21",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4525221110339",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145005852001",
+      "発売日": "2001/12/21",
+      "定価": "9,680円",
+      "声優": "金山業\n折葉大作\n桃月らみあ\n海原エレナ\n永瀬江美弥\n飯田空\n金田業\n彩世ゆう\n山原水鶏\n春野日和\n森野花梨\n羽音摩美",
+      "原画": "森田育子\n山本和枝",
+      "シナリオ": "寺岡健治\n高橋直樹",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "450",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4525221110339"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 410,
+    "latestRegularSalePrice": 450,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:14:43.223Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:14:34.553Z"
+  },
+  "histories": [
+    {
+      "id": 157917,
+      "productId": 157903,
+      "salePrice": 410,
+      "regularSalePrice": 450,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:14:34.553Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "IZUMO",
+    "manufacturer": null,
+    "releaseDate": "2001-12-21",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1799,
+    "sourceTitle": "IZUMO",
+    "links": [
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=debo_0019/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/1799.json",
+  "otherShopSnapshot": null
+}

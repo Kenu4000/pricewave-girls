@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 164013,
+    "title": "龍刻 デジタル設定集",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145032516",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145032516.jpg",
+    "manufacturer": "KID",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "RYU-001",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145032516001",
+      "メーカー": "KID",
+      "型番": "RYU-001",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 580,
+    "latestRegularSalePrice": 580,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:25:10.975Z"
+  },
+  "histories": [
+    {
+      "id": 164027,
+      "productId": 164013,
+      "salePrice": 580,
+      "regularSalePrice": 580,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:25:10.975Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499234,
+      "productId": 164013,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:25:11.000Z"
+    },
+    {
+      "id": 499233,
+      "productId": 164013,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 580,
+      "checkedAt": "2026-12-20T05:25:11.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "龍刻 デジタル設定集",
+    "manufacturer": "KID",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145032516",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145032516",
+    "capturedAt": "2026-12-20T05:25:10.975Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 580
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145032516.json"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 163669,
+    "title": "ルネ＆アンダームーン新作 SpecialDemoDisc",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145028987",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145028987.jpg",
+    "manufacturer": "ルネ",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "MGGW-0077",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145028987001",
+      "メーカー": "ルネ",
+      "型番": "MGGW-0077",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 260,
+    "latestRegularSalePrice": 260,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:21:23.513Z"
+  },
+  "histories": [
+    {
+      "id": 163683,
+      "productId": 163669,
+      "salePrice": 260,
+      "regularSalePrice": 260,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:21:23.513Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499114,
+      "productId": 163669,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:21:24.000Z"
+    },
+    {
+      "id": 499113,
+      "productId": 163669,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 260,
+      "checkedAt": "2026-12-20T05:21:24.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ルネ＆アンダームーン新作 SpecialDemoDisc",
+    "manufacturer": "ルネ",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145028987",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145028987",
+    "capturedAt": "2026-12-20T05:21:23.513Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 260
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145028987.json"
+  }
+}

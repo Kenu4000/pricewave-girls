@@ -1,0 +1,120 @@
+{
+  "product": {
+    "id": 158478,
+    "title": "けがれた英雄～邪淫聖女狩～ [初回限定版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145006975",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145006975.jpg",
+    "manufacturer": "クロックアップ",
+    "releaseDate": "2002-09-13",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145006975001",
+      "メーカー": "クロックアップ",
+      "発売日": "2002/09/13",
+      "定価": "9,680円",
+      "原画": "刑。\n箱入猫子",
+      "シナリオ": "はやさかうたね\n青匣新力\n山本五番\nゴードン",
+      "声優": "薫娘\n夏野向日葵\n大波こなみ\n河合春華\n長崎みなみ\n海原エレナ\n木葉楓\n北都南\n野神奈々\n比未子\n北条明日香\n春野萌\nダイナマイト亜美\n武島あや\n秋月桃子",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "460",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 440,
+    "latestRegularSalePrice": 460,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:23:59.277Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:23:58.042Z"
+  },
+  "histories": [
+    {
+      "id": 158492,
+      "productId": 158478,
+      "salePrice": 440,
+      "regularSalePrice": 460,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:23:58.042Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496435,
+      "productId": 158478,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:23:59.000Z"
+    },
+    {
+      "id": 496434,
+      "productId": 158478,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古:：ゲームディスクのみ。",
+      "price": 800,
+      "checkedAt": "2026-12-20T04:23:59.000Z"
+    },
+    {
+      "id": 496433,
+      "productId": 158478,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 440,
+      "checkedAt": "2026-12-20T04:23:59.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "けがれた英雄～邪淫聖女狩～ [初回限定版]",
+    "manufacturer": "クロックアップ",
+    "releaseDate": "2002-09-13",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2259,
+    "sourceTitle": "けがれた英雄 ～邪淫聖女狩～",
+    "links": [
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=hobe_0431/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2259.json",
+  "otherShopSnapshot": {
+    "productCode": "145006975",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145006975",
+    "capturedAt": "2026-12-20T04:23:58.042Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 440
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古:：ゲームディスクのみ。",
+        "price": 800
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145006975.json"
+  }
+}

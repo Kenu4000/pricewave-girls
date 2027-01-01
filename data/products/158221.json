@@ -1,0 +1,74 @@
+{
+  "product": {
+    "id": 158221,
+    "title": "闇色の童話",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145006235",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145006235.jpg",
+    "manufacturer": "キャンドル",
+    "releaseDate": "2002-08-02",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "145006235",
+      "メーカー": "キャンドル",
+      "発売日": "2002/08/02",
+      "定価": "9,680円",
+      "原画": "大橋薫",
+      "シナリオ": "たいらひとし\n三峰奈緒\n萌木一路",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 3500,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:21:00.811Z"
+  },
+  "histories": [
+    {
+      "id": 158235,
+      "productId": 158221,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 3500,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:21:00.811Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "闇色の童話",
+    "manufacturer": "キャンドル",
+    "releaseDate": "2002-08-02",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2190,
+    "sourceTitle": "闇色の童話",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001061.html"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2190.json",
+  "otherShopSnapshot": {
+    "productCode": "145006235",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145006235",
+    "capturedAt": "2026-12-20T04:21:00.811Z",
+    "items": [],
+    "path": "data/other-shops/145006235.json"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "product": {
+    "id": 157204,
+    "title": "Sixty Nine",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004091",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004091.jpg",
+    "manufacturer": null,
+    "releaseDate": "2000-10-27",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4527120134027",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145004091001",
+      "発売日": "2000/10/27",
+      "定価": "9,680円",
+      "原画": "望月望",
+      "シナリオ": "猫柳まんぼ\nんじゃが倫也",
+      "声優": "佐々風華\n桜井唯\nKANAMI\n北川葵\n小泉夕真理\n久々湊恵美\n水樹いおん\n水野紗雪",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveRegularSalePrice": "550",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4527120134027"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 500,
+    "latestRegularSalePrice": 550,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:51:17.981Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:51:05.967Z"
+  },
+  "histories": [
+    {
+      "id": 157218,
+      "productId": 157204,
+      "salePrice": 500,
+      "regularSalePrice": 550,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:51:05.967Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495769,
+      "productId": 157204,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古 良い",
+      "price": 12999,
+      "checkedAt": "2026-12-20T03:51:17.000Z"
+    },
+    {
+      "id": 495768,
+      "productId": 157204,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 500,
+      "checkedAt": "2026-12-20T03:51:17.000Z"
+    },
+    {
+      "id": 495767,
+      "productId": 157204,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ディスクのみ",
+      "price": 260,
+      "checkedAt": "2026-12-20T03:51:17.000Z"
+    },
+    {
+      "id": 495766,
+      "productId": 157204,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ディスクのみ",
+      "price": 260,
+      "checkedAt": "2026-12-20T03:51:17.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Sixty Nine",
+    "manufacturer": null,
+    "releaseDate": "2000-10-27",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 326,
+    "sourceTitle": "Sixty-Nine",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001820.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=hteac_0011/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/326.json",
+  "otherShopSnapshot": {
+    "productCode": "145004091",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004091",
+    "capturedAt": "2026-12-20T03:51:05.967Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ディスクのみ",
+        "price": 260
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古 良い",
+        "price": 12999
+      }
+    ],
+    "path": "data/other-shops/145004091.json"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "product": {
+    "id": 156488,
+    "title": "森のにゃんこ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001848",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001848.jpg",
+    "manufacturer": "セグエラボラトリー",
+    "releaseDate": "1999-01-14",
+    "listPrice": 4620,
+    "modelNumber": "SEGUE005",
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145001848001",
+      "メーカー": "セグエラボラトリー",
+      "発売日": "1999/01/14",
+      "定価": "4,620円",
+      "型番": "SEGUE005",
+      "シナリオ": "ゴッキー",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveRegularSalePrice": "320",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 300,
+    "latestRegularSalePrice": 320,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:30:03.267Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:29:57.822Z"
+  },
+  "histories": [
+    {
+      "id": 156502,
+      "productId": 156488,
+      "salePrice": 300,
+      "regularSalePrice": 320,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:29:57.822Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495476,
+      "productId": 156488,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T03:30:03.000Z"
+    },
+    {
+      "id": 495475,
+      "productId": 156488,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 300,
+      "checkedAt": "2026-12-20T03:30:03.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "森のにゃんこ",
+    "manufacturer": "セグエラボラトリー",
+    "releaseDate": "1999-01-14",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 787,
+    "sourceTitle": "森のにゃんこ",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145001848",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001848",
+    "capturedAt": "2026-12-20T03:29:57.822Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 300
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145001848.json"
+  }
+}

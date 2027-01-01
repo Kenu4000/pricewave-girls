@@ -1,0 +1,70 @@
+{
+  "product": {
+    "id": 156280,
+    "title": "檻",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001446",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001446.jpg",
+    "manufacturer": "May Be SOFT",
+    "releaseDate": "1998-08-28",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4948072150543",
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "145001446",
+      "メーカー": "May Be SOFT",
+      "発売日": "1998/08/28",
+      "定価": "8,580円",
+      "原画": "KAME\nODA",
+      "シナリオ": "猫柳まんぼ",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4948072150543"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": null,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:25:38.155Z"
+  },
+  "histories": [
+    {
+      "id": 156294,
+      "productId": 156280,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": null,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:25:38.155Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "檻",
+    "manufacturer": "May Be SOFT",
+    "releaseDate": "1998-08-28",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145001446",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001446",
+    "capturedAt": "2026-12-20T03:25:38.155Z",
+    "items": [],
+    "path": "data/other-shops/145001446.json"
+  }
+}

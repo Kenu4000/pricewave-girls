@@ -1,0 +1,129 @@
+{
+  "product": {
+    "id": 158193,
+    "title": "まお～っ娘クライシス",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145006208",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145006208.jpg",
+    "manufacturer": "スクランブルハウス",
+    "releaseDate": "2002-03-15",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145006208001",
+      "メーカー": "スクランブルハウス",
+      "発売日": "2002/03/15",
+      "定価": "9,680円",
+      "原画": "南誠",
+      "シナリオ": "垣ノ木啄茂\n東八千代",
+      "声優": "綾瀬まゆ\n草柳順子\n西田こむぎ\n長崎みなみ\n吉川華生",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "1850",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1750,
+    "latestRegularSalePrice": 1850,
+    "latestBuyPrice": 350,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:20:44.461Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:20:42.844Z"
+  },
+  "histories": [
+    {
+      "id": 158207,
+      "productId": 158193,
+      "salePrice": 1750,
+      "regularSalePrice": 1850,
+      "buyPrice": 350,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:20:42.844Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496243,
+      "productId": 158193,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1750,
+      "checkedAt": "2026-12-20T04:20:44.000Z"
+    },
+    {
+      "id": 496242,
+      "productId": 158193,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1611,
+      "checkedAt": "2026-12-20T04:20:44.000Z"
+    },
+    {
+      "id": 496241,
+      "productId": 158193,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古汚れ等イタミ有り（併売品等理由で品切れの場合あり）",
+      "price": 1170,
+      "checkedAt": "2026-12-20T04:20:44.000Z"
+    },
+    {
+      "id": 496240,
+      "productId": 158193,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古（7日以内に発送可）（併売品等理由で品切れの場合あり）",
+      "price": 530,
+      "checkedAt": "2026-12-20T04:20:44.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "まお～っ娘クライシス",
+    "manufacturer": "スクランブルハウス",
+    "releaseDate": "2002-03-15",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1951,
+    "sourceTitle": "まお～っ娘クライシス",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145006208",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145006208",
+    "capturedAt": "2026-12-20T04:20:42.844Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古（7日以内に発送可）（併売品等理由で品切れの場合あり）",
+        "price": 530
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古汚れ等イタミ有り（併売品等理由で品切れの場合あり）",
+        "price": 1170
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1611
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1750
+      }
+    ],
+    "path": "data/other-shops/145006208.json"
+  }
+}

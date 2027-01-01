@@ -1,0 +1,110 @@
+{
+  "product": {
+    "id": 160023,
+    "title": "Fifth Aile -フィフスエイル- [初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012094",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012094.jpg",
+    "manufacturer": "RUNE",
+    "releaseDate": "2004-11-12",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012094001",
+      "メーカー": "RUNE",
+      "発売日": "2004/11/12",
+      "定価": "9,680円",
+      "原画": "野々原幹",
+      "シナリオ": "河東アングル\n尾之上咲太\n燕人",
+      "声優": "長田早苗\n清水香\n青山ゆかり\n秋月まい\n文月かな\n迫松涼人",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "950",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 850,
+    "latestRegularSalePrice": 950,
+    "latestBuyPrice": 300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:41:10.428Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:41:09.839Z"
+  },
+  "histories": [
+    {
+      "id": 160037,
+      "productId": 160023,
+      "salePrice": 850,
+      "regularSalePrice": 950,
+      "buyPrice": 300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:41:09.839Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497425,
+      "productId": 160023,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 850,
+      "checkedAt": "2026-12-20T04:41:10.000Z"
+    },
+    {
+      "id": 497424,
+      "productId": 160023,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 836,
+      "checkedAt": "2026-12-20T04:41:10.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Fifth Aile -フィフスエイル- [初回版]",
+    "manufacturer": "RUNE",
+    "releaseDate": "2004-11-12",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 4189,
+    "sourceTitle": "Fifth Aile",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ002393.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=ggs_0407/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/4189.json",
+  "otherShopSnapshot": {
+    "productCode": "145012094",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012094",
+    "capturedAt": "2026-12-20T04:41:09.839Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 836
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 850
+      }
+    ],
+    "path": "data/other-shops/145012094.json"
+  }
+}

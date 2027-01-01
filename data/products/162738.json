@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 162738,
+    "title": "2×4! ～ひとつ屋根の下で～ 特製ドラマムービーDISC",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145020399",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145020399.jpg",
+    "manufacturer": "美遊",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145020399001",
+      "メーカー": "美遊",
+      "原画": "あらいぐま",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveRegularSalePrice": "850",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 800,
+    "latestRegularSalePrice": 850,
+    "latestBuyPrice": 300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:11:12.568Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:11:11.926Z"
+  },
+  "histories": [
+    {
+      "id": 162752,
+      "productId": 162738,
+      "salePrice": 800,
+      "regularSalePrice": 850,
+      "buyPrice": 300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:11:11.926Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498885,
+      "productId": 162738,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:11:12.000Z"
+    },
+    {
+      "id": 498884,
+      "productId": 162738,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 800,
+      "checkedAt": "2026-12-20T05:11:12.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "2×4! ～ひとつ屋根の下で～ 特製ドラマムービーDISC",
+    "manufacturer": "美遊",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145020399",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145020399",
+    "capturedAt": "2026-12-20T05:11:11.926Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 800
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145020399.json"
+  }
+}

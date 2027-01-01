@@ -1,0 +1,107 @@
+{
+  "product": {
+    "id": 158537,
+    "title": "破談屋",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145007246",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145007246.jpg",
+    "manufacturer": null,
+    "releaseDate": "2002-09-27",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145007246001",
+      "発売日": "2002/09/27",
+      "定価": "9,680円",
+      "原画": "おおのつとむ",
+      "シナリオ": "羅路鬼観斗",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1450,
+    "latestRegularSalePrice": 1450,
+    "latestBuyPrice": 350,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:24:39.324Z"
+  },
+  "histories": [
+    {
+      "id": 158551,
+      "productId": 158537,
+      "salePrice": 1450,
+      "regularSalePrice": 1450,
+      "buyPrice": 350,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:24:39.324Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496487,
+      "productId": 158537,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1450,
+      "checkedAt": "2026-12-20T04:24:40.000Z"
+    },
+    {
+      "id": 496486,
+      "productId": 158537,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外箱難有",
+      "price": 880,
+      "checkedAt": "2026-12-20T04:24:40.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "破談屋",
+    "manufacturer": null,
+    "releaseDate": "2002-09-27",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2378,
+    "sourceTitle": "破談屋",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ003800.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=ggs_0158/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2378.json",
+  "otherShopSnapshot": {
+    "productCode": "145007246",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145007246",
+    "capturedAt": "2026-12-20T04:24:39.324Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外箱難有",
+        "price": 880
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1450
+      }
+    ],
+    "path": "data/other-shops/145007246.json"
+  }
+}

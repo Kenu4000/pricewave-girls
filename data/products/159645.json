@@ -1,0 +1,115 @@
+{
+  "product": {
+    "id": 159645,
+    "title": "あいかぎ DVD EDITION ～ひだまりと彼女の部屋着～ [初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145010312",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145010312.jpg",
+    "manufacturer": "FC02F＆C",
+    "releaseDate": "2004-02-27",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145010312001",
+      "メーカー": "FC02F＆C",
+      "発売日": "2004/02/27",
+      "定価": "8,580円",
+      "原画": "巻田佳春\n鈴平ひろ",
+      "声優": "坂本薫\n長崎みなみ\nかわしまりの\n緒田マリ\n吉川華生\n東十条\n草柳順子",
+      "シナリオ": "Miya\nうらわ",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "900",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 850,
+    "latestRegularSalePrice": 900,
+    "latestBuyPrice": 350,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:36:59.616Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:36:58.022Z"
+  },
+  "histories": [
+    {
+      "id": 159659,
+      "productId": 159645,
+      "salePrice": 850,
+      "regularSalePrice": 900,
+      "buyPrice": 350,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:36:58.022Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497146,
+      "productId": 159645,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（ゲームディスクのみ）",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:36:59.000Z"
+    },
+    {
+      "id": 497145,
+      "productId": 159645,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 850,
+      "checkedAt": "2026-12-20T04:36:59.000Z"
+    },
+    {
+      "id": 497144,
+      "productId": 159645,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 690,
+      "checkedAt": "2026-12-20T04:36:59.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "あいかぎ DVD EDITION ～ひだまりと彼女の部屋着～ [初回版]",
+    "manufacturer": "FC02F＆C",
+    "releaseDate": "2004-02-27",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145010312",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145010312",
+    "capturedAt": "2026-12-20T04:36:58.022Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 690
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 850
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（ゲームディスクのみ）",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145010312.json"
+  }
+}

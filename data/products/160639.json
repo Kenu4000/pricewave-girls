@@ -1,0 +1,142 @@
+{
+  "product": {
+    "id": 160639,
+    "title": "FESTA!!-HYPER GIRLS POP-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145013608",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145013608.jpg",
+    "manufacturer": "Lass",
+    "releaseDate": "2005-12-16",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145013608001",
+      "メーカー": "Lass",
+      "発売日": "2005/12/16",
+      "定価": "9,680円",
+      "原画": "みけおう\n萩原音泉",
+      "シナリオ": "剣技マナ\nLEGIOん\nみなみかなか",
+      "声優": "城崎彦太\n常盤もも\n草柳順子\n金田まひる\n青山ゆかり\nかわしまりの\n佐本二厘\n水鏡\n成瀬未亜\n山本直子\n大久保けんたろう\n紫陽花\n西田こむぎ\n子安武人",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 650,
+    "latestRegularSalePrice": 650,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:48:07.950Z"
+  },
+  "histories": [
+    {
+      "id": 160653,
+      "productId": 160639,
+      "salePrice": 650,
+      "regularSalePrice": 650,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:48:07.950Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497948,
+      "productId": 160639,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:48:08.000Z"
+    },
+    {
+      "id": 497947,
+      "productId": 160639,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古（7日以内に発送可）（併売品等理由で品切れの場合あり）",
+      "price": 675,
+      "checkedAt": "2026-12-20T04:48:08.000Z"
+    },
+    {
+      "id": 497946,
+      "productId": 160639,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 650,
+      "checkedAt": "2026-12-20T04:48:08.000Z"
+    },
+    {
+      "id": 497945,
+      "productId": 160639,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 580,
+      "checkedAt": "2026-12-20T04:48:08.000Z"
+    },
+    {
+      "id": 497944,
+      "productId": 160639,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古商品状態-良い",
+      "price": 411,
+      "checkedAt": "2026-12-20T04:48:08.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "FESTA!!-HYPER GIRLS POP-",
+    "manufacturer": "Lass",
+    "releaseDate": "2005-12-16",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 5158,
+    "sourceTitle": "FESTA!! -HYPER GIRLS POP-",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145013608",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145013608",
+    "capturedAt": "2026-12-20T04:48:07.950Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古商品状態-良い",
+        "price": 411
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 580
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 650
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古（7日以内に発送可）（併売品等理由で品切れの場合あり）",
+        "price": 675
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145013608.json"
+  }
+}

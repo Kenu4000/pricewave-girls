@@ -1,0 +1,91 @@
+{
+  "product": {
+    "id": 155645,
+    "title": "デンジェル[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004697",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004697.jpg",
+    "manufacturer": "ミンク",
+    "releaseDate": "1995-09-09",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4940733001027",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004697001",
+      "メーカー": "ミンク",
+      "発売日": "1995/09/09",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "1850",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4940733001027"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1570,
+    "latestRegularSalePrice": 1850,
+    "latestBuyPrice": 800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:58:31.716Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:58:25.865Z"
+  },
+  "histories": [
+    {
+      "id": 155659,
+      "productId": 155645,
+      "salePrice": 1570,
+      "regularSalePrice": 1850,
+      "buyPrice": 800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:58:25.865Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495030,
+      "productId": 155645,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 パッケージ欠品、ディスク状態難",
+      "price": 330,
+      "checkedAt": "2026-12-20T02:58:31.000Z"
+    },
+    {
+      "id": 495029,
+      "productId": 155645,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 説明書・ミンク新聞欠品",
+      "price": 390,
+      "checkedAt": "2026-12-20T02:58:31.000Z"
+    },
+    {
+      "id": 495028,
+      "productId": 155645,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 箱・ジャケット・ケース不備（中）",
+      "price": 980,
+      "checkedAt": "2026-12-20T02:58:31.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "デンジェル[3.5インチ版]",
+    "manufacturer": "ミンク",
+    "releaseDate": "1995-09-09",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": null
+}

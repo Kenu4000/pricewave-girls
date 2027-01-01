@@ -1,0 +1,75 @@
+{
+  "product": {
+    "id": 157706,
+    "title": "Sixty Nine DVD版",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004997",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004997.jpg",
+    "manufacturer": null,
+    "releaseDate": "2001-07-27",
+    "listPrice": 6380,
+    "modelNumber": null,
+    "janCode": "4527120144026",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145004997001",
+      "発売日": "2001/07/27",
+      "定価": "6,380円",
+      "原画": "望月望",
+      "シナリオ": "んじゃが倫也",
+      "声優": "小泉夕真理\n桜井唯\n北川葵\nKANAMI",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "500",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4527120144026"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 480,
+    "latestRegularSalePrice": 500,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:09:41.407Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:09:35.117Z"
+  },
+  "histories": [
+    {
+      "id": 157720,
+      "productId": 157706,
+      "salePrice": 480,
+      "regularSalePrice": 500,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:09:35.117Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496009,
+      "productId": 157706,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ディスクのみ",
+      "price": 260,
+      "checkedAt": "2026-12-20T04:09:41.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Sixty Nine DVD版",
+    "manufacturer": null,
+    "releaseDate": "2001-07-27",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": null
+}

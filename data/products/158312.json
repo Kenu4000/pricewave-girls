@@ -1,0 +1,79 @@
+{
+  "product": {
+    "id": 158312,
+    "title": "背徳",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145006472",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145006472.jpg",
+    "manufacturer": "ルーフ",
+    "releaseDate": "2002-06-07",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "145006472",
+      "メーカー": "ルーフ",
+      "発売日": "2002/06/07",
+      "定価": "9,680円",
+      "原画": "相川亜利砂",
+      "シナリオ": "卑影ムラサキ",
+      "声優": "柳井流海\n木葉楓\n飯田空\n藤澤暁",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": null,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:22:02.801Z"
+  },
+  "histories": [
+    {
+      "id": 158326,
+      "productId": 158312,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": null,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:22:02.801Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "背徳",
+    "manufacturer": "ルーフ",
+    "releaseDate": "2002-06-07",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2097,
+    "sourceTitle": "背徳",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ002030.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=will_0041/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2097.json",
+  "otherShopSnapshot": {
+    "productCode": "145006472",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145006472",
+    "capturedAt": "2026-12-20T04:22:02.801Z",
+    "items": [],
+    "path": "data/other-shops/145006472.json"
+  }
+}

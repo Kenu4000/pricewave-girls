@@ -1,0 +1,93 @@
+{
+  "product": {
+    "id": 185455,
+    "title": "JKと淫行教師ー夜回り先生編ー",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145023715",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145023715.jpg",
+    "manufacturer": "ブルゲLIGHT",
+    "releaseDate": "2010-04-23",
+    "listPrice": 3300,
+    "modelNumber": "BGLT-001",
+    "janCode": "4535536060014",
+    "category": "アダルト Windows Windows 7",
+    "details": {
+      "管理番号": "中古 ：145023715001",
+      "メーカー": "ブルゲLIGHT",
+      "発売日": "2010/04/23",
+      "定価": "3,300円",
+      "型番": "BGLT-001",
+      "声優": "佐倉もも花",
+      "原画": "鋼丸",
+      "シナリオ": "松本わん子\nJUN\n七瀬流",
+      "カテゴリ": "アダルト Windows Windows 7",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4535536060014"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1050,
+    "latestRegularSalePrice": 1050,
+    "latestBuyPrice": 300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-30T14:49:18.390Z"
+  },
+  "histories": [
+    {
+      "id": 185469,
+      "productId": 185455,
+      "salePrice": 1050,
+      "regularSalePrice": 1050,
+      "buyPrice": 300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-30T14:49:18.390Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 535605,
+      "productId": 185455,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1050,
+      "checkedAt": "2026-12-30T14:49:38.000Z"
+    },
+    {
+      "id": 535604,
+      "productId": 185455,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/通常",
+      "price": 780,
+      "checkedAt": "2026-12-30T14:49:38.000Z"
+    }
+  ],
+  "downloadEdition": null,
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145023715",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145023715",
+    "capturedAt": "2026-12-30T14:49:18.390Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/通常",
+        "price": 780
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1050
+      }
+    ],
+    "path": "data/other-shops/145023715.json"
+  }
+}

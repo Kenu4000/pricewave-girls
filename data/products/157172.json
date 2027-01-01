@@ -1,0 +1,81 @@
+{
+  "product": {
+    "id": 157172,
+    "title": "Love call [初回限定版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004013",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004013.jpg",
+    "manufacturer": "ミンク",
+    "releaseDate": "2000-10-06",
+    "listPrice": 9680,
+    "modelNumber": "MNK000C00053",
+    "janCode": "4940733003113",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "145004013",
+      "メーカー": "ミンク",
+      "発売日": "2000/10/06",
+      "定価": "9,680円",
+      "型番": "MNK000C00053",
+      "原画": "あらいぐま",
+      "シナリオ": "御剣神斗\nメリケン",
+      "声優": "波瀬あやめ\n未留来くるみ\n朝丘かすみ\n襟裳みさき\n伊集院ゆりか\n藤崎ゆみか\n出雲あおい",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4940733003113"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 1000,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:50:23.126Z"
+  },
+  "histories": [
+    {
+      "id": 157186,
+      "productId": 157172,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 1000,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:50:23.126Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "Love call [初回限定版]",
+    "manufacturer": "ミンク",
+    "releaseDate": "2000-10-06",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 826,
+    "sourceTitle": "Love Call",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ004860.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=ggs_0351/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/826.json",
+  "otherShopSnapshot": {
+    "productCode": "145004013",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004013",
+    "capturedAt": "2026-12-20T03:50:23.126Z",
+    "items": [],
+    "path": "data/other-shops/145004013.json"
+  }
+}

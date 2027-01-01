@@ -1,0 +1,124 @@
+{
+  "product": {
+    "id": 162211,
+    "title": "ままにょにょ 特典ディスク",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145010273",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145010273.jpg",
+    "manufacturer": "ALICESOFT",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145010273001",
+      "メーカー": "ALICESOFT",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "400",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 390,
+    "latestRegularSalePrice": 400,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:05:23.769Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:05:22.887Z"
+  },
+  "histories": [
+    {
+      "id": 162225,
+      "productId": 162211,
+      "salePrice": 390,
+      "regularSalePrice": 400,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:05:22.887Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498647,
+      "productId": 162211,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1040,
+      "checkedAt": "2026-12-20T05:05:23.000Z"
+    },
+    {
+      "id": 498646,
+      "productId": 162211,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:05:23.000Z"
+    },
+    {
+      "id": 498645,
+      "productId": 162211,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:05:23.000Z"
+    },
+    {
+      "id": 498644,
+      "productId": 162211,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 390,
+      "checkedAt": "2026-12-20T05:05:23.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ままにょにょ 特典ディスク",
+    "manufacturer": "ALICESOFT",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145010273",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145010273",
+    "capturedAt": "2026-12-20T05:05:22.887Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 390
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1040
+      }
+    ],
+    "path": "data/other-shops/145010273.json"
+  }
+}

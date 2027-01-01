@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 163714,
+    "title": "ダイヤモンド インタラクティブ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145029440",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145029440.jpg",
+    "manufacturer": "KUKI",
+    "releaseDate": null,
+    "listPrice": 10780,
+    "modelNumber": "WKD-017",
+    "janCode": null,
+    "category": "アダルト Windows Windows 3.1",
+    "details": {
+      "管理番号": "中古 ：145029440001",
+      "メーカー": "KUKI",
+      "定価": "10,780円",
+      "型番": "WKD-017",
+      "カテゴリ": "アダルト Windows Windows 3.1",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 580,
+    "latestRegularSalePrice": 580,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:21:52.629Z"
+  },
+  "histories": [
+    {
+      "id": 163728,
+      "productId": 163714,
+      "salePrice": 580,
+      "regularSalePrice": 580,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:21:52.629Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499127,
+      "productId": 163714,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:21:53.000Z"
+    },
+    {
+      "id": 499126,
+      "productId": 163714,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 580,
+      "checkedAt": "2026-12-20T05:21:53.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ダイヤモンド インタラクティブ",
+    "manufacturer": "KUKI",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145029440",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145029440",
+    "capturedAt": "2026-12-20T05:21:52.629Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 580
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145029440.json"
+  }
+}

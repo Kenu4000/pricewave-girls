@@ -1,0 +1,65 @@
+{
+  "product": {
+    "id": 161774,
+    "title": "マジカルジャム",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145002024",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145002024.jpg",
+    "manufacturer": null,
+    "releaseDate": null,
+    "listPrice": 8250,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "145002024",
+      "定価": "8,250円",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 800,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:00:38.195Z"
+  },
+  "histories": [
+    {
+      "id": 161788,
+      "productId": 161774,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 800,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:00:38.195Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "マジカルジャム",
+    "manufacturer": null,
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145002024",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145002024",
+    "capturedAt": "2026-12-20T05:00:38.195Z",
+    "items": [],
+    "path": "data/other-shops/145002024.json"
+  }
+}

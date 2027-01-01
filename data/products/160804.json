@@ -1,0 +1,98 @@
+{
+  "product": {
+    "id": 160804,
+    "title": "夏空少女 SPECIAL DISC",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145022899",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145022899.jpg",
+    "manufacturer": "mixed up",
+    "releaseDate": "2005-09-30",
+    "listPrice": null,
+    "modelNumber": "ALC-112",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145022899001",
+      "メーカー": "mixed up",
+      "発売日": "2005/09/30",
+      "型番": "ALC-112",
+      "原画": "桜咲ももこ\nやすゆき\n水原優",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2180,
+    "latestRegularSalePrice": 2180,
+    "latestBuyPrice": 800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:49:57.904Z"
+  },
+  "histories": [
+    {
+      "id": 160818,
+      "productId": 160804,
+      "salePrice": 2180,
+      "regularSalePrice": 2180,
+      "buyPrice": 800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:49:57.904Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498068,
+      "productId": 160804,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2300,
+      "checkedAt": "2026-12-20T04:49:58.000Z"
+    },
+    {
+      "id": 498067,
+      "productId": 160804,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2180,
+      "checkedAt": "2026-12-20T04:49:58.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "夏空少女 SPECIAL DISC",
+    "manufacturer": "mixed up",
+    "releaseDate": "2005-09-30",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145022899",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145022899",
+    "capturedAt": "2026-12-20T04:49:57.904Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2180
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2300
+      }
+    ],
+    "path": "data/other-shops/145022899.json"
+  }
+}

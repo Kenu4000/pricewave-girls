@@ -1,0 +1,113 @@
+{
+  "product": {
+    "id": 155873,
+    "title": "赤い水晶の瞳[3.5インチFD版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004492",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004492.jpg",
+    "manufacturer": "フェアリーダスト",
+    "releaseDate": "1996-03-29",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4988166881472",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004492001",
+      "メーカー": "フェアリーダスト",
+      "発売日": "1996/03/29",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "2210",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4988166881472"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2020,
+    "latestRegularSalePrice": 2210,
+    "latestBuyPrice": 1000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:15:25.960Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:15:14.475Z"
+  },
+  "histories": [
+    {
+      "id": 155887,
+      "productId": 155873,
+      "salePrice": 2020,
+      "regularSalePrice": 2210,
+      "buyPrice": 1000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:15:14.475Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495151,
+      "productId": 155873,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古品です。多少の事はご容赦下さい",
+      "price": 2800,
+      "checkedAt": "2026-12-20T03:15:25.000Z"
+    },
+    {
+      "id": 495150,
+      "productId": 155873,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2020,
+      "checkedAt": "2026-12-20T03:15:25.000Z"
+    },
+    {
+      "id": 495149,
+      "productId": 155873,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1989,
+      "checkedAt": "2026-12-20T03:15:25.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "赤い水晶の瞳[3.5インチFD版]",
+    "manufacturer": "フェアリーダスト",
+    "releaseDate": "1996-03-29",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004492",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004492",
+    "capturedAt": "2026-12-20T03:15:14.475Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1989
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2020
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古品です。多少の事はご容赦下さい",
+        "price": 2800
+      }
+    ],
+    "path": "data/other-shops/155004492.json"
+  }
+}

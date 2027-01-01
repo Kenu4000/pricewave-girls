@@ -1,0 +1,106 @@
+{
+  "product": {
+    "id": 185409,
+    "title": "廻るセカイで永遠なるチカイを!-巡り来る春-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145057036",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145057036.jpg",
+    "manufacturer": "Studio e・go!",
+    "releaseDate": "2017-04-28",
+    "listPrice": 6380,
+    "modelNumber": null,
+    "janCode": "4560366480855",
+    "category": "アダルト Windows Windows 10",
+    "details": {
+      "管理番号": "中古 ：145057036001",
+      "メーカー": "Studio e・go!",
+      "発売日": "2017/04/28",
+      "定価": "6,380円",
+      "原画": "藤倉琉音\n山本和枝",
+      "シナリオ": "太開らいん\n衆堂ジョオ",
+      "声優": "小林由依\n藤咲ウサ\n奏雨\n小鳥居夕花\n早川優雅\n水純なな歩\nヒマリ\n草村ケイ",
+      "カテゴリ": "アダルト Windows Windows 10",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4560366480855"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": 2050,
+    "latestRegularSalePrice": 2050,
+    "latestBuyPrice": 700,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-30T14:48:33.400Z"
+  },
+  "histories": [
+    {
+      "id": 185423,
+      "productId": 185409,
+      "salePrice": 2050,
+      "regularSalePrice": 2050,
+      "buyPrice": 700,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-30T14:48:33.400Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 535584,
+      "productId": 185409,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "新品未開封",
+      "price": 6000,
+      "checkedAt": "2026-12-30T14:48:52.000Z"
+    },
+    {
+      "id": 535583,
+      "productId": 185409,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2050,
+      "checkedAt": "2026-12-30T14:48:52.000Z"
+    },
+    {
+      "id": 535582,
+      "productId": 185409,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古【箱不備（小）（汚れ等イタミ有り）】",
+      "price": 700,
+      "checkedAt": "2026-12-30T14:48:52.000Z"
+    }
+  ],
+  "downloadEdition": null,
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145057036",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145057036",
+    "capturedAt": "2026-12-30T14:48:33.400Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古【箱不備（小）（汚れ等イタミ有り）】",
+        "price": 700
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2050
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "新品未開封",
+        "price": 6000
+      }
+    ],
+    "path": "data/other-shops/145057036.json"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "product": {
+    "id": 156261,
+    "title": "quadrant クアドラント",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001282",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001282.jpg",
+    "manufacturer": "inspire",
+    "releaseDate": "1998-07-10",
+    "listPrice": 9680,
+    "modelNumber": "SKP010",
+    "janCode": "4539886951015",
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "145001282",
+      "メーカー": "inspire",
+      "発売日": "1998/07/10",
+      "定価": "9,680円",
+      "型番": "SKP010",
+      "原画": "神宮寺りお",
+      "シナリオ": "穂高望",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4539886951015"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 1500,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:24:53.352Z"
+  },
+  "histories": [
+    {
+      "id": 156275,
+      "productId": 156261,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 1500,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:24:53.352Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "quadrant クアドラント",
+    "manufacturer": "inspire",
+    "releaseDate": "1998-07-10",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145001282",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001282",
+    "capturedAt": "2026-12-20T03:24:53.352Z",
+    "items": [],
+    "path": "data/other-shops/145001282.json"
+  }
+}

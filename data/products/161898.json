@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 161898,
+    "title": "Y.B.Magazine VOL.4",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145003531",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145003531.jpg",
+    "manufacturer": null,
+    "releaseDate": null,
+    "listPrice": 4290,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 3.1",
+    "details": {
+      "管理番号": "中古 ：145003531001",
+      "定価": "4,290円",
+      "カテゴリ": "アダルト Windows Windows 3.1",
+      "__pricewaveRegularSalePrice": "260",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 250,
+    "latestRegularSalePrice": 260,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:01:59.031Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:01:58.155Z"
+  },
+  "histories": [
+    {
+      "id": 161912,
+      "productId": 161898,
+      "salePrice": 250,
+      "regularSalePrice": 260,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:01:58.155Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498575,
+      "productId": 161898,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古帯あり",
+      "price": 1580,
+      "checkedAt": "2026-12-20T05:01:59.000Z"
+    },
+    {
+      "id": 498574,
+      "productId": 161898,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 250,
+      "checkedAt": "2026-12-20T05:01:59.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Y.B.Magazine VOL.4",
+    "manufacturer": null,
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145003531",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145003531",
+    "capturedAt": "2026-12-20T05:01:58.155Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 250
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古帯あり",
+        "price": 1580
+      }
+    ],
+    "path": "data/other-shops/145003531.json"
+  }
+}

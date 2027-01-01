@@ -1,0 +1,98 @@
+{
+  "product": {
+    "id": 162034,
+    "title": "Wind -abreath of heart- お試しセットBOOK",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145006432",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145006432.jpg",
+    "manufacturer": "minori",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145006432001",
+      "メーカー": "minori",
+      "原画": "庄名泉石\n結城辰也",
+      "声優": "桜井美鈴\n春野日和\n阿谷ほのか\nありす",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "300",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 290,
+    "latestRegularSalePrice": 300,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:03:25.780Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:03:25.050Z"
+  },
+  "histories": [
+    {
+      "id": 162048,
+      "productId": 162034,
+      "salePrice": 290,
+      "regularSalePrice": 300,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:03:25.050Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498599,
+      "productId": 162034,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:03:25.000Z"
+    },
+    {
+      "id": 498598,
+      "productId": 162034,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 290,
+      "checkedAt": "2026-12-20T05:03:25.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Wind -abreath of heart- お試しセットBOOK",
+    "manufacturer": "minori",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145006432",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145006432",
+    "capturedAt": "2026-12-20T05:03:25.050Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 290
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145006432.json"
+  }
+}

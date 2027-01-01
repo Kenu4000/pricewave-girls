@@ -1,0 +1,140 @@
+{
+  "product": {
+    "id": 158642,
+    "title": "誕生日 ～通い妻(自称)日記～ [初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145008074",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145008074.jpg",
+    "manufacturer": "JANIS（ジャニス）",
+    "releaseDate": "2002-11-29",
+    "listPrice": 9680,
+    "modelNumber": "JJN-023",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145008074001",
+      "メーカー": "JANIS（ジャニス）",
+      "発売日": "2002/11/29",
+      "定価": "9,680円",
+      "型番": "JJN-023",
+      "原画": "岩崎考司",
+      "シナリオ": "嘘屋佐々木酒人",
+      "声優": "早乙女かな\n海原エレナ\n木葉楓\n白井綾乃\n浅見ちほ",
+      "主題歌": "KOTOKO",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "1480",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1400,
+    "latestRegularSalePrice": 1480,
+    "latestBuyPrice": 800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:25:49.767Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:25:49.039Z"
+  },
+  "histories": [
+    {
+      "id": 158656,
+      "productId": 158642,
+      "salePrice": 1400,
+      "regularSalePrice": 1480,
+      "buyPrice": 800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:25:49.039Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496543,
+      "productId": 158642,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1400,
+      "checkedAt": "2026-12-20T04:25:49.000Z"
+    },
+    {
+      "id": 496542,
+      "productId": 158642,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1300,
+      "checkedAt": "2026-12-20T04:25:49.000Z"
+    },
+    {
+      "id": 496541,
+      "productId": 158642,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 1100,
+      "checkedAt": "2026-12-20T04:25:49.000Z"
+    },
+    {
+      "id": 496540,
+      "productId": 158642,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古通常",
+      "price": 750,
+      "checkedAt": "2026-12-20T04:25:49.000Z"
+    },
+    {
+      "id": 496539,
+      "productId": 158642,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ランクB",
+      "price": 1100,
+      "checkedAt": "2026-12-20T04:25:49.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "誕生日 ～通い妻(自称)日記～ [初回版]",
+    "manufacturer": "JANIS（ジャニス）",
+    "releaseDate": "2002-11-29",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2390,
+    "sourceTitle": "誕生日 ～通い妻(自称)日記～",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145008074",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145008074",
+    "capturedAt": "2026-12-20T04:25:49.039Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古通常",
+        "price": 750
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB",
+        "price": 1100
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1300
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1400
+      }
+    ],
+    "path": "data/other-shops/145008074.json"
+  }
+}

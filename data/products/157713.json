@@ -1,0 +1,113 @@
+{
+  "product": {
+    "id": 157713,
+    "title": "雀帝5 ～新世紀頂上決戦～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145005008",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145005008.jpg",
+    "manufacturer": null,
+    "releaseDate": "2001-05-30",
+    "listPrice": 12320,
+    "modelNumber": "SPR-1436",
+    "janCode": "4997871001587",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145005008001",
+      "発売日": "2001/05/30",
+      "定価": "12,320円",
+      "型番": "SPR-1436",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "3450",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4997871001587"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3280,
+    "latestRegularSalePrice": 3450,
+    "latestBuyPrice": 2000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:09:48.510Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:09:35.701Z"
+  },
+  "histories": [
+    {
+      "id": 157727,
+      "productId": 157713,
+      "salePrice": 3280,
+      "regularSalePrice": 3450,
+      "buyPrice": 2000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:09:35.701Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496018,
+      "productId": 157713,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3280,
+      "checkedAt": "2026-12-20T04:09:48.000Z"
+    },
+    {
+      "id": 496017,
+      "productId": 157713,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3111,
+      "checkedAt": "2026-12-20T04:09:48.000Z"
+    },
+    {
+      "id": 496016,
+      "productId": 157713,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古【10日以内に発送可】（併売品等理由で品切れの場合あり）",
+      "price": 2030,
+      "checkedAt": "2026-12-20T04:09:48.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "雀帝5 ～新世紀頂上決戦～",
+    "manufacturer": null,
+    "releaseDate": "2001-05-30",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145005008",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145005008",
+    "capturedAt": "2026-12-20T04:09:35.701Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古【10日以内に発送可】（併売品等理由で品切れの場合あり）",
+        "price": 2030
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3111
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3280
+      }
+    ],
+    "path": "data/other-shops/145005008.json"
+  }
+}

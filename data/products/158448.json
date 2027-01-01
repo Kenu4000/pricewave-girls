@@ -1,0 +1,115 @@
+{
+  "product": {
+    "id": 158448,
+    "title": "ドリル少女スパイラルなみ ～りーずなぶる版",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145006949",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145006949.jpg",
+    "manufacturer": "evolution",
+    "releaseDate": "2002-08-26",
+    "listPrice": 4180,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145006949001",
+      "メーカー": "evolution",
+      "発売日": "2002/08/26",
+      "定価": "4,180円",
+      "原画": "村上水軍",
+      "シナリオ": "林保成",
+      "声優": "神無月ほのか\n深井晴花\n芹園みや\nAYA\n南雲涼\n雪乃五月",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "2550",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2300,
+    "latestRegularSalePrice": 2550,
+    "latestBuyPrice": 1300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:23:39.147Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:23:38.156Z"
+  },
+  "histories": [
+    {
+      "id": 158462,
+      "productId": 158448,
+      "salePrice": 2300,
+      "regularSalePrice": 2550,
+      "buyPrice": 1300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:23:38.156Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496423,
+      "productId": 158448,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2300,
+      "checkedAt": "2026-12-20T04:23:39.000Z"
+    },
+    {
+      "id": 496422,
+      "productId": 158448,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1500,
+      "checkedAt": "2026-12-20T04:23:39.000Z"
+    },
+    {
+      "id": 496421,
+      "productId": 158448,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1370,
+      "checkedAt": "2026-12-20T04:23:39.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ドリル少女スパイラルなみ ～りーずなぶる版",
+    "manufacturer": "evolution",
+    "releaseDate": "2002-08-26",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145006949",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145006949",
+    "capturedAt": "2026-12-20T04:23:38.156Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1370
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2300
+      }
+    ],
+    "path": "data/other-shops/145006949.json"
+  }
+}

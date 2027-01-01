@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 162694,
+    "title": "How to ふーどる ヘルス編 [予約特典DISC]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145020205",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145020205.jpg",
+    "manufacturer": "CROWDクラウド",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "CS-403",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145020205001",
+      "メーカー": "CROWDクラウド",
+      "型番": "CS-403",
+      "原画": "安藤智也",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 260,
+    "latestRegularSalePrice": 260,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:10:43.002Z"
+  },
+  "histories": [
+    {
+      "id": 162708,
+      "productId": 162694,
+      "salePrice": 260,
+      "regularSalePrice": 260,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:10:43.002Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498879,
+      "productId": 162694,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:10:43.000Z"
+    },
+    {
+      "id": 498878,
+      "productId": 162694,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 260,
+      "checkedAt": "2026-12-20T05:10:43.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "How to ふーどる ヘルス編 [予約特典DISC]",
+    "manufacturer": "CROWDクラウド",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145020205",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145020205",
+    "capturedAt": "2026-12-20T05:10:43.002Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 260
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145020205.json"
+  }
+}

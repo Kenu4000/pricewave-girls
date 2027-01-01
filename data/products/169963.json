@@ -1,0 +1,69 @@
+{
+  "product": {
+    "id": 169963,
+    "title": "デュアルソウル",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004429",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004429.jpg",
+    "manufacturer": "アイル",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "155004429",
+      "メーカー": "アイル",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 1800,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T12:08:48.649Z"
+  },
+  "histories": [
+    {
+      "id": 169977,
+      "productId": 169963,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 1800,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T12:08:48.649Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "デュアルソウル",
+    "manufacturer": "アイル",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 456,
+    "sourceTitle": "デュアルソウル",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ003858.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=ail_0010/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/456.json",
+  "otherShopSnapshot": null
+}

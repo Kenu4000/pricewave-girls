@@ -1,0 +1,116 @@
+{
+  "product": {
+    "id": 160577,
+    "title": "刃鳴散らす -はなちらす-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145013355",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145013355.jpg",
+    "manufacturer": "ニトロプラス",
+    "releaseDate": "2005-09-30",
+    "listPrice": 5500,
+    "modelNumber": "SKR-1054",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145013355001",
+      "メーカー": "ニトロプラス",
+      "発売日": "2005/09/30",
+      "定価": "5,500円",
+      "型番": "SKR-1054",
+      "原画": "大崎シンヤ",
+      "声優": "北都南\n鈴美巴\n須本綾奈\n木村あやか\n守田羽糸\n杉崎和哉\nオイリーはな\n歌織\n真南成道\n飲鳥筆",
+      "シナリオ": "奈良原一鉄",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "18800",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 17800,
+    "latestRegularSalePrice": 18800,
+    "latestBuyPrice": 9000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:47:28.154Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:47:27.555Z"
+  },
+  "histories": [
+    {
+      "id": 160591,
+      "productId": 160577,
+      "salePrice": 17800,
+      "regularSalePrice": 18800,
+      "buyPrice": 9000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:47:27.555Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497887,
+      "productId": 160577,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 18511,
+      "checkedAt": "2026-12-20T04:47:28.000Z"
+    },
+    {
+      "id": 497886,
+      "productId": 160577,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 17800,
+      "checkedAt": "2026-12-20T04:47:28.000Z"
+    },
+    {
+      "id": 497885,
+      "productId": 160577,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 13500,
+      "checkedAt": "2026-12-20T04:47:28.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "刃鳴散らす -はなちらす-",
+    "manufacturer": "ニトロプラス",
+    "releaseDate": "2005-09-30",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 6193,
+    "sourceTitle": "刃鳴散らす",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145013355",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145013355",
+    "capturedAt": "2026-12-20T04:47:27.555Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 13500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 17800
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 18511
+      }
+    ],
+    "path": "data/other-shops/145013355.json"
+  }
+}

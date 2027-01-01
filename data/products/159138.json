@@ -1,0 +1,139 @@
+{
+  "product": {
+    "id": 159138,
+    "title": "CROSS†CHANNEL ～クロスチャンネル～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009278",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009278.jpg",
+    "manufacturer": "FlyingShine",
+    "releaseDate": "2003-09-26",
+    "listPrice": 9680,
+    "modelNumber": "WILL-087",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009278001",
+      "メーカー": "FlyingShine",
+      "発売日": "2003/09/26",
+      "定価": "9,680円",
+      "型番": "WILL-087",
+      "原画": "松竜",
+      "シナリオ": "田中ロミオ(山田一)",
+      "声優": "鵜乃瀬朱香\n榎津まお\n中瀬ひな\n楠鈴音\n児玉さとみ\n理多\n十文字隼人\n間寺司\n鳩野比奈\n牛久京也",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "6480",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 5800,
+    "latestRegularSalePrice": 6480,
+    "latestBuyPrice": 3800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:31:20.084Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:31:19.346Z"
+  },
+  "histories": [
+    {
+      "id": 159152,
+      "productId": 159138,
+      "salePrice": 5800,
+      "regularSalePrice": 6480,
+      "buyPrice": 3800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:31:19.346Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496822,
+      "productId": 159138,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6411,
+      "checkedAt": "2026-12-20T04:31:20.000Z"
+    },
+    {
+      "id": 496821,
+      "productId": 159138,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5800,
+      "checkedAt": "2026-12-20T04:31:20.000Z"
+    },
+    {
+      "id": 496820,
+      "productId": 159138,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外箱難有・ディスクキズ有",
+      "price": 5680,
+      "checkedAt": "2026-12-20T04:31:20.000Z"
+    },
+    {
+      "id": 496819,
+      "productId": 159138,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱状態難/ディスク傷あり",
+      "price": 4000,
+      "checkedAt": "2026-12-20T04:31:20.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "CROSS†CHANNEL ～クロスチャンネル～",
+    "manufacturer": "FlyingShine",
+    "releaseDate": "2003-09-26",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3007,
+    "sourceTitle": "CROSS†CHANNEL",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ012658.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=will_0247/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/3007.json",
+  "otherShopSnapshot": {
+    "productCode": "145009278",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009278",
+    "capturedAt": "2026-12-20T04:31:19.346Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱状態難/ディスク傷あり",
+        "price": 4000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外箱難有・ディスクキズ有",
+        "price": 5680
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5800
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6411
+      }
+    ],
+    "path": "data/other-shops/145009278.json"
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "product": {
+    "id": 157684,
+    "title": "股人タクシー2",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004911",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004911.jpg",
+    "manufacturer": "ザウス",
+    "releaseDate": "2001-08-03",
+    "listPrice": 9680,
+    "modelNumber": "XUSE-003",
+    "janCode": "4541816000182",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145004911001",
+      "メーカー": "ザウス",
+      "発売日": "2001/08/03",
+      "定価": "9,680円",
+      "型番": "XUSE-003",
+      "原画": "まさはる",
+      "シナリオ": "五十鈴",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4541816000182"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 5980,
+    "latestRegularSalePrice": 5980,
+    "latestBuyPrice": 3200,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:08:53.889Z"
+  },
+  "histories": [
+    {
+      "id": 157698,
+      "productId": 157684,
+      "salePrice": 5980,
+      "regularSalePrice": 5980,
+      "buyPrice": 3200,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:08:53.889Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496008,
+      "productId": 157684,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5980,
+      "checkedAt": "2026-12-20T04:09:07.000Z"
+    },
+    {
+      "id": 496007,
+      "productId": 157684,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 4190,
+      "checkedAt": "2026-12-20T04:09:07.000Z"
+    },
+    {
+      "id": 496006,
+      "productId": 157684,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外箱難有・マニュアル難有",
+      "price": 3480,
+      "checkedAt": "2026-12-20T04:09:07.000Z"
+    },
+    {
+      "id": 496005,
+      "productId": 157684,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古説明書欠け",
+      "price": 3400,
+      "checkedAt": "2026-12-20T04:09:07.000Z"
+    },
+    {
+      "id": 496004,
+      "productId": 157684,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・説明書欠け",
+      "price": 2700,
+      "checkedAt": "2026-12-20T04:09:07.000Z"
+    },
+    {
+      "id": 496003,
+      "productId": 157684,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ランクB",
+      "price": 4190,
+      "checkedAt": "2026-12-20T04:09:07.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "股人タクシー2",
+    "manufacturer": "ザウス",
+    "releaseDate": "2001-08-03",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1563,
+    "sourceTitle": "股人タクシー2",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001119.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=xuse_0003/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/1563.json",
+  "otherShopSnapshot": {
+    "productCode": "145004911",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004911",
+    "capturedAt": "2026-12-20T04:08:53.889Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・説明書欠け",
+        "price": 2700
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古説明書欠け",
+        "price": 3400
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外箱難有・マニュアル難有",
+        "price": 3480
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB",
+        "price": 4190
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5980
+      }
+    ],
+    "path": "data/other-shops/145004911.json"
+  }
+}

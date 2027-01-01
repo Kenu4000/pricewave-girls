@@ -1,0 +1,85 @@
+{
+  "product": {
+    "id": 160501,
+    "title": "Angel’s Feather 琥珀の瞳",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145013199",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145013199.jpg",
+    "manufacturer": "BlueImpact",
+    "releaseDate": "2005-07-29",
+    "listPrice": 11880,
+    "modelNumber": "RYUSYS-0054",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145013199001",
+      "メーカー": "BlueImpact",
+      "発売日": "2005/07/29",
+      "定価": "11,880円",
+      "型番": "RYUSYS-0054",
+      "声優": "岸尾だいすけ\n山口勝平\n緑川光\n石川英郎\n鈴木千尋\n増谷康紀\n宮田幸季\n杉田智和\n一条和矢\n梅小路ピンポン",
+      "原画": "KAIKI\n山本和枝\n玖月いちい",
+      "シナリオ": "津島澪",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "22500",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 21500,
+    "latestRegularSalePrice": 22500,
+    "latestBuyPrice": 14000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:46:35.515Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:46:34.196Z"
+  },
+  "histories": [
+    {
+      "id": 160515,
+      "productId": 160501,
+      "salePrice": 21500,
+      "regularSalePrice": 22500,
+      "buyPrice": 14000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:46:34.196Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497797,
+      "productId": 160501,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ランクB",
+      "price": 15800,
+      "checkedAt": "2026-12-20T04:46:35.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Angel’s Feather 琥珀の瞳",
+    "manufacturer": "BlueImpact",
+    "releaseDate": "2005-07-29",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 4852,
+    "sourceTitle": "Angel’s Feather 琥珀の瞳",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ01006242.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=debo_0148/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/4852.json",
+  "otherShopSnapshot": null
+}

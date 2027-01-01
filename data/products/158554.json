@@ -1,0 +1,124 @@
+{
+  "product": {
+    "id": 158554,
+    "title": "もみじ Happy Story[限定版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145007277",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145007277.jpg",
+    "manufacturer": "ルネ",
+    "releaseDate": "2002-10-18",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145007277001",
+      "メーカー": "ルネ",
+      "発売日": "2002/10/18",
+      "定価": "9,680円",
+      "原画": "川合正起",
+      "シナリオ": "河東アングル\n関町台風",
+      "声優": "岬友美\n野神奈々\n海原エレナ\n河合春華\n松田美奈",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "2480",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2350,
+    "latestRegularSalePrice": 2480,
+    "latestBuyPrice": 1400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:24:50.246Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:24:49.446Z"
+  },
+  "histories": [
+    {
+      "id": 158568,
+      "productId": 158554,
+      "salePrice": 2350,
+      "regularSalePrice": 2480,
+      "buyPrice": 1400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:24:49.446Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496498,
+      "productId": 158554,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム・ディスクのみ",
+      "price": 2500,
+      "checkedAt": "2026-12-20T04:24:50.000Z"
+    },
+    {
+      "id": 496497,
+      "productId": 158554,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2350,
+      "checkedAt": "2026-12-20T04:24:50.000Z"
+    },
+    {
+      "id": 496496,
+      "productId": 158554,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古おまけDISC・説明書欠品",
+      "price": 1100,
+      "checkedAt": "2026-12-20T04:24:50.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "もみじ Happy Story[限定版]",
+    "manufacturer": "ルネ",
+    "releaseDate": "2002-10-18",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2330,
+    "sourceTitle": "もみじ HappyStory",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ003409.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=mgold_0010/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2330.json",
+  "otherShopSnapshot": {
+    "productCode": "145007277",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145007277",
+    "capturedAt": "2026-12-20T04:24:49.446Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古おまけDISC・説明書欠品",
+        "price": 1100
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2350
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム・ディスクのみ",
+        "price": 2500
+      }
+    ],
+    "path": "data/other-shops/145007277.json"
+  }
+}

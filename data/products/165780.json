@@ -1,0 +1,110 @@
+{
+  "product": {
+    "id": 165780,
+    "title": "モラトリアム",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004737",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004737.jpg",
+    "manufacturer": null,
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004737001",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "2430",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2060,
+    "latestRegularSalePrice": 2430,
+    "latestBuyPrice": 1100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:44:25.763Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:44:24.842Z"
+  },
+  "histories": [
+    {
+      "id": 165794,
+      "productId": 165780,
+      "salePrice": 2060,
+      "regularSalePrice": 2430,
+      "buyPrice": 1100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:44:24.842Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499795,
+      "productId": 165780,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2060,
+      "checkedAt": "2026-12-20T05:44:25.000Z"
+    },
+    {
+      "id": 499794,
+      "productId": 165780,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古本体不備（中）",
+      "price": 1700,
+      "checkedAt": "2026-12-20T05:44:25.000Z"
+    },
+    {
+      "id": 499793,
+      "productId": 165780,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1260,
+      "checkedAt": "2026-12-20T05:44:25.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "モラトリアム",
+    "manufacturer": null,
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004737",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004737",
+    "capturedAt": "2026-12-20T05:44:24.842Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1260
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古本体不備（中）",
+        "price": 1700
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2060
+      }
+    ],
+    "path": "data/other-shops/155004737.json"
+  }
+}

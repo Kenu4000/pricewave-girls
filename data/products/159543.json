@@ -1,0 +1,100 @@
+{
+  "product": {
+    "id": 159543,
+    "title": "Fの封印 デモンストレーションディスク",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145040510",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145040510.jpg",
+    "manufacturer": "ガールズソフトウェア",
+    "releaseDate": "2003-01-24",
+    "listPrice": null,
+    "modelNumber": "GIRLS-8002",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145040510001",
+      "メーカー": "ガールズソフトウェア",
+      "発売日": "2003/01/24",
+      "型番": "GIRLS-8002",
+      "原画": "大橋薫",
+      "シナリオ": "柊平ハルモ",
+      "声優": "しおみれい\n飯田空\n蝶野ポプラ\n桜川美亜",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 260,
+    "latestRegularSalePrice": 260,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:35:48.651Z"
+  },
+  "histories": [
+    {
+      "id": 159557,
+      "productId": 159543,
+      "salePrice": 260,
+      "regularSalePrice": 260,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:35:48.651Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497075,
+      "productId": 159543,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 260,
+      "checkedAt": "2026-12-20T04:35:49.000Z"
+    },
+    {
+      "id": 497074,
+      "productId": 159543,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古 使用感あり",
+      "price": 250,
+      "checkedAt": "2026-12-20T04:35:49.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Fの封印 デモンストレーションディスク",
+    "manufacturer": "ガールズソフトウェア",
+    "releaseDate": "2003-01-24",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145040510",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145040510",
+    "capturedAt": "2026-12-20T04:35:48.651Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古 使用感あり",
+        "price": 250
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 260
+      }
+    ],
+    "path": "data/other-shops/145040510.json"
+  }
+}

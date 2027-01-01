@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ja">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>パッケージ当てクイズ | S屋価格トラッキング</title>
+<style>
+:root{font-family:system-ui,"Yu Gothic UI",Meiryo,sans-serif;color:#1f2933;background:#f7f5f2}*{box-sizing:border-box}body{margin:0}main{max-width:660px;margin:auto;padding:18px 14px 45px}h1{font-size:clamp(22px,5vw,30px);margin:18px 0}a{color:#315c85}button,input,select{font:inherit;border:1px solid #cfc9c0;border-radius:9px;background:white;padding:10px 12px;min-height:44px}button{cursor:pointer;font-weight:700}button:disabled{opacity:.5;cursor:default}.primary{background:#315c85;color:white;border-color:#315c85}input{width:100%;min-width:0;font-size:16px}.panel{background:white;border:1px solid #ddd7cf;border-radius:14px;padding:16px;margin:12px 0}.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.row input{flex:1 1 200px}.status{display:flex;justify-content:space-between;gap:8px;font-weight:700}.stage{min-height:160px;background:#eeeae5;border-radius:10px;display:grid;place-items:center;padding:12px;margin:12px 0;overflow:hidden}canvas,.stage img{display:block;width:auto;height:auto;max-width:100%;max-height:360px;object-fit:contain}canvas{image-rendering:pixelated}.muted{color:#626b75;font-size:14px}.result{overflow-wrap:anywhere}.ok{color:#236b42}.ng{color:#a83232}label{font-weight:700}select{width:100%;margin:8px 0}p{line-height:1.6}[hidden]{display:none!important}#feedback{margin:12px 0}#next{width:100%}
+</style></head>
+<body data-source="./data/products.json" data-detail="./index.html#/products/">
+<main><a href="./index.html#/changes">← 価格トラッキング</a><h1>パッケージ当てクイズ</h1>
+<section id="settings" class="panel">
+<label for="difficulty">難易度</label><select id="difficulty"><option value="easy">やさしい（1〜3日周期）</option><option value="normal">普通（1〜3日・7日周期）</option><option value="hard">難しい（1〜3日・7日・14日周期）</option></select>
+<p id="pool" class="muted">商品データを読み込んでいます…</p><p class="muted">最大10問・横64pxのモザイク固定・記述式。ヒントは各問1つ。</p><button id="start" class="primary" disabled>開始</button> <button id="retry" hidden>再読み込み</button>
+</section>
+<section id="game" class="panel" hidden>
+<div class="status"><span id="progress"></span><span id="score"></span></div>
+<div class="stage"><canvas id="mosaic" aria-label="モザイク加工されたパッケージ画像" hidden></canvas><img id="original" alt="正解のパッケージ画像" hidden><span id="imageStatus" class="muted" role="status"></span></div>
+<form id="answerForm" class="row"><input id="answer" aria-label="作品名" placeholder="作品名を入力" autocomplete="off" autocapitalize="off" spellcheck="false" required><button id="submit" class="primary">解答</button></form>
+<div class="row" style="margin-top:10px"><button id="hint">ヒントを表示</button><button id="skip">降参</button></div><p id="hintText" hidden></p>
+<div id="feedback" class="result" aria-live="polite"></div><a id="detail" hidden>商品ページを見る</a><button id="next" class="primary" style="margin-top:12px" hidden>次の問題</button><button id="quit" style="margin-top:12px">難易度選択に戻る</button>
+</section><section id="summary" class="panel" hidden><h2>結果</h2><p id="finalScore"></p><p id="bestScore" class="muted"></p><button id="again" class="primary">もう一度遊ぶ</button></section></main>
+<script>
+'use strict';
+const PERIODS={easy:[1,2,3],normal:[1,2,3,7],hard:[1,2,3,7,14]};
+const QUESTION_COUNT=10,MOSAIC_WIDTH=64;
+function baseTitle(value){
+  let s=String(value??'').normalize('NFKC').trim();
+  s=s.replace(/^(?:Windows|Macintosh|Mac(?:\s*OS)?|PC[- ]?98|X68000|FM[- ]?TOWNS|MS[- ]?DOS|DOS|PCゲーム).{0,90}?ソフト[\s　]+/iu,'');
+  // Numbered reissue labels are catalog metadata, not the game's title.
+  s=s.replace(/^(?:[\[(【]\s*)?(?:liar[\s\-‐‑–—]?soft\s+selection|ライアー(?:ソフト)?[\s・\-]*セレクション)\s*(?:no\.?\s*|vol\.?\s*|#\s*)?\d+\s*(?:[\])】]\s*|[:：]\s*|[\s　]+)(?=\S)/iu,'');
+  s=s.replace(/[\s　]*[\[(【「（]?(?:状態[：:]?\s*ランク[ABCS]|ランク[ABCS])[\])】」）]?$/iu,'');
+  const edition=/[\s　]*[\[(【「（]?(?:初回限定版|初回生産限定版|初回特典版|初回版|通常版|限定版|特装版|豪華版|廉価版|普及版|再販版|パッケージ版|DVD-ROM版|CD-ROM版|DVD版|CD版)[\])】」）]?$/iu;
+  // Strip only explicit edition markers, not arbitrary subtitles or sequel numbers.
+  const englishEdition=/(?:[\s　]+|[\[(【「（]\s*)(?:(?:OVERDRIVE|STANDARD|LIMITED|FIRST(?:\s+PRESS)?|COLLECTOR['’]?S|SPECIAL|DELUXE|PREMIUM|COMPLETE|REMASTERED|ANNIVERSARY|BUDGET|DVD|CD|PACKAGE)\s+EDITION|(?:DVD|CD)(?:-ROM)?\s+VERSION)[\s　]*[\])】」）]?$/iu;
+  let before;do{before=s;s=s.replace(edition,'').replace(englishEdition,'').trim();}while(before!==s);return s;
+}
+function normalize(v){return String(v??'').normalize('NFKC').toLowerCase().replace(/[\u30a1-\u30f6]/gu,c=>String.fromCharCode(c.charCodeAt(0)-0x60)).replace(/[\p{P}\p{S}\s]/gu,'');}
+function key(v){return normalize(baseTitle(v));}
+// A delimited subtitle may be omitted, but never accept arbitrary prefixes.
+function mainTitleKey(value){
+  const title=baseTitle(value);
+  const match=/^(.+?)\s*([-‐‑‒–—―−~〜～:：])\s*(.+?)\s*([-‐‑‒–—―−~〜～])?$/u.exec(title);
+  if(!match)return '';
+  const [,main,separator,subtitle,closing]=match;
+  const dash=/^[-‐‑‒–—―−]$/u, wave=/^[~〜～]$/u;
+  // Dashes and waves must wrap the subtitle or be spaced separators.
+  if(dash.test(separator)||wave.test(separator)){
+    const paired=closing&&(dash.test(separator)?dash.test(closing):wave.test(closing));
+    const spaced=/\s[-‐‑‒–—―−~〜～]\s/u.test(title);
+    if(!paired&&!spaced)return '';
+  }
+  // Numeric/Roman sequel markers cannot be discarded.
+  if(/^(?:[0-9]+|[IVXLCDM]+(?=$|[\s:：\-~〜～]))/iu.test(subtitle))return '';
+  if(/^(?:[一二三四五六七八九十]+(?:章|部|作)|第\s*[0-9一二三四五六七八九十]+|(?:episode|chapter|part|vol(?:ume)?)\s*\.?\s*[0-9IVX])/iu.test(subtitle))return '';
+  const result=normalize(main);
+  return result.length>=2?result:'';
+}
+function isCorrect(input,p){
+  const answer=key(input);
+  return !!answer&&(answer===key(p.title)||normalize(input)===normalize(p.title)||answer===mainTitleKey(p.title));
+}
+function eligible(products,mode){return products.filter(p=>p&&Number.isSafeInteger(p.id)&&PERIODS[mode]?.includes(p.crawlIntervalDays)&&typeof p.imageUrl==='string'&&/^https?:\/\/[^/\s]+/i.test(p.imageUrl)&&key(p.title));}
+function uniquePool(products,mode,random=Math.random){
+  const a=eligible(products,mode);for(let i=a.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}
+  const titles=new Set(),images=new Set();return a.filter(p=>{const k=key(p.title);if(titles.has(k)||images.has(p.imageUrl))return false;titles.add(k);images.add(p.imageUrl);return true;});
+}
+function hintFor(p){const b=String(p.manufacturer??'').trim();if(b&&!['不明','-','未登録'].includes(b))return 'ブランド：'+b;const y=String(p.releaseDate??'').match(/\d{4}/)?.[0];return y?'発売年：'+y+'年':'ヒント情報なし';}
+function mosaicSize(w,h){return {width:MOSAIC_WIDTH,height:Math.max(1,Math.round(h/w*MOSAIC_WIDTH))};}
+if(typeof document!=='undefined'){
+const $=id=>document.getElementById(id);
+let products=[],deck=[],current=null,loadedImage=null,answered=0,correct=0,score=0,hinted=false,done=false,token=0,playing=false,mode='easy',target=10;
+function updatePool(){const n=uniquePool(products,$('difficulty').value,()=>.5).length;$('pool').textContent='出題候補：'+n.toLocaleString('ja-JP')+'件';$('start').disabled=!n;}
+async function loadData(){
+  $('retry').hidden=true;$('start').disabled=true;$('pool').textContent='商品データを読み込んでいます…';
+  try{const source=document.body.dataset.source;let r=await fetch(source,{cache:'no-store'});if(r.status===404&&source==='./data/products.json')r=await fetch('./data/index.json',{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);const d=await r.json();if(!Array.isArray(d.products)||d.splitData===true)throw Error('商品データが未生成');products=d.products;updatePool();}
+  catch(e){$('pool').textContent='商品データの読込に失敗しました。'+e.message;$('retry').hidden=false;}
+}
+function controls(enabled){for(const id of ['answer','submit','hint','skip'])$(id).disabled=!enabled;}
+function status(){$('progress').textContent='第'+Math.min(answered+1,target)+'問 / '+target+'問';$('score').textContent=score+' pt';}
+function loadImage(url){return new Promise((resolve,reject)=>{const img=new Image();const timer=setTimeout(()=>finish(false),12000);function finish(ok){clearTimeout(timer);img.onload=null;img.onerror=null;ok?resolve(img):reject(Error('画像取得失敗'));}img.onload=()=>finish(img.naturalWidth>0&&img.naturalHeight>0);img.onerror=()=>finish(false);/* CORS許可不要の描画のみ。画素の読出し・書出しなし。 */img.src=url;});}
+async function nextQuestion(){
+  const run=++token;current=null;loadedImage=null;done=false;hinted=false;$('answer').value='';$('feedback').textContent='';$('feedback').className='result';
+  for(const id of ['next','detail','hintText','original','mosaic'])$(id).hidden=true;
+  $('original').removeAttribute('src');$('imageStatus').hidden=false;$('imageStatus').textContent='画像を読み込んでいます…';controls(false);status();
+  while(deck.length&&answered<target){
+    const p=deck.pop();
+    try{const img=await loadImage(p.imageUrl);if(run!==token||!playing)return;
+      const size=mosaicSize(img.naturalWidth,img.naturalHeight);if(size.height>4096)continue;
+      const c=$('mosaic');c.width=size.width;c.height=size.height;const ctx=c.getContext('2d');if(!ctx)throw Error('Canvas unavailable');ctx.imageSmoothingEnabled=true;ctx.drawImage(img,0,0,size.width,size.height);
+      c.style.width=Math.min(360,360*size.width/size.height)+'px';c.style.height='auto';
+      current=p;loadedImage=img;c.hidden=false;$('imageStatus').hidden=true;controls(true);return;
+    }catch(e){if(run!==token||!playing)return;}
+  }
+  if(run===token&&playing)finishGame();
+}
+function reveal(guess,skip=false){
+  if(!playing||!current||done)return;done=true;const ok=!skip&&isCorrect(guess,current);answered++;if(ok){correct++;score+=hinted?50:100;}
+  controls(false);$('mosaic').hidden=true;$('original').src=loadedImage.src;$('original').hidden=false;
+  $('feedback').className='result '+(ok?'ok':'ng');$('feedback').textContent=(ok?'正解！':skip?'降参':'不正解')+'　正解：'+current.title+(ok?'（+'+(hinted?50:100)+' pt）':'');
+  $('detail').href=document.body.dataset.detail+encodeURIComponent(current.id);$('detail').hidden=false;
+  $('score').textContent=score+' pt';$('next').textContent=answered>=target||!deck.length?'結果を見る':'次の問題';$('next').hidden=false;
+}
+function finishGame(){playing=false;token++;$('game').hidden=true;$('summary').hidden=false;$('finalScore').textContent=answered?'正解 '+correct+' / '+answered+'問　'+score+' pt'+(answered<target?'（画像取得不可のため終了）':''):'表示可能な画像がありませんでした。';$('bestScore').textContent='';if(answered===QUESTION_COUNT){try{const k='pricewave:package-quiz:best:'+mode;const best=Math.max(score,Number(localStorage.getItem(k))||0);localStorage.setItem(k,String(best));$('bestScore').textContent='この難易度の最高得点：'+best+' pt';}catch{}}}
+function reset(){playing=false;token++;$('game').hidden=true;$('summary').hidden=true;$('settings').hidden=false;updatePool();}
+$('difficulty').addEventListener('change',updatePool);$('retry').addEventListener('click',loadData);
+$('start').addEventListener('click',()=>{mode=$('difficulty').value;deck=uniquePool(products,mode);target=Math.min(QUESTION_COUNT,deck.length);if(!target)return;answered=correct=score=0;playing=true;$('settings').hidden=true;$('summary').hidden=true;$('game').hidden=false;nextQuestion();});
+$('answerForm').addEventListener('submit',e=>{e.preventDefault();const v=$('answer').value.trim();if(v)reveal(v);});
+$('hint').addEventListener('click',()=>{if(!current||done||hinted)return;const h=hintFor(current);hinted=h!=='ヒント情報なし';$('hintText').textContent=h;$('hintText').hidden=false;$('hint').disabled=true;});
+$('skip').addEventListener('click',()=>reveal('',true));$('next').addEventListener('click',()=>{if(!done)return;if(answered>=target||!deck.length)finishGame();else nextQuestion();});$('quit').addEventListener('click',reset);$('again').addEventListener('click',reset);loadData();
+}
+</script></body></html>

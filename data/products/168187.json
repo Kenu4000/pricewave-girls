@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 168187,
+    "title": "恋ではなく -It’s not love、but so where near.体験版",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145027705",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145027705.jpg",
+    "manufacturer": "しゃんぐりらすまーと",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "SHS-9001",
+    "janCode": null,
+    "category": "アダルト Windows Windows 7",
+    "details": {
+      "管理番号": "中古 ：145027705001",
+      "メーカー": "しゃんぐりらすまーと",
+      "型番": "SHS-9001",
+      "カテゴリ": "アダルト Windows Windows 7",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 260,
+    "latestRegularSalePrice": 260,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T11:47:17.752Z"
+  },
+  "histories": [
+    {
+      "id": 168201,
+      "productId": 168187,
+      "salePrice": 260,
+      "regularSalePrice": 260,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T11:47:17.752Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 500058,
+      "productId": 168187,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 260,
+      "checkedAt": "2026-12-20T11:47:18.000Z"
+    },
+    {
+      "id": 500057,
+      "productId": 168187,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 249,
+      "checkedAt": "2026-12-20T11:47:18.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "恋ではなく -It’s not love、but so where near.体験版",
+    "manufacturer": "しゃんぐりらすまーと",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145027705",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145027705",
+    "capturedAt": "2026-12-20T11:47:17.752Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 249
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 260
+      }
+    ],
+    "path": "data/other-shops/145027705.json"
+  }
+}

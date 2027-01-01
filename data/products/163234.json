@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 163234,
+    "title": "FAIRYTALE プレミアム・デモディスク",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145023436",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145023436.jpg",
+    "manufacturer": "TAIRYTALE",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "F＆C-114",
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145023436001",
+      "メーカー": "TAIRYTALE",
+      "型番": "F＆C-114",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 260,
+    "latestRegularSalePrice": 260,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:16:30.846Z"
+  },
+  "histories": [
+    {
+      "id": 163248,
+      "productId": 163234,
+      "salePrice": 260,
+      "regularSalePrice": 260,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:16:30.846Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499004,
+      "productId": 163234,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:16:31.000Z"
+    },
+    {
+      "id": 499003,
+      "productId": 163234,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 260,
+      "checkedAt": "2026-12-20T05:16:31.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "FAIRYTALE プレミアム・デモディスク",
+    "manufacturer": "TAIRYTALE",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145023436",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145023436",
+    "capturedAt": "2026-12-20T05:16:30.846Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 260
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145023436.json"
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "product": {
+    "id": 159589,
+    "title": "WW＆F ～大正帝都伝奇譚～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009992",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009992.jpg",
+    "manufacturer": "MBS TRUTH",
+    "releaseDate": "2004-01-09",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009992001",
+      "メーカー": "MBS TRUTH",
+      "発売日": "2004/01/09",
+      "定価": "9,680円",
+      "原画": "わざきた",
+      "シナリオ": "猫柳まんぼ",
+      "声優": "吉川華生\nかわしまりの\n長崎みなみ\n国生桜\n松永雪希",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "6680",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 6000,
+    "latestRegularSalePrice": 6680,
+    "latestBuyPrice": 4000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:36:18.005Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:36:17.098Z"
+  },
+  "histories": [
+    {
+      "id": 159603,
+      "productId": 159589,
+      "salePrice": 6000,
+      "regularSalePrice": 6680,
+      "buyPrice": 4000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:36:17.098Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497089,
+      "productId": 159589,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（外箱付き）",
+      "price": 9480,
+      "checkedAt": "2026-12-20T04:36:18.000Z"
+    },
+    {
+      "id": 497088,
+      "productId": 159589,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外・内箱難有",
+      "price": 8780,
+      "checkedAt": "2026-12-20T04:36:18.000Z"
+    },
+    {
+      "id": 497087,
+      "productId": 159589,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6611,
+      "checkedAt": "2026-12-20T04:36:18.000Z"
+    },
+    {
+      "id": 497086,
+      "productId": 159589,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6000,
+      "checkedAt": "2026-12-20T04:36:18.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "WW＆F ～大正帝都伝奇譚～",
+    "manufacturer": "MBS TRUTH",
+    "releaseDate": "2004-01-09",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3232,
+    "sourceTitle": "WW&F ～大正帝都伝奇譚～",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145009992",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009992",
+    "capturedAt": "2026-12-20T04:36:17.098Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6611
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外・内箱難有",
+        "price": 8780
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（外箱付き）",
+        "price": 9480
+      }
+    ],
+    "path": "data/other-shops/145009992.json"
+  }
+}

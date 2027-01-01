@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 161610,
+    "title": "制グラ97 第1章 イノセントフォール",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145000454",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145000454.jpg",
+    "manufacturer": "リセアン",
+    "releaseDate": null,
+    "listPrice": 5280,
+    "modelNumber": "LYC-HB013",
+    "janCode": null,
+    "category": "アダルト Windows Windows 7",
+    "details": {
+      "管理番号": "中古 ：145000454001",
+      "メーカー": "リセアン",
+      "定価": "5,280円",
+      "型番": "LYC-HB013",
+      "カテゴリ": "アダルト Windows Windows 7",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2250,
+    "latestRegularSalePrice": 2250,
+    "latestBuyPrice": 1100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:58:49.044Z"
+  },
+  "histories": [
+    {
+      "id": 161624,
+      "productId": 161610,
+      "salePrice": 2250,
+      "regularSalePrice": 2250,
+      "buyPrice": 1100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:58:49.044Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498467,
+      "productId": 161610,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2250,
+      "checkedAt": "2026-12-20T04:58:49.000Z"
+    },
+    {
+      "id": 498466,
+      "productId": 161610,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外箱難有",
+      "price": 1680,
+      "checkedAt": "2026-12-20T04:58:49.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "制グラ97 第1章 イノセントフォール",
+    "manufacturer": "リセアン",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145000454",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145000454",
+    "capturedAt": "2026-12-20T04:58:49.044Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外箱難有",
+        "price": 1680
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2250
+      }
+    ],
+    "path": "data/other-shops/145000454.json"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "product": {
+    "id": 158522,
+    "title": "Parallel Harmony + さらばぱられるはぁもに～愛の戦士たち‥‥?",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145007156",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145007156.jpg",
+    "manufacturer": null,
+    "releaseDate": "2002-03-15",
+    "listPrice": 6380,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145007156001",
+      "発売日": "2002/03/15",
+      "定価": "6,380円",
+      "原画": "ことみようじ",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "500",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 450,
+    "latestRegularSalePrice": 500,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:24:30.144Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:24:29.137Z"
+  },
+  "histories": [
+    {
+      "id": 158536,
+      "productId": 158522,
+      "salePrice": 450,
+      "regularSalePrice": 500,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:24:29.137Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496481,
+      "productId": 158522,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:24:30.000Z"
+    },
+    {
+      "id": 496480,
+      "productId": 158522,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 450,
+      "checkedAt": "2026-12-20T04:24:30.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Parallel Harmony + さらばぱられるはぁもに～愛の戦士たち‥‥?",
+    "manufacturer": null,
+    "releaseDate": "2002-03-15",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145007156",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145007156",
+    "capturedAt": "2026-12-20T04:24:29.137Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 450
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145007156.json"
+  }
+}

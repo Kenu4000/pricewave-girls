@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 167587,
+    "title": "咎狗の血 Special CD-ROM (メッセサンオー特典)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145018499",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145018499.jpg",
+    "manufacturer": "Nitro+CHiRAL",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "MESSE-144",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145018499001",
+      "メーカー": "Nitro+CHiRAL",
+      "型番": "MESSE-144",
+      "声優": "一条和矢\n鬼龍院隼人",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1750,
+    "latestRegularSalePrice": 1750,
+    "latestBuyPrice": 700,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T11:40:59.202Z"
+  },
+  "histories": [
+    {
+      "id": 167601,
+      "productId": 167587,
+      "salePrice": 1750,
+      "regularSalePrice": 1750,
+      "buyPrice": 700,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T11:40:59.202Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 500028,
+      "productId": 167587,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1750,
+      "checkedAt": "2026-12-20T11:40:59.000Z"
+    },
+    {
+      "id": 500027,
+      "productId": 167587,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1411,
+      "checkedAt": "2026-12-20T11:40:59.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "咎狗の血 Special CD-ROM (メッセサンオー特典)",
+    "manufacturer": "Nitro+CHiRAL",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145018499",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145018499",
+    "capturedAt": "2026-12-20T11:40:59.202Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1411
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1750
+      }
+    ],
+    "path": "data/other-shops/145018499.json"
+  }
+}

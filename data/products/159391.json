@@ -1,0 +1,130 @@
+{
+  "product": {
+    "id": 159391,
+    "title": "あきばこ ～「私立アキハバラ学園」ファンディスク～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145010012",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145010012.jpg",
+    "manufacturer": "FrontWing",
+    "releaseDate": "2003-12-19",
+    "listPrice": 6380,
+    "modelNumber": "FWS-00024",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145010012001",
+      "メーカー": "FrontWing",
+      "発売日": "2003/12/19",
+      "定価": "6,380円",
+      "型番": "FWS-00024",
+      "原画": "しんたろー",
+      "シナリオ": "桑島由一\nヤマグチノボル",
+      "声優": "森永雅弥\n竜ヶ咲アリス\n木村あやか\nみる\nまきいづみ",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "460",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 440,
+    "latestRegularSalePrice": 460,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:34:13.038Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:34:12.391Z"
+  },
+  "histories": [
+    {
+      "id": 159405,
+      "productId": 159391,
+      "salePrice": 440,
+      "regularSalePrice": 460,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:34:12.391Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497007,
+      "productId": 159391,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:34:13.000Z"
+    },
+    {
+      "id": 497006,
+      "productId": 159391,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 440,
+      "checkedAt": "2026-12-20T04:34:13.000Z"
+    },
+    {
+      "id": 497005,
+      "productId": 159391,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ディスクのみ",
+      "price": 280,
+      "checkedAt": "2026-12-20T04:34:13.000Z"
+    },
+    {
+      "id": 497004,
+      "productId": 159391,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ディスクのみ",
+      "price": 280,
+      "checkedAt": "2026-12-20T04:34:13.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "あきばこ ～「私立アキハバラ学園」ファンディスク～",
+    "manufacturer": "FrontWing",
+    "releaseDate": "2003-12-19",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3187,
+    "sourceTitle": "あきばこ 私立アキハバラ学園ファンディスク",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ003697.html"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/3187.json",
+  "otherShopSnapshot": {
+    "productCode": "145010012",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145010012",
+    "capturedAt": "2026-12-20T04:34:12.391Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ディスクのみ",
+        "price": 280
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 440
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145010012.json"
+  }
+}

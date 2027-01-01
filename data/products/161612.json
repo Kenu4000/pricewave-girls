@@ -1,0 +1,113 @@
+{
+  "product": {
+    "id": 161612,
+    "title": "ガーディアンリコール 守護獣召喚[CD-ROM版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145000506",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145000506.jpg",
+    "manufacturer": "アグミックス",
+    "releaseDate": null,
+    "listPrice": 12980,
+    "modelNumber": "2ID-2067",
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145000506001",
+      "メーカー": "アグミックス",
+      "定価": "12,980円",
+      "型番": "2ID-2067",
+      "キャラクターデザイン": "龍炎狼牙",
+      "声優": "勝生真沙子\nかないみか\n渕崎ゆり子\n富沢美智恵\n篠原恵美\n浅田葉子\n本間ゆかり\n西村ちなみ\n安達忍\n高田由美\n佐久間レイ\n熊谷ニーナ\n梁田清之\n井上喜久子",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1750,
+    "latestRegularSalePrice": 1750,
+    "latestBuyPrice": 1000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:58:49.090Z"
+  },
+  "histories": [
+    {
+      "id": 161626,
+      "productId": 161612,
+      "salePrice": 1750,
+      "regularSalePrice": 1750,
+      "buyPrice": 1000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:58:49.090Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498476,
+      "productId": 161612,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1811,
+      "checkedAt": "2026-12-20T04:58:50.000Z"
+    },
+    {
+      "id": 498475,
+      "productId": 161612,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱、説明書状態難",
+      "price": 1790,
+      "checkedAt": "2026-12-20T04:58:50.000Z"
+    },
+    {
+      "id": 498474,
+      "productId": 161612,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1750,
+      "checkedAt": "2026-12-20T04:58:50.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ガーディアンリコール 守護獣召喚[CD-ROM版]",
+    "manufacturer": "アグミックス",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145000506",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145000506",
+    "capturedAt": "2026-12-20T04:58:49.090Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1750
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱、説明書状態難",
+        "price": 1790
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1811
+      }
+    ],
+    "path": "data/other-shops/145000506.json"
+  }
+}

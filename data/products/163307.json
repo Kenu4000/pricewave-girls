@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 163307,
+    "title": "Areasー恋する乙女の3Hー凛デレCD",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145023970",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145023970.jpg",
+    "manufacturer": "Lapis lazuli",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "AREAS-3YOYAKU",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "145023970",
+      "メーカー": "Lapis lazuli",
+      "型番": "AREAS-3YOYAKU",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": null,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:17:18.942Z"
+  },
+  "histories": [
+    {
+      "id": 163321,
+      "productId": 163307,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": null,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:17:18.942Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499017,
+      "productId": 163307,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム・ディスクのみ",
+      "price": 1500,
+      "checkedAt": "2026-12-20T05:17:19.000Z"
+    },
+    {
+      "id": 499016,
+      "productId": 163307,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:17:19.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Areasー恋する乙女の3Hー凛デレCD",
+    "manufacturer": "Lapis lazuli",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145023970",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145023970",
+    "capturedAt": "2026-12-20T05:17:18.942Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム・ディスクのみ",
+        "price": 1500
+      }
+    ],
+    "path": "data/other-shops/145023970.json"
+  }
+}

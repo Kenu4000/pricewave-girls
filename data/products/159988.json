@@ -1,0 +1,73 @@
+{
+  "product": {
+    "id": 159988,
+    "title": "Inclusion (インクルージョン)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012039",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012039.jpg",
+    "manufacturer": "ブーストオン",
+    "releaseDate": "2004-10-29",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012039001",
+      "メーカー": "ブーストオン",
+      "発売日": "2004/10/29",
+      "定価": "9,680円",
+      "原画": "たかみち",
+      "シナリオ": "館山緑",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "1780",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1750,
+    "latestRegularSalePrice": 1780,
+    "latestBuyPrice": 900,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:40:50.211Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:40:49.406Z"
+  },
+  "histories": [
+    {
+      "id": 160002,
+      "productId": 159988,
+      "salePrice": 1750,
+      "regularSalePrice": 1780,
+      "buyPrice": 900,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:40:49.406Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "Inclusion (インクルージョン)",
+    "manufacturer": "ブーストオン",
+    "releaseDate": "2004-10-29",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 4090,
+    "sourceTitle": "Inclusion ～インクルージョン～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001783.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=burston_0001/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/4090.json",
+  "otherShopSnapshot": null
+}

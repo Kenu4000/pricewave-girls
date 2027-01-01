@@ -1,0 +1,124 @@
+{
+  "product": {
+    "id": 157011,
+    "title": "自慰 2 子羊達の眠れない夜",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145003478",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145003478.jpg",
+    "manufacturer": "キャンディソフト",
+    "releaseDate": "2000-04-21",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145003478001",
+      "メーカー": "キャンディソフト",
+      "発売日": "2000/04/21",
+      "定価": "8,580円",
+      "原画": "稲葉哲",
+      "シナリオ": "UNi",
+      "声優": "MOCO\n芹園みや\n静野ももか\nYuki-Lin\n神無月ほのか\nみる\n長崎みなみ",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveRegularSalePrice": "1850",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1750,
+    "latestRegularSalePrice": 1850,
+    "latestBuyPrice": 800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:40:34.407Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:40:27.830Z"
+  },
+  "histories": [
+    {
+      "id": 157025,
+      "productId": 157011,
+      "salePrice": 1750,
+      "regularSalePrice": 1850,
+      "buyPrice": 800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:40:27.830Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495674,
+      "productId": 157011,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1750,
+      "checkedAt": "2026-12-20T03:40:34.000Z"
+    },
+    {
+      "id": 495673,
+      "productId": 157011,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古：ディスクのみ",
+      "price": 1680,
+      "checkedAt": "2026-12-20T03:40:34.000Z"
+    },
+    {
+      "id": 495672,
+      "productId": 157011,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ディスクのみ",
+      "price": 810,
+      "checkedAt": "2026-12-20T03:40:34.000Z"
+    },
+    {
+      "id": 495671,
+      "productId": 157011,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ディスクのみ",
+      "price": 810,
+      "checkedAt": "2026-12-20T03:40:34.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "自慰 2 子羊達の眠れない夜",
+    "manufacturer": "キャンディソフト",
+    "releaseDate": "2000-04-21",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145003478",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145003478",
+    "capturedAt": "2026-12-20T03:40:27.830Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ディスクのみ",
+        "price": 810
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古：ディスクのみ",
+        "price": 1680
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1750
+      }
+    ],
+    "path": "data/other-shops/145003478.json"
+  }
+}

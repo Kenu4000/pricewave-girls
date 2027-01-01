@@ -1,0 +1,110 @@
+{
+  "product": {
+    "id": 160364,
+    "title": "魔世中ハ終ワラナイ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012728",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012728.jpg",
+    "manufacturer": "たっちー",
+    "releaseDate": "2005-04-15",
+    "listPrice": 9680,
+    "modelNumber": "ASM0041",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012728001",
+      "メーカー": "たっちー",
+      "発売日": "2005/04/15",
+      "定価": "9,680円",
+      "型番": "ASM0041",
+      "原画": "神崎直哉",
+      "シナリオ": "まこっちゃ\nチャック雅",
+      "声優": "吉川華生",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2450,
+    "latestRegularSalePrice": 2450,
+    "latestBuyPrice": 1500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:45:01.515Z"
+  },
+  "histories": [
+    {
+      "id": 160378,
+      "productId": 160364,
+      "salePrice": 2450,
+      "regularSalePrice": 2450,
+      "buyPrice": 1500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:45:01.515Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497644,
+      "productId": 160364,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外箱難有",
+      "price": 2980,
+      "checkedAt": "2026-12-20T04:45:02.000Z"
+    },
+    {
+      "id": 497643,
+      "productId": 160364,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2450,
+      "checkedAt": "2026-12-20T04:45:02.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "魔世中ハ終ワラナイ",
+    "manufacturer": "たっちー",
+    "releaseDate": "2005-04-15",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 5035,
+    "sourceTitle": "魔世中ハ終ワラナイ",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ004724.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=assem_0024/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012728",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012728",
+    "capturedAt": "2026-12-20T04:45:01.515Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2450
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外箱難有",
+        "price": 2980
+      }
+    ],
+    "path": "data/other-shops/145012728.json"
+  }
+}

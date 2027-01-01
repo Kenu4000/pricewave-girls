@@ -1,0 +1,155 @@
+{
+  "product": {
+    "id": 156234,
+    "title": "ここは楽園荘3",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001106",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001106.jpg",
+    "manufacturer": null,
+    "releaseDate": "1998-05-29",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4935993691156",
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145001106001",
+      "発売日": "1998/05/29",
+      "定価": "9,680円",
+      "原画": "スカイハウス",
+      "声優": "北都南",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4935993691156"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1150,
+    "latestRegularSalePrice": 1150,
+    "latestBuyPrice": 500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:24:09.886Z"
+  },
+  "histories": [
+    {
+      "id": 156248,
+      "productId": 156234,
+      "salePrice": 1150,
+      "regularSalePrice": 1150,
+      "buyPrice": 500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:24:09.886Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495394,
+      "productId": 156234,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1150,
+      "checkedAt": "2026-12-20T03:24:23.000Z"
+    },
+    {
+      "id": 495393,
+      "productId": 156234,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T03:24:23.000Z"
+    },
+    {
+      "id": 495392,
+      "productId": 156234,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 911,
+      "checkedAt": "2026-12-20T03:24:23.000Z"
+    },
+    {
+      "id": 495391,
+      "productId": 156234,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古【10日以内に発送可】（併売品等理由で品切れの場合あり）",
+      "price": 905,
+      "checkedAt": "2026-12-20T03:24:23.000Z"
+    },
+    {
+      "id": 495390,
+      "productId": 156234,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 880,
+      "checkedAt": "2026-12-20T03:24:23.000Z"
+    },
+    {
+      "id": 495389,
+      "productId": 156234,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/ジャケット傷み（大）（破れ、シール跡等）",
+      "price": 550,
+      "checkedAt": "2026-12-20T03:24:23.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ここは楽園荘3",
+    "manufacturer": null,
+    "releaseDate": "1998-05-29",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 284,
+    "sourceTitle": "ここは楽園荘3",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145001106",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001106",
+    "capturedAt": "2026-12-20T03:24:09.886Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/ジャケット傷み（大）（破れ、シール跡等）",
+        "price": 550
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 880
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古【10日以内に発送可】（併売品等理由で品切れの場合あり）",
+        "price": 905
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 911
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1150
+      }
+    ],
+    "path": "data/other-shops/145001106.json"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "product": {
+    "id": 159303,
+    "title": "しおさいの悲鳴",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009719",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009719.jpg",
+    "manufacturer": "Riddle Soft",
+    "releaseDate": "2003-09-19",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "145009719",
+      "メーカー": "Riddle Soft",
+      "発売日": "2003/09/19",
+      "定価": "9,680円",
+      "原画": "ぎんぱち",
+      "シナリオ": "兄丸",
+      "声優": "如月美琴\n木村あやか\n草柳順子\n彩世ゆう\n柚木かなめ\nいそやかおり\n茉莉奈",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 300,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:33:10.816Z"
+  },
+  "histories": [
+    {
+      "id": 159317,
+      "productId": 159303,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 300,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:33:10.816Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "しおさいの悲鳴",
+    "manufacturer": "Riddle Soft",
+    "releaseDate": "2003-09-19",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3001,
+    "sourceTitle": "しおさいの悲鳴",
+    "links": [
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=ridd_0008/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/3001.json",
+  "otherShopSnapshot": {
+    "productCode": "145009719",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009719",
+    "capturedAt": "2026-12-20T04:33:10.816Z",
+    "items": [],
+    "path": "data/other-shops/145009719.json"
+  }
+}

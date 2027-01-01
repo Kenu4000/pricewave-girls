@@ -1,0 +1,82 @@
+{
+  "product": {
+    "id": 155390,
+    "title": "Oh! Pai[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004532",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004532.jpg",
+    "manufacturer": "シルキーズ",
+    "releaseDate": "1993-06-25",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4937644926020",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004532001",
+      "メーカー": "シルキーズ",
+      "発売日": "1993/06/25",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "4210",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4937644926020"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3950,
+    "latestRegularSalePrice": 4210,
+    "latestBuyPrice": 2100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:47:21.695Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:47:15.928Z"
+  },
+  "histories": [
+    {
+      "id": 155404,
+      "productId": 155390,
+      "salePrice": 3950,
+      "regularSalePrice": 4210,
+      "buyPrice": 2100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:47:15.928Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494795,
+      "productId": 155390,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ゲームディスク欠品、パッケージ状態難",
+      "price": 420,
+      "checkedAt": "2026-12-20T02:47:21.000Z"
+    },
+    {
+      "id": 494794,
+      "productId": 155390,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ランクB",
+      "price": 1750,
+      "checkedAt": "2026-12-20T02:47:21.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Oh! Pai[3.5インチ版]",
+    "manufacturer": "シルキーズ",
+    "releaseDate": "1993-06-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": null
+}

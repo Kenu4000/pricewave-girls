@@ -1,0 +1,124 @@
+{
+  "product": {
+    "id": 158433,
+    "title": "特別授業2",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145006891",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145006891.jpg",
+    "manufacturer": "BISHOP",
+    "releaseDate": "2002-09-20",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145006891001",
+      "メーカー": "BISHOP",
+      "発売日": "2002/09/20",
+      "定価": "8,580円",
+      "原画": "水島・多也",
+      "シナリオ": "神門武士",
+      "声優": "猫野みるく\n紫苑みやび\nダイナマイト亜美\n岩泉まい\n富樫ケイ\n松利子\n神崎ちひろ\n碧萌絵\n春日アン",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "1550",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1480,
+    "latestRegularSalePrice": 1550,
+    "latestBuyPrice": 600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:23:28.849Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:23:26.790Z"
+  },
+  "histories": [
+    {
+      "id": 158447,
+      "productId": 158433,
+      "salePrice": 1480,
+      "regularSalePrice": 1550,
+      "buyPrice": 600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:23:26.790Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496416,
+      "productId": 158433,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1480,
+      "checkedAt": "2026-12-20T04:23:28.000Z"
+    },
+    {
+      "id": 496415,
+      "productId": 158433,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・ジャケット・ケース不備（中）",
+      "price": 900,
+      "checkedAt": "2026-12-20T04:23:28.000Z"
+    },
+    {
+      "id": 496414,
+      "productId": 158433,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 880,
+      "checkedAt": "2026-12-20T04:23:28.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "特別授業2",
+    "manufacturer": "BISHOP",
+    "releaseDate": "2002-09-20",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2257,
+    "sourceTitle": "特別授業2",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ011566.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=bishop_0045/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2257.json",
+  "otherShopSnapshot": {
+    "productCode": "145006891",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145006891",
+    "capturedAt": "2026-12-20T04:23:26.790Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 880
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・ジャケット・ケース不備（中）",
+        "price": 900
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1480
+      }
+    ],
+    "path": "data/other-shops/145006891.json"
+  }
+}

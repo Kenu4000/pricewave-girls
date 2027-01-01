@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 185496,
+    "title": "ナースのお勉強 入門編 幻のDVDドラマコンテンツ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145025041",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145025041.jpg",
+    "manufacturer": "アトリエD",
+    "releaseDate": "2006-02-24",
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145025041001",
+      "メーカー": "アトリエD",
+      "発売日": "2006/02/24",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2050,
+    "latestRegularSalePrice": 2050,
+    "latestBuyPrice": 1000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-30T14:50:00.391Z"
+  },
+  "histories": [
+    {
+      "id": 185510,
+      "productId": 185496,
+      "salePrice": 2050,
+      "regularSalePrice": 2050,
+      "buyPrice": 1000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-30T14:50:00.391Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 535632,
+      "productId": 185496,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2050,
+      "checkedAt": "2026-12-30T14:50:19.000Z"
+    },
+    {
+      "id": 535631,
+      "productId": 185496,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2011,
+      "checkedAt": "2026-12-30T14:50:19.000Z"
+    },
+    {
+      "id": 535630,
+      "productId": 185496,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2000,
+      "checkedAt": "2026-12-30T14:50:19.000Z"
+    }
+  ],
+  "downloadEdition": null,
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145025041",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145025041",
+    "capturedAt": "2026-12-30T14:50:00.391Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2050
+      }
+    ],
+    "path": "data/other-shops/145025041.json"
+  }
+}

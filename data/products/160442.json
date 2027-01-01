@@ -1,0 +1,99 @@
+{
+  "product": {
+    "id": 160442,
+    "title": "ハーベスト・アーケード麻雀コレクション",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012969",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012969.jpg",
+    "manufacturer": "ハーベスト",
+    "releaseDate": "2005-05-20",
+    "listPrice": 10780,
+    "modelNumber": "MYH-021",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012969001",
+      "メーカー": "ハーベスト",
+      "発売日": "2005/05/20",
+      "定価": "10,780円",
+      "型番": "MYH-021",
+      "原画": "司淳\n園田健一\nあかつきごもく",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 25800,
+    "latestRegularSalePrice": 25800,
+    "latestBuyPrice": 12000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:45:54.334Z"
+  },
+  "histories": [
+    {
+      "id": 160456,
+      "productId": 160442,
+      "salePrice": 25800,
+      "regularSalePrice": 25800,
+      "buyPrice": 12000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:45:54.334Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497752,
+      "productId": 160442,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 25800,
+      "checkedAt": "2026-12-20T04:45:55.000Z"
+    },
+    {
+      "id": 497751,
+      "productId": 160442,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 23411,
+      "checkedAt": "2026-12-20T04:45:55.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ハーベスト・アーケード麻雀コレクション",
+    "manufacturer": "ハーベスト",
+    "releaseDate": "2005-05-20",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 5981,
+    "sourceTitle": "ハーベスト・アーケード麻雀コレクション",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012969",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012969",
+    "capturedAt": "2026-12-20T04:45:54.334Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 23411
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 25800
+      }
+    ],
+    "path": "data/other-shops/145012969.json"
+  }
+}

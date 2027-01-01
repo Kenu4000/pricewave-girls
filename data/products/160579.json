@@ -1,0 +1,144 @@
+{
+  "product": {
+    "id": 160579,
+    "title": "姫騎士リリア ～魔触の王城に堕つ～ [完全版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145013392",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145013392.jpg",
+    "manufacturer": "Anime Lilith",
+    "releaseDate": "2005-09-16",
+    "listPrice": 2200,
+    "modelNumber": "LPK-00001",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145013392001",
+      "メーカー": "Anime Lilith",
+      "発売日": "2005/09/16",
+      "定価": "2,200円",
+      "型番": "LPK-00001",
+      "原画": "ZOL",
+      "シナリオ": "大東縛\nさんきち",
+      "声優": "カンザキカナリ\n上戸琉\n紫苑みやび",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "650",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 580,
+    "latestRegularSalePrice": 650,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:47:28.318Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:47:27.586Z"
+  },
+  "histories": [
+    {
+      "id": 160593,
+      "productId": 160579,
+      "salePrice": 580,
+      "regularSalePrice": 650,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:47:27.586Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497894,
+      "productId": 160579,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/通常",
+      "price": 1500,
+      "checkedAt": "2026-12-20T04:47:28.000Z"
+    },
+    {
+      "id": 497893,
+      "productId": 160579,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:47:28.000Z"
+    },
+    {
+      "id": 497892,
+      "productId": 160579,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 580,
+      "checkedAt": "2026-12-20T04:47:28.000Z"
+    },
+    {
+      "id": 497891,
+      "productId": 160579,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 511,
+      "checkedAt": "2026-12-20T04:47:28.000Z"
+    },
+    {
+      "id": 497890,
+      "productId": 160579,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/通常",
+      "price": 480,
+      "checkedAt": "2026-12-20T04:47:28.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "姫騎士リリア ～魔触の王城に堕つ～ [完全版]",
+    "manufacturer": "Anime Lilith",
+    "releaseDate": "2005-09-16",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145013392",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145013392",
+    "capturedAt": "2026-12-20T04:47:27.586Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/通常",
+        "price": 480
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 511
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 580
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/通常",
+        "price": 1500
+      }
+    ],
+    "path": "data/other-shops/145013392.json"
+  }
+}

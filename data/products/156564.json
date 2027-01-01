@@ -1,0 +1,98 @@
+{
+  "product": {
+    "id": 156564,
+    "title": "DOLL(ドール)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145002243",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145002243.jpg",
+    "manufacturer": "フォレスター",
+    "releaseDate": "1999-07-23",
+    "listPrice": 10780,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145002243001",
+      "メーカー": "フォレスター",
+      "発売日": "1999/07/23",
+      "定価": "10,780円",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveRegularSalePrice": "410",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 390,
+    "latestRegularSalePrice": 410,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:31:07.514Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:31:03.446Z"
+  },
+  "histories": [
+    {
+      "id": 156578,
+      "productId": 156564,
+      "salePrice": 390,
+      "regularSalePrice": 410,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:31:03.446Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495544,
+      "productId": 156564,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/通常",
+      "price": 880,
+      "checkedAt": "2026-12-20T03:31:07.000Z"
+    },
+    {
+      "id": 495543,
+      "productId": 156564,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 390,
+      "checkedAt": "2026-12-20T03:31:07.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "DOLL(ドール)",
+    "manufacturer": "フォレスター",
+    "releaseDate": "1999-07-23",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145002243",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145002243",
+    "capturedAt": "2026-12-20T03:31:03.446Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 390
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/通常",
+        "price": 880
+      }
+    ],
+    "path": "data/other-shops/145002243.json"
+  }
+}

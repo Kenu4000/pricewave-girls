@@ -1,0 +1,122 @@
+{
+  "product": {
+    "id": 155663,
+    "title": "濃縮ANGEL 120%[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004886",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004886.jpg",
+    "manufacturer": "カクテル・ソフト",
+    "releaseDate": "1995-04-14",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4988715004208",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004886001",
+      "メーカー": "カクテル・ソフト",
+      "発売日": "1995/04/14",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "11300",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4988715004208"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 9600,
+    "latestRegularSalePrice": 11300,
+    "latestBuyPrice": 5500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:59:22.846Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:59:11.912Z"
+  },
+  "histories": [
+    {
+      "id": 155677,
+      "productId": 155663,
+      "salePrice": 9600,
+      "regularSalePrice": 11300,
+      "buyPrice": 5500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:59:11.912Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495060,
+      "productId": 155663,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 9600,
+      "checkedAt": "2026-12-20T02:59:22.000Z"
+    },
+    {
+      "id": 495059,
+      "productId": 155663,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・ジャケット・ケース不備（中）",
+      "price": 7900,
+      "checkedAt": "2026-12-20T02:59:22.000Z"
+    },
+    {
+      "id": 495058,
+      "productId": 155663,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱、説明書状態難",
+      "price": 5280,
+      "checkedAt": "2026-12-20T02:59:22.000Z"
+    },
+    {
+      "id": 495057,
+      "productId": 155663,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 箱、説明書状態難",
+      "price": 5280,
+      "checkedAt": "2026-12-20T02:59:22.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "濃縮ANGEL 120%[3.5インチ版]",
+    "manufacturer": "カクテル・ソフト",
+    "releaseDate": "1995-04-14",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004886",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004886",
+    "capturedAt": "2026-12-20T02:59:11.912Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱、説明書状態難",
+        "price": 5280
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・ジャケット・ケース不備（中）",
+        "price": 7900
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 9600
+      }
+    ],
+    "path": "data/other-shops/155004886.json"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "product": {
+    "id": 161432,
+    "title": "とらわれペンギン",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/126000296",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/126000296.jpg",
+    "manufacturer": "辰巳出版",
+    "releaseDate": null,
+    "listPrice": 3080,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-8801",
+    "details": {
+      "管理番号": "中古 ：126000296001",
+      "メーカー": "辰巳出版",
+      "定価": "3,080円",
+      "カテゴリ": "パソコンソフト アダルト PC-8801",
+      "__pricewaveRegularSalePrice": "9700",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 8240,
+    "latestRegularSalePrice": 9700,
+    "latestBuyPrice": 4700,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:56:51.717Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:56:50.748Z"
+  },
+  "histories": [
+    {
+      "id": 161446,
+      "productId": 161432,
+      "salePrice": 8240,
+      "regularSalePrice": 9700,
+      "buyPrice": 4700,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:56:50.748Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498405,
+      "productId": 161432,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 9700,
+      "checkedAt": "2026-12-20T04:56:51.000Z"
+    },
+    {
+      "id": 498404,
+      "productId": 161432,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 8240,
+      "checkedAt": "2026-12-20T04:56:51.000Z"
+    },
+    {
+      "id": 498403,
+      "productId": 161432,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古説明書欠品、箱状態難",
+      "price": 2880,
+      "checkedAt": "2026-12-20T04:56:51.000Z"
+    },
+    {
+      "id": 498402,
+      "productId": 161432,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 説明書欠品、箱状態難",
+      "price": 2880,
+      "checkedAt": "2026-12-20T04:56:51.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "とらわれペンギン",
+    "manufacturer": "辰巳出版",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "126000296",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/126000296",
+    "capturedAt": "2026-12-20T04:56:50.748Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古説明書欠品、箱状態難",
+        "price": 2880
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 8240
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 9700
+      }
+    ],
+    "path": "data/other-shops/126000296.json"
+  }
+}

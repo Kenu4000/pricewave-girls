@@ -1,0 +1,128 @@
+{
+  "product": {
+    "id": 156489,
+    "title": "吐溜(はきだめ)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001881",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001881.jpg",
+    "manufacturer": "zero",
+    "releaseDate": "1999-02-05",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145001881001",
+      "メーカー": "zero",
+      "発売日": "1999/02/05",
+      "定価": "9,680円",
+      "原画": "うめきち",
+      "声優": "春川志乃\n湖澄あおい\n和泉彼方",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveRegularSalePrice": "29000",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 27500,
+    "latestRegularSalePrice": 29000,
+    "latestBuyPrice": 18000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:30:03.267Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:29:57.797Z"
+  },
+  "histories": [
+    {
+      "id": 156503,
+      "productId": 156489,
+      "salePrice": 27500,
+      "regularSalePrice": 29000,
+      "buyPrice": 18000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:29:57.797Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495480,
+      "productId": 156489,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/通常",
+      "price": 36800,
+      "checkedAt": "2026-12-20T03:30:03.000Z"
+    },
+    {
+      "id": 495479,
+      "productId": 156489,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 30500,
+      "checkedAt": "2026-12-20T03:30:03.000Z"
+    },
+    {
+      "id": 495478,
+      "productId": 156489,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 27500,
+      "checkedAt": "2026-12-20T03:30:03.000Z"
+    },
+    {
+      "id": 495477,
+      "productId": 156489,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ディスクのみ",
+      "price": 18730,
+      "checkedAt": "2026-12-20T03:30:03.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "吐溜(はきだめ)",
+    "manufacturer": "zero",
+    "releaseDate": "1999-02-05",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145001881",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001881",
+    "capturedAt": "2026-12-20T03:29:57.797Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ディスクのみ",
+        "price": 18730
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 27500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 30500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/通常",
+        "price": 36800
+      }
+    ],
+    "path": "data/other-shops/145001881.json"
+  }
+}

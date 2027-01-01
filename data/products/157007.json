@@ -1,0 +1,77 @@
+{
+  "product": {
+    "id": 157007,
+    "title": "行殺 新選組",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145003455",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145003455.jpg",
+    "manufacturer": null,
+    "releaseDate": "2000-04-28",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "145003455",
+      "発売日": "2000/04/28",
+      "定価": "9,680円",
+      "原画": "八雲剣豪",
+      "シナリオ": "岩清水新一\n睦月たたら",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 700,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:40:27.366Z"
+  },
+  "histories": [
+    {
+      "id": 157021,
+      "productId": 157007,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 700,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:40:27.366Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "行殺 新選組",
+    "manufacturer": null,
+    "releaseDate": "2000-04-28",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 223,
+    "sourceTitle": "行殺♥新選組",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ002236.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=ggs_0241/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/223.json",
+  "otherShopSnapshot": {
+    "productCode": "145003455",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145003455",
+    "capturedAt": "2026-12-20T03:40:27.366Z",
+    "items": [],
+    "path": "data/other-shops/145003455.json"
+  }
+}

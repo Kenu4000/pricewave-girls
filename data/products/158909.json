@@ -1,0 +1,70 @@
+{
+  "product": {
+    "id": 158909,
+    "title": "Dangel",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145008583",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145008583.jpg",
+    "manufacturer": "ミンク",
+    "releaseDate": "2003-03-14",
+    "listPrice": 8580,
+    "modelNumber": "MNK-C-92",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "145008583",
+      "メーカー": "ミンク",
+      "発売日": "2003/03/14",
+      "定価": "8,580円",
+      "型番": "MNK-C-92",
+      "原画": "壽々郎",
+      "シナリオ": "小野",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 1500,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:28:47.020Z"
+  },
+  "histories": [
+    {
+      "id": 158923,
+      "productId": 158909,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 1500,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:28:47.020Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "Dangel",
+    "manufacturer": "ミンク",
+    "releaseDate": "2003-03-14",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2691,
+    "sourceTitle": "Dangel",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145008583",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145008583",
+    "capturedAt": "2026-12-20T04:28:47.020Z",
+    "items": [],
+    "path": "data/other-shops/145008583.json"
+  }
+}

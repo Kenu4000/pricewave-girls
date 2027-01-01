@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 160394,
+    "title": "ECLIPSE -絶対隷奴計画・喪失少女- [CLOCKUP Collection Vol.1]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012866",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012866.jpg",
+    "manufacturer": "CLOCK UP",
+    "releaseDate": "2005-04-28",
+    "listPrice": 4180,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012866001",
+      "メーカー": "CLOCK UP",
+      "発売日": "2005/04/28",
+      "定価": "4,180円",
+      "声優": "紫苑みやび\n本山美奈\nダイナマイト亜美\n吉川華生\n北都南\n乃田あす実",
+      "原画": "たかぴこ\n刑。",
+      "シナリオ": "マンサク\n青匣新力\n巽ヒロヲ\nチェシャ",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "650",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 580,
+    "latestRegularSalePrice": 650,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:45:23.919Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:45:22.888Z"
+  },
+  "histories": [
+    {
+      "id": 160408,
+      "productId": 160394,
+      "salePrice": 580,
+      "regularSalePrice": 650,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:45:22.888Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497690,
+      "productId": 160394,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:45:23.000Z"
+    },
+    {
+      "id": 497689,
+      "productId": 160394,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 580,
+      "checkedAt": "2026-12-20T04:45:23.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ECLIPSE -絶対隷奴計画・喪失少女- [CLOCKUP Collection Vol.1]",
+    "manufacturer": "CLOCK UP",
+    "releaseDate": "2005-04-28",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012866",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012866",
+    "capturedAt": "2026-12-20T04:45:22.888Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 580
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145012866.json"
+  }
+}

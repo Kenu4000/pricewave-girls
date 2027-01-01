@@ -1,0 +1,111 @@
+{
+  "product": {
+    "id": 163039,
+    "title": "CAFE LA SUNSET SPECIAL DISK",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145022414",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145022414.jpg",
+    "manufacturer": "BeF",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "BEF-0103",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145022414001",
+      "メーカー": "BeF",
+      "型番": "BEF-0103",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveRegularSalePrice": "680",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 650,
+    "latestRegularSalePrice": 680,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:14:26.581Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:14:25.742Z"
+  },
+  "histories": [
+    {
+      "id": 163053,
+      "productId": 163039,
+      "salePrice": 650,
+      "regularSalePrice": 680,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:14:25.742Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498955,
+      "productId": 163039,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:14:26.000Z"
+    },
+    {
+      "id": 498954,
+      "productId": 163039,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:14:26.000Z"
+    },
+    {
+      "id": 498953,
+      "productId": 163039,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 650,
+      "checkedAt": "2026-12-20T05:14:26.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "CAFE LA SUNSET SPECIAL DISK",
+    "manufacturer": "BeF",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145022414",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145022414",
+    "capturedAt": "2026-12-20T05:14:25.742Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 650
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145022414.json"
+  }
+}

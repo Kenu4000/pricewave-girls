@@ -1,0 +1,110 @@
+{
+  "product": {
+    "id": 163818,
+    "title": "love-megane.com",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145030110",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145030110.jpg",
+    "manufacturer": "MANDARAKE",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "MAND-1",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145030110001",
+      "メーカー": "MANDARAKE",
+      "型番": "MAND-1",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 260,
+    "latestRegularSalePrice": 260,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:23:03.782Z"
+  },
+  "histories": [
+    {
+      "id": 163832,
+      "productId": 163818,
+      "salePrice": 260,
+      "regularSalePrice": 260,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:23:03.782Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499185,
+      "productId": 163818,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:23:04.000Z"
+    },
+    {
+      "id": 499184,
+      "productId": 163818,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 260,
+      "checkedAt": "2026-12-20T05:23:04.000Z"
+    },
+    {
+      "id": 499183,
+      "productId": 163818,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 249,
+      "checkedAt": "2026-12-20T05:23:04.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "love-megane.com",
+    "manufacturer": "MANDARAKE",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145030110",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145030110",
+    "capturedAt": "2026-12-20T05:23:03.782Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 249
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 260
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145030110.json"
+  }
+}

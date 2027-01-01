@@ -1,0 +1,120 @@
+{
+  "product": {
+    "id": 165658,
+    "title": "YES! HG[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004359",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004359.jpg",
+    "manufacturer": "姫屋ソフト",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004359001",
+      "メーカー": "姫屋ソフト",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "3700",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2960,
+    "latestRegularSalePrice": 3700,
+    "latestBuyPrice": 1300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:43:03.567Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:43:02.529Z"
+  },
+  "histories": [
+    {
+      "id": 165672,
+      "productId": 165658,
+      "salePrice": 2960,
+      "regularSalePrice": 3700,
+      "buyPrice": 1300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:43:02.529Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499665,
+      "productId": 165658,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3520,
+      "checkedAt": "2026-12-20T05:43:03.000Z"
+    },
+    {
+      "id": 499664,
+      "productId": 165658,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2960,
+      "checkedAt": "2026-12-20T05:43:03.000Z"
+    },
+    {
+      "id": 499663,
+      "productId": 165658,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古外箱欠品",
+      "price": 1080,
+      "checkedAt": "2026-12-20T05:43:03.000Z"
+    },
+    {
+      "id": 499662,
+      "productId": 165658,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 外箱欠品",
+      "price": 1080,
+      "checkedAt": "2026-12-20T05:43:03.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "YES! HG[3.5インチ版]",
+    "manufacturer": "姫屋ソフト",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004359",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004359",
+    "capturedAt": "2026-12-20T05:43:02.529Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古外箱欠品",
+        "price": 1080
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2960
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3520
+      }
+    ],
+    "path": "data/other-shops/155004359.json"
+  }
+}

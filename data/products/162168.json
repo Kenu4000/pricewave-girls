@@ -1,0 +1,98 @@
+{
+  "product": {
+    "id": 162168,
+    "title": "スク水ノ唄 ～風ノ唄ファンディスク～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009037",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009037.jpg",
+    "manufacturer": null,
+    "releaseDate": null,
+    "listPrice": 1870,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145009037001",
+      "発売日": "2002/99/99",
+      "定価": "1,870円",
+      "原画": "秋風白雲",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "320",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 300,
+    "latestRegularSalePrice": 320,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:04:53.525Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:04:52.837Z"
+  },
+  "histories": [
+    {
+      "id": 162182,
+      "productId": 162168,
+      "salePrice": 300,
+      "regularSalePrice": 320,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:04:52.837Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498624,
+      "productId": 162168,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:04:53.000Z"
+    },
+    {
+      "id": 498623,
+      "productId": 162168,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 300,
+      "checkedAt": "2026-12-20T05:04:53.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "スク水ノ唄 ～風ノ唄ファンディスク～",
+    "manufacturer": null,
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145009037",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009037",
+    "capturedAt": "2026-12-20T05:04:52.837Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 300
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145009037.json"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "product": {
+    "id": 159124,
+    "title": "くるみちゃん あ・そ・ぼ [特別価格版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009246",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009246.jpg",
+    "manufacturer": "スタジオねこ",
+    "releaseDate": "2003-07-11",
+    "listPrice": 4180,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009246001",
+      "メーカー": "スタジオねこ",
+      "発売日": "2003/07/11",
+      "定価": "4,180円",
+      "原画": "沙亭☆杏",
+      "シナリオ": "田辺軍平",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "6580",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 6280,
+    "latestRegularSalePrice": 6580,
+    "latestBuyPrice": 3100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:31:10.332Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:31:09.462Z"
+  },
+  "histories": [
+    {
+      "id": 159138,
+      "productId": 159124,
+      "salePrice": 6280,
+      "regularSalePrice": 6580,
+      "buyPrice": 3100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:31:09.462Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496814,
+      "productId": 159124,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB）背表紙日焼け",
+      "price": 9500,
+      "checkedAt": "2026-12-20T04:31:10.000Z"
+    },
+    {
+      "id": 496813,
+      "productId": 159124,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6280,
+      "checkedAt": "2026-12-20T04:31:10.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "くるみちゃん あ・そ・ぼ [特別価格版]",
+    "manufacturer": "スタジオねこ",
+    "releaseDate": "2003-07-11",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145009246",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009246",
+    "capturedAt": "2026-12-20T04:31:09.462Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6280
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB）背表紙日焼け",
+        "price": 9500
+      }
+    ],
+    "path": "data/other-shops/145009246.json"
+  }
+}

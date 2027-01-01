@@ -1,0 +1,111 @@
+{
+  "product": {
+    "id": 161011,
+    "title": "BEAST 淫獣の館",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/124000233",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/124000233.jpg",
+    "manufacturer": "バーディーソフト",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト X68000",
+    "details": {
+      "管理番号": "中古 ：124000233001",
+      "メーカー": "バーディーソフト",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト X68000",
+      "__pricewaveRegularSalePrice": "1430",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1140,
+    "latestRegularSalePrice": 1430,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:52:15.075Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:52:14.244Z"
+  },
+  "histories": [
+    {
+      "id": 161025,
+      "productId": 161011,
+      "salePrice": 1140,
+      "regularSalePrice": 1430,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:52:14.244Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498154,
+      "productId": 161011,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1430,
+      "checkedAt": "2026-12-20T04:52:15.000Z"
+    },
+    {
+      "id": 498153,
+      "productId": 161011,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1311,
+      "checkedAt": "2026-12-20T04:52:15.000Z"
+    },
+    {
+      "id": 498152,
+      "productId": 161011,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1140,
+      "checkedAt": "2026-12-20T04:52:15.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "BEAST 淫獣の館",
+    "manufacturer": "バーディーソフト",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 14997,
+    "sourceTitle": "BEAST ～淫獣の館～",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "124000233",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/124000233",
+    "capturedAt": "2026-12-20T04:52:14.244Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1140
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1311
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1430
+      }
+    ],
+    "path": "data/other-shops/124000233.json"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 162902,
+    "title": "召使い2 [初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145021451",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145021451.jpg",
+    "manufacturer": "メディアカイト",
+    "releaseDate": null,
+    "listPrice": 5280,
+    "modelNumber": "SPR-1407R",
+    "janCode": null,
+    "category": "アダルト Windows Windows 7",
+    "details": {
+      "管理番号": "中古 ：145021451001",
+      "メーカー": "メディアカイト",
+      "定価": "5,280円",
+      "型番": "SPR-1407R",
+      "カテゴリ": "アダルト Windows Windows 7",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 980,
+    "latestRegularSalePrice": 980,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:12:58.603Z"
+  },
+  "histories": [
+    {
+      "id": 162916,
+      "productId": 162902,
+      "salePrice": 980,
+      "regularSalePrice": 980,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:12:58.603Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498921,
+      "productId": 162902,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古通常",
+      "price": 2980,
+      "checkedAt": "2026-12-20T05:12:59.000Z"
+    },
+    {
+      "id": 498920,
+      "productId": 162902,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 980,
+      "checkedAt": "2026-12-20T05:12:59.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "召使い2 [初回版]",
+    "manufacturer": "メディアカイト",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145021451",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145021451",
+    "capturedAt": "2026-12-20T05:12:58.603Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 980
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古通常",
+        "price": 2980
+      }
+    ],
+    "path": "data/other-shops/145021451.json"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "product": {
+    "id": 155738,
+    "title": "雷の戦士ライディ 2",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145000722",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145000722.jpg",
+    "manufacturer": "ZyX",
+    "releaseDate": "1996-03-22",
+    "listPrice": 10780,
+    "modelNumber": "ZYX-0008",
+    "janCode": "4946570010833",
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "145000722",
+      "メーカー": "ZyX",
+      "発売日": "1996/03/22",
+      "定価": "10,780円",
+      "型番": "ZYX-0008",
+      "原画": "金子光晴",
+      "シナリオ": "朝凪軽",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4946570010833"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 2900,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:12:02.365Z"
+  },
+  "histories": [
+    {
+      "id": 155752,
+      "productId": 155738,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 2900,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:12:02.365Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "雷の戦士ライディ 2",
+    "manufacturer": "ZyX",
+    "releaseDate": "1996-03-22",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3992,
+    "sourceTitle": "雷の戦士ライディ2",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ003829.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=cdb_0137/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/3992.json",
+  "otherShopSnapshot": {
+    "productCode": "145000722",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145000722",
+    "capturedAt": "2026-12-20T03:12:02.365Z",
+    "items": [],
+    "path": "data/other-shops/145000722.json"
+  }
+}

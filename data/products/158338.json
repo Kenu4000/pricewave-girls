@@ -1,0 +1,115 @@
+{
+  "product": {
+    "id": 158338,
+    "title": "恥辱診察室",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145006530",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145006530.jpg",
+    "manufacturer": "アトリエカグヤ",
+    "releaseDate": "2002-06-21",
+    "listPrice": 9680,
+    "modelNumber": "KA-0017",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145006530001",
+      "メーカー": "アトリエカグヤ",
+      "発売日": "2002/06/21",
+      "定価": "9,680円",
+      "型番": "KA-0017",
+      "原画": "Sin-Go\nchoco chip",
+      "シナリオ": "さんきち\n神無月ニトロ",
+      "声優": "篁瑞帆\n高橋夕稀\n桜井薔子\nしまだかおり\n鷹見幸恵",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2900,
+    "latestRegularSalePrice": 2900,
+    "latestBuyPrice": 1400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:22:23.144Z"
+  },
+  "histories": [
+    {
+      "id": 158352,
+      "productId": 158338,
+      "salePrice": 2900,
+      "regularSalePrice": 2900,
+      "buyPrice": 1400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:22:23.144Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496357,
+      "productId": 158338,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2900,
+      "checkedAt": "2026-12-20T04:22:23.000Z"
+    },
+    {
+      "id": 496356,
+      "productId": 158338,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2811,
+      "checkedAt": "2026-12-20T04:22:23.000Z"
+    },
+    {
+      "id": 496355,
+      "productId": 158338,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外・内箱難有",
+      "price": 2680,
+      "checkedAt": "2026-12-20T04:22:23.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "恥辱診察室",
+    "manufacturer": "アトリエカグヤ",
+    "releaseDate": "2002-06-21",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2108,
+    "sourceTitle": "恥辱診察室",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145006530",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145006530",
+    "capturedAt": "2026-12-20T04:22:23.144Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外・内箱難有",
+        "price": 2680
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2811
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2900
+      }
+    ],
+    "path": "data/other-shops/145006530.json"
+  }
+}

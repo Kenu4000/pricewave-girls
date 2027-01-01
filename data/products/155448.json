@@ -1,0 +1,68 @@
+{
+  "product": {
+    "id": 155448,
+    "title": "Mirage2",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145000094",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145000094.jpg",
+    "manufacturer": "ディスカバリー",
+    "releaseDate": "1994-03-09",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4935066504055",
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "145000094",
+      "メーカー": "ディスカバリー",
+      "発売日": "1994/03/09",
+      "定価": "9,680円",
+      "原画": "大越秀武\n斎藤維力",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4935066504055"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 900,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:48:52.347Z"
+  },
+  "histories": [
+    {
+      "id": 155462,
+      "productId": 155448,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 900,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:48:52.347Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "Mirage2",
+    "manufacturer": "ディスカバリー",
+    "releaseDate": "1994-03-09",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3272,
+    "sourceTitle": "MIRAGE2 ～トリー×ニート×ローンの大冒険～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ006465.html"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/3272.json",
+  "otherShopSnapshot": null
+}

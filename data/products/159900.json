@@ -1,0 +1,138 @@
+{
+  "product": {
+    "id": 159900,
+    "title": "てこいれぷりんせす!～僕が見えない君のため～ [初回限定版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145011613",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145011613.jpg",
+    "manufacturer": "propeller",
+    "releaseDate": "2004-09-17",
+    "listPrice": 8250,
+    "modelNumber": "WILL-109A",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145011613001",
+      "メーカー": "propeller",
+      "発売日": "2004/09/17",
+      "定価": "8,250円",
+      "型番": "WILL-109A",
+      "原画": "A-10",
+      "シナリオ": "東出祐一郎\n伽遠蒔絵\n荒川工\nJ・さいろー\n新澄しぃ子",
+      "声優": "堀内賢雄\n野神奈々\n吉川華生\n芝原のぞみ\n榎津まお\n神代岬\n理多\n児玉さとみ\n茶谷やすら\n松園ルイ",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2050,
+    "latestRegularSalePrice": 2050,
+    "latestBuyPrice": 1000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:39:49.599Z"
+  },
+  "histories": [
+    {
+      "id": 159914,
+      "productId": 159900,
+      "salePrice": 2050,
+      "regularSalePrice": 2050,
+      "buyPrice": 1000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:39:49.599Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497346,
+      "productId": 159900,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2050,
+      "checkedAt": "2026-12-20T04:39:50.000Z"
+    },
+    {
+      "id": 497345,
+      "productId": 159900,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1900,
+      "checkedAt": "2026-12-20T04:39:50.000Z"
+    },
+    {
+      "id": 497344,
+      "productId": 159900,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1680,
+      "checkedAt": "2026-12-20T04:39:50.000Z"
+    },
+    {
+      "id": 497343,
+      "productId": 159900,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古（7日以内に発送可）（併売品等理由で品切れの場合あり）",
+      "price": 1365,
+      "checkedAt": "2026-12-20T04:39:50.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "てこいれぷりんせす!～僕が見えない君のため～ [初回限定版]",
+    "manufacturer": "propeller",
+    "releaseDate": "2004-09-17",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3927,
+    "sourceTitle": "てこいれぷりんせす! ～僕が見えない君のため～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ01002203.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=will_0112/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/3927.json",
+  "otherShopSnapshot": {
+    "productCode": "145011613",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145011613",
+    "capturedAt": "2026-12-20T04:39:49.599Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古（7日以内に発送可）（併売品等理由で品切れの場合あり）",
+        "price": 1365
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1680
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1900
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2050
+      }
+    ],
+    "path": "data/other-shops/145011613.json"
+  }
+}

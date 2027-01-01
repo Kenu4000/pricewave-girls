@@ -1,0 +1,70 @@
+{
+  "product": {
+    "id": 161289,
+    "title": "ごっこ VOL.3",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/125001022",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/125001022.jpg",
+    "manufacturer": null,
+    "releaseDate": null,
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：125001022001",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "1000",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 800,
+    "latestRegularSalePrice": 1000,
+    "latestBuyPrice": 350,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:55:21.403Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:55:20.851Z"
+  },
+  "histories": [
+    {
+      "id": 161303,
+      "productId": 161289,
+      "salePrice": 800,
+      "regularSalePrice": 1000,
+      "buyPrice": 350,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:55:20.851Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498361,
+      "productId": 161289,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 箱・ジャケット・ケース不備（中）",
+      "price": 430,
+      "checkedAt": "2026-12-20T04:55:21.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ごっこ VOL.3",
+    "manufacturer": null,
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": null
+}

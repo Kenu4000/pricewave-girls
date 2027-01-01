@@ -1,0 +1,123 @@
+{
+  "product": {
+    "id": 157609,
+    "title": "胸キュン!はぁとふるCafe [初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004785",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004785.jpg",
+    "manufacturer": null,
+    "releaseDate": "2001-06-29",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4989061400447",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145004785001",
+      "発売日": "2001/06/29",
+      "定価": "9,680円",
+      "原画": "藤原々々",
+      "シナリオ": "渡部好範",
+      "声優": "篁瑞帆\n桜井薔子\nしまだかおり",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4989061400447"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 650,
+    "latestRegularSalePrice": 650,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:05:20.797Z"
+  },
+  "histories": [
+    {
+      "id": 157623,
+      "productId": 157609,
+      "salePrice": 650,
+      "regularSalePrice": 650,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:05:20.797Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495967,
+      "productId": 157609,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:05:33.000Z"
+    },
+    {
+      "id": 495966,
+      "productId": 157609,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 650,
+      "checkedAt": "2026-12-20T04:05:33.000Z"
+    },
+    {
+      "id": 495965,
+      "productId": 157609,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱不備（小）（汚れ等イタミ有り） （品切れの場合あり）",
+      "price": 195,
+      "checkedAt": "2026-12-20T04:05:33.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "胸キュン!はぁとふるCafe [初回版]",
+    "manufacturer": null,
+    "releaseDate": "2001-06-29",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1478,
+    "sourceTitle": "胸キュン!はぁとふるCafe",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ006013.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=spal_0038/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/1478.json",
+  "otherShopSnapshot": {
+    "productCode": "145004785",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004785",
+    "capturedAt": "2026-12-20T04:05:20.797Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱不備（小）（汚れ等イタミ有り） （品切れの場合あり）",
+        "price": 195
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 650
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145004785.json"
+  }
+}

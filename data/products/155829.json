@@ -1,0 +1,145 @@
+{
+  "product": {
+    "id": 155829,
+    "title": "人形使い2[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004007",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004007.jpg",
+    "manufacturer": "フォレスト",
+    "releaseDate": "1996-08-23",
+    "listPrice": 10780,
+    "modelNumber": null,
+    "janCode": "4935993105356",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004007001",
+      "メーカー": "フォレスト",
+      "発売日": "1996/08/23",
+      "定価": "10,780円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "8160",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4935993105356"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 6520,
+    "latestRegularSalePrice": 8160,
+    "latestBuyPrice": 3300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:14:23.869Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:14:09.763Z"
+  },
+  "histories": [
+    {
+      "id": 155843,
+      "productId": 155829,
+      "salePrice": 6520,
+      "regularSalePrice": 8160,
+      "buyPrice": 3300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:14:09.763Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495122,
+      "productId": 155829,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 8000,
+      "checkedAt": "2026-12-20T03:14:23.000Z"
+    },
+    {
+      "id": 495121,
+      "productId": 155829,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6520,
+      "checkedAt": "2026-12-20T03:14:23.000Z"
+    },
+    {
+      "id": 495120,
+      "productId": 155829,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 4000,
+      "checkedAt": "2026-12-20T03:14:23.000Z"
+    },
+    {
+      "id": 495119,
+      "productId": 155829,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱、説明書状態難",
+      "price": 2180,
+      "checkedAt": "2026-12-20T03:14:23.000Z"
+    },
+    {
+      "id": 495118,
+      "productId": 155829,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 箱、説明書状態難",
+      "price": 2180,
+      "checkedAt": "2026-12-20T03:14:23.000Z"
+    },
+    {
+      "id": 495117,
+      "productId": 155829,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ランクB",
+      "price": 4000,
+      "checkedAt": "2026-12-20T03:14:23.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "人形使い2[3.5インチ版]",
+    "manufacturer": "フォレスト",
+    "releaseDate": "1996-08-23",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004007",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004007",
+    "capturedAt": "2026-12-20T03:14:09.763Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱、説明書状態難",
+        "price": 2180
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB",
+        "price": 4000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6520
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 8000
+      }
+    ],
+    "path": "data/other-shops/155004007.json"
+  }
+}

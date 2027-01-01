@@ -1,0 +1,109 @@
+{
+  "product": {
+    "id": 158269,
+    "title": "魔法戦士スイートナイツ ～ヒロイン凌辱指令～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145006381",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145006381.jpg",
+    "manufacturer": "Triangle",
+    "releaseDate": "2002-05-17",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145006381001",
+      "メーカー": "Triangle",
+      "発売日": "2002/05/17",
+      "定価": "9,680円",
+      "原画": "斎藤なつき",
+      "声優": "日向裕羅\n木葉楓\n北都南\n飯田空",
+      "シナリオ": "反事象桂林",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 750,
+    "latestRegularSalePrice": 750,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:21:33.121Z"
+  },
+  "histories": [
+    {
+      "id": 158283,
+      "productId": 158269,
+      "salePrice": 750,
+      "regularSalePrice": 750,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:21:33.121Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496317,
+      "productId": 158269,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（ゲームディスクのみ）",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:21:34.000Z"
+    },
+    {
+      "id": 496316,
+      "productId": 158269,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 750,
+      "checkedAt": "2026-12-20T04:21:34.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "魔法戦士スイートナイツ ～ヒロイン凌辱指令～",
+    "manufacturer": "Triangle",
+    "releaseDate": "2002-05-17",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2055,
+    "sourceTitle": "魔法戦士スイートナイツ ～ヒロイン凌辱指令～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ007406.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=root_0001/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2055.json",
+  "otherShopSnapshot": {
+    "productCode": "145006381",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145006381",
+    "capturedAt": "2026-12-20T04:21:33.121Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 750
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（ゲームディスクのみ）",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145006381.json"
+  }
+}

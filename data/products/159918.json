@@ -1,0 +1,102 @@
+{
+  "product": {
+    "id": 159918,
+    "title": "DUEL SAVIOR [初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145011751",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145011751.jpg",
+    "manufacturer": "戯画",
+    "releaseDate": "2004-10-01",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145011751001",
+      "メーカー": "戯画",
+      "発売日": "2004/10/01",
+      "定価": "9,680円",
+      "原画": "菊池政治",
+      "シナリオ": "砂月with企画屋",
+      "音楽": "I’ve",
+      "声優": "宮林康\n歌織\nカンザキカナリ\n西田こむぎ\n紫苑みやび\n小田茉莉菜\n春日アン\n水鏡\n神咲あかり\n前川健志\n石川大介\n成田剣\n松下雅\n大波こなみ",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "850",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 800,
+    "latestRegularSalePrice": 850,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:40:01.086Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:40:00.017Z"
+  },
+  "histories": [
+    {
+      "id": 159932,
+      "productId": 159918,
+      "salePrice": 800,
+      "regularSalePrice": 850,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:40:00.017Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497368,
+      "productId": 159918,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・ジャケット・ケース不備（中）",
+      "price": 1999,
+      "checkedAt": "2026-12-20T04:40:01.000Z"
+    },
+    {
+      "id": 497367,
+      "productId": 159918,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 800,
+      "checkedAt": "2026-12-20T04:40:01.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "DUEL SAVIOR [初回版]",
+    "manufacturer": "戯画",
+    "releaseDate": "2004-10-01",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3962,
+    "sourceTitle": "DUEL SAVIOR",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145011751",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145011751",
+    "capturedAt": "2026-12-20T04:40:00.017Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 800
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・ジャケット・ケース不備（中）",
+        "price": 1999
+      }
+    ],
+    "path": "data/other-shops/145011751.json"
+  }
+}

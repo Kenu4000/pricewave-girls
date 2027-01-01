@@ -1,0 +1,125 @@
+{
+  "product": {
+    "id": 160292,
+    "title": "ゆりね ～おねえさまがおしえてくれた～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012545",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012545.jpg",
+    "manufacturer": "CAGE（ケージ）",
+    "releaseDate": "2005-02-11",
+    "listPrice": 9680,
+    "modelNumber": "CAGE-010R",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012545001",
+      "メーカー": "CAGE（ケージ）",
+      "発売日": "2005/02/11",
+      "定価": "9,680円",
+      "型番": "CAGE-010R",
+      "原画": "むにゅう",
+      "シナリオ": "田中一郎\n渡辺ヒロシ\n秋谷里夫\n秋史恭",
+      "声優": "山川敦也\nまきいづみ\n秋月まい\n榊るな\n文月かな\n野神奈々\n海原エレナ\n清水香里",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "3450",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3280,
+    "latestRegularSalePrice": 3450,
+    "latestBuyPrice": 2000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:44:10.528Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:44:09.788Z"
+  },
+  "histories": [
+    {
+      "id": 160306,
+      "productId": 160292,
+      "salePrice": 3280,
+      "regularSalePrice": 3450,
+      "buyPrice": 2000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:44:09.788Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497582,
+      "productId": 160292,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3411,
+      "checkedAt": "2026-12-20T04:44:10.000Z"
+    },
+    {
+      "id": 497581,
+      "productId": 160292,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3280,
+      "checkedAt": "2026-12-20T04:44:10.000Z"
+    },
+    {
+      "id": 497580,
+      "productId": 160292,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3011,
+      "checkedAt": "2026-12-20T04:44:10.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ゆりね ～おねえさまがおしえてくれた～",
+    "manufacturer": "CAGE（ケージ）",
+    "releaseDate": "2005-02-11",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 4512,
+    "sourceTitle": "ゆりね ～おねえさまがおしえてくれた～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ002873.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=dcraft_0014/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/4512.json",
+  "otherShopSnapshot": {
+    "productCode": "145012545",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012545",
+    "capturedAt": "2026-12-20T04:44:09.788Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3280
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3411
+      }
+    ],
+    "path": "data/other-shops/145012545.json"
+  }
+}

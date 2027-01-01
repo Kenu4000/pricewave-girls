@@ -1,0 +1,100 @@
+{
+  "product": {
+    "id": 162769,
+    "title": "フェルミ お楽しみディスク [キャンペーン購入特典]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145020531",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145020531.jpg",
+    "manufacturer": "フェルミ",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "GIGA-090219",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145020531001",
+      "メーカー": "フェルミ",
+      "型番": "GIGA-090219",
+      "原画": "ミヨルノユメギ\nRけん",
+      "アーティスト": "KIRIKO",
+      "声優": "金田まひる",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveRegularSalePrice": "300",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 290,
+    "latestRegularSalePrice": 300,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:11:32.304Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:11:31.417Z"
+  },
+  "histories": [
+    {
+      "id": 162783,
+      "productId": 162769,
+      "salePrice": 290,
+      "regularSalePrice": 300,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:11:31.417Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498902,
+      "productId": 162769,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム・ディスクのみ",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:11:32.000Z"
+    },
+    {
+      "id": 498901,
+      "productId": 162769,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 290,
+      "checkedAt": "2026-12-20T05:11:32.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "フェルミ お楽しみディスク [キャンペーン購入特典]",
+    "manufacturer": "フェルミ",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145020531",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145020531",
+    "capturedAt": "2026-12-20T05:11:31.417Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 290
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム・ディスクのみ",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145020531.json"
+  }
+}

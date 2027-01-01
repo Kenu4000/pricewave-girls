@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 162393,
+    "title": "あでいらーと",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145016215",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145016215.jpg",
+    "manufacturer": "まんぼう小屋",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 3.1",
+    "details": {
+      "管理番号": "中古 ：145016215001",
+      "メーカー": "まんぼう小屋",
+      "定価": "8,580円",
+      "カテゴリ": "アダルト Windows Windows 3.1",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 500,
+    "latestRegularSalePrice": 500,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:07:21.969Z"
+  },
+  "histories": [
+    {
+      "id": 162407,
+      "productId": 162393,
+      "salePrice": 500,
+      "regularSalePrice": 500,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:07:21.969Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498705,
+      "productId": 162393,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 750,
+      "checkedAt": "2026-12-20T05:07:22.000Z"
+    },
+    {
+      "id": 498704,
+      "productId": 162393,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 500,
+      "checkedAt": "2026-12-20T05:07:22.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "あでいらーと",
+    "manufacturer": "まんぼう小屋",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145016215",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145016215",
+    "capturedAt": "2026-12-20T05:07:21.969Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 750
+      }
+    ],
+    "path": "data/other-shops/145016215.json"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "product": {
+    "id": 156639,
+    "title": "超キミステじゃんぶいぶい 音声認識対応",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145002431",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145002431.jpg",
+    "manufacturer": "ディーオー",
+    "releaseDate": "1999-05-28",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145002431001",
+      "メーカー": "ディーオー",
+      "発売日": "1999/05/28",
+      "定価": "8,580円",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveRegularSalePrice": "800",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 700,
+    "latestRegularSalePrice": 800,
+    "latestBuyPrice": 300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:32:04.806Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:32:01.408Z"
+  },
+  "histories": [
+    {
+      "id": 156653,
+      "productId": 156639,
+      "salePrice": 700,
+      "regularSalePrice": 800,
+      "buyPrice": 300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:32:01.408Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495588,
+      "productId": 156639,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外・内箱難有・外箱日焼け有",
+      "price": 1780,
+      "checkedAt": "2026-12-20T03:32:04.000Z"
+    },
+    {
+      "id": 495587,
+      "productId": 156639,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 700,
+      "checkedAt": "2026-12-20T03:32:04.000Z"
+    },
+    {
+      "id": 495586,
+      "productId": 156639,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 630,
+      "checkedAt": "2026-12-20T03:32:04.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "超キミステじゃんぶいぶい 音声認識対応",
+    "manufacturer": "ディーオー",
+    "releaseDate": "1999-05-28",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145002431",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145002431",
+    "capturedAt": "2026-12-20T03:32:01.408Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 630
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 700
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外・内箱難有・外箱日焼け有",
+        "price": 1780
+      }
+    ],
+    "path": "data/other-shops/145002431.json"
+  }
+}

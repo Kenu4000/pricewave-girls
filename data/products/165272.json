@@ -1,0 +1,110 @@
+{
+  "product": {
+    "id": 165272,
+    "title": "魔法神姫リリカ(メガストア 2026年5月号 vol.395付録)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145084507",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145084507.jpg",
+    "manufacturer": "コアマガジン",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "MEGA2605",
+    "janCode": null,
+    "category": "アダルト Windows Windows 11",
+    "details": {
+      "管理番号": "中古 ：145084507001",
+      "メーカー": "コアマガジン",
+      "型番": "MEGA2605",
+      "カテゴリ": "アダルト Windows Windows 11",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 580,
+    "latestRegularSalePrice": 580,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:38:49.332Z"
+  },
+  "histories": [
+    {
+      "id": 165286,
+      "productId": 165272,
+      "salePrice": 580,
+      "regularSalePrice": 580,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:38:49.332Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499509,
+      "productId": 165272,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1120,
+      "checkedAt": "2026-12-20T05:38:49.000Z"
+    },
+    {
+      "id": 499508,
+      "productId": 165272,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1060,
+      "checkedAt": "2026-12-20T05:38:49.000Z"
+    },
+    {
+      "id": 499507,
+      "productId": 165272,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 580,
+      "checkedAt": "2026-12-20T05:38:49.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "魔法神姫リリカ(メガストア 2026年5月号 vol.395付録)",
+    "manufacturer": "コアマガジン",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145084507",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145084507",
+    "capturedAt": "2026-12-20T05:38:49.332Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 580
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1060
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1120
+      }
+    ],
+    "path": "data/other-shops/145084507.json"
+  }
+}

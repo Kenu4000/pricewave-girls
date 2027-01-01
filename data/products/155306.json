@@ -1,0 +1,114 @@
+{
+  "product": {
+    "id": 155306,
+    "title": "天仙娘々",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004046",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004046.jpg",
+    "manufacturer": "ポニーテールソフト",
+    "releaseDate": "1992-10-14",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4988691931154",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004046001",
+      "メーカー": "ポニーテールソフト",
+      "発売日": "1992/10/14",
+      "定価": "8,580円",
+      "原画": "ぴろしき\n深山観音様",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "6840",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4988691931154"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 5810,
+    "latestRegularSalePrice": 6840,
+    "latestBuyPrice": 3200,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:45:02.734Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:44:51.198Z"
+  },
+  "histories": [
+    {
+      "id": 155320,
+      "productId": 155306,
+      "salePrice": 5810,
+      "regularSalePrice": 6840,
+      "buyPrice": 3200,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:44:51.198Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494748,
+      "productId": 155306,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6711,
+      "checkedAt": "2026-12-20T02:45:02.000Z"
+    },
+    {
+      "id": 494747,
+      "productId": 155306,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5810,
+      "checkedAt": "2026-12-20T02:45:02.000Z"
+    },
+    {
+      "id": 494746,
+      "productId": 155306,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3890,
+      "checkedAt": "2026-12-20T02:45:02.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "天仙娘々",
+    "manufacturer": "ポニーテールソフト",
+    "releaseDate": "1992-10-14",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 12126,
+    "sourceTitle": "天仙娘々",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004046",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004046",
+    "capturedAt": "2026-12-20T02:44:51.198Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3890
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5810
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6711
+      }
+    ],
+    "path": "data/other-shops/155004046.json"
+  }
+}

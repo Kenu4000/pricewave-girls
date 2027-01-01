@@ -1,0 +1,112 @@
+{
+  "product": {
+    "id": 162450,
+    "title": "つよきす 2学期 DIGITAL CONTENTS DISK",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145018305",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145018305.jpg",
+    "manufacturer": "きゃんでぃそふと",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145018305001",
+      "メーカー": "きゃんでぃそふと",
+      "原画": "真広雄海",
+      "シナリオ": "NOB",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveRegularSalePrice": "300",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 290,
+    "latestRegularSalePrice": 300,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:08:03.426Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:08:02.461Z"
+  },
+  "histories": [
+    {
+      "id": 162464,
+      "productId": 162450,
+      "salePrice": 290,
+      "regularSalePrice": 300,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:08:02.461Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498743,
+      "productId": 162450,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:08:03.000Z"
+    },
+    {
+      "id": 498742,
+      "productId": 162450,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:08:03.000Z"
+    },
+    {
+      "id": 498741,
+      "productId": 162450,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 290,
+      "checkedAt": "2026-12-20T05:08:03.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "つよきす 2学期 DIGITAL CONTENTS DISK",
+    "manufacturer": "きゃんでぃそふと",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145018305",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145018305",
+    "capturedAt": "2026-12-20T05:08:02.461Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 290
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145018305.json"
+  }
+}

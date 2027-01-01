@@ -1,0 +1,109 @@
+{
+  "product": {
+    "id": 157756,
+    "title": "ディスグレイス",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145005132",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145005132.jpg",
+    "manufacturer": null,
+    "releaseDate": "2001-10-12",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4533710300048",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145005132001",
+      "発売日": "2001/10/12",
+      "定価": "9,680円",
+      "原画": "さあぺんと",
+      "シナリオ": "よしお",
+      "声優": "日向裕羅",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4533710300048"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1350,
+    "latestRegularSalePrice": 1350,
+    "latestBuyPrice": 700,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:10:40.378Z"
+  },
+  "histories": [
+    {
+      "id": 157770,
+      "productId": 157756,
+      "salePrice": 1350,
+      "regularSalePrice": 1350,
+      "buyPrice": 700,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:10:40.378Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496053,
+      "productId": 157756,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1350,
+      "checkedAt": "2026-12-20T04:10:49.000Z"
+    },
+    {
+      "id": 496052,
+      "productId": 157756,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1090,
+      "checkedAt": "2026-12-20T04:10:49.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ディスグレイス",
+    "manufacturer": null,
+    "releaseDate": "2001-10-12",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1645,
+    "sourceTitle": "ディスグレイス",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ006697.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=actress_0019/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/1645.json",
+  "otherShopSnapshot": {
+    "productCode": "145005132",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145005132",
+    "capturedAt": "2026-12-20T04:10:40.378Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1090
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1350
+      }
+    ],
+    "path": "data/other-shops/145005132.json"
+  }
+}

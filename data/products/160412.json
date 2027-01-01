@@ -1,0 +1,125 @@
+{
+  "product": {
+    "id": 160412,
+    "title": "フェチ3 裏の記憶 [初回限定版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012885",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012885.jpg",
+    "manufacturer": "U・Me SOFT",
+    "releaseDate": "2005-06-03",
+    "listPrice": 5280,
+    "modelNumber": "UME-044",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012885001",
+      "メーカー": "U・Me SOFT",
+      "発売日": "2005/06/03",
+      "定価": "5,280円",
+      "型番": "UME-044",
+      "原画": "金目鯛ぴんく",
+      "声優": "桃井いちご\n芹園みや\n如月美琴\nみる\n茶谷やすら",
+      "シナリオ": "首藤頼多",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "680",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 600,
+    "latestRegularSalePrice": 680,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:45:34.646Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:45:33.633Z"
+  },
+  "histories": [
+    {
+      "id": 160426,
+      "productId": 160412,
+      "salePrice": 600,
+      "regularSalePrice": 680,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:45:33.633Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497730,
+      "productId": 160412,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:45:34.000Z"
+    },
+    {
+      "id": 497729,
+      "productId": 160412,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 600,
+      "checkedAt": "2026-12-20T04:45:34.000Z"
+    },
+    {
+      "id": 497728,
+      "productId": 160412,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 599,
+      "checkedAt": "2026-12-20T04:45:34.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "フェチ3 裏の記憶 [初回限定版]",
+    "manufacturer": "U・Me SOFT",
+    "releaseDate": "2005-06-03",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 4976,
+    "sourceTitle": "フェチ3 裏の記憶",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ002939.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=square_0088/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/4976.json",
+  "otherShopSnapshot": {
+    "productCode": "145012885",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012885",
+    "capturedAt": "2026-12-20T04:45:33.633Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 599
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 600
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145012885.json"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "product": {
+    "id": 157399,
+    "title": "Mi・da・ra[通常版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145026663",
+    "imageUrl": "https://cdn.suruga-ya.jp/pics_webp/bgLogo.jpg.webp",
+    "manufacturer": "ミンク",
+    "releaseDate": "2000-12-08",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4940733003229",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "145026663",
+      "メーカー": "ミンク",
+      "発売日": "2000/12/08",
+      "定価": "9,680円",
+      "原画": "福永ユミ",
+      "シナリオ": "御剣神斗",
+      "声優": "金田まひる\n榎津まお",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4940733003229"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 500,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:00:20.054Z"
+  },
+  "histories": [
+    {
+      "id": 157413,
+      "productId": 157399,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 500,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:00:20.054Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "Mi・da・ra[通常版]",
+    "manufacturer": "ミンク",
+    "releaseDate": "2000-12-08",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 743,
+    "sourceTitle": "Mi・da・ra",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ003795.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=ggs_0153/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/743.json",
+  "otherShopSnapshot": {
+    "productCode": "145026663",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145026663",
+    "capturedAt": "2026-12-20T04:00:20.054Z",
+    "items": [],
+    "path": "data/other-shops/145026663.json"
+  }
+}

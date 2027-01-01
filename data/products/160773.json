@@ -1,0 +1,112 @@
+{
+  "product": {
+    "id": 160773,
+    "title": "こもれびに揺れる魂のこえ [体験版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145019106",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145019106.jpg",
+    "manufacturer": "ユニゾンシフト",
+    "releaseDate": "2005-11-25",
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145019106001",
+      "メーカー": "ユニゾンシフト",
+      "発売日": "2005/11/25",
+      "原画": "いとうのいぢ",
+      "シナリオ": "市川環",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 260,
+    "latestRegularSalePrice": 260,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:49:39.472Z"
+  },
+  "histories": [
+    {
+      "id": 160787,
+      "productId": 160773,
+      "salePrice": 260,
+      "regularSalePrice": 260,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:49:39.472Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498062,
+      "productId": 160773,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:49:39.000Z"
+    },
+    {
+      "id": 498061,
+      "productId": 160773,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:49:39.000Z"
+    },
+    {
+      "id": 498060,
+      "productId": 160773,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 260,
+      "checkedAt": "2026-12-20T04:49:39.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "こもれびに揺れる魂のこえ [体験版]",
+    "manufacturer": "ユニゾンシフト",
+    "releaseDate": "2005-11-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145019106",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145019106",
+    "capturedAt": "2026-12-20T04:49:39.472Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 260
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145019106.json"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 159542,
+    "title": "闇の声III 初回特典 お楽しみ素材集",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145036523",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145036523.jpg",
+    "manufacturer": "Black Cyc",
+    "releaseDate": "2003-12-19",
+    "listPrice": null,
+    "modelNumber": "BCYC-1237",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145036523001",
+      "メーカー": "Black Cyc",
+      "発売日": "2003/12/19",
+      "型番": "BCYC-1237",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 260,
+    "latestRegularSalePrice": 260,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:35:48.567Z"
+  },
+  "histories": [
+    {
+      "id": 159556,
+      "productId": 159542,
+      "salePrice": 260,
+      "regularSalePrice": 260,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:35:48.567Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497073,
+      "productId": 159542,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:35:49.000Z"
+    },
+    {
+      "id": 497072,
+      "productId": 159542,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 260,
+      "checkedAt": "2026-12-20T04:35:49.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "闇の声III 初回特典 お楽しみ素材集",
+    "manufacturer": "Black Cyc",
+    "releaseDate": "2003-12-19",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145036523",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145036523",
+    "capturedAt": "2026-12-20T04:35:48.567Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 260
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145036523.json"
+  }
+}

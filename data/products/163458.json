@@ -1,0 +1,98 @@
+{
+  "product": {
+    "id": 163458,
+    "title": "FORTUNE ARTERIAL おやすみセット おやすみボイスCD単品(シーツ欠)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145025440",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145025440.jpg",
+    "manufacturer": "ジェネオン",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "MNCA-9027",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145025440001",
+      "メーカー": "ジェネオン",
+      "型番": "MNCA-9027",
+      "声優": "鷹月さくら\n観村咲子\n姫川あいり\n楠鈴音\n手塚まき",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveRegularSalePrice": "750",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 700,
+    "latestRegularSalePrice": 750,
+    "latestBuyPrice": 300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:18:56.566Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:18:55.857Z"
+  },
+  "histories": [
+    {
+      "id": 163472,
+      "productId": 163458,
+      "salePrice": 700,
+      "regularSalePrice": 750,
+      "buyPrice": 300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:18:55.857Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499061,
+      "productId": 163458,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:18:56.000Z"
+    },
+    {
+      "id": 499060,
+      "productId": 163458,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 700,
+      "checkedAt": "2026-12-20T05:18:56.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "FORTUNE ARTERIAL おやすみセット おやすみボイスCD単品(シーツ欠)",
+    "manufacturer": "ジェネオン",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145025440",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145025440",
+    "capturedAt": "2026-12-20T05:18:55.857Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 700
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145025440.json"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 160998,
+    "title": "PREMIUM プレミアム",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/124000101",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/124000101.jpg",
+    "manufacturer": null,
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト X68000",
+    "details": {
+      "管理番号": "中古 ：124000101001",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト X68000",
+      "__pricewaveRegularSalePrice": "2470",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2090,
+    "latestRegularSalePrice": 2470,
+    "latestBuyPrice": 1100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:52:05.039Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:52:04.272Z"
+  },
+  "histories": [
+    {
+      "id": 161012,
+      "productId": 160998,
+      "salePrice": 2090,
+      "regularSalePrice": 2470,
+      "buyPrice": 1100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:52:04.272Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498146,
+      "productId": 160998,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2411,
+      "checkedAt": "2026-12-20T04:52:05.000Z"
+    },
+    {
+      "id": 498145,
+      "productId": 160998,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2090,
+      "checkedAt": "2026-12-20T04:52:05.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "PREMIUM プレミアム",
+    "manufacturer": null,
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "124000101",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/124000101",
+    "capturedAt": "2026-12-20T04:52:04.272Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2090
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2411
+      }
+    ],
+    "path": "data/other-shops/124000101.json"
+  }
+}

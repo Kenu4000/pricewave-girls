@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 163323,
+    "title": "夏恋ーKarenー版権CG集",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145023985",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145023985.jpg",
+    "manufacturer": "パープルソフトウェア",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "PSW-001",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "145023985",
+      "メーカー": "パープルソフトウェア",
+      "型番": "PSW-001",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": null,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:17:28.645Z"
+  },
+  "histories": [
+    {
+      "id": 163337,
+      "productId": 163323,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": null,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:17:28.645Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499023,
+      "productId": 163323,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:17:29.000Z"
+    },
+    {
+      "id": 499022,
+      "productId": 163323,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 670,
+      "checkedAt": "2026-12-20T05:17:29.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "夏恋ーKarenー版権CG集",
+    "manufacturer": "パープルソフトウェア",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145023985",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145023985",
+    "capturedAt": "2026-12-20T05:17:28.645Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 670
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145023985.json"
+  }
+}

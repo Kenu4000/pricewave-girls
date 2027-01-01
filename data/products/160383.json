@@ -1,0 +1,100 @@
+{
+  "product": {
+    "id": 160383,
+    "title": "MIMI [オービットファンクラブ限定]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012789",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012789.jpg",
+    "manufacturer": "オービット",
+    "releaseDate": "2005-01-28",
+    "listPrice": 3150,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012789001",
+      "メーカー": "オービット",
+      "発売日": "2005/01/28",
+      "定価": "3,150円",
+      "原画": "CARNELIAN",
+      "声優": "松田美菜\n安玖深音",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "500",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 450,
+    "latestRegularSalePrice": 500,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:45:13.150Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:45:12.076Z"
+  },
+  "histories": [
+    {
+      "id": 160397,
+      "productId": 160383,
+      "salePrice": 450,
+      "regularSalePrice": 500,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:45:12.076Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497679,
+      "productId": 160383,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 511,
+      "checkedAt": "2026-12-20T04:45:13.000Z"
+    },
+    {
+      "id": 497678,
+      "productId": 160383,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 450,
+      "checkedAt": "2026-12-20T04:45:13.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "MIMI [オービットファンクラブ限定]",
+    "manufacturer": "オービット",
+    "releaseDate": "2005-01-28",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012789",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012789",
+    "capturedAt": "2026-12-20T04:45:12.076Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 450
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 511
+      }
+    ],
+    "path": "data/other-shops/145012789.json"
+  }
+}

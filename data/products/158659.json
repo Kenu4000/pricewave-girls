@@ -1,0 +1,137 @@
+{
+  "product": {
+    "id": 158659,
+    "title": "うそ×モテ ～うそんこモテモテーション～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145008132",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145008132.jpg",
+    "manufacturer": "スタジオネコパチ",
+    "releaseDate": "2002-11-29",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145008132001",
+      "メーカー": "スタジオネコパチ",
+      "発売日": "2002/11/29",
+      "定価": "9,680円",
+      "原画": "北河トウタ",
+      "シナリオ": "千籐まさと",
+      "声優": "マルコ\nみる\n芹園みや\nAYA\n須本綾奈\n柘翁そのか\nRuru",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 5480,
+    "latestRegularSalePrice": 5480,
+    "latestBuyPrice": 800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:25:59.733Z"
+  },
+  "histories": [
+    {
+      "id": 158673,
+      "productId": 158659,
+      "salePrice": 5480,
+      "regularSalePrice": 5480,
+      "buyPrice": 800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:25:59.733Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496573,
+      "productId": 158659,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5480,
+      "checkedAt": "2026-12-20T04:26:00.000Z"
+    },
+    {
+      "id": 496572,
+      "productId": 158659,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4911,
+      "checkedAt": "2026-12-20T04:26:00.000Z"
+    },
+    {
+      "id": 496571,
+      "productId": 158659,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古説明書不備",
+      "price": 3300,
+      "checkedAt": "2026-12-20T04:26:00.000Z"
+    },
+    {
+      "id": 496570,
+      "productId": 158659,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古説明書不備",
+      "price": 3111,
+      "checkedAt": "2026-12-20T04:26:00.000Z"
+    },
+    {
+      "id": 496569,
+      "productId": 158659,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 説明書不備",
+      "price": 3300,
+      "checkedAt": "2026-12-20T04:26:00.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "うそ×モテ ～うそんこモテモテーション～",
+    "manufacturer": "スタジオネコパチ",
+    "releaseDate": "2002-11-29",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145008132",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145008132",
+    "capturedAt": "2026-12-20T04:25:59.733Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古説明書不備",
+        "price": 3111
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古説明書不備",
+        "price": 3300
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4911
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5480
+      }
+    ],
+    "path": "data/other-shops/145008132.json"
+  }
+}

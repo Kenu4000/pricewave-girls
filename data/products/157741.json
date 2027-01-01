@@ -1,0 +1,115 @@
+{
+  "product": {
+    "id": 157741,
+    "title": "プリズムサウンド",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145005093",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145005093.jpg",
+    "manufacturer": "あいりゅ",
+    "releaseDate": "2001-09-14",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4937847125213",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145005093001",
+      "メーカー": "あいりゅ",
+      "発売日": "2001/09/14",
+      "定価": "9,680円",
+      "原画": "安森然",
+      "シナリオ": "津久間一裕",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "750",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4937847125213"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 700,
+    "latestRegularSalePrice": 750,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:10:29.878Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:10:18.936Z"
+  },
+  "histories": [
+    {
+      "id": 157755,
+      "productId": 157741,
+      "salePrice": 700,
+      "regularSalePrice": 750,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:10:18.936Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496042,
+      "productId": 157741,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外・内箱難有",
+      "price": 1480,
+      "checkedAt": "2026-12-20T04:10:29.000Z"
+    },
+    {
+      "id": 496041,
+      "productId": 157741,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:10:29.000Z"
+    },
+    {
+      "id": 496040,
+      "productId": 157741,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 700,
+      "checkedAt": "2026-12-20T04:10:29.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "プリズムサウンド",
+    "manufacturer": "あいりゅ",
+    "releaseDate": "2001-09-14",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1589,
+    "sourceTitle": "プリズムサウンド",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145005093",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145005093",
+    "capturedAt": "2026-12-20T04:10:18.936Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 700
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外・内箱難有",
+        "price": 1480
+      }
+    ],
+    "path": "data/other-shops/145005093.json"
+  }
+}

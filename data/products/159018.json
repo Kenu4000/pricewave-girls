@@ -1,0 +1,143 @@
+{
+  "product": {
+    "id": 159018,
+    "title": "野獸戰隊シバルカン",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145008910",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145008910.jpg",
+    "manufacturer": "ユーミソフト U・Me SOFT",
+    "releaseDate": "2003-05-09",
+    "listPrice": 9680,
+    "modelNumber": "UME-027",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145008910001",
+      "メーカー": "ユーミソフト U・Me SOFT",
+      "発売日": "2003/05/09",
+      "定価": "9,680円",
+      "型番": "UME-027",
+      "原画": "滝川和男",
+      "シナリオ": "ぴぃたぁ\n名倉けーた",
+      "声優": "本田裕之\nMI-KO\nしなのあずさ\n香月ルナ\n紗綾\nはにわ\n葉崎みなと\n絵水樹",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 430,
+    "latestRegularSalePrice": 430,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:29:57.545Z"
+  },
+  "histories": [
+    {
+      "id": 159032,
+      "productId": 159018,
+      "salePrice": 430,
+      "regularSalePrice": 430,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:29:57.545Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496722,
+      "productId": 159018,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古通常",
+      "price": 1650,
+      "checkedAt": "2026-12-20T04:29:58.000Z"
+    },
+    {
+      "id": 496721,
+      "productId": 159018,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（トールケース）",
+      "price": 1450,
+      "checkedAt": "2026-12-20T04:29:58.000Z"
+    },
+    {
+      "id": 496720,
+      "productId": 159018,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:29:58.000Z"
+    },
+    {
+      "id": 496719,
+      "productId": 159018,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古：状態良好",
+      "price": 650,
+      "checkedAt": "2026-12-20T04:29:58.000Z"
+    },
+    {
+      "id": 496718,
+      "productId": 159018,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 430,
+      "checkedAt": "2026-12-20T04:29:58.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "野獸戰隊シバルカン",
+    "manufacturer": "ユーミソフト U・Me SOFT",
+    "releaseDate": "2003-05-09",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145008910",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145008910",
+    "capturedAt": "2026-12-20T04:29:57.545Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 430
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古：状態良好",
+        "price": 650
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（トールケース）",
+        "price": 1450
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古通常",
+        "price": 1650
+      }
+    ],
+    "path": "data/other-shops/145008910.json"
+  }
+}

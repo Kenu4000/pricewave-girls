@@ -1,0 +1,129 @@
+{
+  "product": {
+    "id": 159392,
+    "title": "BALDR FORCE EXE [廉価版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145010021",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145010021.jpg",
+    "manufacturer": "ギガ",
+    "releaseDate": "2003-12-05",
+    "listPrice": 6380,
+    "modelNumber": "TGI-0013",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145010021001",
+      "メーカー": "ギガ",
+      "発売日": "2003/12/05",
+      "定価": "6,380円",
+      "型番": "TGI-0013",
+      "原画": "菊池政治",
+      "シナリオ": "卑影ムラサキ",
+      "声優": "まきいづみ\n武下真奈美\n坂本翔子\n芹園みや\n九条信乃",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 4880,
+    "latestRegularSalePrice": 4880,
+    "latestBuyPrice": 2400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:34:12.434Z"
+  },
+  "histories": [
+    {
+      "id": 159406,
+      "productId": 159392,
+      "salePrice": 4880,
+      "regularSalePrice": 4880,
+      "buyPrice": 2400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:34:12.434Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497011,
+      "productId": 159392,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（トールケース）",
+      "price": 5555,
+      "checkedAt": "2026-12-20T04:34:13.000Z"
+    },
+    {
+      "id": 497010,
+      "productId": 159392,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4880,
+      "checkedAt": "2026-12-20T04:34:13.000Z"
+    },
+    {
+      "id": 497009,
+      "productId": 159392,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4811,
+      "checkedAt": "2026-12-20T04:34:13.000Z"
+    },
+    {
+      "id": 497008,
+      "productId": 159392,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4611,
+      "checkedAt": "2026-12-20T04:34:13.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "BALDR FORCE EXE [廉価版]",
+    "manufacturer": "ギガ",
+    "releaseDate": "2003-12-05",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145010021",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145010021",
+    "capturedAt": "2026-12-20T04:34:12.434Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4611
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4811
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4880
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（トールケース）",
+        "price": 5555
+      }
+    ],
+    "path": "data/other-shops/145010021.json"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "product": {
+    "id": 161265,
+    "title": "まゆみMayumi",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/125000893",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/125000893.jpg",
+    "manufacturer": null,
+    "releaseDate": null,
+    "listPrice": 6380,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "125000893",
+      "定価": "6,380円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 1200,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:55:01.998Z"
+  },
+  "histories": [
+    {
+      "id": 161279,
+      "productId": 161265,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 1200,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:55:01.998Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "まゆみMayumi",
+    "manufacturer": null,
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "125000893",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/125000893",
+    "capturedAt": "2026-12-20T04:55:01.998Z",
+    "items": [],
+    "path": "data/other-shops/125000893.json"
+  }
+}

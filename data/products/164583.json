@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 164583,
+    "title": "G-type[ジータイプ] CD-ROM side -永久保存版-(G-Type 2005年06月号付録)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145041281",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145041281.jpg",
+    "manufacturer": "コアマガジン",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "G-TYPE-0506-A",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145041281001",
+      "メーカー": "コアマガジン",
+      "型番": "G-TYPE-0506-A",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "300",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 290,
+    "latestRegularSalePrice": 300,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:31:24.056Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:31:23.366Z"
+  },
+  "histories": [
+    {
+      "id": 164597,
+      "productId": 164583,
+      "salePrice": 290,
+      "regularSalePrice": 300,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:31:23.366Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499391,
+      "productId": 164583,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古(ディスクのみ)",
+      "price": 300,
+      "checkedAt": "2026-12-20T05:31:24.000Z"
+    },
+    {
+      "id": 499390,
+      "productId": 164583,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 290,
+      "checkedAt": "2026-12-20T05:31:24.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "G-type[ジータイプ] CD-ROM side -永久保存版-(G-Type 2005年06月号付録)",
+    "manufacturer": "コアマガジン",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145041281",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145041281",
+    "capturedAt": "2026-12-20T05:31:23.366Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 290
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古(ディスクのみ)",
+        "price": 300
+      }
+    ],
+    "path": "data/other-shops/145041281.json"
+  }
+}

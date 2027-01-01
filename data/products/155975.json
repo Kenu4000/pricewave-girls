@@ -1,0 +1,115 @@
+{
+  "product": {
+    "id": 155975,
+    "title": "告白",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145000536",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145000536.jpg",
+    "manufacturer": "ギルティ",
+    "releaseDate": "1997-11-07",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4517451000061",
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145000536001",
+      "メーカー": "ギルティ",
+      "発売日": "1997/11/07",
+      "定価": "8,580円",
+      "原画": "啼兎",
+      "シナリオ": "布施はるか",
+      "声優": "西野ありす\n白井綾乃\n木村真理子",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4517451000061"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 950,
+    "latestRegularSalePrice": 950,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:17:48.703Z"
+  },
+  "histories": [
+    {
+      "id": 155989,
+      "productId": 155975,
+      "salePrice": 950,
+      "regularSalePrice": 950,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:17:48.703Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495232,
+      "productId": 155975,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 950,
+      "checkedAt": "2026-12-20T03:18:04.000Z"
+    },
+    {
+      "id": 495231,
+      "productId": 155975,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古品です。多少の事はご容赦下さい",
+      "price": 650,
+      "checkedAt": "2026-12-20T03:18:04.000Z"
+    },
+    {
+      "id": 495230,
+      "productId": 155975,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外箱難有・ディスクキズ有",
+      "price": 180,
+      "checkedAt": "2026-12-20T03:18:04.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "告白",
+    "manufacturer": "ギルティ",
+    "releaseDate": "1997-11-07",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 282,
+    "sourceTitle": "告白",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145000536",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145000536",
+    "capturedAt": "2026-12-20T03:17:48.703Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外箱難有・ディスクキズ有",
+        "price": 180
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古品です。多少の事はご容赦下さい",
+        "price": 650
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 950
+      }
+    ],
+    "path": "data/other-shops/145000536.json"
+  }
+}

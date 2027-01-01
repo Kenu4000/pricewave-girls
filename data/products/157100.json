@@ -1,0 +1,110 @@
+{
+  "product": {
+    "id": 157100,
+    "title": "アラカルト",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145003789",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145003789.jpg",
+    "manufacturer": null,
+    "releaseDate": "2000-07-27",
+    "listPrice": 6820,
+    "modelNumber": null,
+    "janCode": "4533710200089",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145003789001",
+      "発売日": "2000/07/27",
+      "定価": "6,820円",
+      "原画": "高木麻古\n金目鯛ぴんく\nズンダレぽん\n貴真\nこ~ちゃ\n悠宇樹\nDOW\nもみのは",
+      "シナリオ": "羽雪祭\nよしお\n瀬戸内愁沙",
+      "声優": "塚本健一\n春日アン",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "450",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4533710200089"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 430,
+    "latestRegularSalePrice": 450,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:47:18.411Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:47:06.724Z"
+  },
+  "histories": [
+    {
+      "id": 157114,
+      "productId": 157100,
+      "salePrice": 430,
+      "regularSalePrice": 450,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:47:06.724Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495719,
+      "productId": 157100,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 430,
+      "checkedAt": "2026-12-20T03:47:18.000Z"
+    },
+    {
+      "id": 495718,
+      "productId": 157100,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古訳あり。ジャケットに歪み、汚れ、水濡れあり。",
+      "price": 400,
+      "checkedAt": "2026-12-20T03:47:18.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "アラカルト",
+    "manufacturer": null,
+    "releaseDate": "2000-07-27",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 32,
+    "sourceTitle": "アラカルト",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ008056.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=actress_0037/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/32.json",
+  "otherShopSnapshot": {
+    "productCode": "145003789",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145003789",
+    "capturedAt": "2026-12-20T03:47:06.724Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古訳あり。ジャケットに歪み、汚れ、水濡れあり。",
+        "price": 400
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 430
+      }
+    ],
+    "path": "data/other-shops/145003789.json"
+  }
+}

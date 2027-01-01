@@ -1,0 +1,68 @@
+{
+  "product": {
+    "id": 156156,
+    "title": "久遠",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145000736",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145000736.jpg",
+    "manufacturer": null,
+    "releaseDate": "1998-01-14",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4948201510231",
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "145000736",
+      "発売日": "1998/01/14",
+      "定価": "9,680円",
+      "シナリオ": "H・MIYABI",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4948201510231"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 600,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:22:16.035Z"
+  },
+  "histories": [
+    {
+      "id": 156170,
+      "productId": 156156,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 600,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:22:16.035Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "久遠",
+    "manufacturer": null,
+    "releaseDate": "1998-01-14",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1196,
+    "sourceTitle": "久遠",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145000736",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145000736",
+    "capturedAt": "2026-12-20T03:22:16.035Z",
+    "items": [],
+    "path": "data/other-shops/145000736.json"
+  }
+}

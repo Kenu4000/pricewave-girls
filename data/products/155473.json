@@ -1,0 +1,145 @@
+{
+  "product": {
+    "id": 155473,
+    "title": "メタル・アイ2[3.5インチFD版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004088",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004088.jpg",
+    "manufacturer": "エルフ",
+    "releaseDate": "1994-08-31",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4988720891312",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004088001",
+      "メーカー": "エルフ",
+      "発売日": "1994/08/31",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "2160",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4988720891312"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1970,
+    "latestRegularSalePrice": 2160,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:49:28.298Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:49:14.574Z"
+  },
+  "histories": [
+    {
+      "id": 155487,
+      "productId": 155473,
+      "salePrice": 1970,
+      "regularSalePrice": 2160,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:49:14.574Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494885,
+      "productId": 155473,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1970,
+      "checkedAt": "2026-12-20T02:49:28.000Z"
+    },
+    {
+      "id": 494884,
+      "productId": 155473,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1966,
+      "checkedAt": "2026-12-20T02:49:28.000Z"
+    },
+    {
+      "id": 494883,
+      "productId": 155473,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 1260,
+      "checkedAt": "2026-12-20T02:49:28.000Z"
+    },
+    {
+      "id": 494882,
+      "productId": 155473,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古外箱欠品",
+      "price": 600,
+      "checkedAt": "2026-12-20T02:49:28.000Z"
+    },
+    {
+      "id": 494881,
+      "productId": 155473,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 外箱欠品",
+      "price": 600,
+      "checkedAt": "2026-12-20T02:49:28.000Z"
+    },
+    {
+      "id": 494880,
+      "productId": 155473,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ランクB",
+      "price": 1260,
+      "checkedAt": "2026-12-20T02:49:28.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "メタル・アイ2[3.5インチFD版]",
+    "manufacturer": "エルフ",
+    "releaseDate": "1994-08-31",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004088",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004088",
+    "capturedAt": "2026-12-20T02:49:14.574Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古外箱欠品",
+        "price": 600
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB",
+        "price": 1260
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1966
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1970
+      }
+    ],
+    "path": "data/other-shops/155004088.json"
+  }
+}

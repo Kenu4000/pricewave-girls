@@ -1,0 +1,122 @@
+{
+  "product": {
+    "id": 155397,
+    "title": "イリウム[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004693",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004693.jpg",
+    "manufacturer": "オレンジハウス",
+    "releaseDate": "1993-06-13",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4959087800217",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004693001",
+      "メーカー": "オレンジハウス",
+      "発売日": "1993/06/13",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "31900",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4959087800217"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 30600,
+    "latestRegularSalePrice": 31900,
+    "latestBuyPrice": 16000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:47:31.768Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:47:17.031Z"
+  },
+  "histories": [
+    {
+      "id": 155411,
+      "productId": 155397,
+      "salePrice": 30600,
+      "regularSalePrice": 31900,
+      "buyPrice": 16000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:47:17.031Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494827,
+      "productId": 155397,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 32140,
+      "checkedAt": "2026-12-20T02:47:31.000Z"
+    },
+    {
+      "id": 494826,
+      "productId": 155397,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 30600,
+      "checkedAt": "2026-12-20T02:47:31.000Z"
+    },
+    {
+      "id": 494825,
+      "productId": 155397,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古説明書欠け",
+      "price": 13700,
+      "checkedAt": "2026-12-20T02:47:31.000Z"
+    },
+    {
+      "id": 494824,
+      "productId": 155397,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 説明書欠け",
+      "price": 13700,
+      "checkedAt": "2026-12-20T02:47:31.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "イリウム[3.5インチ版]",
+    "manufacturer": "オレンジハウス",
+    "releaseDate": "1993-06-13",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004693",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004693",
+    "capturedAt": "2026-12-20T02:47:17.031Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古説明書欠け",
+        "price": 13700
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 30600
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 32140
+      }
+    ],
+    "path": "data/other-shops/155004693.json"
+  }
+}

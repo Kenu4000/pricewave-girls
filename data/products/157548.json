@@ -1,0 +1,99 @@
+{
+  "product": {
+    "id": 157548,
+    "title": "極楽 VIPER LANJERIE 赤",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004606",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004606.jpg",
+    "manufacturer": "ソニア",
+    "releaseDate": "2001-04-13",
+    "listPrice": 6380,
+    "modelNumber": null,
+    "janCode": "4937101213397",
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145004606001",
+      "メーカー": "ソニア",
+      "発売日": "2001/04/13",
+      "定価": "6,380円",
+      "キャラクターデザイン": "すがわらあわじ",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4937101213397"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1900,
+    "latestRegularSalePrice": 1900,
+    "latestBuyPrice": 1000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:03:54.756Z"
+  },
+  "histories": [
+    {
+      "id": 157562,
+      "productId": 157548,
+      "salePrice": 1900,
+      "regularSalePrice": 1900,
+      "buyPrice": 1000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:03:54.756Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495912,
+      "productId": 157548,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1900,
+      "checkedAt": "2026-12-20T04:04:06.000Z"
+    },
+    {
+      "id": 495911,
+      "productId": 157548,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1811,
+      "checkedAt": "2026-12-20T04:04:06.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "極楽 VIPER LANJERIE 赤",
+    "manufacturer": "ソニア",
+    "releaseDate": "2001-04-13",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145004606",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004606",
+    "capturedAt": "2026-12-20T04:03:54.756Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1811
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1900
+      }
+    ],
+    "path": "data/other-shops/145004606.json"
+  }
+}

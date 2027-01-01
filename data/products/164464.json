@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 164464,
+    "title": "Blaze of Destiny III -The tears of the blue sea-[体験版DISC]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145038458",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145038458.jpg",
+    "manufacturer": "タリスマン",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "TAL-004T",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145038458001",
+      "メーカー": "タリスマン",
+      "型番": "TAL-004T",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "410",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 390,
+    "latestRegularSalePrice": 410,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:30:06.003Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:30:05.266Z"
+  },
+  "histories": [
+    {
+      "id": 164478,
+      "productId": 164464,
+      "salePrice": 390,
+      "regularSalePrice": 410,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:30:05.266Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499361,
+      "productId": 164464,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:30:06.000Z"
+    },
+    {
+      "id": 499360,
+      "productId": 164464,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 390,
+      "checkedAt": "2026-12-20T05:30:06.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Blaze of Destiny III -The tears of the blue sea-[体験版DISC]",
+    "manufacturer": "タリスマン",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145038458",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145038458",
+    "capturedAt": "2026-12-20T05:30:05.266Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 390
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145038458.json"
+  }
+}

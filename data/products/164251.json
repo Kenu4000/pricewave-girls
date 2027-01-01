@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 164251,
+    "title": "DEEP 2 [DEMO DISC]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145034276",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145034276.jpg",
+    "manufacturer": "セレン",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "SAPR001DM",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145034276001",
+      "メーカー": "セレン",
+      "型番": "SAPR001DM",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 850,
+    "latestRegularSalePrice": 850,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:27:49.626Z"
+  },
+  "histories": [
+    {
+      "id": 164265,
+      "productId": 164251,
+      "salePrice": 850,
+      "regularSalePrice": 850,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:27:49.626Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499325,
+      "productId": 164251,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:27:50.000Z"
+    },
+    {
+      "id": 499324,
+      "productId": 164251,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 850,
+      "checkedAt": "2026-12-20T05:27:50.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "DEEP 2 [DEMO DISC]",
+    "manufacturer": "セレン",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145034276",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145034276",
+    "capturedAt": "2026-12-20T05:27:49.626Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 850
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145034276.json"
+  }
+}

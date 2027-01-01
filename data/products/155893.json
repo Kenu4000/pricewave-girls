@@ -1,0 +1,72 @@
+{
+  "product": {
+    "id": 155893,
+    "title": "瑠璃色の雪[CD-ROM版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145000191",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145000191.jpg",
+    "manufacturer": "アイル",
+    "releaseDate": "1997-03-07",
+    "listPrice": 8580,
+    "modelNumber": "AIL-00005",
+    "janCode": "4937847020419",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "145000191",
+      "メーカー": "アイル",
+      "発売日": "1997/03/07",
+      "定価": "8,580円",
+      "型番": "AIL-00005",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4937847020419"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 800,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:15:55.273Z"
+  },
+  "histories": [
+    {
+      "id": 155907,
+      "productId": 155893,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 800,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:15:55.273Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "瑠璃色の雪[CD-ROM版]",
+    "manufacturer": "アイル",
+    "releaseDate": "1997-03-07",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2485,
+    "sourceTitle": "瑠璃色の雪",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001168.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=ail_0004/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2485.json",
+  "otherShopSnapshot": null
+}

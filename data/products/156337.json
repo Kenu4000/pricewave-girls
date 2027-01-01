@@ -1,0 +1,103 @@
+{
+  "product": {
+    "id": 156337,
+    "title": "世界の果ての物語",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001614",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001614.jpg",
+    "manufacturer": "Purple",
+    "releaseDate": "1998-10-16",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4982260004683",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145001614001",
+      "メーカー": "Purple",
+      "発売日": "1998/10/16",
+      "定価": "9,680円",
+      "原画": "たみ",
+      "シナリオ": "斗雨娯\nMOMOKO",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveCondition": "箱・ジャケット・ケース不備（中）",
+      "__pricewaveConditionRank": "B",
+      "__pricewaveTimeSale": "false",
+      "__pricewaveCrawlSourceUrl": "https://www.suruga-ya.jp/product/detail/145001614?branch_number=0003",
+      "JAN": "4982260004683"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 12500,
+    "latestRegularSalePrice": 12500,
+    "latestBuyPrice": 8000,
+    "stockStatus": "in_stock",
+    "condition": "箱・ジャケット・ケース不備（中）",
+    "conditionRank": "B",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:26:46.467Z"
+  },
+  "histories": [
+    {
+      "id": 156351,
+      "productId": 156337,
+      "salePrice": 12500,
+      "regularSalePrice": 12500,
+      "buyPrice": 8000,
+      "stockStatus": "in_stock",
+      "condition": "箱・ジャケット・ケース不備（中）",
+      "conditionRank": "B",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:26:46.467Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495436,
+      "productId": 156337,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 17501,
+      "checkedAt": "2026-12-20T03:27:01.000Z"
+    },
+    {
+      "id": 495435,
+      "productId": 156337,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・ジャケット・ケース不備（中）",
+      "price": 12500,
+      "checkedAt": "2026-12-20T03:27:01.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "世界の果ての物語",
+    "manufacturer": "Purple",
+    "releaseDate": "1998-10-16",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1294,
+    "sourceTitle": "世界の果ての物語",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145001614",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001614",
+    "capturedAt": "2026-12-20T03:26:46.467Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・ジャケット・ケース不備（中）",
+        "price": 12500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 17501
+      }
+    ],
+    "path": "data/other-shops/145001614.json"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "product": {
+    "id": 166237,
+    "title": "セーラー服戦士フェリス(SELON販売専用品)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/123000912",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/123000912.jpg",
+    "manufacturer": "カクテルソフト",
+    "releaseDate": null,
+    "listPrice": 3520,
+    "modelNumber": "SX-018",
+    "janCode": "4932545700410",
+    "category": "パソコンソフト アダルト MSX",
+    "details": {
+      "管理番号": "123000912",
+      "メーカー": "カクテルソフト",
+      "定価": "3,520円",
+      "型番": "SX-018",
+      "カテゴリ": "パソコンソフト アダルト MSX",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4932545700410"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 14500,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T11:26:21.377Z"
+  },
+  "histories": [
+    {
+      "id": 166251,
+      "productId": 166237,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 14500,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T11:26:21.377Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "セーラー服戦士フェリス(SELON販売専用品)",
+    "manufacturer": "カクテルソフト",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "123000912",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/123000912",
+    "capturedAt": "2026-12-20T11:26:21.377Z",
+    "items": [],
+    "path": "data/other-shops/123000912.json"
+  }
+}

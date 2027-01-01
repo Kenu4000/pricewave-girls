@@ -1,0 +1,109 @@
+{
+  "product": {
+    "id": 157682,
+    "title": "母娘どんぶり2 -アキラの場合-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004912",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004912.jpg",
+    "manufacturer": null,
+    "releaseDate": "2001-08-11",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4529716207009",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145004912001",
+      "発売日": "2001/08/11",
+      "定価": "8,580円",
+      "原画": "相川亜利砂",
+      "シナリオ": "しみつ\n萌木一路\nたいらひとし",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "390",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4529716207009"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 370,
+    "latestRegularSalePrice": 390,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:09:05.616Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:08:53.874Z"
+  },
+  "histories": [
+    {
+      "id": 157696,
+      "productId": 157682,
+      "salePrice": 370,
+      "regularSalePrice": 390,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:08:53.874Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496000,
+      "productId": 157682,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外箱難有",
+      "price": 380,
+      "checkedAt": "2026-12-20T04:09:05.000Z"
+    },
+    {
+      "id": 495999,
+      "productId": 157682,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 370,
+      "checkedAt": "2026-12-20T04:09:05.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "母娘どんぶり2 -アキラの場合-",
+    "manufacturer": null,
+    "releaseDate": "2001-08-11",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1543,
+    "sourceTitle": "母娘どんぶり2 ～アキラの場合～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001047.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=rsp_0017/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/1543.json",
+  "otherShopSnapshot": {
+    "productCode": "145004912",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004912",
+    "capturedAt": "2026-12-20T04:08:53.874Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 370
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外箱難有",
+        "price": 380
+      }
+    ],
+    "path": "data/other-shops/145004912.json"
+  }
+}

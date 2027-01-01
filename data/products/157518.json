@@ -1,0 +1,99 @@
+{
+  "product": {
+    "id": 157518,
+    "title": "コンディションブルー",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004523",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004523.jpg",
+    "manufacturer": null,
+    "releaseDate": "2001-03-09",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4522899000092",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145004523001",
+      "発売日": "2001/03/09",
+      "定価": "9,680円",
+      "原画": "JIAN",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "390",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4522899000092"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 370,
+    "latestRegularSalePrice": 390,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:03:23.196Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:03:12.315Z"
+  },
+  "histories": [
+    {
+      "id": 157532,
+      "productId": 157518,
+      "salePrice": 370,
+      "regularSalePrice": 390,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:03:12.315Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495884,
+      "productId": 157518,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:03:23.000Z"
+    },
+    {
+      "id": 495883,
+      "productId": 157518,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 370,
+      "checkedAt": "2026-12-20T04:03:23.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "コンディションブルー",
+    "manufacturer": null,
+    "releaseDate": "2001-03-09",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1021,
+    "sourceTitle": "コンディション・ブルー",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145004523",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004523",
+    "capturedAt": "2026-12-20T04:03:12.315Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 370
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145004523.json"
+  }
+}

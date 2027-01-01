@@ -1,0 +1,113 @@
+{
+  "product": {
+    "id": 160728,
+    "title": "DUEL SAVIOR JUSTICE 救世主養成 DISK2",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145013829",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145013829.jpg",
+    "manufacturer": "戯画",
+    "releaseDate": "2005-07-22",
+    "listPrice": null,
+    "modelNumber": "GIGA-050712",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145013829001",
+      "メーカー": "戯画",
+      "発売日": "2005/07/22",
+      "型番": "GIGA-050712",
+      "原画": "菊池政治",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "500",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 480,
+    "latestRegularSalePrice": 500,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:49:11.282Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:49:10.218Z"
+  },
+  "histories": [
+    {
+      "id": 160742,
+      "productId": 160728,
+      "salePrice": 480,
+      "regularSalePrice": 500,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:49:10.218Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498051,
+      "productId": 160728,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:49:11.000Z"
+    },
+    {
+      "id": 498050,
+      "productId": 160728,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:49:11.000Z"
+    },
+    {
+      "id": 498049,
+      "productId": 160728,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 480,
+      "checkedAt": "2026-12-20T04:49:11.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "DUEL SAVIOR JUSTICE 救世主養成 DISK2",
+    "manufacturer": "戯画",
+    "releaseDate": "2005-07-22",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145013829",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145013829",
+    "capturedAt": "2026-12-20T04:49:10.218Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 480
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145013829.json"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "product": {
+    "id": 162469,
+    "title": "FORTUNE ARTERIAL プロモーションCD",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145018327",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145018327.jpg",
+    "manufacturer": "オーガスト",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "AUG-5001",
+    "janCode": null,
+    "category": "アダルト Windows Windows Vista",
+    "details": {
+      "管理番号": "中古 ：145018327001",
+      "メーカー": "オーガスト",
+      "型番": "AUG-5001",
+      "原画": "べっかんこう",
+      "カテゴリ": "アダルト Windows Windows Vista",
+      "__pricewaveRegularSalePrice": "280",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 270,
+    "latestRegularSalePrice": 280,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:08:13.518Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:08:12.738Z"
+  },
+  "histories": [
+    {
+      "id": 162483,
+      "productId": 162469,
+      "salePrice": 270,
+      "regularSalePrice": 280,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:08:12.738Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498762,
+      "productId": 162469,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:08:13.000Z"
+    },
+    {
+      "id": 498761,
+      "productId": 162469,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古未開封品です。シュリンク袋のスレはご容赦下さい 。",
+      "price": 400,
+      "checkedAt": "2026-12-20T05:08:13.000Z"
+    },
+    {
+      "id": 498760,
+      "productId": 162469,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 270,
+      "checkedAt": "2026-12-20T05:08:13.000Z"
+    },
+    {
+      "id": 498759,
+      "productId": 162469,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 249,
+      "checkedAt": "2026-12-20T05:08:13.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "FORTUNE ARTERIAL プロモーションCD",
+    "manufacturer": "オーガスト",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145018327",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145018327",
+    "capturedAt": "2026-12-20T05:08:12.738Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 249
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 270
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古未開封品です。シュリンク袋のスレはご容赦下さい 。",
+        "price": 400
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145018327.json"
+  }
+}

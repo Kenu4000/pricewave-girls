@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 161734,
+    "title": "真淫獣学園 2 La Blue Girl",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001457",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001457.jpg",
+    "manufacturer": null,
+    "releaseDate": null,
+    "listPrice": 4290,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 3.1",
+    "details": {
+      "管理番号": "中古 ：145001457001",
+      "定価": "4,290円",
+      "カテゴリ": "アダルト Windows Windows 3.1",
+      "__pricewaveRegularSalePrice": "1250",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1180,
+    "latestRegularSalePrice": 1250,
+    "latestBuyPrice": 600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:00:09.309Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:00:08.224Z"
+  },
+  "histories": [
+    {
+      "id": 161748,
+      "productId": 161734,
+      "salePrice": 1180,
+      "regularSalePrice": 1250,
+      "buyPrice": 600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:00:08.224Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498519,
+      "productId": 161734,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1180,
+      "checkedAt": "2026-12-20T05:00:09.000Z"
+    },
+    {
+      "id": 498518,
+      "productId": 161734,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古【10日以内に発送可】（併売品等理由で品切れの場合あり）",
+      "price": 1045,
+      "checkedAt": "2026-12-20T05:00:09.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "真淫獣学園 2 La Blue Girl",
+    "manufacturer": null,
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145001457",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001457",
+    "capturedAt": "2026-12-20T05:00:08.224Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古【10日以内に発送可】（併売品等理由で品切れの場合あり）",
+        "price": 1045
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1180
+      }
+    ],
+    "path": "data/other-shops/145001457.json"
+  }
+}

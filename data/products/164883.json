@@ -1,0 +1,114 @@
+{
+  "product": {
+    "id": 164883,
+    "title": "M男専用 催眠ボールギャグ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145060298",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145060298.jpg",
+    "manufacturer": "トランスイノベーション",
+    "releaseDate": null,
+    "listPrice": 1650,
+    "modelNumber": "TRCE-011",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145060298001",
+      "メーカー": "トランスイノベーション",
+      "定価": "1,650円",
+      "型番": "TRCE-011",
+      "原画": "瓶底メガネ",
+      "シナリオ": "キャンドルマン",
+      "声優": "御苑生メイ",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 550,
+    "latestRegularSalePrice": 550,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:34:35.210Z"
+  },
+  "histories": [
+    {
+      "id": 164897,
+      "productId": 164883,
+      "salePrice": 550,
+      "regularSalePrice": 550,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:34:35.210Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499428,
+      "productId": 164883,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:34:35.000Z"
+    },
+    {
+      "id": 499427,
+      "productId": 164883,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古・良好 【音声単品版】※注意：ボールギャグは付いてません",
+      "price": 550,
+      "checkedAt": "2026-12-20T05:34:35.000Z"
+    },
+    {
+      "id": 499426,
+      "productId": 164883,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 550,
+      "checkedAt": "2026-12-20T05:34:35.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "M男専用 催眠ボールギャグ",
+    "manufacturer": "トランスイノベーション",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145060298",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145060298",
+    "capturedAt": "2026-12-20T05:34:35.210Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 550
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古・良好 【音声単品版】※注意：ボールギャグは付いてません",
+        "price": 550
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145060298.json"
+  }
+}

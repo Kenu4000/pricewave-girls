@@ -1,0 +1,78 @@
+{
+  "product": {
+    "id": 156937,
+    "title": "トワイライトシアター",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145003176",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145003176.jpg",
+    "manufacturer": null,
+    "releaseDate": "2000-01-28",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4538355300019",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "145003176",
+      "発売日": "2000/01/28",
+      "定価": "9,680円",
+      "原画": "スミスミ",
+      "シナリオ": "音羽和寿",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4538355300019"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": null,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:38:19.837Z"
+  },
+  "histories": [
+    {
+      "id": 156951,
+      "productId": 156937,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": null,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:38:19.837Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "トワイライトシアター",
+    "manufacturer": null,
+    "releaseDate": "2000-01-28",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 500,
+    "sourceTitle": "トワイライトシアター",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ006839.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=cyber_0043/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/500.json",
+  "otherShopSnapshot": {
+    "productCode": "145003176",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145003176",
+    "capturedAt": "2026-12-20T03:38:19.837Z",
+    "items": [],
+    "path": "data/other-shops/145003176.json"
+  }
+}

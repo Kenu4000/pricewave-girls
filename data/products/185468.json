@@ -1,0 +1,107 @@
+{
+  "product": {
+    "id": 185468,
+    "title": "人妻ハーレム ～ここは人妻楽園荘～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145016818",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145016818.jpg",
+    "manufacturer": "BLACK PACKAGE",
+    "releaseDate": "2007-11-09",
+    "listPrice": 9680,
+    "modelNumber": "BP0060",
+    "janCode": "4522899000511",
+    "category": "アダルト Windows Windows Vista",
+    "details": {
+      "管理番号": "中古 ：145016818001",
+      "メーカー": "BLACK PACKAGE",
+      "発売日": "2007/11/09",
+      "定価": "9,680円",
+      "型番": "BP0060",
+      "原画": "大越秀武",
+      "シナリオ": "秋まさき",
+      "声優": "中野志乃\n飯田空\n紫苑みやび\n白井うさぎ",
+      "カテゴリ": "アダルト Windows Windows Vista",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4522899000511"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2650,
+    "latestRegularSalePrice": 2650,
+    "latestBuyPrice": 1500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-30T14:49:32.399Z"
+  },
+  "histories": [
+    {
+      "id": 185482,
+      "productId": 185468,
+      "salePrice": 2650,
+      "regularSalePrice": 2650,
+      "buyPrice": 1500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-30T14:49:32.399Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 535613,
+      "productId": 185468,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2650,
+      "checkedAt": "2026-12-30T14:49:51.000Z"
+    },
+    {
+      "id": 535612,
+      "productId": 185468,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2210,
+      "checkedAt": "2026-12-30T14:49:51.000Z"
+    },
+    {
+      "id": 535611,
+      "productId": 185468,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB）箱（内箱含）欠品",
+      "price": 1580,
+      "checkedAt": "2026-12-30T14:49:51.000Z"
+    }
+  ],
+  "downloadEdition": null,
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145016818",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145016818",
+    "capturedAt": "2026-12-30T14:49:32.399Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB）箱（内箱含）欠品",
+        "price": 1580
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2210
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2650
+      }
+    ],
+    "path": "data/other-shops/145016818.json"
+  }
+}

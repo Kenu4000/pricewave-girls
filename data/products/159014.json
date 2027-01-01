@@ -1,0 +1,83 @@
+{
+  "product": {
+    "id": 159014,
+    "title": "青い涙",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145008909",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145008909.jpg",
+    "manufacturer": "CDPA",
+    "releaseDate": "2003-05-30",
+    "listPrice": 9680,
+    "modelNumber": "CDP-00011-2",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145008909001",
+      "メーカー": "CDPA",
+      "発売日": "2003/05/30",
+      "定価": "9,680円",
+      "型番": "CDP-00011-2",
+      "原画": "MILKCOW",
+      "シナリオ": "林達永",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 5380,
+    "latestRegularSalePrice": 5380,
+    "latestBuyPrice": 1700,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:29:56.848Z"
+  },
+  "histories": [
+    {
+      "id": 159028,
+      "productId": 159014,
+      "salePrice": 5380,
+      "regularSalePrice": 5380,
+      "buyPrice": 1700,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:29:56.848Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496713,
+      "productId": 159014,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ランクB",
+      "price": 3930,
+      "checkedAt": "2026-12-20T04:29:57.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "青い涙",
+    "manufacturer": "CDPA",
+    "releaseDate": "2003-05-30",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2777,
+    "sourceTitle": "青い涙",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001373.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=cdb_0206/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2777.json",
+  "otherShopSnapshot": null
+}

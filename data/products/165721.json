@@ -1,0 +1,110 @@
+{
+  "product": {
+    "id": 165721,
+    "title": "バースデイズ[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004587",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004587.jpg",
+    "manufacturer": "シルキーズ",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004587001",
+      "メーカー": "シルキーズ",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1750,
+    "latestRegularSalePrice": 1750,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:43:43.873Z"
+  },
+  "histories": [
+    {
+      "id": 165735,
+      "productId": 165721,
+      "salePrice": 1750,
+      "regularSalePrice": 1750,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:43:43.873Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499737,
+      "productId": 165721,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1750,
+      "checkedAt": "2026-12-20T05:43:44.000Z"
+    },
+    {
+      "id": 499736,
+      "productId": 165721,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1711,
+      "checkedAt": "2026-12-20T05:43:44.000Z"
+    },
+    {
+      "id": 499735,
+      "productId": 165721,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1260,
+      "checkedAt": "2026-12-20T05:43:44.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "バースデイズ[3.5インチ版]",
+    "manufacturer": "シルキーズ",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004587",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004587",
+    "capturedAt": "2026-12-20T05:43:43.873Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1260
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1711
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1750
+      }
+    ],
+    "path": "data/other-shops/155004587.json"
+  }
+}

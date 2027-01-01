@@ -1,0 +1,128 @@
+{
+  "product": {
+    "id": 157577,
+    "title": "くるくる天気は花丸模様",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004705",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004705.jpg",
+    "manufacturer": null,
+    "releaseDate": "2001-03-09",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4932242223328",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145004705001",
+      "発売日": "2001/03/09",
+      "定価": "9,680円",
+      "原画": "浅野晃",
+      "シナリオ": "神代いづみ",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveRegularSalePrice": "1600",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4932242223328"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1500,
+    "latestRegularSalePrice": 1600,
+    "latestBuyPrice": 700,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:04:48.612Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:04:37.686Z"
+  },
+  "histories": [
+    {
+      "id": 157591,
+      "productId": 157577,
+      "salePrice": 1500,
+      "regularSalePrice": 1600,
+      "buyPrice": 700,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:04:37.686Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495933,
+      "productId": 157577,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（ゲームディスクのみ）",
+      "price": 3333,
+      "checkedAt": "2026-12-20T04:04:48.000Z"
+    },
+    {
+      "id": 495932,
+      "productId": 157577,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1500,
+      "checkedAt": "2026-12-20T04:04:48.000Z"
+    },
+    {
+      "id": 495931,
+      "productId": 157577,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外箱日焼け（大）・内箱難有",
+      "price": 880,
+      "checkedAt": "2026-12-20T04:04:48.000Z"
+    },
+    {
+      "id": 495930,
+      "productId": 157577,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 830,
+      "checkedAt": "2026-12-20T04:04:48.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "くるくる天気は花丸模様",
+    "manufacturer": null,
+    "releaseDate": "2001-03-09",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1755,
+    "sourceTitle": "くるくる天気は花丸模様",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145004705",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004705",
+    "capturedAt": "2026-12-20T04:04:37.686Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 830
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外箱日焼け（大）・内箱難有",
+        "price": 880
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（ゲームディスクのみ）",
+        "price": 3333
+      }
+    ],
+    "path": "data/other-shops/145004705.json"
+  }
+}

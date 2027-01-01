@@ -1,0 +1,122 @@
+{
+  "product": {
+    "id": 155649,
+    "title": "VZONE[3.5インチFD版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004736",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004736.jpg",
+    "manufacturer": "ドールハウス",
+    "releaseDate": "1995-02-10",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4948782020006",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004736001",
+      "メーカー": "ドールハウス",
+      "発売日": "1995/02/10",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "2830",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4948782020006"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2630,
+    "latestRegularSalePrice": 2830,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:58:35.957Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:58:26.382Z"
+  },
+  "histories": [
+    {
+      "id": 155663,
+      "productId": 155649,
+      "salePrice": 2630,
+      "regularSalePrice": 2830,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:58:26.382Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495038,
+      "productId": 155649,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5720,
+      "checkedAt": "2026-12-20T02:58:36.000Z"
+    },
+    {
+      "id": 495037,
+      "productId": 155649,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2630,
+      "checkedAt": "2026-12-20T02:58:36.000Z"
+    },
+    {
+      "id": 495036,
+      "productId": 155649,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 1500,
+      "checkedAt": "2026-12-20T02:58:36.000Z"
+    },
+    {
+      "id": 495035,
+      "productId": 155649,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ランクB",
+      "price": 1500,
+      "checkedAt": "2026-12-20T02:58:36.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "VZONE[3.5インチFD版]",
+    "manufacturer": "ドールハウス",
+    "releaseDate": "1995-02-10",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004736",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004736",
+    "capturedAt": "2026-12-20T02:58:26.382Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB",
+        "price": 1500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2630
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5720
+      }
+    ],
+    "path": "data/other-shops/155004736.json"
+  }
+}

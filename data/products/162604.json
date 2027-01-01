@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 162604,
+    "title": "二代目は☆魔法少女 予約特典 すみっこディスク シューティングゲーム「隅人王お」",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145019556",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145019556.jpg",
+    "manufacturer": "すみっこ",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "SMK-0005A",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145019556001",
+      "メーカー": "すみっこ",
+      "型番": "SMK-0005A",
+      "原画": "松乃かねる\n皆村春樹\n高階@聖人",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1150,
+    "latestRegularSalePrice": 1150,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:09:43.141Z"
+  },
+  "histories": [
+    {
+      "id": 162618,
+      "productId": 162604,
+      "salePrice": 1150,
+      "regularSalePrice": 1150,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:09:43.141Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498833,
+      "productId": 162604,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1150,
+      "checkedAt": "2026-12-20T05:09:44.000Z"
+    },
+    {
+      "id": 498832,
+      "productId": 162604,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム・ディスクのみ",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:09:44.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "二代目は☆魔法少女 予約特典 すみっこディスク シューティングゲーム「隅人王お」",
+    "manufacturer": "すみっこ",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145019556",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145019556",
+    "capturedAt": "2026-12-20T05:09:43.141Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム・ディスクのみ",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1150
+      }
+    ],
+    "path": "data/other-shops/145019556.json"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "product": {
+    "id": 157755,
+    "title": "ヒナ～いっぱい大好き～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145005115",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145005115.jpg",
+    "manufacturer": null,
+    "releaseDate": "2001-09-28",
+    "listPrice": 7480,
+    "modelNumber": null,
+    "janCode": "4933032002062",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "145005115",
+      "発売日": "2001/09/28",
+      "定価": "7,480円",
+      "原画": "深井雅",
+      "シナリオ": "村上早紀",
+      "声優": "南菜実\n田中美智\nもっち",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4933032002062"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": null,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:10:40.056Z"
+  },
+  "histories": [
+    {
+      "id": 157769,
+      "productId": 157755,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": null,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:10:40.056Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "ヒナ～いっぱい大好き～",
+    "manufacturer": null,
+    "releaseDate": "2001-09-28",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1631,
+    "sourceTitle": "ヒナ ～いっぱい大好き～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ002547.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=vsat_0032/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/1631.json",
+  "otherShopSnapshot": {
+    "productCode": "145005115",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145005115",
+    "capturedAt": "2026-12-20T04:10:40.056Z",
+    "items": [],
+    "path": "data/other-shops/145005115.json"
+  }
+}

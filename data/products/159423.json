@@ -1,0 +1,113 @@
+{
+  "product": {
+    "id": 159423,
+    "title": "人妻奴隷喫茶 2",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145010173",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145010173.jpg",
+    "manufacturer": "BlackLiLiT",
+    "releaseDate": "2003-12-26",
+    "listPrice": 2178,
+    "modelNumber": "LBK-00007",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145010173001",
+      "メーカー": "BlackLiLiT",
+      "発売日": "2003/12/26",
+      "定価": "2,178円",
+      "型番": "LBK-00007",
+      "原画": "ズンダレぽん",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 380,
+    "latestRegularSalePrice": 380,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:34:32.716Z"
+  },
+  "histories": [
+    {
+      "id": 159437,
+      "productId": 159423,
+      "salePrice": 380,
+      "regularSalePrice": 380,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:34:32.716Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497036,
+      "productId": 159423,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ゲームディスク・説明書のみ",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:34:33.000Z"
+    },
+    {
+      "id": 497035,
+      "productId": 159423,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 380,
+      "checkedAt": "2026-12-20T04:34:33.000Z"
+    },
+    {
+      "id": 497034,
+      "productId": 159423,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/良い",
+      "price": 300,
+      "checkedAt": "2026-12-20T04:34:33.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "人妻奴隷喫茶 2",
+    "manufacturer": "BlackLiLiT",
+    "releaseDate": "2003-12-26",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145010173",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145010173",
+    "capturedAt": "2026-12-20T04:34:32.716Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/良い",
+        "price": 300
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 380
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ゲームディスク・説明書のみ",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145010173.json"
+  }
+}

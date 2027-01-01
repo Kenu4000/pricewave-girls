@@ -1,0 +1,137 @@
+{
+  "product": {
+    "id": 159871,
+    "title": "ANGEL BULLET",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145011495",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145011495.jpg",
+    "manufacturer": "ライアーソフト",
+    "releaseDate": "2004-10-01",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145011495001",
+      "メーカー": "ライアーソフト",
+      "発売日": "2004/10/01",
+      "定価": "9,680円",
+      "原画": "文倉十",
+      "シナリオ": "桜井光\n天野佑一",
+      "声優": "真田雪人\n一色ヒカル\n野月まひる\n草柳順子\nかわしまりの\n中家志穂\n渡会ななせ\n赤波智\n杉山亜以\nQUE\n中家菜穂\n山田善広\nかとうまどか\n滝沢アツヤ\n尾崎薫",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2780,
+    "latestRegularSalePrice": 2780,
+    "latestBuyPrice": 1600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:39:28.398Z"
+  },
+  "histories": [
+    {
+      "id": 159885,
+      "productId": 159871,
+      "salePrice": 2780,
+      "regularSalePrice": 2780,
+      "buyPrice": 1600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:39:28.398Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497307,
+      "productId": 159871,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2780,
+      "checkedAt": "2026-12-20T04:39:29.000Z"
+    },
+    {
+      "id": 497306,
+      "productId": 159871,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2711,
+      "checkedAt": "2026-12-20T04:39:29.000Z"
+    },
+    {
+      "id": 497305,
+      "productId": 159871,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1911,
+      "checkedAt": "2026-12-20T04:39:29.000Z"
+    },
+    {
+      "id": 497304,
+      "productId": 159871,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 1860,
+      "checkedAt": "2026-12-20T04:39:29.000Z"
+    },
+    {
+      "id": 497303,
+      "productId": 159871,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ランクB",
+      "price": 1860,
+      "checkedAt": "2026-12-20T04:39:29.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ANGEL BULLET",
+    "manufacturer": "ライアーソフト",
+    "releaseDate": "2004-10-01",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145011495",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145011495",
+    "capturedAt": "2026-12-20T04:39:28.398Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB",
+        "price": 1860
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1911
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2711
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2780
+      }
+    ],
+    "path": "data/other-shops/145011495.json"
+  }
+}

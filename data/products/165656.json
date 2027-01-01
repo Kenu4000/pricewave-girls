@@ -1,0 +1,66 @@
+{
+  "product": {
+    "id": 165656,
+    "title": "ACE OF SPADES",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004377",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004377.jpg",
+    "manufacturer": null,
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "155004377",
+      "定価": "8,580円",
+      "原画": "うめつゆきのり",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 1200,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:43:01.766Z"
+  },
+  "histories": [
+    {
+      "id": 165670,
+      "productId": 165656,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 1200,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:43:01.766Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "ACE OF SPADES",
+    "manufacturer": null,
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004377",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004377",
+    "capturedAt": "2026-12-20T05:43:01.766Z",
+    "items": [],
+    "path": "data/other-shops/155004377.json"
+  }
+}

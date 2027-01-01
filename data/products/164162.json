@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 164162,
+    "title": "夏に奏でる僕らの詩 (TECH GIAN 2010年4月号付録)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145033388",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145033388.jpg",
+    "manufacturer": "パープルソフトウェア",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "TECH-G2010.041D",
+    "janCode": null,
+    "category": "アダルト Windows Windows Vista",
+    "details": {
+      "管理番号": "中古 ：145033388001",
+      "メーカー": "パープルソフトウェア",
+      "型番": "TECH-G2010.041D",
+      "カテゴリ": "アダルト Windows Windows Vista",
+      "__pricewaveRegularSalePrice": "300",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 270,
+    "latestRegularSalePrice": 300,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:26:51.773Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:26:51.040Z"
+  },
+  "histories": [
+    {
+      "id": 164176,
+      "productId": 164162,
+      "salePrice": 270,
+      "regularSalePrice": 300,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:26:51.040Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499299,
+      "productId": 164162,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:26:51.000Z"
+    },
+    {
+      "id": 499298,
+      "productId": 164162,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 270,
+      "checkedAt": "2026-12-20T05:26:51.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "夏に奏でる僕らの詩 (TECH GIAN 2010年4月号付録)",
+    "manufacturer": "パープルソフトウェア",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145033388",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145033388",
+    "capturedAt": "2026-12-20T05:26:51.040Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 270
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145033388.json"
+  }
+}

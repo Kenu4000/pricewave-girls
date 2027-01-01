@@ -1,0 +1,107 @@
+{
+  "product": {
+    "id": 158159,
+    "title": "ぱちFile",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145006151",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145006151.jpg",
+    "manufacturer": null,
+    "releaseDate": "2002-09-06",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145006151001",
+      "発売日": "2002/09/06",
+      "定価": "9,680円",
+      "原画": "北本鴻巣\n古野将士\nカワギシケイタロウ",
+      "シナリオ": "小野田広木",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 370,
+    "latestRegularSalePrice": 370,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:20:25.312Z"
+  },
+  "histories": [
+    {
+      "id": 158173,
+      "productId": 158159,
+      "salePrice": 370,
+      "regularSalePrice": 370,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:20:25.312Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496209,
+      "productId": 158159,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:20:26.000Z"
+    },
+    {
+      "id": 496208,
+      "productId": 158159,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 370,
+      "checkedAt": "2026-12-20T04:20:26.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ぱちFile",
+    "manufacturer": null,
+    "releaseDate": "2002-09-06",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2237,
+    "sourceTitle": "ぱちFile",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001268.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=soubi_0007/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2237.json",
+  "otherShopSnapshot": {
+    "productCode": "145006151",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145006151",
+    "capturedAt": "2026-12-20T04:20:25.312Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 370
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145006151.json"
+  }
+}

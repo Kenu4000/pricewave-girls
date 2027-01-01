@@ -1,0 +1,100 @@
+{
+  "product": {
+    "id": 158314,
+    "title": "PINK PANZER～ピンクの象～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145006474",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145006474.jpg",
+    "manufacturer": "ライアーソフト",
+    "releaseDate": "2002-06-07",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145006474001",
+      "メーカー": "ライアーソフト",
+      "発売日": "2002/06/07",
+      "定価": "9,680円",
+      "原画": "小梅けいと\nせんばた楼\n桜瑞",
+      "シナリオ": "睦月たたら\n高尾登山\n天野佑一\n星空めてお",
+      "声優": "綾瀬まゆ\n草柳順子\n長崎みなみ\n西田こむぎ\nYUKI\n歌織\n吉川華生",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1680,
+    "latestRegularSalePrice": 1680,
+    "latestBuyPrice": 600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:22:03.115Z"
+  },
+  "histories": [
+    {
+      "id": 158328,
+      "productId": 158314,
+      "salePrice": 1680,
+      "regularSalePrice": 1680,
+      "buyPrice": 600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:22:03.115Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496346,
+      "productId": 158314,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1680,
+      "checkedAt": "2026-12-20T04:22:03.000Z"
+    },
+    {
+      "id": 496345,
+      "productId": 158314,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1611,
+      "checkedAt": "2026-12-20T04:22:03.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "PINK PANZER～ピンクの象～",
+    "manufacturer": "ライアーソフト",
+    "releaseDate": "2002-06-07",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145006474",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145006474",
+    "capturedAt": "2026-12-20T04:22:03.115Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1611
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1680
+      }
+    ],
+    "path": "data/other-shops/145006474.json"
+  }
+}

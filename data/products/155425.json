@@ -1,0 +1,98 @@
+{
+  "product": {
+    "id": 155425,
+    "title": "宇宙快盗ファニーBEE[5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/125000170",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/125000170.jpg",
+    "manufacturer": "ALICESOFT",
+    "releaseDate": "1994-08-10",
+    "listPrice": 8250,
+    "modelNumber": null,
+    "janCode": "4988650100980",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：125000170001",
+      "メーカー": "ALICESOFT",
+      "発売日": "1994/08/10",
+      "定価": "8,250円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4988650100980"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1180,
+    "latestRegularSalePrice": 1180,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:48:06.273Z"
+  },
+  "histories": [
+    {
+      "id": 155439,
+      "productId": 155425,
+      "salePrice": 1180,
+      "regularSalePrice": 1180,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:48:06.273Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494848,
+      "productId": 155425,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1180,
+      "checkedAt": "2026-12-20T02:48:15.000Z"
+    },
+    {
+      "id": 494847,
+      "productId": 155425,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1111,
+      "checkedAt": "2026-12-20T02:48:15.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "宇宙快盗ファニーBEE[5インチ版]",
+    "manufacturer": "ALICESOFT",
+    "releaseDate": "1994-08-10",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "125000170",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/125000170",
+    "capturedAt": "2026-12-20T02:48:06.273Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1111
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1180
+      }
+    ],
+    "path": "data/other-shops/125000170.json"
+  }
+}

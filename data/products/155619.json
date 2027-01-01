@@ -1,0 +1,139 @@
+{
+  "product": {
+    "id": 155619,
+    "title": "サイバノイドアルファ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004037",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004037.jpg",
+    "manufacturer": "ディー・オー",
+    "releaseDate": "1995-03-10",
+    "listPrice": 3520,
+    "modelNumber": null,
+    "janCode": "9784896136173",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004037001",
+      "メーカー": "ディー・オー",
+      "発売日": "1995/03/10",
+      "定価": "3,520円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveCondition": "箱・ジャケット・ケース不備（中）",
+      "__pricewaveConditionRank": "B",
+      "__pricewaveRegularSalePrice": "1450",
+      "__pricewaveTimeSale": "true",
+      "__pricewaveCrawlSourceUrl": "https://www.suruga-ya.jp/product/detail/155004037?branch_number=0003",
+      "JAN": "9784896136173"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1160,
+    "latestRegularSalePrice": 1450,
+    "latestBuyPrice": 1200,
+    "stockStatus": "in_stock",
+    "condition": "箱・ジャケット・ケース不備（中）",
+    "conditionRank": "B",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:54:58.303Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:54:47.001Z"
+  },
+  "histories": [
+    {
+      "id": 155633,
+      "productId": 155619,
+      "salePrice": 1160,
+      "regularSalePrice": 1450,
+      "buyPrice": 1200,
+      "stockStatus": "in_stock",
+      "condition": "箱・ジャケット・ケース不備（中）",
+      "conditionRank": "B",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:54:47.001Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494990,
+      "productId": 155619,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2380,
+      "checkedAt": "2026-12-20T02:54:58.000Z"
+    },
+    {
+      "id": 494989,
+      "productId": 155619,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2280,
+      "checkedAt": "2026-12-20T02:54:58.000Z"
+    },
+    {
+      "id": 494988,
+      "productId": 155619,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・ジャケット・ケース不備（中）",
+      "price": 1160,
+      "checkedAt": "2026-12-20T02:54:58.000Z"
+    },
+    {
+      "id": 494987,
+      "productId": 155619,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古外箱欠品",
+      "price": 880,
+      "checkedAt": "2026-12-20T02:54:58.000Z"
+    },
+    {
+      "id": 494986,
+      "productId": 155619,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 外箱欠品",
+      "price": 880,
+      "checkedAt": "2026-12-20T02:54:58.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "サイバノイドアルファ",
+    "manufacturer": "ディー・オー",
+    "releaseDate": "1995-03-10",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004037",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004037",
+    "capturedAt": "2026-12-20T02:54:47.001Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古外箱欠品",
+        "price": 880
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・ジャケット・ケース不備（中）",
+        "price": 1160
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2280
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2380
+      }
+    ],
+    "path": "data/other-shops/155004037.json"
+  }
+}

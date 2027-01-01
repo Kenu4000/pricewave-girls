@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 164194,
+    "title": "EDEN III [DEMO DISK]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145033536",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145033536.jpg",
+    "manufacturer": "FORESTER",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "FRT00-D01",
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145033536001",
+      "メーカー": "FORESTER",
+      "型番": "FRT00-D01",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveRegularSalePrice": "300",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 290,
+    "latestRegularSalePrice": 300,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:27:11.307Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:27:10.499Z"
+  },
+  "histories": [
+    {
+      "id": 164208,
+      "productId": 164194,
+      "salePrice": 290,
+      "regularSalePrice": 300,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:27:10.499Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499313,
+      "productId": 164194,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:27:11.000Z"
+    },
+    {
+      "id": 499312,
+      "productId": 164194,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 290,
+      "checkedAt": "2026-12-20T05:27:11.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "EDEN III [DEMO DISK]",
+    "manufacturer": "FORESTER",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145033536",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145033536",
+    "capturedAt": "2026-12-20T05:27:10.499Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 290
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145033536.json"
+  }
+}

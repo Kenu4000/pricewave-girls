@@ -1,0 +1,110 @@
+{
+  "product": {
+    "id": 162571,
+    "title": "じおらま娘! ～「箱」通販予約特典～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145019204",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145019204.jpg",
+    "manufacturer": "ILLUSION",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145019204001",
+      "メーカー": "ILLUSION",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "350",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 330,
+    "latestRegularSalePrice": 350,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:09:24.103Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:09:23.126Z"
+  },
+  "histories": [
+    {
+      "id": 162585,
+      "productId": 162571,
+      "salePrice": 330,
+      "regularSalePrice": 350,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:09:23.126Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498813,
+      "productId": 162571,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム・ディスクのみ",
+      "price": 2000,
+      "checkedAt": "2026-12-20T05:09:24.000Z"
+    },
+    {
+      "id": 498812,
+      "productId": 162571,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:09:24.000Z"
+    },
+    {
+      "id": 498811,
+      "productId": 162571,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 330,
+      "checkedAt": "2026-12-20T05:09:24.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "じおらま娘! ～「箱」通販予約特典～",
+    "manufacturer": "ILLUSION",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145019204",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145019204",
+    "capturedAt": "2026-12-20T05:09:23.126Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 330
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム・ディスクのみ",
+        "price": 2000
+      }
+    ],
+    "path": "data/other-shops/145019204.json"
+  }
+}

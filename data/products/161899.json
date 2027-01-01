@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 161899,
+    "title": "妄想学園2 戸惑いの放課後",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145003507",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145003507.jpg",
+    "manufacturer": "TMA",
+    "releaseDate": null,
+    "listPrice": 4180,
+    "modelNumber": "6EH-003",
+    "janCode": null,
+    "category": "アダルト Windows Windows 7",
+    "details": {
+      "管理番号": "中古 ：145003507001",
+      "メーカー": "TMA",
+      "定価": "4,180円",
+      "型番": "6EH-003",
+      "カテゴリ": "アダルト Windows Windows 7",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 980,
+    "latestRegularSalePrice": 980,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:01:58.202Z"
+  },
+  "histories": [
+    {
+      "id": 161913,
+      "productId": 161899,
+      "salePrice": 980,
+      "regularSalePrice": 980,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:01:58.202Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498577,
+      "productId": 161899,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:01:59.000Z"
+    },
+    {
+      "id": 498576,
+      "productId": 161899,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 980,
+      "checkedAt": "2026-12-20T05:01:59.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "妄想学園2 戸惑いの放課後",
+    "manufacturer": "TMA",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145003507",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145003507",
+    "capturedAt": "2026-12-20T05:01:58.202Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 980
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145003507.json"
+  }
+}

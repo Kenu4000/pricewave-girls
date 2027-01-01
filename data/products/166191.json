@@ -1,0 +1,108 @@
+{
+  "product": {
+    "id": 166191,
+    "title": "とってもフェロモン [初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004821",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004821.jpg",
+    "manufacturer": null,
+    "releaseDate": "2001-07-06",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145004821001",
+      "発売日": "2001/07/06",
+      "定価": "9,680円",
+      "原画": "志水直隆",
+      "シナリオ": "渡辺ヒロシ",
+      "声優": "真姫澪香\n内村みるく\n原島瑠璃子\n結城みづほ\n春日ほのか\n芹澤綾",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 450,
+    "latestRegularSalePrice": 450,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:49:02.347Z"
+  },
+  "histories": [
+    {
+      "id": 166205,
+      "productId": 166191,
+      "salePrice": 450,
+      "regularSalePrice": 450,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:49:02.347Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 500017,
+      "productId": 166191,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外箱難有",
+      "price": 780,
+      "checkedAt": "2026-12-20T05:49:02.000Z"
+    },
+    {
+      "id": 500016,
+      "productId": 166191,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 450,
+      "checkedAt": "2026-12-20T05:49:02.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "とってもフェロモン [初回版]",
+    "manufacturer": null,
+    "releaseDate": "2001-07-06",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1488,
+    "sourceTitle": "とってもフェロモン",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001336.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=cdb_0218/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/1488.json",
+  "otherShopSnapshot": {
+    "productCode": "145004821",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004821",
+    "capturedAt": "2026-12-20T05:49:02.347Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 450
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外箱難有",
+        "price": 780
+      }
+    ],
+    "path": "data/other-shops/145004821.json"
+  }
+}

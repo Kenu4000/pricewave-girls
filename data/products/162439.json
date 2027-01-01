@@ -1,0 +1,123 @@
+{
+  "product": {
+    "id": 162439,
+    "title": "夜明け前より瑠璃色な MOVIE SPECIAL COLLECTION",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145016723",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145016723.jpg",
+    "manufacturer": "AUGUST",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145016723001",
+      "メーカー": "AUGUST",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 450,
+    "latestRegularSalePrice": 450,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:07:52.302Z"
+  },
+  "histories": [
+    {
+      "id": 162453,
+      "productId": 162439,
+      "salePrice": 450,
+      "regularSalePrice": 450,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:07:52.302Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498740,
+      "productId": 162439,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:07:53.000Z"
+    },
+    {
+      "id": 498739,
+      "productId": 162439,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 450,
+      "checkedAt": "2026-12-20T05:07:53.000Z"
+    },
+    {
+      "id": 498738,
+      "productId": 162439,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古品です。多少の事はご容赦下さい",
+      "price": 250,
+      "checkedAt": "2026-12-20T05:07:53.000Z"
+    },
+    {
+      "id": 498737,
+      "productId": 162439,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古 使用感あり",
+      "price": 230,
+      "checkedAt": "2026-12-20T05:07:53.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "夜明け前より瑠璃色な MOVIE SPECIAL COLLECTION",
+    "manufacturer": "AUGUST",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145016723",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145016723",
+    "capturedAt": "2026-12-20T05:07:52.302Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古 使用感あり",
+        "price": 230
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古品です。多少の事はご容赦下さい",
+        "price": 250
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 450
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145016723.json"
+  }
+}

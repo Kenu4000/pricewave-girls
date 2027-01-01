@@ -1,0 +1,108 @@
+{
+  "product": {
+    "id": 157610,
+    "title": "Chain 失われた足跡 [初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004786",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004786.jpg",
+    "manufacturer": null,
+    "releaseDate": "2001-06-29",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4946570012714",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145004786001",
+      "発売日": "2001/06/29",
+      "定価": "9,680円",
+      "原画": "むとうけいじ",
+      "シナリオ": "大隈晃洋",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4946570012714"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1600,
+    "latestRegularSalePrice": 1600,
+    "latestBuyPrice": 600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:05:20.799Z"
+  },
+  "histories": [
+    {
+      "id": 157624,
+      "productId": 157610,
+      "salePrice": 1600,
+      "regularSalePrice": 1600,
+      "buyPrice": 600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:05:20.799Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495969,
+      "productId": 157610,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1600,
+      "checkedAt": "2026-12-20T04:05:34.000Z"
+    },
+    {
+      "id": 495968,
+      "productId": 157610,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1111,
+      "checkedAt": "2026-12-20T04:05:34.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Chain 失われた足跡 [初回版]",
+    "manufacturer": null,
+    "releaseDate": "2001-06-29",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1483,
+    "sourceTitle": "Chain 失われた足跡",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001311.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=cdb_0210/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/1483.json",
+  "otherShopSnapshot": {
+    "productCode": "145004786",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004786",
+    "capturedAt": "2026-12-20T04:05:20.799Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1111
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1600
+      }
+    ],
+    "path": "data/other-shops/145004786.json"
+  }
+}

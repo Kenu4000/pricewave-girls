@@ -1,0 +1,66 @@
+{
+  "product": {
+    "id": 161553,
+    "title": "PREMIUM 2",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/127000302",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/127000302.jpg",
+    "manufacturer": "SiLKYS",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト FM-TOWNS",
+    "details": {
+      "管理番号": "127000302",
+      "メーカー": "SiLKYS",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト FM-TOWNS",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": null,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:58:08.661Z"
+  },
+  "histories": [
+    {
+      "id": 161567,
+      "productId": 161553,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": null,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:58:08.661Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "PREMIUM 2",
+    "manufacturer": "SiLKYS",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "127000302",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/127000302",
+    "capturedAt": "2026-12-20T04:58:08.661Z",
+    "items": [],
+    "path": "data/other-shops/127000302.json"
+  }
+}

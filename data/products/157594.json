@@ -1,0 +1,110 @@
+{
+  "product": {
+    "id": 157594,
+    "title": "ゆきうさぎ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004745",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004745.jpg",
+    "manufacturer": null,
+    "releaseDate": "2001-06-15",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4514631000323",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145004745001",
+      "発売日": "2001/06/15",
+      "定価": "9,680円",
+      "原画": "佐藤淳",
+      "シナリオ": "天城遼\n脇元康晃\n朝霧鈴香",
+      "声優": "関和美\n児玉さとみ\n椎名奏子\n長崎みなみ\n下桐鈴芽\n鳩野比奈\n草柳順子\n歌織",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "300",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4514631000323"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 270,
+    "latestRegularSalePrice": 300,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:05:12.142Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:04:59.262Z"
+  },
+  "histories": [
+    {
+      "id": 157608,
+      "productId": 157594,
+      "salePrice": 270,
+      "regularSalePrice": 300,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:04:59.262Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495947,
+      "productId": 157594,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:05:12.000Z"
+    },
+    {
+      "id": 495946,
+      "productId": 157594,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 270,
+      "checkedAt": "2026-12-20T04:05:12.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ゆきうさぎ",
+    "manufacturer": null,
+    "releaseDate": "2001-06-15",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1453,
+    "sourceTitle": "ゆきうさぎ",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ002880.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=sai_0002/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/1453.json",
+  "otherShopSnapshot": {
+    "productCode": "145004745",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004745",
+    "capturedAt": "2026-12-20T04:04:59.262Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 270
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145004745.json"
+  }
+}

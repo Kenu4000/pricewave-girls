@@ -1,0 +1,99 @@
+{
+  "product": {
+    "id": 161839,
+    "title": "ENTRANCE",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145002716",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145002716.jpg",
+    "manufacturer": "TinkerBell",
+    "releaseDate": null,
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145002716001",
+      "メーカー": "TinkerBell",
+      "定価": "9,680円",
+      "原画": "飯塚正則",
+      "シナリオ": "坂田徹也",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveRegularSalePrice": "4050",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3850,
+    "latestRegularSalePrice": 4050,
+    "latestBuyPrice": 2500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:01:19.462Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:01:18.544Z"
+  },
+  "histories": [
+    {
+      "id": 161853,
+      "productId": 161839,
+      "salePrice": 3850,
+      "regularSalePrice": 4050,
+      "buyPrice": 2500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:01:18.544Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498559,
+      "productId": 161839,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古『箱不備（小）（汚れ等イタミ有り）』",
+      "price": 7140,
+      "checkedAt": "2026-12-20T05:01:19.000Z"
+    },
+    {
+      "id": 498558,
+      "productId": 161839,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3850,
+      "checkedAt": "2026-12-20T05:01:19.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ENTRANCE",
+    "manufacturer": "TinkerBell",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 924,
+    "sourceTitle": "ENTRANCE",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145002716",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145002716",
+    "capturedAt": "2026-12-20T05:01:18.544Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3850
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古『箱不備（小）（汚れ等イタミ有り）』",
+        "price": 7140
+      }
+    ],
+    "path": "data/other-shops/145002716.json"
+  }
+}

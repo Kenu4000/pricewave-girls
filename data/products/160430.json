@@ -1,0 +1,100 @@
+{
+  "product": {
+    "id": 160430,
+    "title": "Rainy Town -永遠の場所-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012950",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012950.jpg",
+    "manufacturer": "ふらう",
+    "releaseDate": "2005-06-03",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012950001",
+      "メーカー": "ふらう",
+      "発売日": "2005/06/03",
+      "定価": "9,680円",
+      "シナリオ": "玉沢円",
+      "原画": "鳴海鈴音(なるみすずね)",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "580",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 550,
+    "latestRegularSalePrice": 580,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:45:51.353Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:45:50.857Z"
+  },
+  "histories": [
+    {
+      "id": 160444,
+      "productId": 160430,
+      "salePrice": 550,
+      "regularSalePrice": 580,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:45:50.857Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497746,
+      "productId": 160430,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古【箱不備（小）（汚れ等イタミ有り）】",
+      "price": 600,
+      "checkedAt": "2026-12-20T04:45:51.000Z"
+    },
+    {
+      "id": 497745,
+      "productId": 160430,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 550,
+      "checkedAt": "2026-12-20T04:45:51.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Rainy Town -永遠の場所-",
+    "manufacturer": "ふらう",
+    "releaseDate": "2005-06-03",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 5017,
+    "sourceTitle": "Rainy Town ～永遠の場所～",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012950",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012950",
+    "capturedAt": "2026-12-20T04:45:50.857Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 550
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古【箱不備（小）（汚れ等イタミ有り）】",
+        "price": 600
+      }
+    ],
+    "path": "data/other-shops/145012950.json"
+  }
+}

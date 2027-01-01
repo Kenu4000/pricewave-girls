@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 164942,
+    "title": "宿星のガールフレンド TRIAL EDITION 2.1",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145063565",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145063565.jpg",
+    "manufacturer": "mirai",
+    "releaseDate": null,
+    "listPrice": 7344,
+    "modelNumber": "MIRAI-18006",
+    "janCode": null,
+    "category": "アダルト Windows Windows 10",
+    "details": {
+      "管理番号": "中古 ：145063565001",
+      "メーカー": "mirai",
+      "定価": "7,344円",
+      "型番": "MIRAI-18006",
+      "カテゴリ": "アダルト Windows Windows 10",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 260,
+    "latestRegularSalePrice": 260,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:35:13.698Z"
+  },
+  "histories": [
+    {
+      "id": 164956,
+      "productId": 164942,
+      "salePrice": 260,
+      "regularSalePrice": 260,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:35:13.698Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499451,
+      "productId": 164942,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古：状態の良い中古商品です♪【2日以内にスピード発送！】",
+      "price": 330,
+      "checkedAt": "2026-12-20T05:35:14.000Z"
+    },
+    {
+      "id": 499450,
+      "productId": 164942,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 260,
+      "checkedAt": "2026-12-20T05:35:14.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "宿星のガールフレンド TRIAL EDITION 2.1",
+    "manufacturer": "mirai",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145063565",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145063565",
+    "capturedAt": "2026-12-20T05:35:13.698Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 260
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古：状態の良い中古商品です♪【2日以内にスピード発送！】",
+        "price": 330
+      }
+    ],
+    "path": "data/other-shops/145063565.json"
+  }
+}

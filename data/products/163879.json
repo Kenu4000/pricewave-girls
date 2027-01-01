@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 163879,
+    "title": "ぷちぷち☆魔女先生! [でもんすとれーしょんむーびーでぃすく]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145030895",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145030895.jpg",
+    "manufacturer": "TerraLunar",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "ALT-1001D",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145030895001",
+      "メーカー": "TerraLunar",
+      "型番": "ALT-1001D",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "300",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 290,
+    "latestRegularSalePrice": 300,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:23:43.620Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:23:42.800Z"
+  },
+  "histories": [
+    {
+      "id": 163893,
+      "productId": 163879,
+      "salePrice": 290,
+      "regularSalePrice": 300,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:23:42.800Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499202,
+      "productId": 163879,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:23:43.000Z"
+    },
+    {
+      "id": 499201,
+      "productId": 163879,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 290,
+      "checkedAt": "2026-12-20T05:23:43.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ぷちぷち☆魔女先生! [でもんすとれーしょんむーびーでぃすく]",
+    "manufacturer": "TerraLunar",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145030895",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145030895",
+    "capturedAt": "2026-12-20T05:23:42.800Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 290
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145030895.json"
+  }
+}

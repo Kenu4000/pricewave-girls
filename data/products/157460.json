@@ -1,0 +1,80 @@
+{
+  "product": {
+    "id": 157460,
+    "title": "ぱちもそ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004395",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004395.jpg",
+    "manufacturer": "創美研究所",
+    "releaseDate": "2001-01-26",
+    "listPrice": 9680,
+    "modelNumber": "SOUBI-03",
+    "janCode": "4948072156002",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "145004395",
+      "メーカー": "創美研究所",
+      "発売日": "2001/01/26",
+      "定価": "9,680円",
+      "型番": "SOUBI-03",
+      "原画": "カワギシケイタロウ",
+      "シナリオ": "夜多寝会",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4948072156002"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": null,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:01:45.873Z"
+  },
+  "histories": [
+    {
+      "id": 157474,
+      "productId": 157460,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": null,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:01:45.873Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "ぱちもそ",
+    "manufacturer": "創美研究所",
+    "releaseDate": "2001-01-26",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 577,
+    "sourceTitle": "ぱちもそ",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001271.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=soubi_0003/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/577.json",
+  "otherShopSnapshot": {
+    "productCode": "145004395",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004395",
+    "capturedAt": "2026-12-20T04:01:45.873Z",
+    "items": [],
+    "path": "data/other-shops/145004395.json"
+  }
+}

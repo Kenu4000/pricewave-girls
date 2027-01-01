@@ -1,0 +1,99 @@
+{
+  "product": {
+    "id": 155293,
+    "title": "JOKER II(ジョーカー2)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/124000531",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/124000531.jpg",
+    "manufacturer": "バーディソフト",
+    "releaseDate": "1992-03-10",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4959087200628",
+    "category": "パソコンソフト アダルト X68000",
+    "details": {
+      "管理番号": "中古 ：124000531001",
+      "メーカー": "バーディソフト",
+      "発売日": "1992/03/10",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト X68000",
+      "__pricewaveRegularSalePrice": "2660",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4959087200628"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2470,
+    "latestRegularSalePrice": 2660,
+    "latestBuyPrice": 1200,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:44:42.842Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:44:29.009Z"
+  },
+  "histories": [
+    {
+      "id": 155307,
+      "productId": 155293,
+      "salePrice": 2470,
+      "regularSalePrice": 2660,
+      "buyPrice": 1200,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:44:29.009Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494738,
+      "productId": 155293,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2660,
+      "checkedAt": "2026-12-20T02:44:42.000Z"
+    },
+    {
+      "id": 494737,
+      "productId": 155293,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2470,
+      "checkedAt": "2026-12-20T02:44:42.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "JOKER II(ジョーカー2)",
+    "manufacturer": "バーディソフト",
+    "releaseDate": "1992-03-10",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "124000531",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/124000531",
+    "capturedAt": "2026-12-20T02:44:29.009Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2470
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2660
+      }
+    ],
+    "path": "data/other-shops/124000531.json"
+  }
+}

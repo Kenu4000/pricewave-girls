@@ -1,0 +1,153 @@
+{
+  "product": {
+    "id": 160369,
+    "title": "らぶ▼フェチ 第二期 ～らぶ編～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012745",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012745.jpg",
+    "manufacturer": "EROGOS",
+    "releaseDate": "2005-05-27",
+    "listPrice": 4180,
+    "modelNumber": "EGLF-10",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012745001",
+      "メーカー": "EROGOS",
+      "発売日": "2005/05/27",
+      "定価": "4,180円",
+      "型番": "EGLF-10",
+      "原画": "江端里沙",
+      "シナリオ": "火々野未完",
+      "声優": "逢川奈々\n青山ゆかり\n岩泉まい\n日向日影",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "OS": "発売日 2005/05/27",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 650,
+    "latestRegularSalePrice": 650,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:45:01.660Z"
+  },
+  "histories": [
+    {
+      "id": 160383,
+      "productId": 160369,
+      "salePrice": 650,
+      "regularSalePrice": 650,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:45:01.660Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497667,
+      "productId": 160369,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古通常/店舗併売",
+      "price": 1680,
+      "checkedAt": "2026-12-20T04:45:02.000Z"
+    },
+    {
+      "id": 497666,
+      "productId": 160369,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古【10日以内に発送可】（併売品等理由で品切れの場合あり）",
+      "price": 1500,
+      "checkedAt": "2026-12-20T04:45:02.000Z"
+    },
+    {
+      "id": 497665,
+      "productId": 160369,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（トールケース）",
+      "price": 1380,
+      "checkedAt": "2026-12-20T04:45:02.000Z"
+    },
+    {
+      "id": 497664,
+      "productId": 160369,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:45:02.000Z"
+    },
+    {
+      "id": 497663,
+      "productId": 160369,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 650,
+      "checkedAt": "2026-12-20T04:45:02.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "らぶ▼フェチ 第二期 ～らぶ編～",
+    "manufacturer": "EROGOS",
+    "releaseDate": "2005-05-27",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 4882,
+    "sourceTitle": "らぶフェチ第二期 ～らぶ編～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ004870.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=yui_0009/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012745",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012745",
+    "capturedAt": "2026-12-20T04:45:01.660Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 650
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（トールケース）",
+        "price": 1380
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古【10日以内に発送可】（併売品等理由で品切れの場合あり）",
+        "price": 1500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古通常/店舗併売",
+        "price": 1680
+      }
+    ],
+    "path": "data/other-shops/145012745.json"
+  }
+}

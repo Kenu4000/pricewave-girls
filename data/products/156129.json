@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 156129,
+    "title": "メガストア・ギミックス Vol.7 付属CD-ROM",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145072331",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145072331.jpg",
+    "manufacturer": "コアマガジン",
+    "releaseDate": "1997-07-15",
+    "listPrice": null,
+    "modelNumber": "MG7-A/B",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145072331001",
+      "メーカー": "コアマガジン",
+      "発売日": "1997/07/15",
+      "型番": "MG7-A/B",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 550,
+    "latestRegularSalePrice": 550,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:21:33.368Z"
+  },
+  "histories": [
+    {
+      "id": 156143,
+      "productId": 156129,
+      "salePrice": 550,
+      "regularSalePrice": 550,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:21:33.368Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495313,
+      "productId": 156129,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 550,
+      "checkedAt": "2026-12-20T03:21:48.000Z"
+    },
+    {
+      "id": 495312,
+      "productId": 156129,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 510,
+      "checkedAt": "2026-12-20T03:21:48.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "メガストア・ギミックス Vol.7 付属CD-ROM",
+    "manufacturer": "コアマガジン",
+    "releaseDate": "1997-07-15",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145072331",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145072331",
+    "capturedAt": "2026-12-20T03:21:33.368Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 510
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 550
+      }
+    ],
+    "path": "data/other-shops/145072331.json"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 165889,
+    "title": "ぼんろん戦士サニーナの伝説",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155005220",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155005220.jpg",
+    "manufacturer": null,
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155005220001",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "12000",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 11500,
+    "latestRegularSalePrice": 12000,
+    "latestBuyPrice": 5400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:45:37.990Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:45:36.970Z"
+  },
+  "histories": [
+    {
+      "id": 165903,
+      "productId": 165889,
+      "salePrice": 11500,
+      "regularSalePrice": 12000,
+      "buyPrice": 5400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:45:36.970Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499903,
+      "productId": 165889,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 11500,
+      "checkedAt": "2026-12-20T05:45:37.000Z"
+    },
+    {
+      "id": 499902,
+      "productId": 165889,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・ジャケット・ケース不備（中）",
+      "price": 5860,
+      "checkedAt": "2026-12-20T05:45:37.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ぼんろん戦士サニーナの伝説",
+    "manufacturer": null,
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155005220",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155005220",
+    "capturedAt": "2026-12-20T05:45:36.970Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・ジャケット・ケース不備（中）",
+        "price": 5860
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 11500
+      }
+    ],
+    "path": "data/other-shops/155005220.json"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 161719,
+    "title": "淫ブリード",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001341",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001341.jpg",
+    "manufacturer": "ゴンドラ",
+    "releaseDate": null,
+    "listPrice": 4950,
+    "modelNumber": "GOR-0001",
+    "janCode": null,
+    "category": "アダルト Windows Windows 7",
+    "details": {
+      "管理番号": "中古 ：145001341001",
+      "メーカー": "ゴンドラ",
+      "定価": "4,950円",
+      "型番": "GOR-0001",
+      "カテゴリ": "アダルト Windows Windows 7",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2180,
+    "latestRegularSalePrice": 2180,
+    "latestBuyPrice": 500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:59:58.459Z"
+  },
+  "histories": [
+    {
+      "id": 161733,
+      "productId": 161719,
+      "salePrice": 2180,
+      "regularSalePrice": 2180,
+      "buyPrice": 500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:59:58.459Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498516,
+      "productId": 161719,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2180,
+      "checkedAt": "2026-12-20T04:59:59.000Z"
+    },
+    {
+      "id": 498515,
+      "productId": 161719,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2111,
+      "checkedAt": "2026-12-20T04:59:59.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "淫ブリード",
+    "manufacturer": "ゴンドラ",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145001341",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001341",
+    "capturedAt": "2026-12-20T04:59:58.459Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2111
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2180
+      }
+    ],
+    "path": "data/other-shops/145001341.json"
+  }
+}

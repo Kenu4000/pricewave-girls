@@ -1,0 +1,98 @@
+{
+  "product": {
+    "id": 162437,
+    "title": "下半身の壁 ～新・凌辱痴漢地獄～ ウルトラハイパーお返しDISC",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145016739",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145016739.jpg",
+    "manufacturer": "ANIM",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145016739001",
+      "メーカー": "ANIM",
+      "原画": "おもち",
+      "シナリオ": "北原童夢",
+      "声優": "月山かなる",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 68000,
+    "latestRegularSalePrice": 68000,
+    "latestBuyPrice": 33000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:07:52.273Z"
+  },
+  "histories": [
+    {
+      "id": 162451,
+      "productId": 162437,
+      "salePrice": 68000,
+      "regularSalePrice": 68000,
+      "buyPrice": 33000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:07:52.273Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498734,
+      "productId": 162437,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 70011,
+      "checkedAt": "2026-12-20T05:07:53.000Z"
+    },
+    {
+      "id": 498733,
+      "productId": 162437,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 68000,
+      "checkedAt": "2026-12-20T05:07:53.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "下半身の壁 ～新・凌辱痴漢地獄～ ウルトラハイパーお返しDISC",
+    "manufacturer": "ANIM",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145016739",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145016739",
+    "capturedAt": "2026-12-20T05:07:52.273Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 68000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 70011
+      }
+    ],
+    "path": "data/other-shops/145016739.json"
+  }
+}

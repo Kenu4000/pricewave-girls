@@ -1,0 +1,100 @@
+{
+  "product": {
+    "id": 157593,
+    "title": "College Terra Story URANメモリアル [通常]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004723",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004723.jpg",
+    "manufacturer": "ウラン",
+    "releaseDate": "2001-02-23",
+    "listPrice": 4180,
+    "modelNumber": null,
+    "janCode": "4531676199010",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145004723001",
+      "メーカー": "ウラン",
+      "発売日": "2001/02/23",
+      "定価": "4,180円",
+      "原画": "臼田美夫",
+      "声優": "内川藍維\n紫苑みやび\n木村美佐\n内野一",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4531676199010"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1350,
+    "latestRegularSalePrice": 1350,
+    "latestBuyPrice": 500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:04:59.247Z"
+  },
+  "histories": [
+    {
+      "id": 157607,
+      "productId": 157593,
+      "salePrice": 1350,
+      "regularSalePrice": 1350,
+      "buyPrice": 500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:04:59.247Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495945,
+      "productId": 157593,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1350,
+      "checkedAt": "2026-12-20T04:05:11.000Z"
+    },
+    {
+      "id": 495944,
+      "productId": 157593,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1311,
+      "checkedAt": "2026-12-20T04:05:11.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "College Terra Story URANメモリアル [通常]",
+    "manufacturer": "ウラン",
+    "releaseDate": "2001-02-23",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145004723",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004723",
+    "capturedAt": "2026-12-20T04:04:59.247Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1311
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1350
+      }
+    ],
+    "path": "data/other-shops/145004723.json"
+  }
+}

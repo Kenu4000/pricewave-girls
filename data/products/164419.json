@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 164419,
+    "title": "GREEN ～秋空のスクリーン～ 版権イラストCG集1",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145037194",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145037194.jpg",
+    "manufacturer": "ジェリーフィッシュ",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "DWC-0373",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145037194001",
+      "メーカー": "ジェリーフィッシュ",
+      "型番": "DWC-0373",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 650,
+    "latestRegularSalePrice": 650,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:29:35.867Z"
+  },
+  "histories": [
+    {
+      "id": 164433,
+      "productId": 164419,
+      "salePrice": 650,
+      "regularSalePrice": 650,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:29:35.867Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499353,
+      "productId": 164419,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1512,
+      "checkedAt": "2026-12-20T05:29:36.000Z"
+    },
+    {
+      "id": 499352,
+      "productId": 164419,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 650,
+      "checkedAt": "2026-12-20T05:29:36.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "GREEN ～秋空のスクリーン～ 版権イラストCG集1",
+    "manufacturer": "ジェリーフィッシュ",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145037194",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145037194",
+    "capturedAt": "2026-12-20T05:29:35.867Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 650
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1512
+      }
+    ],
+    "path": "data/other-shops/145037194.json"
+  }
+}

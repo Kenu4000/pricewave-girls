@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 165783,
+    "title": "囚われの天使",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004727",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004727.jpg",
+    "manufacturer": null,
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004727001",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "11300",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 10800,
+    "latestRegularSalePrice": 11300,
+    "latestBuyPrice": 5100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:44:25.763Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:44:24.900Z"
+  },
+  "histories": [
+    {
+      "id": 165797,
+      "productId": 165783,
+      "salePrice": 10800,
+      "regularSalePrice": 11300,
+      "buyPrice": 5100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:44:24.900Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499803,
+      "productId": 165783,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 10800,
+      "checkedAt": "2026-12-20T05:44:25.000Z"
+    },
+    {
+      "id": 499802,
+      "productId": 165783,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3320,
+      "checkedAt": "2026-12-20T05:44:25.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "囚われの天使",
+    "manufacturer": null,
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004727",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004727",
+    "capturedAt": "2026-12-20T05:44:24.900Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3320
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 10800
+      }
+    ],
+    "path": "data/other-shops/155004727.json"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "product": {
+    "id": 165556,
+    "title": "誘惑の吐息[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004060",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004060.jpg",
+    "manufacturer": "メイビーソフト",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004060001",
+      "メーカー": "メイビーソフト",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "2790",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2590,
+    "latestRegularSalePrice": 2790,
+    "latestBuyPrice": 1300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:41:50.543Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:41:49.890Z"
+  },
+  "histories": [
+    {
+      "id": 165570,
+      "productId": 165556,
+      "salePrice": 2590,
+      "regularSalePrice": 2790,
+      "buyPrice": 1300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:41:49.890Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499540,
+      "productId": 165556,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2590,
+      "checkedAt": "2026-12-20T05:41:50.000Z"
+    },
+    {
+      "id": 499539,
+      "productId": 165556,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2170,
+      "checkedAt": "2026-12-20T05:41:50.000Z"
+    },
+    {
+      "id": 499538,
+      "productId": 165556,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古外箱欠品",
+      "price": 1200,
+      "checkedAt": "2026-12-20T05:41:50.000Z"
+    },
+    {
+      "id": 499537,
+      "productId": 165556,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 外箱欠品",
+      "price": 1200,
+      "checkedAt": "2026-12-20T05:41:50.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "誘惑の吐息[3.5インチ版]",
+    "manufacturer": "メイビーソフト",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004060",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004060",
+    "capturedAt": "2026-12-20T05:41:49.890Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古外箱欠品",
+        "price": 1200
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2170
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2590
+      }
+    ],
+    "path": "data/other-shops/155004060.json"
+  }
+}

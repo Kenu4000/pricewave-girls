@@ -1,0 +1,110 @@
+{
+  "product": {
+    "id": 158641,
+    "title": "caliz",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145008076",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145008076.jpg",
+    "manufacturer": "クロノス",
+    "releaseDate": "2002-11-29",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145008076001",
+      "メーカー": "クロノス",
+      "発売日": "2002/11/29",
+      "定価": "9,680円",
+      "原画": "葵羽鳥",
+      "シナリオ": "富樫つか沙",
+      "声優": "葵ひなか\n桜坂かい\n美咲ゆうか",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "450",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 410,
+    "latestRegularSalePrice": 450,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:25:49.767Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:25:49.034Z"
+  },
+  "histories": [
+    {
+      "id": 158655,
+      "productId": 158641,
+      "salePrice": 410,
+      "regularSalePrice": 450,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:25:49.034Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496538,
+      "productId": 158641,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古 良い",
+      "price": 1600,
+      "checkedAt": "2026-12-20T04:25:49.000Z"
+    },
+    {
+      "id": 496537,
+      "productId": 158641,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 410,
+      "checkedAt": "2026-12-20T04:25:49.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "caliz",
+    "manufacturer": "クロノス",
+    "releaseDate": "2002-11-29",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2401,
+    "sourceTitle": "Caliz",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ008876.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=ridd_0018/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2401.json",
+  "otherShopSnapshot": {
+    "productCode": "145008076",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145008076",
+    "capturedAt": "2026-12-20T04:25:49.034Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 410
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古 良い",
+        "price": 1600
+      }
+    ],
+    "path": "data/other-shops/145008076.json"
+  }
+}

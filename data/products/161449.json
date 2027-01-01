@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 161449,
+    "title": "おんなのこけーさつたいねぎ戦略",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/126000445",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/126000445.jpg",
+    "manufacturer": "テクノポリス",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-8801",
+    "details": {
+      "管理番号": "中古 ：126000445001",
+      "メーカー": "テクノポリス",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-8801",
+      "__pricewaveRegularSalePrice": "8920",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 7580,
+    "latestRegularSalePrice": 8920,
+    "latestBuyPrice": 4300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:57:01.840Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:57:00.911Z"
+  },
+  "histories": [
+    {
+      "id": 161463,
+      "productId": 161449,
+      "salePrice": 7580,
+      "regularSalePrice": 8920,
+      "buyPrice": 4300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:57:00.911Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498418,
+      "productId": 161449,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 8920,
+      "checkedAt": "2026-12-20T04:57:01.000Z"
+    },
+    {
+      "id": 498417,
+      "productId": 161449,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 7580,
+      "checkedAt": "2026-12-20T04:57:01.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "おんなのこけーさつたいねぎ戦略",
+    "manufacturer": "テクノポリス",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "126000445",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/126000445",
+    "capturedAt": "2026-12-20T04:57:00.911Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 7580
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 8920
+      }
+    ],
+    "path": "data/other-shops/126000445.json"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "product": {
+    "id": 155480,
+    "title": "VGII ヴァリアブルジオ2 -姫神舞踏譚-[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004258",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004258.jpg",
+    "manufacturer": "戯画",
+    "releaseDate": "1994-11-25",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4935066103142",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004258001",
+      "メーカー": "戯画",
+      "発売日": "1994/11/25",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "2480",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4935066103142"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2260,
+    "latestRegularSalePrice": 2480,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:49:43.984Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:49:36.918Z"
+  },
+  "histories": [
+    {
+      "id": 155494,
+      "productId": 155480,
+      "salePrice": 2260,
+      "regularSalePrice": 2480,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:49:36.918Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494889,
+      "productId": 155480,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6240,
+      "checkedAt": "2026-12-20T02:49:43.000Z"
+    },
+    {
+      "id": 494888,
+      "productId": 155480,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/状態:動作未確認 ※返品不可",
+      "price": 5500,
+      "checkedAt": "2026-12-20T02:49:43.000Z"
+    },
+    {
+      "id": 494887,
+      "productId": 155480,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2260,
+      "checkedAt": "2026-12-20T02:49:43.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "VGII ヴァリアブルジオ2 -姫神舞踏譚-[3.5インチ版]",
+    "manufacturer": "戯画",
+    "releaseDate": "1994-11-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004258",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004258",
+    "capturedAt": "2026-12-20T02:49:36.918Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2260
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/状態:動作未確認 ※返品不可",
+        "price": 5500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6240
+      }
+    ],
+    "path": "data/other-shops/155004258.json"
+  }
+}

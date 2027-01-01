@@ -1,0 +1,99 @@
+{
+  "product": {
+    "id": 162544,
+    "title": "叶わぬ恋の物語 ～特典ディスク～ フォスタークライマックス",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145018658",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145018658.jpg",
+    "manufacturer": "フォスター",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "FST-S101",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145018658001",
+      "メーカー": "フォスター",
+      "発売日": "2001/99/99",
+      "型番": "FST-S101",
+      "原画": "スカイハウス",
+      "シナリオ": "D.D.",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 700,
+    "latestRegularSalePrice": 700,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:09:03.284Z"
+  },
+  "histories": [
+    {
+      "id": 162558,
+      "productId": 162544,
+      "salePrice": 700,
+      "regularSalePrice": 700,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:09:03.284Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498803,
+      "productId": 162544,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:09:04.000Z"
+    },
+    {
+      "id": 498802,
+      "productId": 162544,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 700,
+      "checkedAt": "2026-12-20T05:09:04.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "叶わぬ恋の物語 ～特典ディスク～ フォスタークライマックス",
+    "manufacturer": "フォスター",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145018658",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145018658",
+    "capturedAt": "2026-12-20T05:09:03.284Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 700
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145018658.json"
+  }
+}

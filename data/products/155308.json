@@ -1,0 +1,99 @@
+{
+  "product": {
+    "id": 155308,
+    "title": "殺しのドレス3[5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/125000961",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/125000961.jpg",
+    "manufacturer": "フェアリーテール",
+    "releaseDate": "1992-12-20",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4988715002419",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：125000961001",
+      "メーカー": "フェアリーテール",
+      "発売日": "1992/12/20",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "13200",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4988715002419"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 12600,
+    "latestRegularSalePrice": 13200,
+    "latestBuyPrice": 6600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:45:04.900Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:44:51.227Z"
+  },
+  "histories": [
+    {
+      "id": 155322,
+      "productId": 155308,
+      "salePrice": 12600,
+      "regularSalePrice": 13200,
+      "buyPrice": 6600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:44:51.227Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494755,
+      "productId": 155308,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 12800,
+      "checkedAt": "2026-12-20T02:45:04.000Z"
+    },
+    {
+      "id": 494754,
+      "productId": 155308,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 12600,
+      "checkedAt": "2026-12-20T02:45:04.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "殺しのドレス3[5インチ版]",
+    "manufacturer": "フェアリーテール",
+    "releaseDate": "1992-12-20",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "125000961",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/125000961",
+    "capturedAt": "2026-12-20T02:44:51.227Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 12600
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 12800
+      }
+    ],
+    "path": "data/other-shops/125000961.json"
+  }
+}

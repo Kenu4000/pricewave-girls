@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 164478,
+    "title": "もえおは もえる乙女のルララララ ひみつのおはなしキュルルルルーン",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145038637",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145038637.jpg",
+    "manufacturer": "暗黒媒体",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "EUCDDA-411",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145038637001",
+      "メーカー": "暗黒媒体",
+      "型番": "EUCDDA-411",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveRegularSalePrice": "2380",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2250,
+    "latestRegularSalePrice": 2380,
+    "latestBuyPrice": 1200,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:30:15.615Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:30:14.946Z"
+  },
+  "histories": [
+    {
+      "id": 164492,
+      "productId": 164478,
+      "salePrice": 2250,
+      "regularSalePrice": 2380,
+      "buyPrice": 1200,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:30:14.946Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499363,
+      "productId": 164478,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2911,
+      "checkedAt": "2026-12-20T05:30:15.000Z"
+    },
+    {
+      "id": 499362,
+      "productId": 164478,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2250,
+      "checkedAt": "2026-12-20T05:30:15.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "もえおは もえる乙女のルララララ ひみつのおはなしキュルルルルーン",
+    "manufacturer": "暗黒媒体",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145038637",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145038637",
+    "capturedAt": "2026-12-20T05:30:14.946Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2250
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2911
+      }
+    ],
+    "path": "data/other-shops/145038637.json"
+  }
+}

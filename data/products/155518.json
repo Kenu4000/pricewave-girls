@@ -1,0 +1,145 @@
+{
+  "product": {
+    "id": 155518,
+    "title": "スチームハーツ[通常版][3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155006069",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155006069.jpg",
+    "manufacturer": "戯画",
+    "releaseDate": "1994-03-15",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4935066103111",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155006069001",
+      "メーカー": "戯画",
+      "発売日": "1994/03/15",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "12800",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4935066103111"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 10200,
+    "latestRegularSalePrice": 12800,
+    "latestBuyPrice": 6400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:50:39.054Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:50:25.127Z"
+  },
+  "histories": [
+    {
+      "id": 155532,
+      "productId": 155518,
+      "salePrice": 10200,
+      "regularSalePrice": 12800,
+      "buyPrice": 6400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:50:25.127Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494951,
+      "productId": 155518,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 10200,
+      "checkedAt": "2026-12-20T02:50:39.000Z"
+    },
+    {
+      "id": 494950,
+      "productId": 155518,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古品です。スリーブケース欠品です。ご注意ください。",
+      "price": 8000,
+      "checkedAt": "2026-12-20T02:50:39.000Z"
+    },
+    {
+      "id": 494949,
+      "productId": 155518,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古動作不良品(カビ)/ディスクのみ",
+      "price": 3750,
+      "checkedAt": "2026-12-20T02:50:39.000Z"
+    },
+    {
+      "id": 494948,
+      "productId": 155518,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ディスク読込不良",
+      "price": 3060,
+      "checkedAt": "2026-12-20T02:50:39.000Z"
+    },
+    {
+      "id": 494947,
+      "productId": 155518,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ディスク読込不良",
+      "price": 3060,
+      "checkedAt": "2026-12-20T02:50:39.000Z"
+    },
+    {
+      "id": 494946,
+      "productId": 155518,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 動作不良品(カビ)/ディスクのみ",
+      "price": 3750,
+      "checkedAt": "2026-12-20T02:50:39.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "スチームハーツ[通常版][3.5インチ版]",
+    "manufacturer": "戯画",
+    "releaseDate": "1994-03-15",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155006069",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155006069",
+    "capturedAt": "2026-12-20T02:50:25.127Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ディスク読込不良",
+        "price": 3060
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古動作不良品(カビ)/ディスクのみ",
+        "price": 3750
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古品です。スリーブケース欠品です。ご注意ください。",
+        "price": 8000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 10200
+      }
+    ],
+    "path": "data/other-shops/155006069.json"
+  }
+}

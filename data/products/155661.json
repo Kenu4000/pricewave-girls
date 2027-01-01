@@ -1,0 +1,123 @@
+{
+  "product": {
+    "id": 155661,
+    "title": "TIMESLIP 桃雀郷[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155005659",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155005659.jpg",
+    "manufacturer": "MABOROSI WARE",
+    "releaseDate": "1995-03-28",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4988658959023",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155005659001",
+      "メーカー": "MABOROSI WARE",
+      "発売日": "1995/03/28",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "OS": "I WARE",
+      "__pricewaveRegularSalePrice": "46000",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4988658959023"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 36800,
+    "latestRegularSalePrice": 46000,
+    "latestBuyPrice": 21100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:59:21.702Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:59:11.826Z"
+  },
+  "histories": [
+    {
+      "id": 155675,
+      "productId": 155661,
+      "salePrice": 36800,
+      "regularSalePrice": 46000,
+      "buyPrice": 21100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:59:11.826Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495054,
+      "productId": 155661,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古美品",
+      "price": 51480,
+      "checkedAt": "2026-12-20T02:59:21.000Z"
+    },
+    {
+      "id": 495053,
+      "productId": 155661,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古美品",
+      "price": 41600,
+      "checkedAt": "2026-12-20T02:59:21.000Z"
+    },
+    {
+      "id": 495052,
+      "productId": 155661,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 36800,
+      "checkedAt": "2026-12-20T02:59:21.000Z"
+    },
+    {
+      "id": 495051,
+      "productId": 155661,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 美品",
+      "price": 41600,
+      "checkedAt": "2026-12-20T02:59:21.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "TIMESLIP 桃雀郷[3.5インチ版]",
+    "manufacturer": "MABOROSI WARE",
+    "releaseDate": "1995-03-28",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155005659",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155005659",
+    "capturedAt": "2026-12-20T02:59:11.826Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 36800
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古美品",
+        "price": 41600
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古美品",
+        "price": 51480
+      }
+    ],
+    "path": "data/other-shops/155005659.json"
+  }
+}

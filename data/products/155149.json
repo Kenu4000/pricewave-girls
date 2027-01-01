@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 155149,
+    "title": "メイクMeラバー ヨドバシカメラ特典プラグイン バニー Mボディ専用 黒ルートイベント",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145044753",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145044753.jpg",
+    "manufacturer": "KISS",
+    "releaseDate": "2014-07-25",
+    "listPrice": null,
+    "modelNumber": "YODO-140701",
+    "janCode": null,
+    "category": "アダルト Windows Windows 8/8.1",
+    "details": {
+      "管理番号": "中古 ：145044753001",
+      "メーカー": "KISS",
+      "発売日": "2014/07/25",
+      "型番": "YODO-140701",
+      "カテゴリ": "アダルト Windows Windows 8/8.1",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2280,
+    "latestRegularSalePrice": 2280,
+    "latestBuyPrice": 1000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-18T17:45:07.438Z"
+  },
+  "histories": [
+    {
+      "id": 155163,
+      "productId": 155149,
+      "salePrice": 2280,
+      "regularSalePrice": 2280,
+      "buyPrice": 1000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-18T17:45:07.438Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494616,
+      "productId": 155149,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2280,
+      "checkedAt": "2026-12-18T17:45:08.000Z"
+    },
+    {
+      "id": 494615,
+      "productId": 155149,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1711,
+      "checkedAt": "2026-12-18T17:45:08.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "メイクMeラバー ヨドバシカメラ特典プラグイン バニー Mボディ専用 黒ルートイベント",
+    "manufacturer": "KISS",
+    "releaseDate": "2014-07-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145044753",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145044753",
+    "capturedAt": "2026-12-18T17:45:07.438Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1711
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2280
+      }
+    ],
+    "path": "data/other-shops/145044753.json"
+  }
+}

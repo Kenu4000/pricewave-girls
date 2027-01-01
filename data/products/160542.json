@@ -1,0 +1,76 @@
+{
+  "product": {
+    "id": 160542,
+    "title": "MILK・ジャンキー 1＆2 パック",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145013314",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145013314.jpg",
+    "manufacturer": "ブルゲ ON DEMAND",
+    "releaseDate": "2005-09-22",
+    "listPrice": 6380,
+    "modelNumber": "BOD-006",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "145013314",
+      "メーカー": "ブルゲ ON DEMAND",
+      "発売日": "2005/09/22",
+      "定価": "6,380円",
+      "型番": "BOD-006",
+      "原画": "辰波要徳",
+      "シナリオ": "鏡裕之(和泉時彦)",
+      "声優": "紫苑みやび\n大波こなみ\n富樫ケイ",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 900,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:47:04.813Z"
+  },
+  "histories": [
+    {
+      "id": 160556,
+      "productId": 160542,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 900,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:47:04.813Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "MILK・ジャンキー 1＆2 パック",
+    "manufacturer": "ブルゲ ON DEMAND",
+    "releaseDate": "2005-09-22",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 6384,
+    "sourceTitle": "MILK・ジャンキー 1&2パック",
+    "links": [
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=bluegale_0038pack/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/6384.json",
+  "otherShopSnapshot": {
+    "productCode": "145013314",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145013314",
+    "capturedAt": "2026-12-20T04:47:04.813Z",
+    "items": [],
+    "path": "data/other-shops/145013314.json"
+  }
+}

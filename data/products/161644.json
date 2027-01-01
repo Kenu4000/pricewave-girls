@@ -1,0 +1,137 @@
+{
+  "product": {
+    "id": 161644,
+    "title": "Ribbon95",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145000841",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145000841.jpg",
+    "manufacturer": "ボンびいボンボン！",
+    "releaseDate": null,
+    "listPrice": 9680,
+    "modelNumber": "BOON-0004",
+    "janCode": null,
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145000841001",
+      "メーカー": "ボンびいボンボン！",
+      "定価": "9,680円",
+      "型番": "BOON-0004",
+      "原画": "MIRIKO",
+      "シナリオ": "REDWOOD CITY\nCRUSHER TANABE",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveRegularSalePrice": "2880",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2600,
+    "latestRegularSalePrice": 2880,
+    "latestBuyPrice": 1400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:59:09.990Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:59:08.967Z"
+  },
+  "histories": [
+    {
+      "id": 161658,
+      "productId": 161644,
+      "salePrice": 2600,
+      "regularSalePrice": 2880,
+      "buyPrice": 1400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:59:08.967Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498491,
+      "productId": 161644,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3900,
+      "checkedAt": "2026-12-20T04:59:09.000Z"
+    },
+    {
+      "id": 498490,
+      "productId": 161644,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2811,
+      "checkedAt": "2026-12-20T04:59:09.000Z"
+    },
+    {
+      "id": 498489,
+      "productId": 161644,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2600,
+      "checkedAt": "2026-12-20T04:59:09.000Z"
+    },
+    {
+      "id": 498488,
+      "productId": 161644,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古臭い有り",
+      "price": 1450,
+      "checkedAt": "2026-12-20T04:59:09.000Z"
+    },
+    {
+      "id": 498487,
+      "productId": 161644,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 臭い有り",
+      "price": 1450,
+      "checkedAt": "2026-12-20T04:59:09.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Ribbon95",
+    "manufacturer": "ボンびいボンボン！",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3055,
+    "sourceTitle": "Ribbon95",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145000841",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145000841",
+    "capturedAt": "2026-12-20T04:59:08.967Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古臭い有り",
+        "price": 1450
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2600
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2811
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3900
+      }
+    ],
+    "path": "data/other-shops/145000841.json"
+  }
+}

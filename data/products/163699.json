@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 163699,
+    "title": "Hyper→Highspeed→Genius SOFMAP ORIGINAL DIGITAL CONTENTS DISC",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145029365",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145029365.jpg",
+    "manufacturer": "ういんどみる",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "SKR249",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145029365001",
+      "メーカー": "ういんどみる",
+      "型番": "SKR249",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 480,
+    "latestRegularSalePrice": 480,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:21:43.015Z"
+  },
+  "histories": [
+    {
+      "id": 163713,
+      "productId": 163699,
+      "salePrice": 480,
+      "regularSalePrice": 480,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:21:43.015Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499125,
+      "productId": 163699,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1200,
+      "checkedAt": "2026-12-20T05:21:43.000Z"
+    },
+    {
+      "id": 499124,
+      "productId": 163699,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 480,
+      "checkedAt": "2026-12-20T05:21:43.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Hyper→Highspeed→Genius SOFMAP ORIGINAL DIGITAL CONTENTS DISC",
+    "manufacturer": "ういんどみる",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145029365",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145029365",
+    "capturedAt": "2026-12-20T05:21:43.015Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 480
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1200
+      }
+    ],
+    "path": "data/other-shops/145029365.json"
+  }
+}

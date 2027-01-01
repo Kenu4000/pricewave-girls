@@ -1,0 +1,99 @@
+{
+  "product": {
+    "id": 155977,
+    "title": "カオスQUEEN遼子 STORY#2 杉浦夏澄編",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145000477",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145000477.jpg",
+    "manufacturer": "スクープ",
+    "releaseDate": "1997-10-09",
+    "listPrice": 7480,
+    "modelNumber": null,
+    "janCode": "4944554000252",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145000477001",
+      "メーカー": "スクープ",
+      "発売日": "1997/10/09",
+      "定価": "7,480円",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveRegularSalePrice": "350",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4944554000252"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 330,
+    "latestRegularSalePrice": 350,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:18:06.185Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:17:48.795Z"
+  },
+  "histories": [
+    {
+      "id": 155991,
+      "productId": 155977,
+      "salePrice": 330,
+      "regularSalePrice": 350,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:17:48.795Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495237,
+      "productId": 155977,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T03:18:06.000Z"
+    },
+    {
+      "id": 495236,
+      "productId": 155977,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 330,
+      "checkedAt": "2026-12-20T03:18:06.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "カオスQUEEN遼子 STORY#2 杉浦夏澄編",
+    "manufacturer": "スクープ",
+    "releaseDate": "1997-10-09",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 164,
+    "sourceTitle": "カオスQUEEN遼子 STORY#2 杉浦夏澄編",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145000477",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145000477",
+    "capturedAt": "2026-12-20T03:17:48.795Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 330
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145000477.json"
+  }
+}

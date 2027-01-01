@@ -1,0 +1,65 @@
+{
+  "product": {
+    "id": 161177,
+    "title": "STRUSH",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/125000452",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/125000452.jpg",
+    "manufacturer": null,
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "125000452",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 2000,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:54:04.510Z"
+  },
+  "histories": [
+    {
+      "id": 161191,
+      "productId": 161177,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 2000,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:54:04.510Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "STRUSH",
+    "manufacturer": null,
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "125000452",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/125000452",
+    "capturedAt": "2026-12-20T04:54:04.510Z",
+    "items": [],
+    "path": "data/other-shops/125000452.json"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "product": {
+    "id": 157803,
+    "title": "このはちゃれんじ [初回限定版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145005368",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145005368.jpg",
+    "manufacturer": null,
+    "releaseDate": "2001-12-14",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4517451000764",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145005368001",
+      "発売日": "2001/12/14",
+      "定価": "9,680円",
+      "原画": "ことみようじ",
+      "シナリオ": "荒川工",
+      "声優": "北条明日香\n須本綾奈\n北都南\n白井綾乃\nAKIRA",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4517451000764"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2050,
+    "latestRegularSalePrice": 2050,
+    "latestBuyPrice": 600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:11:49.202Z"
+  },
+  "histories": [
+    {
+      "id": 157817,
+      "productId": 157803,
+      "salePrice": 2050,
+      "regularSalePrice": 2050,
+      "buyPrice": 600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:11:49.202Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496082,
+      "productId": 157803,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2050,
+      "checkedAt": "2026-12-20T04:12:00.000Z"
+    },
+    {
+      "id": 496081,
+      "productId": 157803,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外箱難有",
+      "price": 780,
+      "checkedAt": "2026-12-20T04:12:00.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "このはちゃれんじ [初回限定版]",
+    "manufacturer": null,
+    "releaseDate": "2001-12-14",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1786,
+    "sourceTitle": "このはちゃれんじ!",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145005368",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145005368",
+    "capturedAt": "2026-12-20T04:11:49.202Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外箱難有",
+        "price": 780
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2050
+      }
+    ],
+    "path": "data/other-shops/145005368.json"
+  }
+}

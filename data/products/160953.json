@@ -1,0 +1,134 @@
+{
+  "product": {
+    "id": 160953,
+    "title": "ピンクソックス 創刊号",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/123000577",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/123000577.jpg",
+    "manufacturer": "ウェンディマガジン",
+    "releaseDate": null,
+    "listPrice": 3080,
+    "modelNumber": "WDM-101",
+    "janCode": null,
+    "category": "パソコンソフト アダルト MSX",
+    "details": {
+      "管理番号": "中古 ：123000577001",
+      "メーカー": "ウェンディマガジン",
+      "定価": "3,080円",
+      "型番": "WDM-101",
+      "カテゴリ": "パソコンソフト アダルト MSX",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3560,
+    "latestRegularSalePrice": 3560,
+    "latestBuyPrice": 1800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:51:34.625Z"
+  },
+  "histories": [
+    {
+      "id": 160967,
+      "productId": 160953,
+      "salePrice": 3560,
+      "regularSalePrice": 3560,
+      "buyPrice": 1800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:51:34.625Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498124,
+      "productId": 160953,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・説明書欠け",
+      "price": 3620,
+      "checkedAt": "2026-12-20T04:51:35.000Z"
+    },
+    {
+      "id": 498123,
+      "productId": 160953,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3560,
+      "checkedAt": "2026-12-20T04:51:35.000Z"
+    },
+    {
+      "id": 498122,
+      "productId": 160953,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3511,
+      "checkedAt": "2026-12-20T04:51:35.000Z"
+    },
+    {
+      "id": 498121,
+      "productId": 160953,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古説明書欠け",
+      "price": 3500,
+      "checkedAt": "2026-12-20T04:51:35.000Z"
+    },
+    {
+      "id": 498120,
+      "productId": 160953,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 説明書欠け",
+      "price": 3500,
+      "checkedAt": "2026-12-20T04:51:35.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ピンクソックス 創刊号",
+    "manufacturer": "ウェンディマガジン",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "123000577",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/123000577",
+    "capturedAt": "2026-12-20T04:51:34.625Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古説明書欠け",
+        "price": 3500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3511
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3560
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・説明書欠け",
+        "price": 3620
+      }
+    ],
+    "path": "data/other-shops/123000577.json"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 162479,
+    "title": "FORTUNE ARTERIAL (フォーチュン・アテリアル) [体験版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145018342",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145018342.jpg",
+    "manufacturer": "オーガスト",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows Vista",
+    "details": {
+      "管理番号": "中古 ：145018342001",
+      "メーカー": "オーガスト",
+      "原画": "べっかんこう",
+      "カテゴリ": "アダルト Windows Windows Vista",
+      "__pricewaveRegularSalePrice": "300",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 290,
+    "latestRegularSalePrice": 300,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:08:24.333Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:08:23.186Z"
+  },
+  "histories": [
+    {
+      "id": 162493,
+      "productId": 162479,
+      "salePrice": 290,
+      "regularSalePrice": 300,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:08:23.186Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498774,
+      "productId": 162479,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 299,
+      "checkedAt": "2026-12-20T05:08:24.000Z"
+    },
+    {
+      "id": 498773,
+      "productId": 162479,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 290,
+      "checkedAt": "2026-12-20T05:08:24.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "FORTUNE ARTERIAL (フォーチュン・アテリアル) [体験版]",
+    "manufacturer": "オーガスト",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145018342",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145018342",
+    "capturedAt": "2026-12-20T05:08:23.186Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 290
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 299
+      }
+    ],
+    "path": "data/other-shops/145018342.json"
+  }
+}

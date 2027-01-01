@@ -1,0 +1,123 @@
+{
+  "product": {
+    "id": 156369,
+    "title": "ドラゴンの姫冠",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001742",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001742.jpg",
+    "manufacturer": "ピンキィソフト",
+    "releaseDate": "1998-12-04",
+    "listPrice": 8580,
+    "modelNumber": "MMM-5838",
+    "janCode": "4988714143021",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145001742001",
+      "メーカー": "ピンキィソフト",
+      "発売日": "1998/12/04",
+      "定価": "8,580円",
+      "型番": "MMM-5838",
+      "原画": "空本光王",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4988714143021"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1900,
+    "latestRegularSalePrice": 1900,
+    "latestBuyPrice": 1000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:27:30.634Z"
+  },
+  "histories": [
+    {
+      "id": 156383,
+      "productId": 156369,
+      "salePrice": 1900,
+      "regularSalePrice": 1900,
+      "buyPrice": 1000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:27:30.634Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495449,
+      "productId": 156369,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1900,
+      "checkedAt": "2026-12-20T03:27:47.000Z"
+    },
+    {
+      "id": 495448,
+      "productId": 156369,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/内箱難有",
+      "price": 1380,
+      "checkedAt": "2026-12-20T03:27:47.000Z"
+    },
+    {
+      "id": 495447,
+      "productId": 156369,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（ゲームディスクのみ）",
+      "price": 1111,
+      "checkedAt": "2026-12-20T03:27:47.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ドラゴンの姫冠",
+    "manufacturer": "ピンキィソフト",
+    "releaseDate": "1998-12-04",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3420,
+    "sourceTitle": "ドラゴンの姫冠",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/maniax/work/=/product_id/VJ008999.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=ggs_0934/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145001742",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001742",
+    "capturedAt": "2026-12-20T03:27:30.634Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（ゲームディスクのみ）",
+        "price": 1111
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/内箱難有",
+        "price": 1380
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1900
+      }
+    ],
+    "path": "data/other-shops/145001742.json"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 161056,
+    "title": "レイカーズ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/125000028",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/125000028.jpg",
+    "manufacturer": null,
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：125000028001",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "5700",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 5470,
+    "latestRegularSalePrice": 5700,
+    "latestBuyPrice": 2700,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:52:44.656Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:52:43.872Z"
+  },
+  "histories": [
+    {
+      "id": 161070,
+      "productId": 161056,
+      "salePrice": 5470,
+      "regularSalePrice": 5700,
+      "buyPrice": 2700,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:52:43.872Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498182,
+      "productId": 161056,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5470,
+      "checkedAt": "2026-12-20T04:52:44.000Z"
+    },
+    {
+      "id": 498181,
+      "productId": 161056,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5415,
+      "checkedAt": "2026-12-20T04:52:44.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "レイカーズ",
+    "manufacturer": null,
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "125000028",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/125000028",
+    "capturedAt": "2026-12-20T04:52:43.872Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5415
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5470
+      }
+    ],
+    "path": "data/other-shops/125000028.json"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 164569,
+    "title": "E-LOGIN 1997年12月号特別付録CD-ROM スペシャル デモCDシリーズ No.3 ウインドウズ95専用オートデモ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145040901",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145040901.jpg",
+    "manufacturer": "Leaf",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "ASCI-97203",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145040901001",
+      "メーカー": "Leaf",
+      "型番": "ASCI-97203",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveRegularSalePrice": "260",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 250,
+    "latestRegularSalePrice": 260,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:31:14.090Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:31:13.283Z"
+  },
+  "histories": [
+    {
+      "id": 164583,
+      "productId": 164569,
+      "salePrice": 250,
+      "regularSalePrice": 260,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:31:13.283Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499385,
+      "productId": 164569,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古状態は良好です。丁寧に梱包し、発送いたします。",
+      "price": 700,
+      "checkedAt": "2026-12-20T05:31:14.000Z"
+    },
+    {
+      "id": 499384,
+      "productId": 164569,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 250,
+      "checkedAt": "2026-12-20T05:31:14.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "E-LOGIN 1997年12月号特別付録CD-ROM スペシャル デモCDシリーズ No.3 ウインドウズ95専用オートデモ",
+    "manufacturer": "Leaf",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145040901",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145040901",
+    "capturedAt": "2026-12-20T05:31:13.283Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 250
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古状態は良好です。丁寧に梱包し、発送いたします。",
+        "price": 700
+      }
+    ],
+    "path": "data/other-shops/145040901.json"
+  }
+}

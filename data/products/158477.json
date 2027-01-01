@@ -1,0 +1,109 @@
+{
+  "product": {
+    "id": 158477,
+    "title": "はじらひ [初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145006981",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145006981.jpg",
+    "manufacturer": "ブルーゲイル",
+    "releaseDate": "2002-09-20",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145006981001",
+      "メーカー": "ブルーゲイル",
+      "発売日": "2002/09/20",
+      "定価": "9,680円",
+      "原画": "鋼丸",
+      "シナリオ": "星野杏実",
+      "声優": "伊藤瞳子\nカンザキカナリ\n紫苑みやび\n岩泉まい\n宇佐美桃香",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1280,
+    "latestRegularSalePrice": 1280,
+    "latestBuyPrice": 350,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:23:58.032Z"
+  },
+  "histories": [
+    {
+      "id": 158491,
+      "productId": 158477,
+      "salePrice": 1280,
+      "regularSalePrice": 1280,
+      "buyPrice": 350,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:23:58.032Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496432,
+      "productId": 158477,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1280,
+      "checkedAt": "2026-12-20T04:23:59.000Z"
+    },
+    {
+      "id": 496431,
+      "productId": 158477,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1211,
+      "checkedAt": "2026-12-20T04:23:59.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "はじらひ [初回版]",
+    "manufacturer": "ブルーゲイル",
+    "releaseDate": "2002-09-20",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2309,
+    "sourceTitle": "はじらひ",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001029.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=bluegale_0006/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2309.json",
+  "otherShopSnapshot": {
+    "productCode": "145006981",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145006981",
+    "capturedAt": "2026-12-20T04:23:58.032Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1211
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1280
+      }
+    ],
+    "path": "data/other-shops/145006981.json"
+  }
+}

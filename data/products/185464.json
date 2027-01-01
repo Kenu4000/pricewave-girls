@@ -1,0 +1,93 @@
+{
+  "product": {
+    "id": 185464,
+    "title": "年上Lesson～義母と叔母と女教師と～ [スペシャルプライス版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145018734",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145018734.jpg",
+    "manufacturer": "Puzzlebox",
+    "releaseDate": "2008-10-24",
+    "listPrice": 4180,
+    "modelNumber": "PUZ-013",
+    "janCode": "4521868801128",
+    "category": "アダルト Windows Windows Vista",
+    "details": {
+      "管理番号": "145018734",
+      "メーカー": "Puzzlebox",
+      "発売日": "2008/10/24",
+      "定価": "4,180円",
+      "型番": "PUZ-013",
+      "原画": "ぷれしゃすている",
+      "シナリオ": "こごめさくら",
+      "声優": "倉田まりや\n風音\n伊藤瞳子\nこのかなみ\n茶谷やすら",
+      "カテゴリ": "アダルト Windows Windows Vista",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4521868801128"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 350,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-30T14:49:28.402Z"
+  },
+  "histories": [
+    {
+      "id": 185478,
+      "productId": 185464,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 350,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-30T14:49:28.402Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 535610,
+      "productId": 185464,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古DVD・良 盤面に視聴に影響のない小傷がある場合あり。",
+      "price": 1900,
+      "checkedAt": "2026-12-30T14:49:47.000Z"
+    },
+    {
+      "id": 535609,
+      "productId": 185464,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1512,
+      "checkedAt": "2026-12-30T14:49:47.000Z"
+    }
+  ],
+  "downloadEdition": null,
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145018734",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145018734",
+    "capturedAt": "2026-12-30T14:49:28.402Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1512
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古DVD・良 盤面に視聴に影響のない小傷がある場合あり。",
+        "price": 1900
+      }
+    ],
+    "path": "data/other-shops/145018734.json"
+  }
+}

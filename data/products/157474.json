@@ -1,0 +1,99 @@
+{
+  "product": {
+    "id": 157474,
+    "title": "Believe (forte版)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004420",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004420.jpg",
+    "manufacturer": null,
+    "releaseDate": "2001-02-16",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4525221110216",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145004420001",
+      "発売日": "2001/02/16",
+      "定価": "9,680円",
+      "原画": "岡田充司",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveRegularSalePrice": "800",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4525221110216"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 750,
+    "latestRegularSalePrice": 800,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:02:19.916Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:02:07.198Z"
+  },
+  "histories": [
+    {
+      "id": 157488,
+      "productId": 157474,
+      "salePrice": 750,
+      "regularSalePrice": 800,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:02:07.198Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495861,
+      "productId": 157474,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 800,
+      "checkedAt": "2026-12-20T04:02:19.000Z"
+    },
+    {
+      "id": 495860,
+      "productId": 157474,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 750,
+      "checkedAt": "2026-12-20T04:02:19.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Believe (forte版)",
+    "manufacturer": null,
+    "releaseDate": "2001-02-16",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145004420",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004420",
+    "capturedAt": "2026-12-20T04:02:07.198Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 750
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 800
+      }
+    ],
+    "path": "data/other-shops/145004420.json"
+  }
+}

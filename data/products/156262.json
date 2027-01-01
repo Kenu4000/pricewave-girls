@@ -1,0 +1,139 @@
+{
+  "product": {
+    "id": 156262,
+    "title": "想ひ出坂",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001347",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001347.jpg",
+    "manufacturer": null,
+    "releaseDate": "1998-08-28",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4984328564573",
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145001347001",
+      "発売日": "1998/08/28",
+      "定価": "9,680円",
+      "原画/シナリオ": "てつろう",
+      "シナリオ": "もこもこパンダ",
+      "声優": "うに\n太刀川俵太\n広瀬みか\n中島勉\nバブ中野\nいぬふぐり\n超真性バイブマン\n夏木葵\n鈴木ことみ\nAimi\n小林倫\n坂上はるき\n須崎ゆみ\n青山奈央\n亀吉\n橘竜\nNAO\n三太郎",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "原画": "/",
+      "__pricewaveRegularSalePrice": "1580",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4984328564573"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1500,
+    "latestRegularSalePrice": 1580,
+    "latestBuyPrice": 800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:25:08.280Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:24:53.647Z"
+  },
+  "histories": [
+    {
+      "id": 156276,
+      "productId": 156262,
+      "salePrice": 1500,
+      "regularSalePrice": 1580,
+      "buyPrice": 800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:24:53.647Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495402,
+      "productId": 156262,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1500,
+      "checkedAt": "2026-12-20T03:25:08.000Z"
+    },
+    {
+      "id": 495401,
+      "productId": 156262,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1400,
+      "checkedAt": "2026-12-20T03:25:08.000Z"
+    },
+    {
+      "id": 495400,
+      "productId": 156262,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1300,
+      "checkedAt": "2026-12-20T03:25:08.000Z"
+    },
+    {
+      "id": 495399,
+      "productId": 156262,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 1150,
+      "checkedAt": "2026-12-20T03:25:08.000Z"
+    },
+    {
+      "id": 495398,
+      "productId": 156262,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ランクB",
+      "price": 1150,
+      "checkedAt": "2026-12-20T03:25:08.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "想ひ出坂",
+    "manufacturer": null,
+    "releaseDate": "1998-08-28",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145001347",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001347",
+    "capturedAt": "2026-12-20T03:24:53.647Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB",
+        "price": 1150
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1300
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1400
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1500
+      }
+    ],
+    "path": "data/other-shops/145001347.json"
+  }
+}

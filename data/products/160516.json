@@ -1,0 +1,129 @@
+{
+  "product": {
+    "id": 160516,
+    "title": "IZUMO 零 [特別版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145013201",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145013201.jpg",
+    "manufacturer": "Studio e.go",
+    "releaseDate": "2005-07-29",
+    "listPrice": 11880,
+    "modelNumber": "RYUSYS-0055",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145013201001",
+      "メーカー": "Studio e.go",
+      "発売日": "2005/07/29",
+      "定価": "11,880円",
+      "型番": "RYUSYS-0055",
+      "原画": "山本和枝",
+      "シナリオ": "高橋直樹",
+      "声優": "一一\n木村あやか\n榎津まお\n水野江麻\n木島宇太\n空野太陽\nワッショイ太郎\n高奈ゆか\n柏木リナ\n仁藤桜\n如月美琴\n萩原五月\n黒崎猫\n彩世ゆう\n雅(声優)\n馬並硬太\n青井京四郎\n鉄滝次\nマッハ3.5\n高岡政人\nしがけんじ\n九条忍",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2050,
+    "latestRegularSalePrice": 2050,
+    "latestBuyPrice": 700,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:46:45.004Z"
+  },
+  "histories": [
+    {
+      "id": 160530,
+      "productId": 160516,
+      "salePrice": 2050,
+      "regularSalePrice": 2050,
+      "buyPrice": 700,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:46:45.004Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497803,
+      "productId": 160516,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2050,
+      "checkedAt": "2026-12-20T04:46:45.000Z"
+    },
+    {
+      "id": 497802,
+      "productId": 160516,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2011,
+      "checkedAt": "2026-12-20T04:46:45.000Z"
+    },
+    {
+      "id": 497801,
+      "productId": 160516,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1400,
+      "checkedAt": "2026-12-20T04:46:45.000Z"
+    },
+    {
+      "id": 497800,
+      "productId": 160516,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1311,
+      "checkedAt": "2026-12-20T04:46:45.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "IZUMO 零 [特別版]",
+    "manufacturer": "Studio e.go",
+    "releaseDate": "2005-07-29",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145013201",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145013201",
+    "capturedAt": "2026-12-20T04:46:45.004Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1311
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1400
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2050
+      }
+    ],
+    "path": "data/other-shops/145013201.json"
+  }
+}

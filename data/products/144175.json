@@ -1,0 +1,143 @@
+{
+  "product": {
+    "id": 144175,
+    "title": "善悪",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145058242",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145058242.jpg",
+    "manufacturer": "WAFFLE",
+    "releaseDate": "2017-07-28",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4525474000913",
+    "category": "アダルト Windows Windows 10",
+    "details": {
+      "管理番号": "中古 ：145058242001",
+      "メーカー": "WAFFLE",
+      "発売日": "2017/07/28",
+      "定価": "9,680円",
+      "原画": "只野あきら",
+      "シナリオ": "姫ノ宮レイ",
+      "声優": "春山色葉\n水純なな歩\nこのは\n榛名れん",
+      "カテゴリ": "アダルト Windows Windows 10",
+      "__pricewaveCondition": "ランクB",
+      "__pricewaveConditionRank": "B",
+      "__pricewaveTimeSale": "false",
+      "__pricewaveCrawlSourceUrl": "https://www.suruga-ya.jp/product/detail/145058242?branch_number=0002",
+      "JAN": "4525474000913"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": 2750,
+    "latestRegularSalePrice": 2750,
+    "latestBuyPrice": 2700,
+    "stockStatus": "in_stock",
+    "condition": "ランクB",
+    "conditionRank": "B",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-27T04:54:58.073Z"
+  },
+  "histories": [
+    {
+      "id": 144189,
+      "productId": 144175,
+      "salePrice": 2500,
+      "regularSalePrice": 2500,
+      "buyPrice": 2200,
+      "stockStatus": "in_stock",
+      "condition": "PCゲーム（ゲームディスクのみ）",
+      "conditionRank": "B",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-05T13:00:28.794Z"
+    },
+    {
+      "id": 145209,
+      "productId": 144175,
+      "salePrice": 2500,
+      "regularSalePrice": 2500,
+      "buyPrice": 2200,
+      "stockStatus": "in_stock",
+      "condition": "PCゲーム（ゲームディスクのみ）",
+      "conditionRank": "B",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-08T05:25:54.648Z"
+    },
+    {
+      "id": 171565,
+      "productId": 144175,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 2700,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T15:34:46.505Z"
+    },
+    {
+      "id": 182311,
+      "productId": 144175,
+      "salePrice": 2750,
+      "regularSalePrice": 2750,
+      "buyPrice": 2700,
+      "stockStatus": "in_stock",
+      "condition": "ランクB",
+      "conditionRank": "B",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-27T04:54:58.073Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 530050,
+      "productId": 144175,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 2750,
+      "checkedAt": "2026-12-27T04:55:07.000Z"
+    },
+    {
+      "id": 530049,
+      "productId": 144175,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（ゲームディスクのみ）",
+      "price": 2500,
+      "checkedAt": "2026-12-27T04:55:07.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "善悪",
+    "manufacturer": "WAFFLE",
+    "releaseDate": "2017-07-28",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 24857,
+    "sourceTitle": "善悪",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145058242",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145058242",
+    "capturedAt": "2026-12-27T04:54:58.073Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（ゲームディスクのみ）",
+        "price": 2500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB",
+        "price": 2750
+      }
+    ],
+    "path": "data/other-shops/145058242.json"
+  }
+}

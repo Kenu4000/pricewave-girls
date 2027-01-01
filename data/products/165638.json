@@ -1,0 +1,89 @@
+{
+  "product": {
+    "id": 165638,
+    "title": "ブランマーカー2[HDD専用/3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004349",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004349.jpg",
+    "manufacturer": "ディーオー",
+    "releaseDate": null,
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004349001",
+      "メーカー": "ディーオー",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "2910",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2320,
+    "latestRegularSalePrice": 2910,
+    "latestBuyPrice": 1000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:42:51.696Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:42:50.837Z"
+  },
+  "histories": [
+    {
+      "id": 165652,
+      "productId": 165638,
+      "salePrice": 2320,
+      "regularSalePrice": 2910,
+      "buyPrice": 1000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:42:50.837Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499635,
+      "productId": 165638,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 シングルCD欠品",
+      "price": 620,
+      "checkedAt": "2026-12-20T05:42:51.000Z"
+    },
+    {
+      "id": 499634,
+      "productId": 165638,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 外箱欠品",
+      "price": 1080,
+      "checkedAt": "2026-12-20T05:42:51.000Z"
+    },
+    {
+      "id": 499633,
+      "productId": 165638,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 説明書欠け",
+      "price": 1100,
+      "checkedAt": "2026-12-20T05:42:51.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ブランマーカー2[HDD専用/3.5インチ版]",
+    "manufacturer": "ディーオー",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": null
+}

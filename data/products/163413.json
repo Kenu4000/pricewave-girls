@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 163413,
+    "title": "らくえん あいかわらずなぼく。の場合 [体験版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145024999",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145024999.jpg",
+    "manufacturer": "TerraLunar",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "ALT-1003T-4C",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145024999001",
+      "メーカー": "TerraLunar",
+      "型番": "ALT-1003T-4C",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1550,
+    "latestRegularSalePrice": 1550,
+    "latestBuyPrice": 1000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:18:27.135Z"
+  },
+  "histories": [
+    {
+      "id": 163427,
+      "productId": 163413,
+      "salePrice": 1550,
+      "regularSalePrice": 1550,
+      "buyPrice": 1000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:18:27.135Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499049,
+      "productId": 163413,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1550,
+      "checkedAt": "2026-12-20T05:18:27.000Z"
+    },
+    {
+      "id": 499048,
+      "productId": 163413,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1500,
+      "checkedAt": "2026-12-20T05:18:27.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "らくえん あいかわらずなぼく。の場合 [体験版]",
+    "manufacturer": "TerraLunar",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145024999",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145024999",
+    "capturedAt": "2026-12-20T05:18:27.135Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1550
+      }
+    ],
+    "path": "data/other-shops/145024999.json"
+  }
+}

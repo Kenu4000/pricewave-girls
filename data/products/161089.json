@@ -1,0 +1,111 @@
+{
+  "product": {
+    "id": 161089,
+    "title": "FOXY2(フォクシー2)[5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/125000090",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/125000090.jpg",
+    "manufacturer": "エルフ",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：125000090001",
+      "メーカー": "エルフ",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "2910",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2470,
+    "latestRegularSalePrice": 2910,
+    "latestBuyPrice": 1400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:53:05.137Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:53:04.356Z"
+  },
+  "histories": [
+    {
+      "id": 161103,
+      "productId": 161089,
+      "salePrice": 2470,
+      "regularSalePrice": 2910,
+      "buyPrice": 1400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:53:04.356Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498218,
+      "productId": 161089,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2811,
+      "checkedAt": "2026-12-20T04:53:05.000Z"
+    },
+    {
+      "id": 498217,
+      "productId": 161089,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2470,
+      "checkedAt": "2026-12-20T04:53:05.000Z"
+    },
+    {
+      "id": 498216,
+      "productId": 161089,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1780,
+      "checkedAt": "2026-12-20T04:53:05.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "FOXY2(フォクシー2)[5インチ版]",
+    "manufacturer": "エルフ",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "125000090",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/125000090",
+    "capturedAt": "2026-12-20T04:53:04.356Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1780
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2470
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2811
+      }
+    ],
+    "path": "data/other-shops/125000090.json"
+  }
+}

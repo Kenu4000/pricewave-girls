@@ -1,0 +1,102 @@
+{
+  "product": {
+    "id": 159963,
+    "title": "ファナティカ [初回限定版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145011913",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145011913.jpg",
+    "manufacturer": "CORE",
+    "releaseDate": "2004-11-04",
+    "listPrice": 9680,
+    "modelNumber": "CORE-0001",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145011913001",
+      "メーカー": "CORE",
+      "発売日": "2004/11/04",
+      "定価": "9,680円",
+      "型番": "CORE-0001",
+      "原画": "木菟あうる",
+      "シナリオ": "片桐由摩",
+      "声優": "ヘルシー太郎\n東城直樹\n一条和矢\n多恵忍\n富士爆発\n四季路\n鉄仮面",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "16000",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 14500,
+    "latestRegularSalePrice": 16000,
+    "latestBuyPrice": 7300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:40:30.659Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:40:29.732Z"
+  },
+  "histories": [
+    {
+      "id": 159977,
+      "productId": 159963,
+      "salePrice": 14500,
+      "regularSalePrice": 16000,
+      "buyPrice": 7300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:40:29.732Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497386,
+      "productId": 159963,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 15911,
+      "checkedAt": "2026-12-20T04:40:30.000Z"
+    },
+    {
+      "id": 497385,
+      "productId": 159963,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 14500,
+      "checkedAt": "2026-12-20T04:40:30.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ファナティカ [初回限定版]",
+    "manufacturer": "CORE",
+    "releaseDate": "2004-11-04",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 4133,
+    "sourceTitle": "FANATICA -ファナティカ-",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145011913",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145011913",
+    "capturedAt": "2026-12-20T04:40:29.732Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 14500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 15911
+      }
+    ],
+    "path": "data/other-shops/145011913.json"
+  }
+}

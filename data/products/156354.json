@@ -1,0 +1,99 @@
+{
+  "product": {
+    "id": 156354,
+    "title": "少女",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001697",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001697.jpg",
+    "manufacturer": null,
+    "releaseDate": "1998-12-18",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4933032001126",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145001697001",
+      "発売日": "1998/12/18",
+      "定価": "8,580円",
+      "原画": "あやせまい",
+      "シナリオ": "石井孝子",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4933032001126"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 750,
+    "latestRegularSalePrice": 750,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:27:10.466Z"
+  },
+  "histories": [
+    {
+      "id": 156368,
+      "productId": 156354,
+      "salePrice": 750,
+      "regularSalePrice": 750,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:27:10.466Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495446,
+      "productId": 156354,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T03:27:22.000Z"
+    },
+    {
+      "id": 495445,
+      "productId": 156354,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 750,
+      "checkedAt": "2026-12-20T03:27:22.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "少女",
+    "manufacturer": null,
+    "releaseDate": "1998-12-18",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 338,
+    "sourceTitle": "少女",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145001697",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001697",
+    "capturedAt": "2026-12-20T03:27:10.466Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 750
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145001697.json"
+  }
+}

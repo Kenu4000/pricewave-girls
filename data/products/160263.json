@@ -1,0 +1,120 @@
+{
+  "product": {
+    "id": 160263,
+    "title": "Pure×Cure",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012368",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012368.jpg",
+    "manufacturer": "チュアブルソフト",
+    "releaseDate": "2005-02-11",
+    "listPrice": 9680,
+    "modelNumber": "TPB-36",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012368001",
+      "メーカー": "チュアブルソフト",
+      "発売日": "2005/02/11",
+      "定価": "9,680円",
+      "型番": "TPB-36",
+      "原画": "ぎん太",
+      "声優": "河村眞人\n佐本二厘\nおおたけしのぶ\n奥山歩\n計名さや香\n古崎杏\n小林和実\n藍川たまき\n山貴みず\n沫瀧ひろ秋\n永倉仁八",
+      "シナリオ": "七海ユウリ\n草壁よしお\n博恵夏樹\n師がない弟子\n月下さがの",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 580,
+    "latestRegularSalePrice": 580,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:43:49.327Z"
+  },
+  "histories": [
+    {
+      "id": 160277,
+      "productId": 160263,
+      "salePrice": 580,
+      "regularSalePrice": 580,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:43:49.327Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497558,
+      "productId": 160263,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:43:50.000Z"
+    },
+    {
+      "id": 497557,
+      "productId": 160263,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 580,
+      "checkedAt": "2026-12-20T04:43:50.000Z"
+    },
+    {
+      "id": 497556,
+      "productId": 160263,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外・内箱難（大）有・全体にヨゴレ有",
+      "price": 480,
+      "checkedAt": "2026-12-20T04:43:50.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Pure×Cure",
+    "manufacturer": "チュアブルソフト",
+    "releaseDate": "2005-02-11",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 4426,
+    "sourceTitle": "Pure×Cure",
+    "links": [
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=dmmgames_0070/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/4426.json",
+  "otherShopSnapshot": {
+    "productCode": "145012368",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012368",
+    "capturedAt": "2026-12-20T04:43:49.327Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外・内箱難（大）有・全体にヨゴレ有",
+        "price": 480
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 580
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145012368.json"
+  }
+}

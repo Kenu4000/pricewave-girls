@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 163428,
+    "title": "Aqua Blue PROMOTION DISK",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145025109",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145025109.jpg",
+    "manufacturer": "戯画",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "GIGA-021101",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145025109001",
+      "メーカー": "戯画",
+      "型番": "GIGA-021101",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 260,
+    "latestRegularSalePrice": 260,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:18:36.697Z"
+  },
+  "histories": [
+    {
+      "id": 163442,
+      "productId": 163428,
+      "salePrice": 260,
+      "regularSalePrice": 260,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:18:36.697Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499057,
+      "productId": 163428,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:18:37.000Z"
+    },
+    {
+      "id": 499056,
+      "productId": 163428,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 260,
+      "checkedAt": "2026-12-20T05:18:37.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Aqua Blue PROMOTION DISK",
+    "manufacturer": "戯画",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145025109",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145025109",
+    "capturedAt": "2026-12-20T05:18:36.697Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 260
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145025109.json"
+  }
+}

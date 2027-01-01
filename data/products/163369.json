@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 163369,
+    "title": "シスターまじっく[体験版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145024455",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145024455.jpg",
+    "manufacturer": "脳内彼女",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "BASE-027T",
+    "janCode": null,
+    "category": "アダルト Windows Windows Vista",
+    "details": {
+      "管理番号": "中古 ：145024455001",
+      "メーカー": "脳内彼女",
+      "型番": "BASE-027T",
+      "カテゴリ": "アダルト Windows Windows Vista",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 260,
+    "latestRegularSalePrice": 260,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:17:57.723Z"
+  },
+  "histories": [
+    {
+      "id": 163383,
+      "productId": 163369,
+      "salePrice": 260,
+      "regularSalePrice": 260,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:17:57.723Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499035,
+      "productId": 163369,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古 ：盤面の状態は良好です。",
+      "price": 300,
+      "checkedAt": "2026-12-20T05:17:58.000Z"
+    },
+    {
+      "id": 499034,
+      "productId": 163369,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 260,
+      "checkedAt": "2026-12-20T05:17:58.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "シスターまじっく[体験版]",
+    "manufacturer": "脳内彼女",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145024455",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145024455",
+    "capturedAt": "2026-12-20T05:17:57.723Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 260
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古 ：盤面の状態は良好です。",
+        "price": 300
+      }
+    ],
+    "path": "data/other-shops/145024455.json"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "product": {
+    "id": 158897,
+    "title": "DAパンツ!!",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145008517",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145008517.jpg",
+    "manufacturer": "Cadath",
+    "releaseDate": "2003-01-31",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145008517001",
+      "メーカー": "Cadath",
+      "発売日": "2003/01/31",
+      "定価": "9,680円",
+      "原画": "なつかわさらさ",
+      "声優": "山田智巳\n松永亜夜\n芹澤友美\n関口なつみ\n鈴堂弓香\n文月かな\n成瀬未亜",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "3180",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3000,
+    "latestRegularSalePrice": 3180,
+    "latestBuyPrice": 1900,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:28:38.310Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:28:37.383Z"
+  },
+  "histories": [
+    {
+      "id": 158911,
+      "productId": 158897,
+      "salePrice": 3000,
+      "regularSalePrice": 3180,
+      "buyPrice": 1900,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:28:37.383Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496664,
+      "productId": 158897,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3000,
+      "checkedAt": "2026-12-20T04:28:38.000Z"
+    },
+    {
+      "id": 496663,
+      "productId": 158897,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2600,
+      "checkedAt": "2026-12-20T04:28:38.000Z"
+    },
+    {
+      "id": 496662,
+      "productId": 158897,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2501,
+      "checkedAt": "2026-12-20T04:28:38.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "DAパンツ!!",
+    "manufacturer": "Cadath",
+    "releaseDate": "2003-01-31",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2558,
+    "sourceTitle": "DAパンツ!!",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145008517",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145008517",
+    "capturedAt": "2026-12-20T04:28:37.383Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2501
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2600
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3000
+      }
+    ],
+    "path": "data/other-shops/145008517.json"
+  }
+}

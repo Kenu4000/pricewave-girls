@@ -1,0 +1,126 @@
+{
+  "product": {
+    "id": 158538,
+    "title": "みずかべ [市販版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145007249",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145007249.jpg",
+    "manufacturer": null,
+    "releaseDate": "2002-09-27",
+    "listPrice": 4180,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145007249001",
+      "発売日": "2002/09/27",
+      "定価": "4,180円",
+      "原画": "森永こるね\n☆画野朗\n黒星紅白\n桜沢いづみ\nささきむつみ\nぽよよんろっく\n壱河きづく\nいるも晴章\n卯月なんとか\n尾崎弘宣\nかわぎしけいたろう\n如月水\n騎羅\n久瀬たかし\n源之助\n駒都えーじ\n魚\nしゃあ\nちこたむ\n東都せいろ\n篤見唯子\n原田たけひと\n左\n藤原々々\nフレイヤ\nまったくモー助\nMITAONSYA\nみづきたけひと\nみゅらっち\nMOQ",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "330",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 300,
+    "latestRegularSalePrice": 330,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:24:40.230Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:24:39.351Z"
+  },
+  "histories": [
+    {
+      "id": 158552,
+      "productId": 158538,
+      "salePrice": 300,
+      "regularSalePrice": 330,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:24:39.351Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496491,
+      "productId": 158538,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古音楽CD",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:24:40.000Z"
+    },
+    {
+      "id": 496490,
+      "productId": 158538,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:24:40.000Z"
+    },
+    {
+      "id": 496489,
+      "productId": 158538,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 611,
+      "checkedAt": "2026-12-20T04:24:40.000Z"
+    },
+    {
+      "id": 496488,
+      "productId": 158538,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 300,
+      "checkedAt": "2026-12-20T04:24:40.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "みずかべ [市販版]",
+    "manufacturer": null,
+    "releaseDate": "2002-09-27",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145007249",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145007249",
+    "capturedAt": "2026-12-20T04:24:39.351Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 300
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 611
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古音楽CD",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145007249.json"
+  }
+}

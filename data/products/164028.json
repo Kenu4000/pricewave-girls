@@ -1,0 +1,126 @@
+{
+  "product": {
+    "id": 164028,
+    "title": "装甲悪鬼村正 スペシャルコンテンツディスク ソフマップ店舗特典",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145032671",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145032671.jpg",
+    "manufacturer": "ニトロプラス",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "SKR-1379",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145032671001",
+      "メーカー": "ニトロプラス",
+      "型番": "SKR-1379",
+      "原画": "なまにくATK",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveRegularSalePrice": "700",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 680,
+    "latestRegularSalePrice": 700,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:25:21.854Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:25:20.882Z"
+  },
+  "histories": [
+    {
+      "id": 164042,
+      "productId": 164028,
+      "salePrice": 680,
+      "regularSalePrice": 700,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:25:20.882Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499240,
+      "productId": 164028,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:25:21.000Z"
+    },
+    {
+      "id": 499239,
+      "productId": 164028,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 711,
+      "checkedAt": "2026-12-20T05:25:21.000Z"
+    },
+    {
+      "id": 499238,
+      "productId": 164028,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 680,
+      "checkedAt": "2026-12-20T05:25:21.000Z"
+    },
+    {
+      "id": 499237,
+      "productId": 164028,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 620,
+      "checkedAt": "2026-12-20T05:25:21.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "装甲悪鬼村正 スペシャルコンテンツディスク ソフマップ店舗特典",
+    "manufacturer": "ニトロプラス",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145032671",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145032671",
+    "capturedAt": "2026-12-20T05:25:20.882Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 620
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 680
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 711
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145032671.json"
+  }
+}

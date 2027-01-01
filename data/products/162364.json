@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 162364,
+    "title": "ELF FAN CLUB Vol.61",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145015183",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145015183.jpg",
+    "manufacturer": "エルフ",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "ELF-61",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145015183001",
+      "メーカー": "エルフ",
+      "型番": "ELF-61",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1050,
+    "latestRegularSalePrice": 1050,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:07:02.313Z"
+  },
+  "histories": [
+    {
+      "id": 162378,
+      "productId": 162364,
+      "salePrice": 1050,
+      "regularSalePrice": 1050,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:07:02.313Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498696,
+      "productId": 162364,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1050,
+      "checkedAt": "2026-12-20T05:07:02.000Z"
+    },
+    {
+      "id": 498695,
+      "productId": 162364,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:07:02.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ELF FAN CLUB Vol.61",
+    "manufacturer": "エルフ",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145015183",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145015183",
+    "capturedAt": "2026-12-20T05:07:02.313Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1050
+      }
+    ],
+    "path": "data/other-shops/145015183.json"
+  }
+}

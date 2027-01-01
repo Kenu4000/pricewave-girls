@@ -1,0 +1,110 @@
+{
+  "product": {
+    "id": 158569,
+    "title": "羞中恥療室",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145007305",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145007305.jpg",
+    "manufacturer": "ルーフ",
+    "releaseDate": "2002-10-25",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145007305001",
+      "メーカー": "ルーフ",
+      "発売日": "2002/10/25",
+      "定価": "9,680円",
+      "原画": "烏有あつの",
+      "声優": "柳井流海\n海原エレナ\n北都南\n金田まひる\n木葉楓\n彩世ゆう\nAKIRA",
+      "シナリオ": "紫楼巧",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "1350",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1280,
+    "latestRegularSalePrice": 1350,
+    "latestBuyPrice": 600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:25:00.250Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:24:59.464Z"
+  },
+  "histories": [
+    {
+      "id": 158583,
+      "productId": 158569,
+      "salePrice": 1280,
+      "regularSalePrice": 1350,
+      "buyPrice": 600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:24:59.464Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496503,
+      "productId": 158569,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1311,
+      "checkedAt": "2026-12-20T04:25:00.000Z"
+    },
+    {
+      "id": 496502,
+      "productId": 158569,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1280,
+      "checkedAt": "2026-12-20T04:25:00.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "羞中恥療室",
+    "manufacturer": "ルーフ",
+    "releaseDate": "2002-10-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2360,
+    "sourceTitle": "羞中恥療室",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ002031.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=will_0042/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2360.json",
+  "otherShopSnapshot": {
+    "productCode": "145007305",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145007305",
+    "capturedAt": "2026-12-20T04:24:59.464Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1280
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1311
+      }
+    ],
+    "path": "data/other-shops/145007305.json"
+  }
+}

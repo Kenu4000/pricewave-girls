@@ -1,0 +1,84 @@
+{
+  "product": {
+    "id": 160189,
+    "title": "とれーでぃんぐがっちゅ! (鉄腕がっちゅ メロンブックス特典)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145033568",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145033568.jpg",
+    "manufacturer": "すたじおみりす",
+    "releaseDate": "2004-12-10",
+    "listPrice": null,
+    "modelNumber": "TWGC-0411MB",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145033568001",
+      "メーカー": "すたじおみりす",
+      "発売日": "2004/12/10",
+      "型番": "TWGC-0411MB",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveRegularSalePrice": "1100",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1050,
+    "latestRegularSalePrice": 1100,
+    "latestBuyPrice": 500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:43:00.843Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:43:00.133Z"
+  },
+  "histories": [
+    {
+      "id": 160203,
+      "productId": 160189,
+      "salePrice": 1050,
+      "regularSalePrice": 1100,
+      "buyPrice": 500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:43:00.133Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497536,
+      "productId": 160189,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1050,
+      "checkedAt": "2026-12-20T04:43:00.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "とれーでぃんぐがっちゅ! (鉄腕がっちゅ メロンブックス特典)",
+    "manufacturer": "すたじおみりす",
+    "releaseDate": "2004-12-10",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145033568",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145033568",
+    "capturedAt": "2026-12-20T04:43:00.133Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1050
+      }
+    ],
+    "path": "data/other-shops/145033568.json"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "product": {
+    "id": 156653,
+    "title": "Men at Work メンアットワーク",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145002536",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145002536.jpg",
+    "manufacturer": null,
+    "releaseDate": "1999-07-30",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145002536001",
+      "発売日": "1999/07/30",
+      "定価": "9,680円",
+      "原画": "森田育子\n山本和枝",
+      "シナリオ": "宛洋\n当麻うんばば",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 550,
+    "latestRegularSalePrice": 550,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:32:12.609Z"
+  },
+  "histories": [
+    {
+      "id": 156667,
+      "productId": 156653,
+      "salePrice": 550,
+      "regularSalePrice": 550,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:32:12.609Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495590,
+      "productId": 156653,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 550,
+      "checkedAt": "2026-12-20T03:32:14.000Z"
+    },
+    {
+      "id": 495589,
+      "productId": 156653,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外箱難有・冊子難有",
+      "price": 380,
+      "checkedAt": "2026-12-20T03:32:14.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Men at Work メンアットワーク",
+    "manufacturer": null,
+    "releaseDate": "1999-07-30",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145002536",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145002536",
+    "capturedAt": "2026-12-20T03:32:12.609Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外箱難有・冊子難有",
+        "price": 380
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 550
+      }
+    ],
+    "path": "data/other-shops/145002536.json"
+  }
+}

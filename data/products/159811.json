@@ -1,0 +1,109 @@
+{
+  "product": {
+    "id": 159811,
+    "title": "ひなたぼっこ [初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145011240",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145011240.jpg",
+    "manufacturer": "Tarte",
+    "releaseDate": "2004-07-23",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145011240001",
+      "メーカー": "Tarte",
+      "発売日": "2004/07/23",
+      "定価": "9,680円",
+      "原画": "笛",
+      "シナリオ": "四天",
+      "声優": "萌原ぷりん\n北都南\n草柳順子\n金田まひる\n吉川華生\n理多\n楠鈴音\n一色ヒカル\n佐々留美子",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 880,
+    "latestRegularSalePrice": 880,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:38:48.565Z"
+  },
+  "histories": [
+    {
+      "id": 159825,
+      "productId": 159811,
+      "salePrice": 880,
+      "regularSalePrice": 880,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:38:48.565Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497274,
+      "productId": 159811,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（ゲームディスクのみ）",
+      "price": 1111,
+      "checkedAt": "2026-12-20T04:38:49.000Z"
+    },
+    {
+      "id": 497273,
+      "productId": 159811,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 880,
+      "checkedAt": "2026-12-20T04:38:49.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ひなたぼっこ [初回版]",
+    "manufacturer": "Tarte",
+    "releaseDate": "2004-07-23",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3779,
+    "sourceTitle": "ひなたぼっこ",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ003516.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=hobe_0096/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/3779.json",
+  "otherShopSnapshot": {
+    "productCode": "145011240",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145011240",
+    "capturedAt": "2026-12-20T04:38:48.565Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 880
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（ゲームディスクのみ）",
+        "price": 1111
+      }
+    ],
+    "path": "data/other-shops/145011240.json"
+  }
+}

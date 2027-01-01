@@ -1,0 +1,100 @@
+{
+  "product": {
+    "id": 160039,
+    "title": "HUE CLASSICS",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012173",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012173.jpg",
+    "manufacturer": "hue",
+    "releaseDate": "2004-08-20",
+    "listPrice": 5238,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012173001",
+      "メーカー": "hue",
+      "発売日": "2004/08/20",
+      "定価": "5,238円",
+      "原画": "ケンスケ\n黒木雅弘",
+      "シナリオ": "冬雀",
+      "声優": "風華\n岬友美\n阿谷ほのか",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 680,
+    "latestRegularSalePrice": 680,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:41:20.461Z"
+  },
+  "histories": [
+    {
+      "id": 160053,
+      "productId": 160039,
+      "salePrice": 680,
+      "regularSalePrice": 680,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:41:20.461Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497445,
+      "productId": 160039,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:41:21.000Z"
+    },
+    {
+      "id": 497444,
+      "productId": 160039,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 680,
+      "checkedAt": "2026-12-20T04:41:21.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "HUE CLASSICS",
+    "manufacturer": "hue",
+    "releaseDate": "2004-08-20",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012173",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012173",
+    "capturedAt": "2026-12-20T04:41:20.461Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 680
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145012173.json"
+  }
+}

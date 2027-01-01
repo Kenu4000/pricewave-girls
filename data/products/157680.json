@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 157680,
+    "title": "ネットマニア張り巡らされた校舎",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004906",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004906.jpg",
+    "manufacturer": null,
+    "releaseDate": "2001-08-10",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4941463000816",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145004906001",
+      "発売日": "2001/08/10",
+      "定価": "8,580円",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4941463000816"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2050,
+    "latestRegularSalePrice": 2050,
+    "latestBuyPrice": 900,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:08:53.858Z"
+  },
+  "histories": [
+    {
+      "id": 157694,
+      "productId": 157680,
+      "salePrice": 2050,
+      "regularSalePrice": 2050,
+      "buyPrice": 900,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:08:53.858Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495995,
+      "productId": 157680,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2050,
+      "checkedAt": "2026-12-20T04:09:03.000Z"
+    },
+    {
+      "id": 495994,
+      "productId": 157680,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1300,
+      "checkedAt": "2026-12-20T04:09:03.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ネットマニア張り巡らされた校舎",
+    "manufacturer": null,
+    "releaseDate": "2001-08-10",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1639,
+    "sourceTitle": "ネットマニア ～張り巡らされた校舎～",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145004906",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004906",
+    "capturedAt": "2026-12-20T04:08:53.858Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1300
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2050
+      }
+    ],
+    "path": "data/other-shops/145004906.json"
+  }
+}

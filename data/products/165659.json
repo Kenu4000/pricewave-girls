@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 165659,
+    "title": "麻雀 河底撈魚(ホーテーラオユイ)[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004361",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004361.jpg",
+    "manufacturer": "クイーンソフト",
+    "releaseDate": null,
+    "listPrice": 7480,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004361001",
+      "メーカー": "クイーンソフト",
+      "定価": "7,480円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "4160",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3910,
+    "latestRegularSalePrice": 4160,
+    "latestBuyPrice": 2100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:43:03.902Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:43:02.533Z"
+  },
+  "histories": [
+    {
+      "id": 165673,
+      "productId": 165659,
+      "salePrice": 3910,
+      "regularSalePrice": 4160,
+      "buyPrice": 2100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:43:02.533Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499667,
+      "productId": 165659,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古品です。多少の事はご容赦下さい",
+      "price": 4400,
+      "checkedAt": "2026-12-20T05:43:03.000Z"
+    },
+    {
+      "id": 499666,
+      "productId": 165659,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3910,
+      "checkedAt": "2026-12-20T05:43:03.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "麻雀 河底撈魚(ホーテーラオユイ)[3.5インチ版]",
+    "manufacturer": "クイーンソフト",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004361",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004361",
+    "capturedAt": "2026-12-20T05:43:02.533Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3910
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古品です。多少の事はご容赦下さい",
+        "price": 4400
+      }
+    ],
+    "path": "data/other-shops/155004361.json"
+  }
+}

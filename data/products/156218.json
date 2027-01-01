@@ -1,0 +1,129 @@
+{
+  "product": {
+    "id": 156218,
+    "title": "キャッスルファンタジア",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001066",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001066.jpg",
+    "manufacturer": "スタジオ e・go!",
+    "releaseDate": "1998-05-22",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4536784110032",
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145001066001",
+      "メーカー": "スタジオ e・go!",
+      "発売日": "1998/05/22",
+      "定価": "9,680円",
+      "原画": "山本和枝",
+      "シナリオ": "小松崎康弘\n漆蜂五十六",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveRegularSalePrice": "580",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4536784110032"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 550,
+    "latestRegularSalePrice": 580,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:24:00.197Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:23:46.816Z"
+  },
+  "histories": [
+    {
+      "id": 156232,
+      "productId": 156218,
+      "salePrice": 550,
+      "regularSalePrice": 580,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:23:46.816Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495378,
+      "productId": 156218,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T03:24:00.000Z"
+    },
+    {
+      "id": 495377,
+      "productId": 156218,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（ゲームディスクのみ）",
+      "price": 1000,
+      "checkedAt": "2026-12-20T03:24:00.000Z"
+    },
+    {
+      "id": 495376,
+      "productId": 156218,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T03:24:00.000Z"
+    },
+    {
+      "id": 495375,
+      "productId": 156218,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 550,
+      "checkedAt": "2026-12-20T03:24:00.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "キャッスルファンタジア",
+    "manufacturer": "スタジオ e・go!",
+    "releaseDate": "1998-05-22",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145001066",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001066",
+    "capturedAt": "2026-12-20T03:23:46.816Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 550
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（ゲームディスクのみ）",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145001066.json"
+  }
+}

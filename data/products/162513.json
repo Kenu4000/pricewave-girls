@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 162513,
+    "title": "炎の孕ませ同級生 通販特典オリジナルディスク",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145018520",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145018520.jpg",
+    "manufacturer": "SQUEEZ",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows Vista",
+    "details": {
+      "管理番号": "中古 ：145018520001",
+      "メーカー": "SQUEEZ",
+      "原画": "空色月色",
+      "カテゴリ": "アダルト Windows Windows Vista",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1800,
+    "latestRegularSalePrice": 1800,
+    "latestBuyPrice": 900,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:08:43.493Z"
+  },
+  "histories": [
+    {
+      "id": 162527,
+      "productId": 162513,
+      "salePrice": 1800,
+      "regularSalePrice": 1800,
+      "buyPrice": 900,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:08:43.493Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498788,
+      "productId": 162513,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1800,
+      "checkedAt": "2026-12-20T05:08:44.000Z"
+    },
+    {
+      "id": 498787,
+      "productId": 162513,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1711,
+      "checkedAt": "2026-12-20T05:08:44.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "炎の孕ませ同級生 通販特典オリジナルディスク",
+    "manufacturer": "SQUEEZ",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145018520",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145018520",
+    "capturedAt": "2026-12-20T05:08:43.493Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1711
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1800
+      }
+    ],
+    "path": "data/other-shops/145018520.json"
+  }
+}

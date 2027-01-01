@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 164581,
+    "title": "Fate/stay night(TECH GIAN 2003年12月号付録)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145041311",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145041311.jpg",
+    "manufacturer": "TYPE-MOON",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "TECH-G20031SA",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145041311001",
+      "メーカー": "TYPE-MOON",
+      "型番": "TECH-G20031SA",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 450,
+    "latestRegularSalePrice": 450,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:31:23.336Z"
+  },
+  "histories": [
+    {
+      "id": 164595,
+      "productId": 164581,
+      "salePrice": 450,
+      "regularSalePrice": 450,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:31:23.336Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499387,
+      "productId": 164581,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:31:24.000Z"
+    },
+    {
+      "id": 499386,
+      "productId": 164581,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 450,
+      "checkedAt": "2026-12-20T05:31:24.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Fate/stay night(TECH GIAN 2003年12月号付録)",
+    "manufacturer": "TYPE-MOON",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145041311",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145041311",
+    "capturedAt": "2026-12-20T05:31:23.336Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 450
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145041311.json"
+  }
+}

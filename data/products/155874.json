@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 155874,
+    "title": "学園トライアングル",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004527",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004527.jpg",
+    "manufacturer": null,
+    "releaseDate": "1996-11-26",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4943338001126",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004527001",
+      "発売日": "1996/11/26",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4943338001126"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1560,
+    "latestRegularSalePrice": 1560,
+    "latestBuyPrice": 300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:15:14.538Z"
+  },
+  "histories": [
+    {
+      "id": 155888,
+      "productId": 155874,
+      "salePrice": 1560,
+      "regularSalePrice": 1560,
+      "buyPrice": 300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:15:14.538Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495153,
+      "productId": 155874,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1560,
+      "checkedAt": "2026-12-20T03:15:26.000Z"
+    },
+    {
+      "id": 495152,
+      "productId": 155874,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1511,
+      "checkedAt": "2026-12-20T03:15:26.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "学園トライアングル",
+    "manufacturer": null,
+    "releaseDate": "1996-11-26",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004527",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004527",
+    "capturedAt": "2026-12-20T03:15:14.538Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1511
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1560
+      }
+    ],
+    "path": "data/other-shops/155004527.json"
+  }
+}

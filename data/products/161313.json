@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 161313,
+    "title": "ねこまんまEX[5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/125001216",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/125001216.jpg",
+    "manufacturer": "フォアナイン",
+    "releaseDate": null,
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：125001216001",
+      "メーカー": "フォアナイン",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "2450",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2080,
+    "latestRegularSalePrice": 2450,
+    "latestBuyPrice": 1100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:55:32.342Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:55:31.344Z"
+  },
+  "histories": [
+    {
+      "id": 161327,
+      "productId": 161313,
+      "salePrice": 2080,
+      "regularSalePrice": 2450,
+      "buyPrice": 1100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:55:31.344Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498370,
+      "productId": 161313,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2330,
+      "checkedAt": "2026-12-20T04:55:32.000Z"
+    },
+    {
+      "id": 498369,
+      "productId": 161313,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2080,
+      "checkedAt": "2026-12-20T04:55:32.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ねこまんまEX[5インチ版]",
+    "manufacturer": "フォアナイン",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "125001216",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/125001216",
+    "capturedAt": "2026-12-20T04:55:31.344Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2080
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2330
+      }
+    ],
+    "path": "data/other-shops/125001216.json"
+  }
+}

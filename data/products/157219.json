@@ -1,0 +1,102 @@
+{
+  "product": {
+    "id": 157219,
+    "title": "いただきじゃんがりあん",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004127",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004127.jpg",
+    "manufacturer": "すたじおみりす",
+    "releaseDate": "2000-11-10",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4529830030019",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145004127001",
+      "メーカー": "すたじおみりす",
+      "発売日": "2000/11/10",
+      "定価": "8,580円",
+      "原画": "南向春風\n浅葉ゆう",
+      "シナリオ": "柊★たくみ\n紅涙妖魔\n天邪綰弥",
+      "声優": "関和美\nカンザキカナリ\n藤咲かおり\n原西希京\n冴月まりあ\n春野日和\n青山ゆかり\n綾川りの",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveRegularSalePrice": "650",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4529830030019"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 600,
+    "latestRegularSalePrice": 650,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:51:40.914Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:51:28.069Z"
+  },
+  "histories": [
+    {
+      "id": 157233,
+      "productId": 157219,
+      "salePrice": 600,
+      "regularSalePrice": 650,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:51:28.069Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495778,
+      "productId": 157219,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 600,
+      "checkedAt": "2026-12-20T03:51:41.000Z"
+    },
+    {
+      "id": 495777,
+      "productId": 157219,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/内箱難有・修正FD欠品",
+      "price": 580,
+      "checkedAt": "2026-12-20T03:51:41.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "いただきじゃんがりあん",
+    "manufacturer": "すたじおみりす",
+    "releaseDate": "2000-11-10",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 48,
+    "sourceTitle": "いただきじゃんがりあん",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145004127",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004127",
+    "capturedAt": "2026-12-20T03:51:28.069Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/内箱難有・修正FD欠品",
+        "price": 580
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 600
+      }
+    ],
+    "path": "data/other-shops/145004127.json"
+  }
+}

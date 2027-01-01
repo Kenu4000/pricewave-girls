@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 157174,
+    "title": "せつない",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004028",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004028.jpg",
+    "manufacturer": null,
+    "releaseDate": "2000-06-23",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4524104124210",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145004028001",
+      "発売日": "2000/06/23",
+      "定価": "9,680円",
+      "原画": "真木あづま",
+      "声優": "菊池いほり\n天天\n涼森ちさと\n紬叶慧\n比未子",
+      "シナリオ": "河合優子",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveRegularSalePrice": "450",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4524104124210"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 430,
+    "latestRegularSalePrice": 450,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:50:36.467Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:50:23.351Z"
+  },
+  "histories": [
+    {
+      "id": 157188,
+      "productId": 157174,
+      "salePrice": 430,
+      "regularSalePrice": 450,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:50:23.351Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495758,
+      "productId": 157174,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T03:50:36.000Z"
+    },
+    {
+      "id": 495757,
+      "productId": 157174,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 430,
+      "checkedAt": "2026-12-20T03:50:36.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "せつない",
+    "manufacturer": null,
+    "releaseDate": "2000-06-23",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1105,
+    "sourceTitle": "せつない",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145004028",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004028",
+    "capturedAt": "2026-12-20T03:50:23.351Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 430
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145004028.json"
+  }
+}

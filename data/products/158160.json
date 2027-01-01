@@ -1,0 +1,127 @@
+{
+  "product": {
+    "id": 158160,
+    "title": "Missing Link -ACTUAL FACTS-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145006148",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145006148.jpg",
+    "manufacturer": "ALTACIA",
+    "releaseDate": "2002-03-29",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145006148001",
+      "メーカー": "ALTACIA",
+      "発売日": "2002/03/29",
+      "定価": "9,680円",
+      "原画": "飯田亮太\n結城美帆子\n三浦美幸",
+      "シナリオ": "杣谷敬子\n藤堂信昭",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3450,
+    "latestRegularSalePrice": 3450,
+    "latestBuyPrice": 1500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:20:25.314Z"
+  },
+  "histories": [
+    {
+      "id": 158174,
+      "productId": 158160,
+      "salePrice": 3450,
+      "regularSalePrice": 3450,
+      "buyPrice": 1500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:20:25.314Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496213,
+      "productId": 158160,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4925,
+      "checkedAt": "2026-12-20T04:20:26.000Z"
+    },
+    {
+      "id": 496212,
+      "productId": 158160,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3450,
+      "checkedAt": "2026-12-20T04:20:26.000Z"
+    },
+    {
+      "id": 496211,
+      "productId": 158160,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2911,
+      "checkedAt": "2026-12-20T04:20:26.000Z"
+    },
+    {
+      "id": 496210,
+      "productId": 158160,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2850,
+      "checkedAt": "2026-12-20T04:20:26.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Missing Link -ACTUAL FACTS-",
+    "manufacturer": "ALTACIA",
+    "releaseDate": "2002-03-29",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2039,
+    "sourceTitle": "Missing Link -ACTUAL FACTS-",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145006148",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145006148",
+    "capturedAt": "2026-12-20T04:20:25.314Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2850
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2911
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3450
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4925
+      }
+    ],
+    "path": "data/other-shops/145006148.json"
+  }
+}

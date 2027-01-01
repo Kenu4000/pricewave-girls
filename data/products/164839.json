@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 164839,
+    "title": "カスタムメイド3D2 メイドのみんなでガールズトーク",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145057800",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145057800.jpg",
+    "manufacturer": "KISS",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "KISS-CM3D2-GTDVD",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145057800001",
+      "メーカー": "KISS",
+      "型番": "KISS-CM3D2-GTDVD",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveRegularSalePrice": "7300",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 6900,
+    "latestRegularSalePrice": 7300,
+    "latestBuyPrice": 4300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:34:07.414Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:34:06.538Z"
+  },
+  "histories": [
+    {
+      "id": 164853,
+      "productId": 164839,
+      "salePrice": 6900,
+      "regularSalePrice": 7300,
+      "buyPrice": 4300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:34:06.538Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499425,
+      "productId": 164839,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 7800,
+      "checkedAt": "2026-12-20T05:34:07.000Z"
+    },
+    {
+      "id": 499424,
+      "productId": 164839,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6900,
+      "checkedAt": "2026-12-20T05:34:07.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "カスタムメイド3D2 メイドのみんなでガールズトーク",
+    "manufacturer": "KISS",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145057800",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145057800",
+    "capturedAt": "2026-12-20T05:34:06.538Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6900
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 7800
+      }
+    ],
+    "path": "data/other-shops/145057800.json"
+  }
+}

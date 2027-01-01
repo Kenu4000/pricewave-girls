@@ -1,0 +1,119 @@
+{
+  "product": {
+    "id": 165814,
+    "title": "Trush Box",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004802",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004802.jpg",
+    "manufacturer": null,
+    "releaseDate": null,
+    "listPrice": 6380,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004802001",
+      "定価": "6,380円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "2240",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1790,
+    "latestRegularSalePrice": 2240,
+    "latestBuyPrice": 1000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:44:46.290Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:44:45.501Z"
+  },
+  "histories": [
+    {
+      "id": 165828,
+      "productId": 165814,
+      "salePrice": 1790,
+      "regularSalePrice": 2240,
+      "buyPrice": 1000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:44:45.501Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499828,
+      "productId": 165814,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古品です。多少の事はご容赦下さい",
+      "price": 2600,
+      "checkedAt": "2026-12-20T05:44:46.000Z"
+    },
+    {
+      "id": 499827,
+      "productId": 165814,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1790,
+      "checkedAt": "2026-12-20T05:44:46.000Z"
+    },
+    {
+      "id": 499826,
+      "productId": 165814,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古外箱欠品",
+      "price": 840,
+      "checkedAt": "2026-12-20T05:44:46.000Z"
+    },
+    {
+      "id": 499825,
+      "productId": 165814,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 外箱欠品",
+      "price": 840,
+      "checkedAt": "2026-12-20T05:44:46.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Trush Box",
+    "manufacturer": null,
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004802",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004802",
+    "capturedAt": "2026-12-20T05:44:45.501Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古外箱欠品",
+        "price": 840
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1790
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古品です。多少の事はご容赦下さい",
+        "price": 2600
+      }
+    ],
+    "path": "data/other-shops/155004802.json"
+  }
+}

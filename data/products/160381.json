@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 160381,
+    "title": "FANATICA -ファナティカ- [通常版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012800",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012800.jpg",
+    "manufacturer": "CORE",
+    "releaseDate": "2005-03-18",
+    "listPrice": 7150,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012800001",
+      "メーカー": "CORE",
+      "発売日": "2005/03/18",
+      "定価": "7,150円",
+      "プロデュース": "CARNELIAN",
+      "原画": "木菟あうる",
+      "シナリオ": "片桐由摩",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "14500",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 13800,
+    "latestRegularSalePrice": 14500,
+    "latestBuyPrice": 7500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:45:12.825Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:45:12.002Z"
+  },
+  "histories": [
+    {
+      "id": 160395,
+      "productId": 160381,
+      "salePrice": 13800,
+      "regularSalePrice": 14500,
+      "buyPrice": 7500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:45:12.002Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497669,
+      "productId": 160381,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 16200,
+      "checkedAt": "2026-12-20T04:45:12.000Z"
+    },
+    {
+      "id": 497668,
+      "productId": 160381,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 13800,
+      "checkedAt": "2026-12-20T04:45:12.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "FANATICA -ファナティカ- [通常版]",
+    "manufacturer": "CORE",
+    "releaseDate": "2005-03-18",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012800",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012800",
+    "capturedAt": "2026-12-20T04:45:12.002Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 13800
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 16200
+      }
+    ],
+    "path": "data/other-shops/145012800.json"
+  }
+}

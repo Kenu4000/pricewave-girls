@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 160759,
+    "title": "らぶ▼フェチ 第ニ期全3巻セット [初回特典収納BOX付]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145015946",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145015946.jpg",
+    "manufacturer": "EROGOS",
+    "releaseDate": "2005-03-25",
+    "listPrice": 12540,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145015946001",
+      "メーカー": "EROGOS",
+      "発売日": "2005/03/25",
+      "定価": "12,540円",
+      "原画": "江端里沙",
+      "声優": "岩泉まい\n青山ゆかり\n逢川奈々\n日向日影",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "OS": "発売日 2005/03/25",
+      "__pricewaveRegularSalePrice": "6580",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 5900,
+    "latestRegularSalePrice": 6580,
+    "latestBuyPrice": 3100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:49:30.375Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:49:29.910Z"
+  },
+  "histories": [
+    {
+      "id": 160773,
+      "productId": 160759,
+      "salePrice": 5900,
+      "regularSalePrice": 6580,
+      "buyPrice": 3100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:49:29.910Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498059,
+      "productId": 160759,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6511,
+      "checkedAt": "2026-12-20T04:49:30.000Z"
+    },
+    {
+      "id": 498058,
+      "productId": 160759,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5900,
+      "checkedAt": "2026-12-20T04:49:30.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "らぶ▼フェチ 第ニ期全3巻セット [初回特典収納BOX付]",
+    "manufacturer": "EROGOS",
+    "releaseDate": "2005-03-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145015946",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145015946",
+    "capturedAt": "2026-12-20T04:49:29.910Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5900
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6511
+      }
+    ],
+    "path": "data/other-shops/145015946.json"
+  }
+}

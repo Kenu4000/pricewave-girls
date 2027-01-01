@@ -1,0 +1,114 @@
+{
+  "product": {
+    "id": 162333,
+    "title": "夏音 -JuneStangeSong- 六月期",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145013656",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145013656.jpg",
+    "manufacturer": "Breeze!!",
+    "releaseDate": null,
+    "listPrice": 1257,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145013656001",
+      "メーカー": "Breeze!!",
+      "定価": "1,257円",
+      "原画": "おーじ",
+      "シナリオ": "沢村奈唯",
+      "声優": "九条信乃\n咲也\n加古井あや子\n鮎川ひなた\n宮下愛",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "1350",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1200,
+    "latestRegularSalePrice": 1350,
+    "latestBuyPrice": 500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:06:43.862Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:06:42.980Z"
+  },
+  "histories": [
+    {
+      "id": 162347,
+      "productId": 162333,
+      "salePrice": 1200,
+      "regularSalePrice": 1350,
+      "buyPrice": 500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:06:42.980Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498689,
+      "productId": 162333,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1311,
+      "checkedAt": "2026-12-20T05:06:43.000Z"
+    },
+    {
+      "id": 498688,
+      "productId": 162333,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1210,
+      "checkedAt": "2026-12-20T05:06:43.000Z"
+    },
+    {
+      "id": 498687,
+      "productId": 162333,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1200,
+      "checkedAt": "2026-12-20T05:06:43.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "夏音 -JuneStangeSong- 六月期",
+    "manufacturer": "Breeze!!",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145013656",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145013656",
+    "capturedAt": "2026-12-20T05:06:42.980Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1200
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1210
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1311
+      }
+    ],
+    "path": "data/other-shops/145013656.json"
+  }
+}

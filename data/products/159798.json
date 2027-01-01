@@ -1,0 +1,111 @@
+{
+  "product": {
+    "id": 159798,
+    "title": "虐襲",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145011194",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145011194.jpg",
+    "manufacturer": "ANIM",
+    "releaseDate": "2004-07-02",
+    "listPrice": 9680,
+    "modelNumber": "ANM-407",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145011194001",
+      "メーカー": "ANIM",
+      "発売日": "2004/07/02",
+      "定価": "9,680円",
+      "型番": "ANM-407",
+      "原画": "おおたたけし",
+      "シナリオ": "酒井童人",
+      "声優": "SHIN\n御苑生メイ\n一色ヒカル\n金田まひる\n春瀬みき\n鳩野比奈\n中瀬ひな\n月山かなる\n珠ひよこ",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "750",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 700,
+    "latestRegularSalePrice": 750,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:38:39.281Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:38:38.455Z"
+  },
+  "histories": [
+    {
+      "id": 159812,
+      "productId": 159798,
+      "salePrice": 700,
+      "regularSalePrice": 750,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:38:38.455Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497262,
+      "productId": 159798,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古：ディスクのみ",
+      "price": 900,
+      "checkedAt": "2026-12-20T04:38:39.000Z"
+    },
+    {
+      "id": 497261,
+      "productId": 159798,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 700,
+      "checkedAt": "2026-12-20T04:38:39.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "虐襲",
+    "manufacturer": "ANIM",
+    "releaseDate": "2004-07-02",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3725,
+    "sourceTitle": "虐襲",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ014031.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=sisp_0066/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/3725.json",
+  "otherShopSnapshot": {
+    "productCode": "145011194",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145011194",
+    "capturedAt": "2026-12-20T04:38:38.455Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 700
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古：ディスクのみ",
+        "price": 900
+      }
+    ],
+    "path": "data/other-shops/145011194.json"
+  }
+}

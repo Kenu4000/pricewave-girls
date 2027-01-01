@@ -1,0 +1,114 @@
+{
+  "product": {
+    "id": 157606,
+    "title": "Private Nurse [初回版] (メタルケース付)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004764",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004764.jpg",
+    "manufacturer": null,
+    "releaseDate": "2001-06-15",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4946569300211",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145004764001",
+      "発売日": "2001/06/15",
+      "定価": "9,680円",
+      "原画": "根須魂介",
+      "シナリオ": "JUN",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "780",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4946569300211"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 700,
+    "latestRegularSalePrice": 780,
+    "latestBuyPrice": 300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:05:30.551Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:05:20.735Z"
+  },
+  "histories": [
+    {
+      "id": 157620,
+      "productId": 157606,
+      "salePrice": 700,
+      "regularSalePrice": 780,
+      "buyPrice": 300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:05:20.735Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495959,
+      "productId": 157606,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 811,
+      "checkedAt": "2026-12-20T04:05:30.000Z"
+    },
+    {
+      "id": 495958,
+      "productId": 157606,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/内箱難有・マニュアル傷み",
+      "price": 780,
+      "checkedAt": "2026-12-20T04:05:30.000Z"
+    },
+    {
+      "id": 495957,
+      "productId": 157606,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 700,
+      "checkedAt": "2026-12-20T04:05:30.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Private Nurse [初回版] (メタルケース付)",
+    "manufacturer": null,
+    "releaseDate": "2001-06-15",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145004764",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004764",
+    "capturedAt": "2026-12-20T04:05:20.735Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 700
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/内箱難有・マニュアル傷み",
+        "price": 780
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 811
+      }
+    ],
+    "path": "data/other-shops/145004764.json"
+  }
+}

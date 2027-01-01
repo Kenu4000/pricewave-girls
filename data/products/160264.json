@@ -1,0 +1,157 @@
+{
+  "product": {
+    "id": 160264,
+    "title": "FOLKLORE JAM [廉価版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012486",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012486.jpg",
+    "manufacturer": "HERMIT",
+    "releaseDate": "2005-01-21",
+    "listPrice": 4180,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012486001",
+      "メーカー": "HERMIT",
+      "発売日": "2005/01/21",
+      "定価": "4,180円",
+      "原画": "厘京太朗",
+      "シナリオ": "丸戸史明",
+      "アーティスト": "佐藤ひろ美",
+      "声優": "遊佐晶\n本条真琴\n茶谷やすら\n乃田あすみ\n青山ゆかり\nまきいづみ\n一色ヒカル\n野神奈々\n児玉さとみ\n如月葵",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1950,
+    "latestRegularSalePrice": 1950,
+    "latestBuyPrice": 500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:43:49.331Z"
+  },
+  "histories": [
+    {
+      "id": 160278,
+      "productId": 160264,
+      "salePrice": 1950,
+      "regularSalePrice": 1950,
+      "buyPrice": 500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:43:49.331Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497564,
+      "productId": 160264,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（トールケース・未開封品）",
+      "price": 2500,
+      "checkedAt": "2026-12-20T04:43:50.000Z"
+    },
+    {
+      "id": 497563,
+      "productId": 160264,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1950,
+      "checkedAt": "2026-12-20T04:43:50.000Z"
+    },
+    {
+      "id": 497562,
+      "productId": 160264,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（ゲームディスクのみ）",
+      "price": 1250,
+      "checkedAt": "2026-12-20T04:43:50.000Z"
+    },
+    {
+      "id": 497561,
+      "productId": 160264,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外箱日焼け・外箱難有",
+      "price": 1180,
+      "checkedAt": "2026-12-20T04:43:50.000Z"
+    },
+    {
+      "id": 497560,
+      "productId": 160264,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1111,
+      "checkedAt": "2026-12-20T04:43:50.000Z"
+    },
+    {
+      "id": 497559,
+      "productId": 160264,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 911,
+      "checkedAt": "2026-12-20T04:43:50.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "FOLKLORE JAM [廉価版]",
+    "manufacturer": "HERMIT",
+    "releaseDate": "2005-01-21",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012486",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012486",
+    "capturedAt": "2026-12-20T04:43:49.331Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 911
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1111
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外箱日焼け・外箱難有",
+        "price": 1180
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（ゲームディスクのみ）",
+        "price": 1250
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1950
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（トールケース・未開封品）",
+        "price": 2500
+      }
+    ],
+    "path": "data/other-shops/145012486.json"
+  }
+}

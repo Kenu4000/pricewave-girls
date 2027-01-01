@@ -1,0 +1,97 @@
+{
+  "product": {
+    "id": 161539,
+    "title": "TRIGGER",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/127000216",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/127000216.jpg",
+    "manufacturer": "ZYX",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト FM-TOWNS",
+    "details": {
+      "管理番号": "中古 ：127000216001",
+      "メーカー": "ZYX",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト FM-TOWNS",
+      "__pricewaveRegularSalePrice": "2820",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2620,
+    "latestRegularSalePrice": 2820,
+    "latestBuyPrice": 1300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:57:59.962Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:57:59.138Z"
+  },
+  "histories": [
+    {
+      "id": 161553,
+      "productId": 161539,
+      "salePrice": 2620,
+      "regularSalePrice": 2820,
+      "buyPrice": 1300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:57:59.138Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498434,
+      "productId": 161539,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2820,
+      "checkedAt": "2026-12-20T04:57:59.000Z"
+    },
+    {
+      "id": 498433,
+      "productId": 161539,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2620,
+      "checkedAt": "2026-12-20T04:57:59.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "TRIGGER",
+    "manufacturer": "ZYX",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 20837,
+    "sourceTitle": "TRIGGER",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "127000216",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/127000216",
+    "capturedAt": "2026-12-20T04:57:59.138Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2620
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2820
+      }
+    ],
+    "path": "data/other-shops/127000216.json"
+  }
+}

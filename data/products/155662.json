@@ -1,0 +1,99 @@
+{
+  "product": {
+    "id": 155662,
+    "title": "真説神谷右京2[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004786",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004786.jpg",
+    "manufacturer": "ALTACIA",
+    "releaseDate": "1995-07-14",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4900177070515",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004786001",
+      "メーカー": "ALTACIA",
+      "発売日": "1995/07/14",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "8830",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4900177070515"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 8470,
+    "latestRegularSalePrice": 8830,
+    "latestBuyPrice": 4300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:59:21.846Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:59:11.850Z"
+  },
+  "histories": [
+    {
+      "id": 155676,
+      "productId": 155662,
+      "salePrice": 8470,
+      "regularSalePrice": 8830,
+      "buyPrice": 4300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:59:11.850Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495056,
+      "productId": 155662,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 8470,
+      "checkedAt": "2026-12-20T02:59:21.000Z"
+    },
+    {
+      "id": 495055,
+      "productId": 155662,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・ジャケット・ケース不備（中）",
+      "price": 6200,
+      "checkedAt": "2026-12-20T02:59:21.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "真説神谷右京2[3.5インチ版]",
+    "manufacturer": "ALTACIA",
+    "releaseDate": "1995-07-14",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004786",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004786",
+    "capturedAt": "2026-12-20T02:59:11.850Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・ジャケット・ケース不備（中）",
+        "price": 6200
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 8470
+      }
+    ],
+    "path": "data/other-shops/155004786.json"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "product": {
+    "id": 158354,
+    "title": "サイキッカー美々",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145006677",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145006677.jpg",
+    "manufacturer": "創美研究所",
+    "releaseDate": "2002-07-05",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 2000",
+    "details": {
+      "管理番号": "145006677",
+      "メーカー": "創美研究所",
+      "発売日": "2002/07/05",
+      "定価": "9,680円",
+      "原画": "古野将士",
+      "シナリオ": "小野田広木",
+      "声優": "飯田空\n北都南\n岩田由貴",
+      "カテゴリ": "アダルト Windows Windows 2000",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": null,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:22:34.558Z"
+  },
+  "histories": [
+    {
+      "id": 158368,
+      "productId": 158354,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": null,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:22:34.558Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "サイキッカー美々",
+    "manufacturer": "創美研究所",
+    "releaseDate": "2002-07-05",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2128,
+    "sourceTitle": "サイキッカー美々",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001267.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=soubi_0006/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2128.json",
+  "otherShopSnapshot": {
+    "productCode": "145006677",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145006677",
+    "capturedAt": "2026-12-20T04:22:34.558Z",
+    "items": [],
+    "path": "data/other-shops/145006677.json"
+  }
+}

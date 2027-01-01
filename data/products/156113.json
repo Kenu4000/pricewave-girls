@@ -1,0 +1,98 @@
+{
+  "product": {
+    "id": 156113,
+    "title": "人間狩り(単品商品)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009706",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009706.jpg",
+    "manufacturer": "ALICESOFT",
+    "releaseDate": "1997-12-18",
+    "listPrice": null,
+    "modelNumber": "ALS-00282",
+    "janCode": null,
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145009706001",
+      "メーカー": "ALICESOFT",
+      "発売日": "1997/12/18",
+      "型番": "ALS-00282",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveRegularSalePrice": "750",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 700,
+    "latestRegularSalePrice": 750,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:21:23.926Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:21:10.681Z"
+  },
+  "histories": [
+    {
+      "id": 156127,
+      "productId": 156113,
+      "salePrice": 700,
+      "regularSalePrice": 750,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:21:10.681Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495308,
+      "productId": 156113,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 700,
+      "checkedAt": "2026-12-20T03:21:23.000Z"
+    },
+    {
+      "id": 495307,
+      "productId": 156113,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古（7日以内に発送可）（併売品等理由で品切れの場合あり）",
+      "price": 550,
+      "checkedAt": "2026-12-20T03:21:23.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "人間狩り(単品商品)",
+    "manufacturer": "ALICESOFT",
+    "releaseDate": "1997-12-18",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145009706",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009706",
+    "capturedAt": "2026-12-20T03:21:10.681Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古（7日以内に発送可）（併売品等理由で品切れの場合あり）",
+        "price": 550
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 700
+      }
+    ],
+    "path": "data/other-shops/145009706.json"
+  }
+}

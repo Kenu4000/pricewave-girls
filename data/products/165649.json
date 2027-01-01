@@ -1,0 +1,134 @@
+{
+  "product": {
+    "id": 165649,
+    "title": "WONPARAウォーズ2",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004325",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004325.jpg",
+    "manufacturer": "ミンク",
+    "releaseDate": null,
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004325001",
+      "メーカー": "ミンク",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "1930",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1640,
+    "latestRegularSalePrice": 1930,
+    "latestBuyPrice": 900,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:42:52.939Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:42:51.801Z"
+  },
+  "histories": [
+    {
+      "id": 165663,
+      "productId": 165649,
+      "salePrice": 1640,
+      "regularSalePrice": 1930,
+      "buyPrice": 900,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:42:51.801Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499654,
+      "productId": 165649,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1640,
+      "checkedAt": "2026-12-20T05:42:52.000Z"
+    },
+    {
+      "id": 499653,
+      "productId": 165649,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ディスクのみ",
+      "price": 1160,
+      "checkedAt": "2026-12-20T05:42:52.000Z"
+    },
+    {
+      "id": 499652,
+      "productId": 165649,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1150,
+      "checkedAt": "2026-12-20T05:42:52.000Z"
+    },
+    {
+      "id": 499651,
+      "productId": 165649,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古外箱欠品",
+      "price": 700,
+      "checkedAt": "2026-12-20T05:42:52.000Z"
+    },
+    {
+      "id": 499650,
+      "productId": 165649,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 外箱欠品",
+      "price": 700,
+      "checkedAt": "2026-12-20T05:42:52.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "WONPARAウォーズ2",
+    "manufacturer": "ミンク",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004325",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004325",
+    "capturedAt": "2026-12-20T05:42:51.801Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古外箱欠品",
+        "price": 700
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1150
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ディスクのみ",
+        "price": 1160
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1640
+      }
+    ],
+    "path": "data/other-shops/155004325.json"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "product": {
+    "id": 155548,
+    "title": "TEEN(ティーン)[5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/125002182",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/125002182.jpg",
+    "manufacturer": "CYBERTECH CUSTOM",
+    "releaseDate": "1995-03-24",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4994611950037",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：125002182001",
+      "メーカー": "CYBERTECH CUSTOM",
+      "発売日": "1995/03/24",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "3050",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4994611950037"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2590,
+    "latestRegularSalePrice": 3050,
+    "latestBuyPrice": 1400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:51:22.219Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:51:09.061Z"
+  },
+  "histories": [
+    {
+      "id": 155562,
+      "productId": 155548,
+      "salePrice": 2590,
+      "regularSalePrice": 3050,
+      "buyPrice": 1400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:51:09.061Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494958,
+      "productId": 155548,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2684,
+      "checkedAt": "2026-12-20T02:51:22.000Z"
+    },
+    {
+      "id": 494957,
+      "productId": 155548,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2590,
+      "checkedAt": "2026-12-20T02:51:22.000Z"
+    },
+    {
+      "id": 494956,
+      "productId": 155548,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 1860,
+      "checkedAt": "2026-12-20T02:51:22.000Z"
+    },
+    {
+      "id": 494955,
+      "productId": 155548,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ランクB",
+      "price": 1860,
+      "checkedAt": "2026-12-20T02:51:22.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "TEEN(ティーン)[5インチ版]",
+    "manufacturer": "CYBERTECH CUSTOM",
+    "releaseDate": "1995-03-24",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "125002182",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/125002182",
+    "capturedAt": "2026-12-20T02:51:09.061Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB",
+        "price": 1860
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2590
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2684
+      }
+    ],
+    "path": "data/other-shops/125002182.json"
+  }
+}

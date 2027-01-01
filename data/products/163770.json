@@ -1,0 +1,110 @@
+{
+  "product": {
+    "id": 163770,
+    "title": "はぴねす! HAPPY DVD",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145029836",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145029836.jpg",
+    "manufacturer": "ういんどみる",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "HIME0510",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145029836001",
+      "メーカー": "ういんどみる",
+      "型番": "HIME0510",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 500,
+    "latestRegularSalePrice": 500,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:22:34.007Z"
+  },
+  "histories": [
+    {
+      "id": 163784,
+      "productId": 163770,
+      "salePrice": 500,
+      "regularSalePrice": 500,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:22:34.007Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499158,
+      "productId": 163770,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:22:35.000Z"
+    },
+    {
+      "id": 499157,
+      "productId": 163770,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:22:35.000Z"
+    },
+    {
+      "id": 499156,
+      "productId": 163770,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 500,
+      "checkedAt": "2026-12-20T05:22:35.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "はぴねす! HAPPY DVD",
+    "manufacturer": "ういんどみる",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145029836",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145029836",
+    "capturedAt": "2026-12-20T05:22:34.007Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 500
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145029836.json"
+  }
+}

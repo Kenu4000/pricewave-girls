@@ -1,0 +1,99 @@
+{
+  "product": {
+    "id": 157175,
+    "title": "星間女神戦記 METAL DOLL",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004017",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004017.jpg",
+    "manufacturer": null,
+    "releaseDate": "2000-09-29",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4539310001927",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145004017001",
+      "発売日": "2000/09/29",
+      "定価": "9,680円",
+      "原画": "福嶋岳広\n村田護郎",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveRegularSalePrice": "400",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4539310001927"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 380,
+    "latestRegularSalePrice": 400,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:50:36.764Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:50:23.437Z"
+  },
+  "histories": [
+    {
+      "id": 157189,
+      "productId": 157175,
+      "salePrice": 380,
+      "regularSalePrice": 400,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:50:23.437Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495760,
+      "productId": 157175,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T03:50:36.000Z"
+    },
+    {
+      "id": 495759,
+      "productId": 157175,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 380,
+      "checkedAt": "2026-12-20T03:50:36.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "星間女神戦記 METAL DOLL",
+    "manufacturer": null,
+    "releaseDate": "2000-09-29",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1743,
+    "sourceTitle": "星間女神戦記 METAL DOLL",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145004017",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004017",
+    "capturedAt": "2026-12-20T03:50:23.437Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 380
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145004017.json"
+  }
+}

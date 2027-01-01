@@ -1,0 +1,72 @@
+{
+  "product": {
+    "id": 157050,
+    "title": "俤 ～OMOKAGE～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145003659",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145003659.jpg",
+    "manufacturer": "JADE",
+    "releaseDate": "2000-04-21",
+    "listPrice": 8580,
+    "modelNumber": "DWC-0096",
+    "janCode": "4520997000037",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "145003659",
+      "メーカー": "JADE",
+      "発売日": "2000/04/21",
+      "定価": "8,580円",
+      "型番": "DWC-0096",
+      "原画": "あるまじろう",
+      "声優": "芹園みや",
+      "シナリオ": "Tasuku",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4520997000037"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 700,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:46:00.037Z"
+  },
+  "histories": [
+    {
+      "id": 157064,
+      "productId": 157050,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 700,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:46:00.037Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "俤 ～OMOKAGE～",
+    "manufacturer": "JADE",
+    "releaseDate": "2000-04-21",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145003659",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145003659",
+    "capturedAt": "2026-12-20T03:46:00.037Z",
+    "items": [],
+    "path": "data/other-shops/145003659.json"
+  }
+}

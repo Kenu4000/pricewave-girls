@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 158613,
+    "title": "Revenir",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145007974",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145007974.jpg",
+    "manufacturer": "ルベニール",
+    "releaseDate": "2002-10-25",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145007974001",
+      "メーカー": "ルベニール",
+      "発売日": "2002/10/25",
+      "定価": "9,680円",
+      "原画": "すなはらあくる",
+      "シナリオ": "三好ひろゆき",
+      "音楽": "Angel Note",
+      "声優": "浅海譲\n青山ゆかり\n乃田あす実\n春日アン\n彩世ゆう\n中瀬ゆき\n成瀬未亜\n亜蒼ナノ\n三上裕子",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1450,
+    "latestRegularSalePrice": 1450,
+    "latestBuyPrice": 600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:25:29.054Z"
+  },
+  "histories": [
+    {
+      "id": 158627,
+      "productId": 158613,
+      "salePrice": 1450,
+      "regularSalePrice": 1450,
+      "buyPrice": 600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:25:29.054Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496531,
+      "productId": 158613,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1450,
+      "checkedAt": "2026-12-20T04:25:29.000Z"
+    },
+    {
+      "id": 496530,
+      "productId": 158613,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古：ディスクのみ",
+      "price": 800,
+      "checkedAt": "2026-12-20T04:25:29.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Revenir",
+    "manufacturer": "ルベニール",
+    "releaseDate": "2002-10-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145007974",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145007974",
+    "capturedAt": "2026-12-20T04:25:29.054Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古：ディスクのみ",
+        "price": 800
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1450
+      }
+    ],
+    "path": "data/other-shops/145007974.json"
+  }
+}

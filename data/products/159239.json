@@ -1,0 +1,79 @@
+{
+  "product": {
+    "id": 159239,
+    "title": "OrangePocket -オレンジポケット- [通常版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009563",
+    "imageUrl": "https://cdn.suruga-ya.jp/pics_webp/bgLogo.jpg.webp",
+    "manufacturer": "HOOK",
+    "releaseDate": "2003-06-13",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "145009563",
+      "メーカー": "HOOK",
+      "発売日": "2003/06/13",
+      "定価": "9,680円",
+      "原画": "武田弘光",
+      "シナリオ": "セルシオ\nはね\n川波無人\n三浦裕介",
+      "声優": "乃田あす実\n北都南\n青山ゆかり\n成瀬未亜\n文月かな\n萌木唯\n一色ヒカル\n三木本彩響\n中瀬ひな\n間寺司\nKOHIRO\n本条真琴\n松阪\n児玉さとみ",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 1600,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:32:29.217Z"
+  },
+  "histories": [
+    {
+      "id": 159253,
+      "productId": 159239,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 1600,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:32:29.217Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "OrangePocket -オレンジポケット- [通常版]",
+    "manufacturer": "HOOK",
+    "releaseDate": "2003-06-13",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2803,
+    "sourceTitle": "Orange Pocket -オレンジポケット-",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ005431.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=has_0056/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2803.json",
+  "otherShopSnapshot": {
+    "productCode": "145009563",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009563",
+    "capturedAt": "2026-12-20T04:32:29.217Z",
+    "items": [],
+    "path": "data/other-shops/145009563.json"
+  }
+}

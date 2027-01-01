@@ -1,0 +1,79 @@
+{
+  "product": {
+    "id": 157084,
+    "title": "偲 月影の迷宮",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145003761",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145003761.jpg",
+    "manufacturer": "シーズウェア",
+    "releaseDate": "2000-07-14",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4934029000672",
+    "category": "アダルト Windows Windows 2000",
+    "details": {
+      "管理番号": "145003761",
+      "メーカー": "シーズウェア",
+      "発売日": "2000/07/14",
+      "定価": "9,680円",
+      "原画": "ことみようじ",
+      "シナリオ": "藤岡美暢",
+      "カテゴリ": "アダルト Windows Windows 2000",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4934029000672"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": null,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:46:44.850Z"
+  },
+  "histories": [
+    {
+      "id": 157098,
+      "productId": 157084,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": null,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:46:44.850Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "偲 月影の迷宮",
+    "manufacturer": "シーズウェア",
+    "releaseDate": "2000-07-14",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1482,
+    "sourceTitle": "偲 ～月影の迷宮～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001758.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=hobc_0014/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/1482.json",
+  "otherShopSnapshot": {
+    "productCode": "145003761",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145003761",
+    "capturedAt": "2026-12-20T03:46:44.850Z",
+    "items": [],
+    "path": "data/other-shops/145003761.json"
+  }
+}

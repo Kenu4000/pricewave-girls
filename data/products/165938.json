@@ -1,0 +1,72 @@
+{
+  "product": {
+    "id": 165938,
+    "title": "天使たちの午後(廉価版)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155005559",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155005559.jpg",
+    "manufacturer": "キャブ・システムズ",
+    "releaseDate": null,
+    "listPrice": 2200,
+    "modelNumber": "ST-012",
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155005559001",
+      "メーカー": "キャブ・システムズ",
+      "定価": "2,200円",
+      "型番": "ST-012",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "14000",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 13400,
+    "latestRegularSalePrice": 14000,
+    "latestBuyPrice": 7000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:46:17.226Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:46:16.631Z"
+  },
+  "histories": [
+    {
+      "id": 165952,
+      "productId": 165938,
+      "salePrice": 13400,
+      "regularSalePrice": 14000,
+      "buyPrice": 7000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:46:16.631Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499945,
+      "productId": 165938,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 説明書不備",
+      "price": 8570,
+      "checkedAt": "2026-12-20T05:46:17.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "天使たちの午後(廉価版)",
+    "manufacturer": "キャブ・システムズ",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": null
+}

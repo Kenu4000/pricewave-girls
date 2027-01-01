@@ -1,0 +1,75 @@
+{
+  "product": {
+    "id": 157707,
+    "title": "てんしのはしご",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004994",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004994.jpg",
+    "manufacturer": "STUDIO AIR",
+    "releaseDate": "2001-08-24",
+    "listPrice": 9350,
+    "modelNumber": null,
+    "janCode": "4539253004634",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145004994001",
+      "メーカー": "STUDIO AIR",
+      "発売日": "2001/08/24",
+      "定価": "9,350円",
+      "原画": "天祥輝",
+      "シナリオ": "瑞澄計都",
+      "声優": "関和美\n飯田空\n児玉さとみ",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "390",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4539253004634"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 350,
+    "latestRegularSalePrice": 390,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:09:42.460Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:09:35.146Z"
+  },
+  "histories": [
+    {
+      "id": 157721,
+      "productId": 157707,
+      "salePrice": 350,
+      "regularSalePrice": 390,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:09:35.146Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "てんしのはしご",
+    "manufacturer": "STUDIO AIR",
+    "releaseDate": "2001-08-24",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1559,
+    "sourceTitle": "てんしのはしご",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001104.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=air_0001/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/1559.json",
+  "otherShopSnapshot": null
+}

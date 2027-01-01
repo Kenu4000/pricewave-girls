@@ -1,0 +1,134 @@
+{
+  "product": {
+    "id": 161086,
+    "title": "スロープ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/125000087",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/125000087.jpg",
+    "manufacturer": "クィーンソフト",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：125000087001",
+      "メーカー": "クィーンソフト",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "2340",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1980,
+    "latestRegularSalePrice": 2340,
+    "latestBuyPrice": 1000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:53:05.137Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:53:04.335Z"
+  },
+  "histories": [
+    {
+      "id": 161100,
+      "productId": 161086,
+      "salePrice": 1980,
+      "regularSalePrice": 2340,
+      "buyPrice": 1000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:53:04.335Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498211,
+      "productId": 161086,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2211,
+      "checkedAt": "2026-12-20T04:53:05.000Z"
+    },
+    {
+      "id": 498210,
+      "productId": 161086,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1980,
+      "checkedAt": "2026-12-20T04:53:05.000Z"
+    },
+    {
+      "id": 498209,
+      "productId": 161086,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1490,
+      "checkedAt": "2026-12-20T04:53:05.000Z"
+    },
+    {
+      "id": 498208,
+      "productId": 161086,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古外箱欠品",
+      "price": 1050,
+      "checkedAt": "2026-12-20T04:53:05.000Z"
+    },
+    {
+      "id": 498207,
+      "productId": 161086,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 外箱欠品",
+      "price": 1050,
+      "checkedAt": "2026-12-20T04:53:05.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "スロープ",
+    "manufacturer": "クィーンソフト",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "125000087",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/125000087",
+    "capturedAt": "2026-12-20T04:53:04.335Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古外箱欠品",
+        "price": 1050
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1490
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1980
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2211
+      }
+    ],
+    "path": "data/other-shops/125000087.json"
+  }
+}

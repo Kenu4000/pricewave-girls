@@ -1,0 +1,115 @@
+{
+  "product": {
+    "id": 158313,
+    "title": "とらかぷっ! TROUBLE CAPTOR [初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145006470",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145006470.jpg",
+    "manufacturer": "PULLTOP",
+    "releaseDate": "2002-06-28",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145006470001",
+      "メーカー": "PULLTOP",
+      "発売日": "2002/06/28",
+      "定価": "9,680円",
+      "原画": "たけやまさみ",
+      "シナリオ": "椎原旬\n下原正",
+      "主題歌": "理多",
+      "声優": "柳井流海\n日向裕羅\n木葉楓\n天馬和音\n矢沢泉\n松本あゆな\n飯田空",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1500,
+    "latestRegularSalePrice": 1500,
+    "latestBuyPrice": 500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:22:03.109Z"
+  },
+  "histories": [
+    {
+      "id": 158327,
+      "productId": 158313,
+      "salePrice": 1500,
+      "regularSalePrice": 1500,
+      "buyPrice": 500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:22:03.109Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496344,
+      "productId": 158313,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1500,
+      "checkedAt": "2026-12-20T04:22:03.000Z"
+    },
+    {
+      "id": 496343,
+      "productId": 158313,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1411,
+      "checkedAt": "2026-12-20T04:22:03.000Z"
+    },
+    {
+      "id": 496342,
+      "productId": 158313,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 711,
+      "checkedAt": "2026-12-20T04:22:03.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "とらかぷっ! TROUBLE CAPTOR [初回版]",
+    "manufacturer": "PULLTOP",
+    "releaseDate": "2002-06-28",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2127,
+    "sourceTitle": "とらかぷっ! TROUBLE CAPTOR",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145006470",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145006470",
+    "capturedAt": "2026-12-20T04:22:03.109Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 711
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1411
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1500
+      }
+    ],
+    "path": "data/other-shops/145006470.json"
+  }
+}

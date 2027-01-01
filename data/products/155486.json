@@ -1,0 +1,115 @@
+{
+  "product": {
+    "id": 155486,
+    "title": "FILE",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004506",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004506.jpg",
+    "manufacturer": null,
+    "releaseDate": "1994-11-30",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4948072110103",
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004506001",
+      "発売日": "1994/11/30",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveCondition": "箱・ジャケット・ケース不備（中）",
+      "__pricewaveConditionRank": "B",
+      "__pricewaveRegularSalePrice": "790",
+      "__pricewaveTimeSale": "true",
+      "__pricewaveCrawlSourceUrl": "https://www.suruga-ya.jp/product/detail/155004506?branch_number=0003",
+      "JAN": "4948072110103"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 670,
+    "latestRegularSalePrice": 790,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": "箱・ジャケット・ケース不備（中）",
+    "conditionRank": "B",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T02:49:50.586Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T02:49:37.616Z"
+  },
+  "histories": [
+    {
+      "id": 155500,
+      "productId": 155486,
+      "salePrice": 670,
+      "regularSalePrice": 790,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": "箱・ジャケット・ケース不備（中）",
+      "conditionRank": "B",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T02:49:37.616Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 494902,
+      "productId": 155486,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1600,
+      "checkedAt": "2026-12-20T02:49:50.000Z"
+    },
+    {
+      "id": 494901,
+      "productId": 155486,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1370,
+      "checkedAt": "2026-12-20T02:49:50.000Z"
+    },
+    {
+      "id": 494900,
+      "productId": 155486,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・ジャケット・ケース不備（中）",
+      "price": 670,
+      "checkedAt": "2026-12-20T02:49:50.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "FILE",
+    "manufacturer": null,
+    "releaseDate": "1994-11-30",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004506",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004506",
+    "capturedAt": "2026-12-20T02:49:37.616Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・ジャケット・ケース不備（中）",
+        "price": 670
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1370
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1600
+      }
+    ],
+    "path": "data/other-shops/155004506.json"
+  }
+}

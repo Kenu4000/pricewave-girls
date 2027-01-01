@@ -1,0 +1,115 @@
+{
+  "product": {
+    "id": 159049,
+    "title": "てのひらを、たいようにAB",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009072",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009072.jpg",
+    "manufacturer": "Claer",
+    "releaseDate": "2003-05-30",
+    "listPrice": 6380,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009072001",
+      "メーカー": "Claer",
+      "発売日": "2003/05/30",
+      "定価": "6,380円",
+      "原画": "おーじ",
+      "シナリオ": "冬雀\n秋津環",
+      "声優": "まきいづみ\n茶谷やすら",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "800",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 750,
+    "latestRegularSalePrice": 800,
+    "latestBuyPrice": 300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:30:19.418Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:30:18.677Z"
+  },
+  "histories": [
+    {
+      "id": 159063,
+      "productId": 159049,
+      "salePrice": 750,
+      "regularSalePrice": 800,
+      "buyPrice": 300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:30:18.677Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496757,
+      "productId": 159049,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/通常",
+      "price": 1380,
+      "checkedAt": "2026-12-20T04:30:19.000Z"
+    },
+    {
+      "id": 496756,
+      "productId": 159049,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:30:19.000Z"
+    },
+    {
+      "id": 496755,
+      "productId": 159049,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 750,
+      "checkedAt": "2026-12-20T04:30:19.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "てのひらを、たいようにAB",
+    "manufacturer": "Claer",
+    "releaseDate": "2003-05-30",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145009072",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009072",
+    "capturedAt": "2026-12-20T04:30:18.677Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 750
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/通常",
+        "price": 1380
+      }
+    ],
+    "path": "data/other-shops/145009072.json"
+  }
+}

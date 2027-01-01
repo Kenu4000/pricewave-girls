@@ -1,0 +1,73 @@
+{
+  "product": {
+    "id": 157091,
+    "title": "ポートレイト",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145003775",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145003775.jpg",
+    "manufacturer": "TESLA",
+    "releaseDate": "2000-07-28",
+    "listPrice": 7480,
+    "modelNumber": null,
+    "janCode": "4528909000113",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "145003775",
+      "メーカー": "TESLA",
+      "発売日": "2000/07/28",
+      "定価": "7,480円",
+      "原画": "ぶるべら",
+      "シナリオ": "ココノツ",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4528909000113"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 600,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:47:06.132Z"
+  },
+  "histories": [
+    {
+      "id": 157105,
+      "productId": 157091,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 600,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:47:06.132Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "ポートレイト",
+    "manufacturer": "TESLA",
+    "releaseDate": "2000-07-28",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 686,
+    "sourceTitle": "Portrait",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ005421.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=over_0021/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/686.json",
+  "otherShopSnapshot": null
+}

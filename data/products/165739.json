@@ -1,0 +1,120 @@
+{
+  "product": {
+    "id": 165739,
+    "title": "フェルミオン[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004588",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004588.jpg",
+    "manufacturer": "シルキーズ",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004588001",
+      "メーカー": "シルキーズ",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "1940",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1740,
+    "latestRegularSalePrice": 1940,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:43:54.974Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:43:54.140Z"
+  },
+  "histories": [
+    {
+      "id": 165753,
+      "productId": 165739,
+      "salePrice": 1740,
+      "regularSalePrice": 1940,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:43:54.140Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499760,
+      "productId": 165739,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（正規ケース）",
+      "price": 3333,
+      "checkedAt": "2026-12-20T05:43:54.000Z"
+    },
+    {
+      "id": 499759,
+      "productId": 165739,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1740,
+      "checkedAt": "2026-12-20T05:43:54.000Z"
+    },
+    {
+      "id": 499758,
+      "productId": 165739,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古外箱欠品",
+      "price": 710,
+      "checkedAt": "2026-12-20T05:43:54.000Z"
+    },
+    {
+      "id": 499757,
+      "productId": 165739,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 外箱欠品",
+      "price": 710,
+      "checkedAt": "2026-12-20T05:43:54.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "フェルミオン[3.5インチ版]",
+    "manufacturer": "シルキーズ",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004588",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004588",
+    "capturedAt": "2026-12-20T05:43:54.140Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古外箱欠品",
+        "price": 710
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1740
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（正規ケース）",
+        "price": 3333
+      }
+    ],
+    "path": "data/other-shops/155004588.json"
+  }
+}

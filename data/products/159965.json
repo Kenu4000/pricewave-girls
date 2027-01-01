@@ -1,0 +1,129 @@
+{
+  "product": {
+    "id": 159965,
+    "title": "まじぷりふぁんでぃすく [はっぴーぶりーでぃんぐ同梱]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145011918",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145011918.jpg",
+    "manufacturer": "パープルソフトウェア",
+    "releaseDate": "2004-08-13",
+    "listPrice": 4000,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145011918001",
+      "メーカー": "パープルソフトウェア",
+      "発売日": "2004/08/13",
+      "定価": "4,000円",
+      "原画": "岩崎考司",
+      "シナリオ": "山田光一郎",
+      "声優": "一色ヒカル\n海原エレナ\n春日アン\n紫華すみれ",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "1350",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1300,
+    "latestRegularSalePrice": 1350,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:40:39.465Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:40:38.877Z"
+  },
+  "histories": [
+    {
+      "id": 159979,
+      "productId": 159965,
+      "salePrice": 1300,
+      "regularSalePrice": 1350,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:40:38.877Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497399,
+      "productId": 159965,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1311,
+      "checkedAt": "2026-12-20T04:40:39.000Z"
+    },
+    {
+      "id": 497398,
+      "productId": 159965,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1300,
+      "checkedAt": "2026-12-20T04:40:39.000Z"
+    },
+    {
+      "id": 497397,
+      "productId": 159965,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 890,
+      "checkedAt": "2026-12-20T04:40:39.000Z"
+    },
+    {
+      "id": 497396,
+      "productId": 159965,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古汚れ等イタミ有り（併売品等理由で品切れの場合あり）",
+      "price": 785,
+      "checkedAt": "2026-12-20T04:40:39.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "まじぷりふぁんでぃすく [はっぴーぶりーでぃんぐ同梱]",
+    "manufacturer": "パープルソフトウェア",
+    "releaseDate": "2004-08-13",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145011918",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145011918",
+    "capturedAt": "2026-12-20T04:40:38.877Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古汚れ等イタミ有り（併売品等理由で品切れの場合あり）",
+        "price": 785
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 890
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1300
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1311
+      }
+    ],
+    "path": "data/other-shops/145011918.json"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "product": {
+    "id": 158852,
+    "title": "朱-Aka- [通常版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145008300",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145008300.jpg",
+    "manufacturer": "ねこねこソフト",
+    "releaseDate": "2003-02-28",
+    "listPrice": 7480,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145008300001",
+      "メーカー": "ねこねこソフト",
+      "発売日": "2003/02/28",
+      "定価": "7,480円",
+      "原画": "歩鳥\n秋乃武彦\n神代舞\nオダワラハコネ",
+      "シナリオ": "東トナタ\n片岡とも\n高嶋栄二",
+      "声優": "狩奈まえ\nまきいづみ\n宇佐美桃香\n籐野らん\n安倍有紀\n蓮香\n鳥居花音\n紅まゆ\n北都南\n夏海萌",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1350,
+    "latestRegularSalePrice": 1350,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:28:07.392Z"
+  },
+  "histories": [
+    {
+      "id": 158866,
+      "productId": 158852,
+      "salePrice": 1350,
+      "regularSalePrice": 1350,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:28:07.392Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496640,
+      "productId": 158852,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1350,
+      "checkedAt": "2026-12-20T04:28:08.000Z"
+    },
+    {
+      "id": 496639,
+      "productId": 158852,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 611,
+      "checkedAt": "2026-12-20T04:28:08.000Z"
+    },
+    {
+      "id": 496638,
+      "productId": 158852,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外箱難（中）・内箱難有",
+      "price": 480,
+      "checkedAt": "2026-12-20T04:28:08.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "朱-Aka- [通常版]",
+    "manufacturer": "ねこねこソフト",
+    "releaseDate": "2003-02-28",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145008300",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145008300",
+    "capturedAt": "2026-12-20T04:28:07.392Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外箱難（中）・内箱難有",
+        "price": 480
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 611
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1350
+      }
+    ],
+    "path": "data/other-shops/145008300.json"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 160277,
+    "title": "天使ノ二挺拳銃",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012527",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012527.jpg",
+    "manufacturer": "ニトロプラス",
+    "releaseDate": "2005-01-28",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012527001",
+      "メーカー": "ニトロプラス",
+      "発売日": "2005/01/28",
+      "定価": "8,580円",
+      "原画": "中央東口",
+      "シナリオ": "小形修一\nむーたろう",
+      "声優": "工藤まゆ\n松本保典\n佐伯亜美\n手塚まき\n木村あやか\n奥田香織\n秋山樹\nほうでん亭ガツ\n中原茂",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "22000",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 21000,
+    "latestRegularSalePrice": 22000,
+    "latestBuyPrice": 13000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:44:00.454Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:43:59.595Z"
+  },
+  "histories": [
+    {
+      "id": 160291,
+      "productId": 160277,
+      "salePrice": 21000,
+      "regularSalePrice": 22000,
+      "buyPrice": 13000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:43:59.595Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497572,
+      "productId": 160277,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 21000,
+      "checkedAt": "2026-12-20T04:44:00.000Z"
+    },
+    {
+      "id": 497571,
+      "productId": 160277,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外・内箱難有",
+      "price": 14800,
+      "checkedAt": "2026-12-20T04:44:00.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "天使ノ二挺拳銃",
+    "manufacturer": "ニトロプラス",
+    "releaseDate": "2005-01-28",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 4106,
+    "sourceTitle": "天使ノ二挺拳銃 -Angelos Armas-",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012527",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012527",
+    "capturedAt": "2026-12-20T04:43:59.595Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外・内箱難有",
+        "price": 14800
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 21000
+      }
+    ],
+    "path": "data/other-shops/145012527.json"
+  }
+}

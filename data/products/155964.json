@@ -1,0 +1,102 @@
+{
+  "product": {
+    "id": 155964,
+    "title": "ブランマーカーツイン",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145000436",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145000436.jpg",
+    "manufacturer": "ディーオー",
+    "releaseDate": "1997-09-12",
+    "listPrice": 10780,
+    "modelNumber": "DCD-00331",
+    "janCode": "4988703013311",
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145000436001",
+      "メーカー": "ディーオー",
+      "発売日": "1997/09/12",
+      "定価": "10,780円",
+      "型番": "DCD-00331",
+      "原画": "つるまめぐみ",
+      "声優": "百武彰子\n引田有美\n吉田美保\nこおろぎさとみ\n松井菜桜子\n中沢みどり\n渡辺美佐\n牧やよい\n川上とも子\n本井えみ(本井英美)\n佐原夏子\n石桃子\n麻見順子\n川崎恵理子\n岩坪理江\n高橋美紀\n武政弘子\n南杏子\n星野千寿子",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveRegularSalePrice": "6000",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4988703013311"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 5400,
+    "latestRegularSalePrice": 6000,
+    "latestBuyPrice": 3600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:17:40.783Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:17:26.649Z"
+  },
+  "histories": [
+    {
+      "id": 155978,
+      "productId": 155964,
+      "salePrice": 5400,
+      "regularSalePrice": 6000,
+      "buyPrice": 3600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:17:26.649Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495226,
+      "productId": 155964,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5400,
+      "checkedAt": "2026-12-20T03:17:40.000Z"
+    },
+    {
+      "id": 495225,
+      "productId": 155964,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古説明書欠品、ケース状態難",
+      "price": 5000,
+      "checkedAt": "2026-12-20T03:17:40.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ブランマーカーツイン",
+    "manufacturer": "ディーオー",
+    "releaseDate": "1997-09-12",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3601,
+    "sourceTitle": "ブランマーカー Twin",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145000436",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145000436",
+    "capturedAt": "2026-12-20T03:17:26.649Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古説明書欠品、ケース状態難",
+        "price": 5000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5400
+      }
+    ],
+    "path": "data/other-shops/145000436.json"
+  }
+}

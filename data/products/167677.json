@@ -1,0 +1,68 @@
+{
+  "product": {
+    "id": 167677,
+    "title": "ここは楽園荘",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145020127",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145020127.jpg",
+    "manufacturer": "フォスター",
+    "releaseDate": null,
+    "listPrice": 9680,
+    "modelNumber": "CBF-0003",
+    "janCode": null,
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "145020127",
+      "メーカー": "フォスター",
+      "定価": "9,680円",
+      "型番": "CBF-0003",
+      "原画": "スカイハウス",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": null,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T11:41:55.969Z"
+  },
+  "histories": [
+    {
+      "id": 167691,
+      "productId": 167677,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": null,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T11:41:55.969Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "ここは楽園荘",
+    "manufacturer": "フォスター",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145020127",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145020127",
+    "capturedAt": "2026-12-20T11:41:55.969Z",
+    "items": [],
+    "path": "data/other-shops/145020127.json"
+  }
+}

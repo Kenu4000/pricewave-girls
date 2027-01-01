@@ -1,0 +1,130 @@
+{
+  "product": {
+    "id": 159333,
+    "title": "鬼門妖異譚 + DOUBLE [リニューアル版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009830",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009830.jpg",
+    "manufacturer": "ちぇりーそふと",
+    "releaseDate": "2003-11-21",
+    "listPrice": 9680,
+    "modelNumber": "CHERRY-031121",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145009830001",
+      "メーカー": "ちぇりーそふと",
+      "発売日": "2003/11/21",
+      "定価": "9,680円",
+      "型番": "CHERRY-031121",
+      "原画": "タカーキ\nあきら",
+      "シナリオ": "ちゅんく",
+      "声優": "三園あすか\n茉莉奈\n桜坂かい\n柚木かなめ\n一色ヒカル\n彩世ゆう",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "5000",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 4700,
+    "latestRegularSalePrice": 5000,
+    "latestBuyPrice": 3100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:33:32.011Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:33:31.138Z"
+  },
+  "histories": [
+    {
+      "id": 159347,
+      "productId": 159333,
+      "salePrice": 4700,
+      "regularSalePrice": 5000,
+      "buyPrice": 3100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:33:31.138Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496953,
+      "productId": 159333,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6300,
+      "checkedAt": "2026-12-20T04:33:32.000Z"
+    },
+    {
+      "id": 496952,
+      "productId": 159333,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 5611,
+      "checkedAt": "2026-12-20T04:33:32.000Z"
+    },
+    {
+      "id": 496951,
+      "productId": 159333,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4911,
+      "checkedAt": "2026-12-20T04:33:32.000Z"
+    },
+    {
+      "id": 496950,
+      "productId": 159333,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4700,
+      "checkedAt": "2026-12-20T04:33:32.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "鬼門妖異譚 + DOUBLE [リニューアル版]",
+    "manufacturer": "ちぇりーそふと",
+    "releaseDate": "2003-11-21",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145009830",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145009830",
+    "capturedAt": "2026-12-20T04:33:31.138Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4700
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4911
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 5611
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6300
+      }
+    ],
+    "path": "data/other-shops/145009830.json"
+  }
+}

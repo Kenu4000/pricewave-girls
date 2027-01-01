@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 162692,
+    "title": "TRYSET MIX II",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145020278",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145020278.jpg",
+    "manufacturer": "TRYSET",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "CD-0002",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145020278001",
+      "メーカー": "TRYSET",
+      "型番": "CD-0002",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 580,
+    "latestRegularSalePrice": 580,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:10:42.997Z"
+  },
+  "histories": [
+    {
+      "id": 162706,
+      "productId": 162692,
+      "salePrice": 580,
+      "regularSalePrice": 580,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:10:42.997Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498874,
+      "productId": 162692,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:10:43.000Z"
+    },
+    {
+      "id": 498873,
+      "productId": 162692,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 580,
+      "checkedAt": "2026-12-20T05:10:43.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "TRYSET MIX II",
+    "manufacturer": "TRYSET",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145020278",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145020278",
+    "capturedAt": "2026-12-20T05:10:42.997Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 580
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145020278.json"
+  }
+}

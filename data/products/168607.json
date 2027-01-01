@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 168607,
+    "title": "Special Sound Collection Nitro+ BEST(TECH GIAN 2004年12月号付録)",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145033387",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145033387.jpg",
+    "manufacturer": "エンターブレイン",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "C4I30-4",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145033387001",
+      "メーカー": "エンターブレイン",
+      "型番": "C4I30-4",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 260,
+    "latestRegularSalePrice": 260,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T11:51:40.282Z"
+  },
+  "histories": [
+    {
+      "id": 168621,
+      "productId": 168607,
+      "salePrice": 260,
+      "regularSalePrice": 260,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T11:51:40.282Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 500060,
+      "productId": 168607,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古品です。多少の事はご容赦下さい",
+      "price": 410,
+      "checkedAt": "2026-12-20T11:51:41.000Z"
+    },
+    {
+      "id": 500059,
+      "productId": 168607,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 260,
+      "checkedAt": "2026-12-20T11:51:41.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Special Sound Collection Nitro+ BEST(TECH GIAN 2004年12月号付録)",
+    "manufacturer": "エンターブレイン",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145033387",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145033387",
+    "capturedAt": "2026-12-20T11:51:40.282Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 260
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古品です。多少の事はご容赦下さい",
+        "price": 410
+      }
+    ],
+    "path": "data/other-shops/145033387.json"
+  }
+}

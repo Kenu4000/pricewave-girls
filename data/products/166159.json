@@ -1,0 +1,126 @@
+{
+  "product": {
+    "id": 166159,
+    "title": "脅迫 終わらない明日 [通常版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145002171",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145002171.jpg",
+    "manufacturer": "アイル【チーム・Riva】",
+    "releaseDate": "1998-12-17",
+    "listPrice": 9680,
+    "modelNumber": "AIL-120553",
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145002171001",
+      "メーカー": "アイル【チーム・Riva】",
+      "発売日": "1998/12/17",
+      "定価": "9,680円",
+      "型番": "AIL-120553",
+      "原画/シナリオ": "リバ原あき",
+      "シナリオ": "YUZO",
+      "声優": "春野桜\n吉田さつき\n岬友美\n北都南\n渋谷いつき\n葉月ミカ\n平井優",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "原画": "/",
+      "__pricewaveRegularSalePrice": "1980",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1880,
+    "latestRegularSalePrice": 1980,
+    "latestBuyPrice": 1100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:48:36.567Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:48:35.672Z"
+  },
+  "histories": [
+    {
+      "id": 166173,
+      "productId": 166159,
+      "salePrice": 1880,
+      "regularSalePrice": 1980,
+      "buyPrice": 1100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:48:35.672Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 500002,
+      "productId": 166159,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1880,
+      "checkedAt": "2026-12-20T05:48:36.000Z"
+    },
+    {
+      "id": 500001,
+      "productId": 166159,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古R-18シール欠品",
+      "price": 1510,
+      "checkedAt": "2026-12-20T05:48:36.000Z"
+    },
+    {
+      "id": 500000,
+      "productId": 166159,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（ゲームディスクのみ）",
+      "price": 1200,
+      "checkedAt": "2026-12-20T05:48:36.000Z"
+    },
+    {
+      "id": 499999,
+      "productId": 166159,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 R-18シール欠品",
+      "price": 1510,
+      "checkedAt": "2026-12-20T05:48:36.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "脅迫 終わらない明日 [通常版]",
+    "manufacturer": "アイル【チーム・Riva】",
+    "releaseDate": "1998-12-17",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145002171",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145002171",
+    "capturedAt": "2026-12-20T05:48:35.672Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（ゲームディスクのみ）",
+        "price": 1200
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古R-18シール欠品",
+        "price": 1510
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1880
+      }
+    ],
+    "path": "data/other-shops/145002171.json"
+  }
+}

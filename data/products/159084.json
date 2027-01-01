@@ -1,0 +1,73 @@
+{
+  "product": {
+    "id": 159084,
+    "title": "れすとあ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145009191",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145009191.jpg",
+    "manufacturer": "ディーオー",
+    "releaseDate": "2003-06-27",
+    "listPrice": 9680,
+    "modelNumber": "DCD-00561",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "145009191",
+      "メーカー": "ディーオー",
+      "発売日": "2003/06/27",
+      "定価": "9,680円",
+      "型番": "DCD-00561",
+      "原画": "ぺこ\nことぶきはじめ",
+      "シナリオ": "北側寒囲",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": null,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:30:48.456Z"
+  },
+  "histories": [
+    {
+      "id": 159098,
+      "productId": 159084,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": null,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:30:48.456Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "れすとあ",
+    "manufacturer": "ディーオー",
+    "releaseDate": "2003-06-27",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2844,
+    "sourceTitle": "れすとあ",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001890.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=cdb_0267/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2844.json",
+  "otherShopSnapshot": null
+}

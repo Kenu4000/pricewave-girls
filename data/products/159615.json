@@ -1,0 +1,157 @@
+{
+  "product": {
+    "id": 159615,
+    "title": "SHUFFLE! -Limited Edition-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145010244",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145010244.jpg",
+    "manufacturer": "Navel",
+    "releaseDate": "2004-01-30",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145010244001",
+      "メーカー": "Navel",
+      "発売日": "2004/01/30",
+      "定価": "9,680円",
+      "原画": "鈴平ひろ\n西又葵",
+      "シナリオ": "LONG CUBE\nあごバリア",
+      "声優": "宝塚すみれ\n籐野らん\n北都南\n松永雪希\n佐々留美子\n日向裕羅\n小杉十郎太\n緒田マリ\n小池竹蔵\nほうでん亭ガツ\n香取那須巳\nYURIA(PINKY DOODLE POODLE)",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "750",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 700,
+    "latestRegularSalePrice": 750,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:36:38.550Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:36:37.293Z"
+  },
+  "histories": [
+    {
+      "id": 159629,
+      "productId": 159615,
+      "salePrice": 700,
+      "regularSalePrice": 750,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:36:37.293Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497109,
+      "productId": 159615,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古 良い",
+      "price": 1600,
+      "checkedAt": "2026-12-20T04:36:38.000Z"
+    },
+    {
+      "id": 497108,
+      "productId": 159615,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:36:38.000Z"
+    },
+    {
+      "id": 497107,
+      "productId": 159615,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（ゲームディスクのみ）",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:36:38.000Z"
+    },
+    {
+      "id": 497106,
+      "productId": 159615,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 700,
+      "checkedAt": "2026-12-20T04:36:38.000Z"
+    },
+    {
+      "id": 497105,
+      "productId": 159615,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 611,
+      "checkedAt": "2026-12-20T04:36:38.000Z"
+    },
+    {
+      "id": 497104,
+      "productId": 159615,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 570,
+      "checkedAt": "2026-12-20T04:36:38.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "SHUFFLE! -Limited Edition-",
+    "manufacturer": "Navel",
+    "releaseDate": "2004-01-30",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145010244",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145010244",
+    "capturedAt": "2026-12-20T04:36:37.293Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 570
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 611
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 700
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（ゲームディスクのみ）",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古 良い",
+        "price": 1600
+      }
+    ],
+    "path": "data/other-shops/145010244.json"
+  }
+}

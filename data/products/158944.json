@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 158944,
+    "title": "ジュエルナイツ・クルセイダーズ [初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145008622",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145008622.jpg",
+    "manufacturer": "ゼロクール",
+    "releaseDate": "2003-04-11",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145008622001",
+      "メーカー": "ゼロクール",
+      "発売日": "2003/04/11",
+      "定価": "9,680円",
+      "原画": "オノメシン",
+      "シナリオ": "Team N.G.X",
+      "声優": "今井かおる\n桜杏子\n大花どん\n和泉あやの\n岬ゆうか",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "1050",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1000,
+    "latestRegularSalePrice": 1050,
+    "latestBuyPrice": 500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:29:08.999Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:29:08.244Z"
+  },
+  "histories": [
+    {
+      "id": 158958,
+      "productId": 158944,
+      "salePrice": 1000,
+      "regularSalePrice": 1050,
+      "buyPrice": 500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:29:08.244Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496687,
+      "productId": 158944,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:29:09.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ジュエルナイツ・クルセイダーズ [初回版]",
+    "manufacturer": "ゼロクール",
+    "releaseDate": "2003-04-11",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2684,
+    "sourceTitle": "ジュエルナイツ・クルセイダーズ",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001375.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=cdb_0181/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2684.json",
+  "otherShopSnapshot": {
+    "productCode": "145008622",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145008622",
+    "capturedAt": "2026-12-20T04:29:08.244Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145008622.json"
+  }
+}

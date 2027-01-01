@@ -1,0 +1,79 @@
+{
+  "product": {
+    "id": 157112,
+    "title": "SHE is・・・",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145003813",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145003813.jpg",
+    "manufacturer": null,
+    "releaseDate": "2000-08-04",
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": "4935907700271",
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "145003813",
+      "発売日": "2000/08/04",
+      "定価": "8,580円",
+      "原画": "穂積貴志",
+      "シナリオ": "鮎川秀人\n歓楽唐々",
+      "声優": "前田いく\n原千秋\nAYA\n南雲涼\n芹園みや\n井村屋さくら",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4935907700271"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": null,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:48:56.416Z"
+  },
+  "histories": [
+    {
+      "id": 157126,
+      "productId": 157112,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": null,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:48:56.416Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "SHE is・・・",
+    "manufacturer": null,
+    "releaseDate": "2000-08-04",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 899,
+    "sourceTitle": "SHE is…",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ001611.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=ggs_0051/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/899.json",
+  "otherShopSnapshot": {
+    "productCode": "145003813",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145003813",
+    "capturedAt": "2026-12-20T03:48:56.416Z",
+    "items": [],
+    "path": "data/other-shops/145003813.json"
+  }
+}

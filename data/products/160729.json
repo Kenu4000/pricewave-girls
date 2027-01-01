@@ -1,0 +1,129 @@
+{
+  "product": {
+    "id": 160729,
+    "title": "夜明け前より瑠璃色な[通常版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145013833",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145013833.jpg",
+    "manufacturer": "オーガスト",
+    "releaseDate": "2005-12-22",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145013833001",
+      "メーカー": "オーガスト",
+      "発売日": "2005/12/22",
+      "定価": "9,680円",
+      "原画": "べっかんこう",
+      "シナリオ": "安西秀明\n榊原拓\n内田ヒロユキ",
+      "声優": "重谷麻也\n手塚まき\n成瀬未亜\n三咲里奈\n安玖深音\n本山美奈\n海原エレナ\n神代岬\n山中荘一\n高野直子\n富士爆発\n巌蝉秋\n一一",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "2700",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2450,
+    "latestRegularSalePrice": 2700,
+    "latestBuyPrice": 1100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:49:11.282Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:49:10.305Z"
+  },
+  "histories": [
+    {
+      "id": 160743,
+      "productId": 160729,
+      "salePrice": 2450,
+      "regularSalePrice": 2700,
+      "buyPrice": 1100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:49:10.305Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498055,
+      "productId": 160729,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2611,
+      "checkedAt": "2026-12-20T04:49:11.000Z"
+    },
+    {
+      "id": 498054,
+      "productId": 160729,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2450,
+      "checkedAt": "2026-12-20T04:49:11.000Z"
+    },
+    {
+      "id": 498053,
+      "productId": 160729,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（ゲームディスクのみ）",
+      "price": 2222,
+      "checkedAt": "2026-12-20T04:49:11.000Z"
+    },
+    {
+      "id": 498052,
+      "productId": 160729,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1530,
+      "checkedAt": "2026-12-20T04:49:11.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "夜明け前より瑠璃色な[通常版]",
+    "manufacturer": "オーガスト",
+    "releaseDate": "2005-12-22",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145013833",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145013833",
+    "capturedAt": "2026-12-20T04:49:10.305Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1530
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（ゲームディスクのみ）",
+        "price": 2222
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2450
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2611
+      }
+    ],
+    "path": "data/other-shops/145013833.json"
+  }
+}

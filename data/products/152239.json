@@ -1,0 +1,124 @@
+{
+  "product": {
+    "id": 152239,
+    "title": "委員長は承認せず!～It Is a Next CHOice～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145014448",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145014448.jpg",
+    "manufacturer": "Ｃｈｉｅｎ(シアン)",
+    "releaseDate": "2006-06-02",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4560100333058",
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "145014448",
+      "メーカー": "Ｃｈｉｅｎ(シアン)",
+      "発売日": "2006/06/02",
+      "定価": "9,680円",
+      "原画": "ここのか",
+      "シナリオ": "O-take\n神無月如月\n七央結日\n逆神喧云\nまちゃ吉",
+      "アーティスト": "真理絵",
+      "声優": "町田あみ\n青山ゆかり\nまきいづみ\n茶谷やすら\n一色ヒカル\n九条信乃\n紫陽花\n皇帝\n城崎彦太\n楠鈴音\n韮井叶\n如月葵\n松園ルイ",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4560100333058"
+    },
+    "crawlIntervalDays": 14,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 300,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-24T16:12:09.326Z"
+  },
+  "histories": [
+    {
+      "id": 152253,
+      "productId": 152239,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 300,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-16T11:54:48.048Z"
+    },
+    {
+      "id": 177423,
+      "productId": 152239,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 300,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-24T16:12:09.326Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 517958,
+      "productId": 152239,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（ゲームディスクのみ）",
+      "price": 1000,
+      "checkedAt": "2026-12-24T16:12:28.000Z"
+    },
+    {
+      "id": 517957,
+      "productId": 152239,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古発送遅延中 展示品のため外箱を中心に色あせや痛み有り",
+      "price": 715,
+      "checkedAt": "2026-12-24T16:12:28.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "委員長は承認せず!～It Is a Next CHOice～",
+    "manufacturer": "Ｃｈｉｅｎ(シアン)",
+    "releaseDate": "2006-06-02",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 7161,
+    "sourceTitle": "委員長は承認せず! ～It Is a Next CHOice～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ003444.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=russ_0028/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145014448",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145014448",
+    "capturedAt": "2026-12-24T16:12:09.326Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古発送遅延中 展示品のため外箱を中心に色あせや痛み有り",
+        "price": 715
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（ゲームディスクのみ）",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145014448.json"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "product": {
+    "id": 157669,
+    "title": "DEEP VOICE [初回限定版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145004885",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145004885.jpg",
+    "manufacturer": "CROSS NET",
+    "releaseDate": "2001-11-02",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4526457103744",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145004885001",
+      "メーカー": "CROSS NET",
+      "発売日": "2001/11/02",
+      "定価": "9,680円",
+      "原画": "TOMA",
+      "シナリオ": "菅野康",
+      "声優": "神無月ほのか\n大波こなみ\n三園あすか\n宇佐美桃香\n茉莉奈\n失沢永音",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "OS": "S NET",
+      "__pricewaveRegularSalePrice": "3050",
+      "__pricewaveTimeSale": "true",
+      "JAN": "4526457103744"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2980,
+    "latestRegularSalePrice": 3050,
+    "latestBuyPrice": 1800,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:08:46.252Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:08:32.406Z"
+  },
+  "histories": [
+    {
+      "id": 157683,
+      "productId": 157669,
+      "salePrice": 2980,
+      "regularSalePrice": 3050,
+      "buyPrice": 1800,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:08:32.406Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495993,
+      "productId": 157669,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3011,
+      "checkedAt": "2026-12-20T04:08:46.000Z"
+    },
+    {
+      "id": 495992,
+      "productId": 157669,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2980,
+      "checkedAt": "2026-12-20T04:08:46.000Z"
+    },
+    {
+      "id": 495991,
+      "productId": 157669,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・ジャケット・ケース不備（中）",
+      "price": 1780,
+      "checkedAt": "2026-12-20T04:08:46.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "DEEP VOICE [初回限定版]",
+    "manufacturer": "CROSS NET",
+    "releaseDate": "2001-11-02",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1721,
+    "sourceTitle": "DEEP VOICE",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145004885",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145004885",
+    "capturedAt": "2026-12-20T04:08:32.406Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・ジャケット・ケース不備（中）",
+        "price": 1780
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2980
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3011
+      }
+    ],
+    "path": "data/other-shops/145004885.json"
+  }
+}

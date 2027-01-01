@@ -1,0 +1,95 @@
+{
+  "product": {
+    "id": 167617,
+    "title": "陵辱家族システム 体験版",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145018897",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145018897.jpg",
+    "manufacturer": "Surf",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 2000",
+    "details": {
+      "管理番号": "中古 ：145018897001",
+      "メーカー": "Surf",
+      "カテゴリ": "アダルト Windows Windows 2000",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 260,
+    "latestRegularSalePrice": 260,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T11:41:18.430Z"
+  },
+  "histories": [
+    {
+      "id": 167631,
+      "productId": 167617,
+      "salePrice": 260,
+      "regularSalePrice": 260,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T11:41:18.430Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 500032,
+      "productId": 167617,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 260,
+      "checkedAt": "2026-12-20T11:41:19.000Z"
+    },
+    {
+      "id": 500031,
+      "productId": 167617,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古 ディスクのみ。ジャケット無し。",
+      "price": 250,
+      "checkedAt": "2026-12-20T11:41:19.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "陵辱家族システム 体験版",
+    "manufacturer": "Surf",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145018897",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145018897",
+    "capturedAt": "2026-12-20T11:41:18.430Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古 ディスクのみ。ジャケット無し。",
+        "price": 250
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 260
+      }
+    ],
+    "path": "data/other-shops/145018897.json"
+  }
+}

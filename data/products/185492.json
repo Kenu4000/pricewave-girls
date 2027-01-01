@@ -1,0 +1,79 @@
+{
+  "product": {
+    "id": 185492,
+    "title": "麗姫奴隷闘技",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145014087",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145014087.jpg",
+    "manufacturer": "黒姫",
+    "releaseDate": "2006-03-10",
+    "listPrice": 2178,
+    "modelNumber": "KL-003",
+    "janCode": "4560240110069",
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "145014087",
+      "メーカー": "黒姫",
+      "発売日": "2006/03/10",
+      "定価": "2,178円",
+      "型番": "KL-003",
+      "原画": "深泥正",
+      "シナリオ": "春日森",
+      "声優": "渋谷ひめ\n春日アン",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4560240110069"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": null,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-30T14:49:56.391Z"
+  },
+  "histories": [
+    {
+      "id": 185506,
+      "productId": 185492,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": null,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-30T14:49:56.391Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 535627,
+      "productId": 185492,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 811,
+      "checkedAt": "2026-12-30T14:50:15.000Z"
+    }
+  ],
+  "downloadEdition": null,
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145014087",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145014087",
+    "capturedAt": "2026-12-30T14:49:56.391Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 811
+      }
+    ],
+    "path": "data/other-shops/145014087.json"
+  }
+}

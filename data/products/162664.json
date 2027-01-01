@@ -1,0 +1,112 @@
+{
+  "product": {
+    "id": 162664,
+    "title": "BALDR SKY Dive1“LostMemory”予約キャンペーン マテリアルディスク",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145020029",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145020029.jpg",
+    "manufacturer": "戯画",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "GIGA-090318",
+    "janCode": null,
+    "category": "アダルト Windows Windows Vista",
+    "details": {
+      "管理番号": "中古 ：145020029001",
+      "メーカー": "戯画",
+      "型番": "GIGA-090318",
+      "原画": "菊池政治",
+      "カテゴリ": "アダルト Windows Windows Vista",
+      "__pricewaveRegularSalePrice": "480",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 430,
+    "latestRegularSalePrice": 480,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:10:24.002Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:10:23.193Z"
+  },
+  "histories": [
+    {
+      "id": 162678,
+      "productId": 162664,
+      "salePrice": 430,
+      "regularSalePrice": 480,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:10:23.193Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498859,
+      "productId": 162664,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム・ディスクのみ",
+      "price": 1000,
+      "checkedAt": "2026-12-20T05:10:24.000Z"
+    },
+    {
+      "id": 498858,
+      "productId": 162664,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 449,
+      "checkedAt": "2026-12-20T05:10:24.000Z"
+    },
+    {
+      "id": 498857,
+      "productId": 162664,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 430,
+      "checkedAt": "2026-12-20T05:10:24.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "BALDR SKY Dive1“LostMemory”予約キャンペーン マテリアルディスク",
+    "manufacturer": "戯画",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145020029",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145020029",
+    "capturedAt": "2026-12-20T05:10:23.193Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 430
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 449
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム・ディスクのみ",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145020029.json"
+  }
+}

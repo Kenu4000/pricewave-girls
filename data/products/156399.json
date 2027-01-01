@@ -1,0 +1,128 @@
+{
+  "product": {
+    "id": 156399,
+    "title": "花の記憶 第4章",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145001820",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145001820.jpg",
+    "manufacturer": "フォスター",
+    "releaseDate": "1998-12-25",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145001820001",
+      "メーカー": "フォスター",
+      "発売日": "1998/12/25",
+      "定価": "9,680円",
+      "原画": "ちゃーるず☆舞論尊\nスカイハウス",
+      "シナリオ": "D.D.\n相模原睦",
+      "声優": "岬友美",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 880,
+    "latestRegularSalePrice": 880,
+    "latestBuyPrice": 350,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:28:18.435Z"
+  },
+  "histories": [
+    {
+      "id": 156413,
+      "productId": 156399,
+      "salePrice": 880,
+      "regularSalePrice": 880,
+      "buyPrice": 350,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:28:18.435Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495465,
+      "productId": 156399,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1220,
+      "checkedAt": "2026-12-20T03:28:23.000Z"
+    },
+    {
+      "id": 495464,
+      "productId": 156399,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1211,
+      "checkedAt": "2026-12-20T03:28:23.000Z"
+    },
+    {
+      "id": 495463,
+      "productId": 156399,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T03:28:23.000Z"
+    },
+    {
+      "id": 495462,
+      "productId": 156399,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 880,
+      "checkedAt": "2026-12-20T03:28:23.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "花の記憶 第4章",
+    "manufacturer": "フォスター",
+    "releaseDate": "1998-12-25",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145001820",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145001820",
+    "capturedAt": "2026-12-20T03:28:18.435Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 880
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1211
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1220
+      }
+    ],
+    "path": "data/other-shops/145001820.json"
+  }
+}

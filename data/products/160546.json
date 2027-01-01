@@ -1,0 +1,116 @@
+{
+  "product": {
+    "id": 160546,
+    "title": "よつのは[初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145013319",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145013319.jpg",
+    "manufacturer": "ハイクオソフト",
+    "releaseDate": "2005-09-29",
+    "listPrice": 9680,
+    "modelNumber": "TPB-0046",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145013319001",
+      "メーカー": "ハイクオソフト",
+      "発売日": "2005/09/29",
+      "定価": "9,680円",
+      "型番": "TPB-0046",
+      "原画": "カスカベアキラ\nひーで\n越乃\nXsara",
+      "シナリオ": "keikei\nたとむ",
+      "声優": "如月葵\n草柳順子\n伊吹雫\n榊原ゆい\nみる\n町田あみ\n茶谷やすら",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "4480",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 4250,
+    "latestRegularSalePrice": 4480,
+    "latestBuyPrice": 2700,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:47:05.955Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:47:05.435Z"
+  },
+  "histories": [
+    {
+      "id": 160560,
+      "productId": 160546,
+      "salePrice": 4250,
+      "regularSalePrice": 4480,
+      "buyPrice": 2700,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:47:05.435Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497834,
+      "productId": 160546,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4411,
+      "checkedAt": "2026-12-20T04:47:05.000Z"
+    },
+    {
+      "id": 497833,
+      "productId": 160546,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4250,
+      "checkedAt": "2026-12-20T04:47:05.000Z"
+    },
+    {
+      "id": 497832,
+      "productId": 160546,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外箱難有",
+      "price": 4180,
+      "checkedAt": "2026-12-20T04:47:05.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "よつのは[初回版]",
+    "manufacturer": "ハイクオソフト",
+    "releaseDate": "2005-09-29",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145013319",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145013319",
+    "capturedAt": "2026-12-20T04:47:05.435Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外箱難有",
+        "price": 4180
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4250
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4411
+      }
+    ],
+    "path": "data/other-shops/145013319.json"
+  }
+}

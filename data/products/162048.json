@@ -1,0 +1,126 @@
+{
+  "product": {
+    "id": 162048,
+    "title": "犠母妹 mini FANDISC[新マスター版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145006742",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145006742.jpg",
+    "manufacturer": "Selen",
+    "releaseDate": null,
+    "listPrice": 2200,
+    "modelNumber": "SLPR-005S",
+    "janCode": null,
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "中古 ：145006742001",
+      "メーカー": "Selen",
+      "定価": "2,200円",
+      "型番": "SLPR-005S",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveRegularSalePrice": "4350",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3900,
+    "latestRegularSalePrice": 4350,
+    "latestBuyPrice": 2600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:03:35.554Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:03:34.671Z"
+  },
+  "histories": [
+    {
+      "id": 162062,
+      "productId": 162048,
+      "salePrice": 3900,
+      "regularSalePrice": 4350,
+      "buyPrice": 2600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:03:34.671Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498603,
+      "productId": 162048,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3900,
+      "checkedAt": "2026-12-20T05:03:35.000Z"
+    },
+    {
+      "id": 498602,
+      "productId": 162048,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古箱・ジャケット・ケース不備（中）",
+      "price": 3780,
+      "checkedAt": "2026-12-20T05:03:35.000Z"
+    },
+    {
+      "id": 498601,
+      "productId": 162048,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3400,
+      "checkedAt": "2026-12-20T05:03:35.000Z"
+    },
+    {
+      "id": 498600,
+      "productId": 162048,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3311,
+      "checkedAt": "2026-12-20T05:03:35.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "犠母妹 mini FANDISC[新マスター版]",
+    "manufacturer": "Selen",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145006742",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145006742",
+    "capturedAt": "2026-12-20T05:03:34.671Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3311
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3400
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古箱・ジャケット・ケース不備（中）",
+        "price": 3780
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3900
+      }
+    ],
+    "path": "data/other-shops/145006742.json"
+  }
+}

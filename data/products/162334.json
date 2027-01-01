@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 162334,
+    "title": "Leaf Fan Club 5周年記念CD",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145013108",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145013108.jpg",
+    "manufacturer": "Leaf",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "WIC-7768",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145013108001",
+      "メーカー": "Leaf",
+      "型番": "WIC-7768",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 850,
+    "latestRegularSalePrice": 850,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:06:43.025Z"
+  },
+  "histories": [
+    {
+      "id": 162348,
+      "productId": 162334,
+      "salePrice": 850,
+      "regularSalePrice": 850,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:06:43.025Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498691,
+      "productId": 162334,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 850,
+      "checkedAt": "2026-12-20T05:06:43.000Z"
+    },
+    {
+      "id": 498690,
+      "productId": 162334,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 490,
+      "checkedAt": "2026-12-20T05:06:43.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Leaf Fan Club 5周年記念CD",
+    "manufacturer": "Leaf",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145013108",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145013108",
+    "capturedAt": "2026-12-20T05:06:43.025Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 490
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 850
+      }
+    ],
+    "path": "data/other-shops/145013108.json"
+  }
+}

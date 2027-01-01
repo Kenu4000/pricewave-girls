@@ -1,0 +1,80 @@
+{
+  "product": {
+    "id": 157738,
+    "title": "Darling ～ダーリン～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145005086",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145005086.jpg",
+    "manufacturer": "ちぇりーそふと",
+    "releaseDate": "2001-09-28",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4525221110292",
+    "category": "アダルト Windows Windows Me",
+    "details": {
+      "管理番号": "145005086",
+      "メーカー": "ちぇりーそふと",
+      "発売日": "2001/09/28",
+      "定価": "9,680円",
+      "原画": "弥弛\nあきら",
+      "シナリオ": "ちゅんく",
+      "声優": "茉莉奈\n葵ひなか\n可愛薫\n一色ヒカル",
+      "カテゴリ": "アダルト Windows Windows Me",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4525221110292"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": null,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:10:18.473Z"
+  },
+  "histories": [
+    {
+      "id": 157752,
+      "productId": 157738,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": null,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:10:18.473Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "Darling ～ダーリン～",
+    "manufacturer": "ちぇりーそふと",
+    "releaseDate": "2001-09-28",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1600,
+    "sourceTitle": "Darling ～ダーリン～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ007926.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=cherry_0008/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/1600.json",
+  "otherShopSnapshot": {
+    "productCode": "145005086",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145005086",
+    "capturedAt": "2026-12-20T04:10:18.473Z",
+    "items": [],
+    "path": "data/other-shops/145005086.json"
+  }
+}

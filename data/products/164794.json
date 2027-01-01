@@ -1,0 +1,98 @@
+{
+  "product": {
+    "id": 164794,
+    "title": "キューティー鈴木 Cuty Suzuki ＆ Tatsuo Watanabe in Weekly Post.",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145054318",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145054318.jpg",
+    "manufacturer": "小学館",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "POST02",
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145054318001",
+      "メーカー": "小学館",
+      "型番": "POST02",
+      "出演": "キューティー鈴木",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "OS": "T02 出演 キューティー鈴木",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 4200,
+    "latestRegularSalePrice": 4200,
+    "latestBuyPrice": 2500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:33:37.482Z"
+  },
+  "histories": [
+    {
+      "id": 164808,
+      "productId": 164794,
+      "salePrice": 4200,
+      "regularSalePrice": 4200,
+      "buyPrice": 2500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:33:37.482Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499414,
+      "productId": 164794,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4200,
+      "checkedAt": "2026-12-20T05:33:38.000Z"
+    },
+    {
+      "id": 499413,
+      "productId": 164794,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3511,
+      "checkedAt": "2026-12-20T05:33:38.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "キューティー鈴木 Cuty Suzuki ＆ Tatsuo Watanabe in Weekly Post.",
+    "manufacturer": "小学館",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145054318",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145054318",
+    "capturedAt": "2026-12-20T05:33:37.482Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3511
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4200
+      }
+    ],
+    "path": "data/other-shops/145054318.json"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "product": {
+    "id": 159916,
+    "title": "侍ジュピター [初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145011745",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145011745.jpg",
+    "manufacturer": "MOSAIC",
+    "releaseDate": "2004-09-24",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145011745001",
+      "メーカー": "MOSAIC",
+      "発売日": "2004/09/24",
+      "定価": "9,680円",
+      "原画": "黒木雅弘",
+      "シナリオ": "MOSAIC\nねびにらる",
+      "声優": "白井綾乃\n梨々華\n北都南\n一色ヒカル\n鷹月さくら\n阿谷ほのか\n木葉楓\n笠原准",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "OS": "AIC",
+      "__pricewaveRegularSalePrice": "500",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 480,
+    "latestRegularSalePrice": 500,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:40:00.922Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:39:59.953Z"
+  },
+  "histories": [
+    {
+      "id": 159930,
+      "productId": 159916,
+      "salePrice": 480,
+      "regularSalePrice": 500,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:39:59.953Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497362,
+      "productId": 159916,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（ゲームディスクのみ）",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:40:00.000Z"
+    },
+    {
+      "id": 497361,
+      "productId": 159916,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 511,
+      "checkedAt": "2026-12-20T04:40:00.000Z"
+    },
+    {
+      "id": 497360,
+      "productId": 159916,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 480,
+      "checkedAt": "2026-12-20T04:40:00.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "侍ジュピター [初回版]",
+    "manufacturer": "MOSAIC",
+    "releaseDate": "2004-09-24",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145011745",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145011745",
+    "capturedAt": "2026-12-20T04:39:59.953Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 480
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 511
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（ゲームディスクのみ）",
+        "price": 1000
+      }
+    ],
+    "path": "data/other-shops/145011745.json"
+  }
+}

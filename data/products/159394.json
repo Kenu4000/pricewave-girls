@@ -1,0 +1,101 @@
+{
+  "product": {
+    "id": 159394,
+    "title": "銀の蛇 黒の月",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145010001",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145010001.jpg",
+    "manufacturer": "Project-μ",
+    "releaseDate": "2003-12-19",
+    "listPrice": 9680,
+    "modelNumber": "KCE-MEW005",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145010001001",
+      "メーカー": "Project-μ",
+      "発売日": "2003/12/19",
+      "定価": "9,680円",
+      "型番": "KCE-MEW005",
+      "原画": "ひねもすのたり",
+      "シナリオ": "越智自由",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "8900",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 8480,
+    "latestRegularSalePrice": 8900,
+    "latestBuyPrice": 3600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:34:13.317Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:34:12.529Z"
+  },
+  "histories": [
+    {
+      "id": 159408,
+      "productId": 159394,
+      "salePrice": 8480,
+      "regularSalePrice": 8900,
+      "buyPrice": 3600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:34:12.529Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497016,
+      "productId": 159394,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 8680,
+      "checkedAt": "2026-12-20T04:34:13.000Z"
+    },
+    {
+      "id": 497015,
+      "productId": 159394,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 8480,
+      "checkedAt": "2026-12-20T04:34:13.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "銀の蛇 黒の月",
+    "manufacturer": "Project-μ",
+    "releaseDate": "2003-12-19",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3176,
+    "sourceTitle": "銀の蛇 黒の月",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145010001",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145010001",
+    "capturedAt": "2026-12-20T04:34:12.529Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 8480
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 8680
+      }
+    ],
+    "path": "data/other-shops/145010001.json"
+  }
+}

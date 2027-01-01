@@ -1,0 +1,120 @@
+{
+  "product": {
+    "id": 165917,
+    "title": "Days In Duel",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155005407",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155005407.jpg",
+    "manufacturer": "SWAT",
+    "releaseDate": null,
+    "listPrice": 8580,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155005407001",
+      "メーカー": "SWAT",
+      "定価": "8,580円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "8350",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 8010,
+    "latestRegularSalePrice": 8350,
+    "latestBuyPrice": 4000,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:45:58.294Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:45:57.313Z"
+  },
+  "histories": [
+    {
+      "id": 165931,
+      "productId": 165917,
+      "salePrice": 8010,
+      "regularSalePrice": 8350,
+      "buyPrice": 4000,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:45:57.313Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499932,
+      "productId": 165917,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 8010,
+      "checkedAt": "2026-12-20T05:45:58.000Z"
+    },
+    {
+      "id": 499931,
+      "productId": 165917,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4120,
+      "checkedAt": "2026-12-20T05:45:58.000Z"
+    },
+    {
+      "id": 499930,
+      "productId": 165917,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ランクB",
+      "price": 3570,
+      "checkedAt": "2026-12-20T05:45:58.000Z"
+    },
+    {
+      "id": 499929,
+      "productId": 165917,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 ランクB",
+      "price": 3570,
+      "checkedAt": "2026-12-20T05:45:58.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Days In Duel",
+    "manufacturer": "SWAT",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155005407",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155005407",
+    "capturedAt": "2026-12-20T05:45:57.313Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ランクB",
+        "price": 3570
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4120
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 8010
+      }
+    ],
+    "path": "data/other-shops/155005407.json"
+  }
+}

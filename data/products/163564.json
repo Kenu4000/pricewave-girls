@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 163564,
+    "title": "「ミンナノウタ」小暮坂女子 第弐小隊 -STRAY RABBITS-",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145027231",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145027231.jpg",
+    "manufacturer": "めろめろキュート",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "XERO-0904",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145027231001",
+      "メーカー": "めろめろキュート",
+      "型番": "XERO-0904",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 4900,
+    "latestRegularSalePrice": 4900,
+    "latestBuyPrice": 2100,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:20:01.956Z"
+  },
+  "histories": [
+    {
+      "id": 163578,
+      "productId": 163564,
+      "salePrice": 4900,
+      "regularSalePrice": 4900,
+      "buyPrice": 2100,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:20:01.956Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499077,
+      "productId": 163564,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ディスクのみになります。",
+      "price": 4900,
+      "checkedAt": "2026-12-20T05:20:02.000Z"
+    },
+    {
+      "id": 499076,
+      "productId": 163564,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4900,
+      "checkedAt": "2026-12-20T05:20:02.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "「ミンナノウタ」小暮坂女子 第弐小隊 -STRAY RABBITS-",
+    "manufacturer": "めろめろキュート",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145027231",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145027231",
+    "capturedAt": "2026-12-20T05:20:01.956Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4900
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ディスクのみになります。",
+        "price": 4900
+      }
+    ],
+    "path": "data/other-shops/145027231.json"
+  }
+}

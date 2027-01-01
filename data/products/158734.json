@@ -1,0 +1,100 @@
+{
+  "product": {
+    "id": 158734,
+    "title": "アイドル雀士スーチーパイ ファンディスク[単品]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145015983",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145015983.jpg",
+    "manufacturer": "ハーベスト",
+    "releaseDate": "2002-10-18",
+    "listPrice": null,
+    "modelNumber": "MYH-005-1",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145015983001",
+      "メーカー": "ハーベスト",
+      "発売日": "2002/10/18",
+      "型番": "MYH-005-1",
+      "原画": "園田健一",
+      "声優": "西原久美子\nかないみか\n高橋美紀",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveRegularSalePrice": "1250",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1150,
+    "latestRegularSalePrice": 1250,
+    "latestBuyPrice": 600,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:26:52.990Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:26:51.945Z"
+  },
+  "histories": [
+    {
+      "id": 158748,
+      "productId": 158734,
+      "salePrice": 1150,
+      "regularSalePrice": 1250,
+      "buyPrice": 600,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:26:51.945Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496625,
+      "productId": 158734,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1400,
+      "checkedAt": "2026-12-20T04:26:52.000Z"
+    },
+    {
+      "id": 496624,
+      "productId": 158734,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1150,
+      "checkedAt": "2026-12-20T04:26:52.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "アイドル雀士スーチーパイ ファンディスク[単品]",
+    "manufacturer": "ハーベスト",
+    "releaseDate": "2002-10-18",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145015983",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145015983",
+    "capturedAt": "2026-12-20T04:26:51.945Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1150
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1400
+      }
+    ],
+    "path": "data/other-shops/145015983.json"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "product": {
+    "id": 158414,
+    "title": "雪蛍",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145006860",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145006860.jpg",
+    "manufacturer": null,
+    "releaseDate": "2002-08-09",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "145006860",
+      "発売日": "2002/08/09",
+      "定価": "9,680円",
+      "キャラクターデザイン": "MA@YA",
+      "シナリオ": "前山信頼",
+      "声優": "三上裕子\n文月かな\n乃田あす実\n中瀬ゆき\n大庭奈々",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 700,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:23:16.081Z"
+  },
+  "histories": [
+    {
+      "id": 158428,
+      "productId": 158414,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 700,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:23:16.081Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "雪蛍",
+    "manufacturer": null,
+    "releaseDate": "2002-08-09",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2203,
+    "sourceTitle": "雪蛍",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145006860",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145006860",
+    "capturedAt": "2026-12-20T04:23:16.081Z",
+    "items": [],
+    "path": "data/other-shops/145006860.json"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "product": {
+    "id": 163923,
+    "title": "KIRA-KIRA Material Collection Twinkle Crusaders",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145031589",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145031589.jpg",
+    "manufacturer": "Lillian",
+    "releaseDate": null,
+    "listPrice": null,
+    "modelNumber": "PAM-0065MA",
+    "janCode": null,
+    "category": "パソコンソフト アダルト Windows",
+    "details": {
+      "管理番号": "中古 ：145031589001",
+      "メーカー": "Lillian",
+      "型番": "PAM-0065MA",
+      "カテゴリ": "パソコンソフト アダルト Windows",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 260,
+    "latestRegularSalePrice": 260,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:24:11.909Z"
+  },
+  "histories": [
+    {
+      "id": 163937,
+      "productId": 163923,
+      "salePrice": 260,
+      "regularSalePrice": 260,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:24:11.909Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499209,
+      "productId": 163923,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T05:24:12.000Z"
+    },
+    {
+      "id": 499208,
+      "productId": 163923,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 260,
+      "checkedAt": "2026-12-20T05:24:12.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "KIRA-KIRA Material Collection Twinkle Crusaders",
+    "manufacturer": "Lillian",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145031589",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145031589",
+    "capturedAt": "2026-12-20T05:24:11.909Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 260
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145031589.json"
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "product": {
+    "id": 159889,
+    "title": "ラムネ [初回版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145011514",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145011514.jpg",
+    "manufacturer": "ねこねこソフト",
+    "releaseDate": "2004-07-30",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145011514001",
+      "メーカー": "ねこねこソフト",
+      "発売日": "2004/07/30",
+      "定価": "9,680円",
+      "原画": "u-r\n秋乃武彦\n秋月亮\nあんころもち\n司ゆうき",
+      "声優": "吉住梢\n籐野らん\n青山ゆかり\n神村ひな\nまきいづみ\n鷹月さくら\n楠鈴音",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1650,
+    "latestRegularSalePrice": 1650,
+    "latestBuyPrice": 500,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:39:38.650Z"
+  },
+  "histories": [
+    {
+      "id": 159903,
+      "productId": 159889,
+      "salePrice": 1650,
+      "regularSalePrice": 1650,
+      "buyPrice": 500,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:39:38.650Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497342,
+      "productId": 159889,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1650,
+      "checkedAt": "2026-12-20T04:39:40.000Z"
+    },
+    {
+      "id": 497341,
+      "productId": 159889,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:39:40.000Z"
+    },
+    {
+      "id": 497340,
+      "productId": 159889,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 999,
+      "checkedAt": "2026-12-20T04:39:40.000Z"
+    },
+    {
+      "id": 497339,
+      "productId": 159889,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古通常",
+      "price": 980,
+      "checkedAt": "2026-12-20T04:39:40.000Z"
+    },
+    {
+      "id": 497338,
+      "productId": 159889,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外箱難有",
+      "price": 680,
+      "checkedAt": "2026-12-20T04:39:40.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "ラムネ [初回版]",
+    "manufacturer": "ねこねこソフト",
+    "releaseDate": "2004-07-30",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 3800,
+    "sourceTitle": "ラムネ",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ004265.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=hobe_0156/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145011514",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145011514",
+    "capturedAt": "2026-12-20T04:39:38.650Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外箱難有",
+        "price": 680
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古通常",
+        "price": 980
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 999
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1650
+      }
+    ],
+    "path": "data/other-shops/145011514.json"
+  }
+}

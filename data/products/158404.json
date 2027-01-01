@@ -1,0 +1,160 @@
+{
+  "product": {
+    "id": 158404,
+    "title": "学園ヘヴン ～BOY’S LOVE SCRAMBLE!～",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145006854",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145006854.jpg",
+    "manufacturer": "spray",
+    "releaseDate": "2002-08-02",
+    "listPrice": 7480,
+    "modelNumber": "WIC-7532-U",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145006854001",
+      "メーカー": "spray",
+      "発売日": "2002/08/02",
+      "定価": "7,480円",
+      "型番": "WIC-7532-U",
+      "原画": "氷栗優",
+      "シナリオ": "TAMAMI",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1150,
+    "latestRegularSalePrice": 1150,
+    "latestBuyPrice": 350,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:23:04.308Z"
+  },
+  "histories": [
+    {
+      "id": 158418,
+      "productId": 158404,
+      "salePrice": 1150,
+      "regularSalePrice": 1150,
+      "buyPrice": 350,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:23:04.308Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496401,
+      "productId": 158404,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1150,
+      "checkedAt": "2026-12-20T04:23:05.000Z"
+    },
+    {
+      "id": 496400,
+      "productId": 158404,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T04:23:05.000Z"
+    },
+    {
+      "id": 496399,
+      "productId": 158404,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1000,
+      "checkedAt": "2026-12-20T04:23:05.000Z"
+    },
+    {
+      "id": 496398,
+      "productId": 158404,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 811,
+      "checkedAt": "2026-12-20T04:23:05.000Z"
+    },
+    {
+      "id": 496397,
+      "productId": 158404,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古説明書欠け",
+      "price": 690,
+      "checkedAt": "2026-12-20T04:23:05.000Z"
+    },
+    {
+      "id": 496396,
+      "productId": 158404,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 説明書欠け",
+      "price": 690,
+      "checkedAt": "2026-12-20T04:23:05.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "学園ヘヴン ～BOY’S LOVE SCRAMBLE!～",
+    "manufacturer": "spray",
+    "releaseDate": "2002-08-02",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2189,
+    "sourceTitle": "学園ヘヴン BOY’S LOVE SCRAMBLE!",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ008760.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=vsat_0171/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145006854",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145006854",
+    "capturedAt": "2026-12-20T04:23:04.308Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古説明書欠け",
+        "price": 690
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 811
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1150
+      }
+    ],
+    "path": "data/other-shops/145006854.json"
+  }
+}

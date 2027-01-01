@@ -1,0 +1,95 @@
+{
+  "product": {
+    "id": 161777,
+    "title": "試験に出る!?はるのちゃん",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145002115",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145002115.jpg",
+    "manufacturer": null,
+    "releaseDate": null,
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 3.1",
+    "details": {
+      "管理番号": "中古 ：145002115001",
+      "定価": "9,680円",
+      "カテゴリ": "アダルト Windows Windows 3.1",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 6900,
+    "latestRegularSalePrice": 6900,
+    "latestBuyPrice": 1700,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:00:38.740Z"
+  },
+  "histories": [
+    {
+      "id": 161791,
+      "productId": 161777,
+      "salePrice": 6900,
+      "regularSalePrice": 6900,
+      "buyPrice": 1700,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:00:38.740Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498534,
+      "productId": 161777,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6900,
+      "checkedAt": "2026-12-20T05:00:39.000Z"
+    },
+    {
+      "id": 498533,
+      "productId": 161777,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 6811,
+      "checkedAt": "2026-12-20T05:00:39.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "試験に出る!?はるのちゃん",
+    "manufacturer": null,
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145002115",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145002115",
+    "capturedAt": "2026-12-20T05:00:38.740Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6811
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 6900
+      }
+    ],
+    "path": "data/other-shops/145002115.json"
+  }
+}

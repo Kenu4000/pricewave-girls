@@ -1,0 +1,109 @@
+{
+  "product": {
+    "id": 156684,
+    "title": "とらいあんぐるハート2 さざなみ女子寮[通常版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145002658",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145002658.jpg",
+    "manufacturer": "JANIS(ジャニス)",
+    "releaseDate": "1999-07-30",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145002658001",
+      "メーカー": "JANIS(ジャニス)",
+      "発売日": "1999/07/30",
+      "定価": "9,680円",
+      "原画": "かっちん",
+      "声優": "日向裕羅\n遊魚静\n音乃菜摘\n藤澤暁\n織田みづき\n滝可南子\n鳥居花音\n睦月理緒\n夏野向日葵\n天川遥",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveRegularSalePrice": "350",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 340,
+    "latestRegularSalePrice": 350,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T03:32:39.269Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:32:35.684Z"
+  },
+  "histories": [
+    {
+      "id": 156698,
+      "productId": 156684,
+      "salePrice": 340,
+      "regularSalePrice": 350,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:32:35.684Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495605,
+      "productId": 156684,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 340,
+      "checkedAt": "2026-12-20T03:32:40.000Z"
+    },
+    {
+      "id": 495604,
+      "productId": 156684,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古ゲームディスクのみです。ご注意ください。",
+      "price": 250,
+      "checkedAt": "2026-12-20T03:32:40.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "とらいあんぐるハート2 さざなみ女子寮[通常版]",
+    "manufacturer": "JANIS(ジャニス)",
+    "releaseDate": "1999-07-30",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 491,
+    "sourceTitle": "とらいあんぐるハート2 ～さざなみ女子寮～",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ002353.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=spacep_0014/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/491.json",
+  "otherShopSnapshot": {
+    "productCode": "145002658",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145002658",
+    "capturedAt": "2026-12-20T03:32:35.684Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古ゲームディスクのみです。ご注意ください。",
+        "price": 250
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 340
+      }
+    ],
+    "path": "data/other-shops/145002658.json"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "product": {
+    "id": 159468,
+    "title": "Please teach! My Angel [通常版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145015709",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145015709.jpg",
+    "manufacturer": "プチパジャマ",
+    "releaseDate": "2003-08-29",
+    "listPrice": 4378,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145015709001",
+      "メーカー": "プチパジャマ",
+      "発売日": "2003/08/29",
+      "定価": "4,378円",
+      "原画": "大野哲也",
+      "シナリオ": "長野ヒロユキ",
+      "アーティスト": "佐藤ひろ美",
+      "声優": "日向裕羅\n野神奈々",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1050,
+    "latestRegularSalePrice": 1050,
+    "latestBuyPrice": 300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:35:02.047Z"
+  },
+  "histories": [
+    {
+      "id": 159482,
+      "productId": 159468,
+      "salePrice": 1050,
+      "regularSalePrice": 1050,
+      "buyPrice": 300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:35:02.047Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497065,
+      "productId": 159468,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古PCゲーム（ゲームディスクのみ）",
+      "price": 1350,
+      "checkedAt": "2026-12-20T04:35:02.000Z"
+    },
+    {
+      "id": 497064,
+      "productId": 159468,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1050,
+      "checkedAt": "2026-12-20T04:35:02.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "Please teach! My Angel [通常版]",
+    "manufacturer": "プチパジャマ",
+    "releaseDate": "2003-08-29",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 2956,
+    "sourceTitle": "Please teach! My Angel",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ004858.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=ggs_0349/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": "data/download-prices/2956.json",
+  "otherShopSnapshot": {
+    "productCode": "145015709",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145015709",
+    "capturedAt": "2026-12-20T04:35:02.047Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1050
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古PCゲーム（ゲームディスクのみ）",
+        "price": 1350
+      }
+    ],
+    "path": "data/other-shops/145015709.json"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "product": {
+    "id": 156562,
+    "title": "DEEP [初回限定版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145002239",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145002239.jpg",
+    "manufacturer": "セレン",
+    "releaseDate": "1999-07-23",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "145002239",
+      "メーカー": "セレン",
+      "発売日": "1999/07/23",
+      "定価": "9,680円",
+      "原画": "奥間まさみ",
+      "シナリオ": "矢獲",
+      "声優": "南雲涼\n岩田由貴\nかわせ志乃\n海原エレナ",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": null,
+    "latestRegularSalePrice": null,
+    "latestBuyPrice": 700,
+    "stockStatus": "out_of_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:31:03.170Z"
+  },
+  "histories": [
+    {
+      "id": 156576,
+      "productId": 156562,
+      "salePrice": null,
+      "regularSalePrice": null,
+      "buyPrice": 700,
+      "stockStatus": "out_of_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:31:03.170Z"
+    }
+  ],
+  "junkHistories": [],
+  "downloadEdition": {
+    "title": "DEEP [初回限定版]",
+    "manufacturer": "セレン",
+    "releaseDate": "1999-07-23",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 447,
+    "sourceTitle": "DEEP",
+    "links": [
+      {
+        "store": "DLsite",
+        "url": "https://www.dlsite.com/pro/work/=/product_id/VJ006661.html"
+      },
+      {
+        "store": "FANZA",
+        "url": "https://www.dmm.co.jp/digital/pcgame/-/detail/=/cid=selen_0001/"
+      }
+    ],
+    "status": "listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145002239",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145002239",
+    "capturedAt": "2026-12-20T03:31:03.170Z",
+    "items": [],
+    "path": "data/other-shops/145002239.json"
+  }
+}

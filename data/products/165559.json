@@ -1,0 +1,120 @@
+{
+  "product": {
+    "id": 165559,
+    "title": "リリス[3.5インチ版]",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/155004053",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/155004053.jpg",
+    "manufacturer": "フォア・ナイン",
+    "releaseDate": null,
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": null,
+    "category": "パソコンソフト アダルト PC-9801",
+    "details": {
+      "管理番号": "中古 ：155004053001",
+      "メーカー": "フォア・ナイン",
+      "定価": "9,680円",
+      "カテゴリ": "パソコンソフト アダルト PC-9801",
+      "__pricewaveRegularSalePrice": "11800",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 10000,
+    "latestRegularSalePrice": 11800,
+    "latestBuyPrice": 5200,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T05:41:50.933Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T05:41:50.031Z"
+  },
+  "histories": [
+    {
+      "id": 165573,
+      "productId": 165559,
+      "salePrice": 10000,
+      "regularSalePrice": 11800,
+      "buyPrice": 5200,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T05:41:50.031Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 499549,
+      "productId": 165559,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 10000,
+      "checkedAt": "2026-12-20T05:41:50.000Z"
+    },
+    {
+      "id": 499548,
+      "productId": 165559,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古：外箱欠品。開封済み。中古品の為、多少の事はご容赦下さい",
+      "price": 5000,
+      "checkedAt": "2026-12-20T05:41:50.000Z"
+    },
+    {
+      "id": 499547,
+      "productId": 165559,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古フォアナインにゅうす欠品",
+      "price": 4590,
+      "checkedAt": "2026-12-20T05:41:50.000Z"
+    },
+    {
+      "id": 499546,
+      "productId": 165559,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 フォアナインにゅうす欠品",
+      "price": 4590,
+      "checkedAt": "2026-12-20T05:41:50.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "リリス[3.5インチ版]",
+    "manufacturer": "フォア・ナイン",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "unmatched"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "155004053",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/155004053",
+    "capturedAt": "2026-12-20T05:41:50.031Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古フォアナインにゅうす欠品",
+        "price": 4590
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古：外箱欠品。開封済み。中古品の為、多少の事はご容赦下さい",
+        "price": 5000
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 10000
+      }
+    ],
+    "path": "data/other-shops/155004053.json"
+  }
+}

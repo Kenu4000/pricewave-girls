@@ -1,0 +1,113 @@
+{
+  "product": {
+    "id": 157908,
+    "title": "失恋リストランテ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145005888",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145005888.jpg",
+    "manufacturer": "GAIA",
+    "releaseDate": "2001-12-14",
+    "listPrice": 9680,
+    "modelNumber": null,
+    "janCode": "4526262100099",
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145005888001",
+      "メーカー": "GAIA",
+      "発売日": "2001/12/14",
+      "定価": "9,680円",
+      "原画": "君津太郎",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4526262100099"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 3650,
+    "latestRegularSalePrice": 3650,
+    "latestBuyPrice": 2400,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:14:35.084Z"
+  },
+  "histories": [
+    {
+      "id": 157922,
+      "productId": 157908,
+      "salePrice": 3650,
+      "regularSalePrice": 3650,
+      "buyPrice": 2400,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:14:35.084Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 496151,
+      "productId": 157908,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 4611,
+      "checkedAt": "2026-12-20T04:14:50.000Z"
+    },
+    {
+      "id": 496150,
+      "productId": 157908,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3650,
+      "checkedAt": "2026-12-20T04:14:50.000Z"
+    },
+    {
+      "id": 496149,
+      "productId": 157908,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 3301,
+      "checkedAt": "2026-12-20T04:14:50.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "失恋リストランテ",
+    "manufacturer": "GAIA",
+    "releaseDate": "2001-12-14",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 1865,
+    "sourceTitle": "失恋!リストランテ",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145005888",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145005888",
+    "capturedAt": "2026-12-20T04:14:35.084Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3301
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 3650
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 4611
+      }
+    ],
+    "path": "data/other-shops/145005888.json"
+  }
+}

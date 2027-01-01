@@ -1,0 +1,152 @@
+{
+  "product": {
+    "id": 161584,
+    "title": "闘神都市II",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145000224",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145000224.jpg",
+    "manufacturer": "ALICESOFT",
+    "releaseDate": null,
+    "listPrice": 9350,
+    "modelNumber": "ALS-0011",
+    "janCode": null,
+    "category": "アダルト Windows Windows 98/SE",
+    "details": {
+      "管理番号": "中古 ：145000224001",
+      "メーカー": "ALICESOFT",
+      "定価": "9,350円",
+      "型番": "ALS-0011",
+      "原画": "織音\nYUKIMI\nむつみまさと\nMIN-NARAKEN\nぷりん\nラッシャーヴェラク\nちーぼう",
+      "原画/シナリオ": "とり",
+      "シナリオ": "む~みん\nTADA\nイマーム",
+      "カテゴリ": "アダルト Windows Windows 98/SE",
+      "__pricewaveRegularSalePrice": "2550",
+      "__pricewaveTimeSale": "true"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 2400,
+    "latestRegularSalePrice": 2550,
+    "latestBuyPrice": 1300,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": true,
+    "timeSaleStartedAt": "2026-12-20T04:58:29.668Z",
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:58:28.757Z"
+  },
+  "histories": [
+    {
+      "id": 161598,
+      "productId": 161584,
+      "salePrice": 2400,
+      "regularSalePrice": 2550,
+      "buyPrice": 1300,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": true,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:58:28.757Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 498454,
+      "productId": 161584,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2411,
+      "checkedAt": "2026-12-20T04:58:29.000Z"
+    },
+    {
+      "id": 498453,
+      "productId": 161584,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 2400,
+      "checkedAt": "2026-12-20T04:58:29.000Z"
+    },
+    {
+      "id": 498452,
+      "productId": 161584,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古説明書不備",
+      "price": 1940,
+      "checkedAt": "2026-12-20T04:58:29.000Z"
+    },
+    {
+      "id": 498451,
+      "productId": 161584,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1801,
+      "checkedAt": "2026-12-20T04:58:29.000Z"
+    },
+    {
+      "id": 498450,
+      "productId": 161584,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古説明書等、付属品イタミ有り （品切れの場合あり）",
+      "price": 1256,
+      "checkedAt": "2026-12-20T04:58:29.000Z"
+    },
+    {
+      "id": 498449,
+      "productId": 161584,
+      "sourceType": "alternate_condition",
+      "storeName": null,
+      "condition": "中古 説明書不備",
+      "price": 1940,
+      "checkedAt": "2026-12-20T04:58:29.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "闘神都市II",
+    "manufacturer": "ALICESOFT",
+    "releaseDate": null,
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 900,
+    "sourceTitle": "闘神都市II",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145000224",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145000224",
+    "capturedAt": "2026-12-20T04:58:28.757Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古説明書等、付属品イタミ有り （品切れの場合あり）",
+        "price": 1256
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1801
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古説明書不備",
+        "price": 1940
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2400
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 2411
+      }
+    ],
+    "path": "data/other-shops/145000224.json"
+  }
+}

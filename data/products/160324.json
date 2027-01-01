@@ -1,0 +1,129 @@
+{
+  "product": {
+    "id": 160324,
+    "title": "神様のいうとおりッ くじびきAI-BIKIスクランブル",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145012601",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145012601.jpg",
+    "manufacturer": "ルーンRUNE",
+    "releaseDate": "2005-04-28",
+    "listPrice": 9680,
+    "modelNumber": "RUNE-017R",
+    "janCode": null,
+    "category": "アダルト Windows Windows XP",
+    "details": {
+      "管理番号": "中古 ：145012601001",
+      "メーカー": "ルーンRUNE",
+      "発売日": "2005/04/28",
+      "定価": "9,680円",
+      "型番": "RUNE-017R",
+      "声優": "まきいづみ\n富永理恵\n清水香\n青山ゆかり\n山本直子\n秋月まい\n春奈有美",
+      "シナリオ": "田中一郎\n尾之上咲太\n猫舌あち\n燕人",
+      "原画": "赤丸",
+      "カテゴリ": "アダルト Windows Windows XP",
+      "__pricewaveTimeSale": "false"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 1250,
+    "latestRegularSalePrice": 1250,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T04:44:30.719Z"
+  },
+  "histories": [
+    {
+      "id": 160338,
+      "productId": 160324,
+      "salePrice": 1250,
+      "regularSalePrice": 1250,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T04:44:30.719Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 497614,
+      "productId": 160324,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1250,
+      "checkedAt": "2026-12-20T04:44:31.000Z"
+    },
+    {
+      "id": 497613,
+      "productId": 160324,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1211,
+      "checkedAt": "2026-12-20T04:44:31.000Z"
+    },
+    {
+      "id": 497612,
+      "productId": 160324,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 950,
+      "checkedAt": "2026-12-20T04:44:31.000Z"
+    },
+    {
+      "id": 497611,
+      "productId": 160324,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古/外・内箱難有・ディスクキズ有・マニュアル欠品",
+      "price": 680,
+      "checkedAt": "2026-12-20T04:44:31.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "神様のいうとおりッ くじびきAI-BIKIスクランブル",
+    "manufacturer": "ルーンRUNE",
+    "releaseDate": "2005-04-28",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": null,
+    "sourceTitle": null,
+    "links": [],
+    "status": "ambiguous"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145012601",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145012601",
+    "capturedAt": "2026-12-20T04:44:30.719Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古/外・内箱難有・ディスクキズ有・マニュアル欠品",
+        "price": 680
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 950
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1211
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1250
+      }
+    ],
+    "path": "data/other-shops/145012601.json"
+  }
+}

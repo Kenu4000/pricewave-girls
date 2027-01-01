@@ -1,0 +1,98 @@
+{
+  "product": {
+    "id": 156173,
+    "title": "あひるのパンツ",
+    "surugayaUrl": "https://www.suruga-ya.jp/product/detail/145000763",
+    "imageUrl": "https://cdn.suruga-ya.jp/database/pics_light/game/145000763.jpg",
+    "manufacturer": "セグエラボラトリー",
+    "releaseDate": "1998-02-06",
+    "listPrice": 4620,
+    "modelNumber": null,
+    "janCode": "4531454000033",
+    "category": "アダルト Windows Windows 95",
+    "details": {
+      "管理番号": "中古 ：145000763001",
+      "メーカー": "セグエラボラトリー",
+      "発売日": "1998/02/06",
+      "定価": "4,620円",
+      "カテゴリ": "アダルト Windows Windows 95",
+      "__pricewaveTimeSale": "false",
+      "JAN": "4531454000033"
+    },
+    "crawlIntervalDays": null,
+    "latestSalePrice": 650,
+    "latestRegularSalePrice": 650,
+    "latestBuyPrice": null,
+    "stockStatus": "in_stock",
+    "condition": null,
+    "conditionRank": "A",
+    "isTimeSale": false,
+    "timeSaleStartedAt": null,
+    "timeSaleEndsAt": null,
+    "updatedAt": "2026-12-20T03:22:38.841Z"
+  },
+  "histories": [
+    {
+      "id": 156187,
+      "productId": 156173,
+      "salePrice": 650,
+      "regularSalePrice": 650,
+      "buyPrice": null,
+      "stockStatus": "in_stock",
+      "condition": null,
+      "conditionRank": "A",
+      "isTimeSale": false,
+      "timeSaleEndsAt": null,
+      "checkedAt": "2026-12-20T03:22:38.841Z"
+    }
+  ],
+  "junkHistories": [
+    {
+      "id": 495335,
+      "productId": 156173,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 1011,
+      "checkedAt": "2026-12-20T03:22:50.000Z"
+    },
+    {
+      "id": 495334,
+      "productId": 156173,
+      "sourceType": "other_shop",
+      "storeName": "店舗名不明",
+      "condition": "中古",
+      "price": 650,
+      "checkedAt": "2026-12-20T03:22:50.000Z"
+    }
+  ],
+  "downloadEdition": {
+    "title": "あひるのパンツ",
+    "manufacturer": "セグエラボラトリー",
+    "releaseDate": "1998-02-06",
+    "checkedAt": "2026-12-24T17:19:30.095Z",
+    "sourceId": 27,
+    "sourceTitle": "あひるのパンツ",
+    "links": [],
+    "status": "not_listed"
+  },
+  "downloadPricePath": null,
+  "otherShopSnapshot": {
+    "productCode": "145000763",
+    "sourceUrl": "https://www.suruga-ya.jp/product/other/145000763",
+    "capturedAt": "2026-12-20T03:22:38.841Z",
+    "items": [
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 650
+      },
+      {
+        "storeName": "店舗名不明",
+        "condition": "中古",
+        "price": 1011
+      }
+    ],
+    "path": "data/other-shops/145000763.json"
+  }
+}
