@@ -9,7 +9,7 @@
 <main><a href="./index.html#/changes">← 価格トラッキング</a><h1>パッケージ当てクイズ</h1>
 <section id="settings" class="panel">
 <label for="difficulty">難易度</label><select id="difficulty"><option value="easy">やさしい（1〜3日周期）</option><option value="normal">普通（1〜3日・7日周期）</option><option value="hard">難しい（1〜3日・7日・14日周期）</option></select>
-<p id="pool" class="muted">商品データを読み込んでいます…</p><p class="muted">最大10問・横64pxのモザイク固定・記述式。ヒントは各問1つ。</p><button id="start" class="primary" disabled>開始</button> <button id="retry" hidden>再読み込み</button>
+<p id="pool" class="muted">商品データを読み込んでいます…</p><p class="muted">最大10問・横64pxのモザイク固定・記述式。ヒントは各問1つ。版名・副題の省略や、多少の表記ゆれ・誤字も正解になります。</p><button id="start" class="primary" disabled>開始</button> <button id="retry" hidden>再読み込み</button>
 </section>
 <section id="game" class="panel" hidden>
 <div class="status"><span id="progress"></span><span id="score"></span></div>
@@ -27,41 +27,159 @@ function baseTitle(value){
   s=s.replace(/^(?:Windows|Macintosh|Mac(?:\s*OS)?|PC[- ]?98|X68000|FM[- ]?TOWNS|MS[- ]?DOS|DOS|PCゲーム).{0,90}?ソフト[\s　]+/iu,'');
   // Numbered reissue labels are catalog metadata, not the game's title.
   s=s.replace(/^(?:[\[(【]\s*)?(?:liar[\s\-‐‑–—]?soft\s+selection|ライアー(?:ソフト)?[\s・\-]*セレクション)\s*(?:no\.?\s*|vol\.?\s*|#\s*)?\d+\s*(?:[\])】]\s*|[:：]\s*|[\s　]+)(?=\S)/iu,'');
-  s=s.replace(/[\s　]*[\[(【「（]?(?:状態[：:]?\s*ランク[ABCS]|ランク[ABCS])[\])】」）]?$/iu,'');
-  const edition=/[\s　]*[\[(【「（]?(?:初回限定版|初回生産限定版|初回特典版|初回版|通常版|限定版|特装版|豪華版|廉価版|普及版|再販版|パッケージ版|DVD-ROM版|CD-ROM版|DVD版|CD版)[\])】」）]?$/iu;
-  // Strip only explicit edition markers, not arbitrary subtitles or sequel numbers.
-  const englishEdition=/(?:[\s　]+|[\[(【「（]\s*)(?:(?:OVERDRIVE|STANDARD|LIMITED|FIRST(?:\s+PRESS)?|COLLECTOR['’]?S|SPECIAL|DELUXE|PREMIUM|COMPLETE|REMASTERED|ANNIVERSARY|BUDGET|DVD|CD|PACKAGE)\s+EDITION|(?:DVD|CD)(?:-ROM)?\s+VERSION)[\s　]*[\])】」）]?$/iu;
-  let before;do{before=s;s=s.replace(edition,'').replace(englishEdition,'').trim();}while(before!==s);return s;
+  const condition=/[\s　]*[\[(【「（]?(?:状態[：:]?\s*ランク[ABCS]|ランク[ABCS])[\])】」）]?$/iu;
+  // Editions are not separate quiz answers. Strip successive catalog labels,
+  // including Japanese suffixes joined directly to the title.
+  const edition=/[\s　]*[\[(【「（]?(?:(?:初回(?:生産限定|生産|限定|特典|プレス)?|通常|(?:特別|豪華|数量|期間)?限定|特装|豪華|廉価|普及|再販|完全(?:限定|受注生産)?|完結|決定|最終|新装|復刻|改訂|改良|修正|再版|記念|保存|特別|コンプリート|パーフェクト|プレミアム|デラックス|リニューアル|リメイク|リマスター|HD|フルボイス|音声追加|ボイス追加|パッケージ|ダウンロード|DL|デジタル|全年齢(?:対象)?|18禁|DVD(?:-ROM)?|CD(?:-ROM)?|BD(?:-ROM)?|ベスト)版|フルボイス|音声追加|ボイス追加|初回(?:生産)?限定|初回特典|完全限定|(?:\d+周年記念|\d{4}年|Windows\s*[\d.]+\s*対応)版|(?:完全|コンプリート|限定|特別|豪華)パック)[\])】」）]?$/iu;
+  const englishEdition=/(?:[\s　]+|[\[(【「（]\s*)(?:(?:(?:OVERDRIVE|BOOSTED|STANDARD|NORMAL|LIMITED|FIRST(?:\s+PRESS)?|COLLECTOR['’]?S|SPECIAL|DELUXE|PREMIUM|COMPLETE|PERFECT|ULTIMATE|DEFINITIVE|REMASTER(?:ED)?|REMAKE|RENEWAL|ANNIVERSARY|BUDGET|DIRECTOR['’]?S|DVD|CD|PACKAGE|HD|FULL\s*VOICE)\s+)*(?:EDITION|VERSION)|FULL\s*VOICE|(?:HD\s+)?REMASTER(?:ED)?|DIRECTOR['’]?S\s+CUT|(?:DVD|CD)(?:-ROM)?\s+VERSION)[\s　]*[\])】」）]?$/iu;
+  const catalogBracket=/\s*[\[(【（「]([^\])】）」]*)[\])】）」]\s*$/u;
+  const metadata=/(?:特典|同梱|付属|予約|未開封|開封済|ランク[ABCS]|本体のみ|箱のみ|説明書のみ|ジャケットのみ|ディスクのみ|傷|欠品|動作確認|Windows\s*[\d.]*\s*対応|(?:DVD|CD|BD)(?:-ROM)?(?:版|ソフト)?$|(?:初回|通常|限定|完全|特装|復刻|廉価|新装|リマスター|リメイク|フルボイス|\d+周年記念)(?:版|パック|$)|\b(?:FULL\s*VOICE|EDITION|VERSION|REMASTER(?:ED)?)\b)/iu;
+  let before;
+  do{
+    before=s;
+    const bracket=catalogBracket.exec(s);
+    if(bracket&&bracket.index>0&&metadata.test(bracket[1]))s=s.slice(0,bracket.index).trim();
+    s=s.replace(condition,'').replace(edition,'').replace(englishEdition,'').trim();
+    // An edition may have been wrapped in trailing dashes/waves.
+    const wrapped=/\s*[-‐‑‒–—―−~〜～:：]\s*([^\-‐‑‒–—―−~〜～:：]+?)\s*[-‐‑‒–—―−~〜～]?\s*$/u.exec(s);
+    if(wrapped&&wrapped.index>0&&metadata.test(wrapped[1]))s=s.slice(0,wrapped.index).trim();
+    if(!s)return before;
+  }while(before!==s);
+  return s;
 }
-function normalize(v){return String(v??'').normalize('NFKC').toLowerCase().replace(/[\u30a1-\u30f6]/gu,c=>String.fromCharCode(c.charCodeAt(0)-0x60)).replace(/[\p{P}\p{S}\s]/gu,'');}
+const ROMAN_NUMBERS={i:1,ii:2,iii:3,iv:4,v:5,vi:6,vii:7,viii:8,ix:9,x:10,xi:11,xii:12,xiii:13,xiv:14,xv:15,xvi:16,xvii:17,xviii:18,xix:19,xx:20};
+function normalize(v){
+  return String(v??'').normalize('NFKC').trim()
+    // Mark an isolated Roman sequel number before stripping separators.
+    .replace(/([\p{P}\s\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}])([ivx]{1,5})(?=$|[\p{P}\s])/giu,(all,prefix,roman)=>ROMAN_NUMBERS[roman.toLowerCase()]?prefix+ROMAN_NUMBERS[roman.toLowerCase()]:all)
+    .toLowerCase().replace(/[\u30a1-\u30f6]/gu,c=>String.fromCharCode(c.charCodeAt(0)-0x60)).replace(/[\p{P}\p{S}\s]/gu,'');
+}
 function key(v){return normalize(baseTitle(v));}
-// A delimited subtitle may be omitted, but never accept arbitrary prefixes.
+function sequelSuffix(value){
+  value=value.trim().replace(/^[\p{P}\p{S}\s]+/u,'');
+  if(/(?:[\s\p{P}])(?:[0-9]+|[IVX]{1,5})[\s\p{P}]*$/iu.test(value))return true;
+  return /^(?:[0-9]+|[IVXLCDM]+(?=$|[\s:：\-~〜～\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]))/iu.test(value)
+    || /^(?:[一二三四五六七八九十]+(?:章|部|作)|第\s*[0-9一二三四五六七八九十]+|(?:episode|chapter|part|vol(?:ume)?)\s*\.?\s*[0-9IVX])/iu.test(value);
+}
+// Version labels and recognizable subtitles can be omitted. A numbered
+// sequel remains a different game even if its number follows a separator.
 function mainTitleKey(value){
   const title=baseTitle(value);
   const match=/^(.+?)\s*([-‐‑‒–—―−~〜～:：])\s*(.+?)\s*([-‐‑‒–—―−~〜～])?$/u.exec(title);
-  if(!match)return '';
-  const [,main,separator,subtitle,closing]=match;
-  const dash=/^[-‐‑‒–—―−]$/u, wave=/^[~〜～]$/u;
-  // Dashes and waves must wrap the subtitle or be spaced separators.
-  if(dash.test(separator)||wave.test(separator)){
+  if(match){
+    const [,main,separator,subtitle,closing]=match;
+    const dash=/^[-‐‑‒–—―−]$/u, wave=/^[~〜～]$/u;
     const paired=closing&&(dash.test(separator)?dash.test(closing):wave.test(closing));
     const spaced=/\s[-‐‑‒–—―−~〜～]\s/u.test(title);
-    if(!paired&&!spaced)return '';
+    if(!sequelSuffix(subtitle)&&(!dash.test(separator)&&!wave.test(separator)||paired||spaced||normalize(main).length>=4)){
+      const result=normalize(main);if(result.length>=2)return result;
+    }
   }
-  // Numeric/Roman sequel markers cannot be discarded.
-  if(/^(?:[0-9]+|[IVXLCDM]+(?=$|[\s:：\-~〜～]))/iu.test(subtitle))return '';
-  if(/^(?:[一二三四五六七八九十]+(?:章|部|作)|第\s*[0-9一二三四五六七八九十]+|(?:episode|chapter|part|vol(?:ume)?)\s*\.?\s*[0-9IVX])/iu.test(subtitle))return '';
-  const result=normalize(main);
-  return result.length>=2?result:'';
+  const bracket=/^(.+?)\s*[\[(【（「]\s*([^\])】）」]+)\s*[\])】）」]\s*$/u.exec(title);
+  if(bracket&&!sequelSuffix(bracket[2])&&normalize(bracket[1]).length>=2)return normalize(bracket[1]);
+  // Japanese catalogs also use a space alone before the subtitle. Require
+  // a Japanese main title so a short generic word isn't enough.
+  const spaced=/^(.+?)\s+(.+)$/u.exec(title);
+  if(spaced&&normalize(spaced[1]).length>=3&&/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(spaced[1])&&!sequelSuffix(spaced[2]))return normalize(spaced[1]);
+  return '';
+}
+const SMALL_KANA={'ぁ':'あ','ぃ':'い','ぅ':'う','ぇ':'え','ぉ':'お','ゃ':'や','ゅ':'ゆ','ょ':'よ','っ':'つ','ゎ':'わ','ゕ':'か','ゖ':'け'};
+function forgivingKana(value){
+  return value.normalize('NFD').replace(/\p{M}/gu,'').replace(/ー/gu,'').replace(/[ぁぃぅぇぉゃゅょっゎゕゖ]/gu,c=>SMALL_KANA[c]).normalize('NFC');
+}
+// Ordinary kana-to-romaji covers titles such as Kanon / カノン. It does
+// not claim to infer the Japanese pronunciation of arbitrary English words.
+const KANA_ROMAJI=Object.fromEntries([
+  ['あいうえお','a i u e o'],['かきくけこ','ka ki ku ke ko'],['さしすせそ','sa shi su se so'],
+  ['たちつてと','ta chi tsu te to'],['なにぬねの','na ni nu ne no'],['はひふへほ','ha hi fu he ho'],
+  ['まみむめも','ma mi mu me mo'],['やゆよ','ya yu yo'],['らりるれろ','ra ri ru re ro'],['わゐゑをん','wa i e o n'],
+  ['がぎぐげご','ga gi gu ge go'],['ざじずぜぞ','za ji zu ze zo'],['だぢづでど','da ji zu de do'],
+  ['ばびぶべぼ','ba bi bu be bo'],['ぱぴぷぺぽ','pa pi pu pe po'],['ゔ','vu'],['ぁぃぅぇぉ','a i u e o']
+].flatMap(([chars,roman])=>[...chars].map((char,i)=>[char,roman.split(' ')[i]])));
+const ROMAJI_PAIRS={'しぇ':'she','じぇ':'je','ちぇ':'che','てぃ':'ti','でぃ':'di','とぅ':'tu','どぅ':'du','ふぁ':'fa','ふぃ':'fi','ふぇ':'fe','ふぉ':'fo','うぃ':'wi','うぇ':'we','うぉ':'wo','ゔぁ':'va','ゔぃ':'vi','ゔぇ':'ve','ゔぉ':'vo','つぁ':'tsa','つぃ':'tsi','つぇ':'tse','つぉ':'tso'};
+function kanaRomaji(value){
+  if(!/^[ぁ-ゖー0-9]+$/u.test(value)||!/[ぁ-ゖ]/u.test(value))return '';
+  let result='',double=false;
+  for(let i=0;i<value.length;i++){
+    const c=value[i],next=value[i+1];if(c==='ー')continue;if(c==='っ'){double=true;continue;}
+    let roman=ROMAJI_PAIRS[c+next];
+    if(roman)i++;
+    else if(/[ゃゅょ]/u.test(next??'')&&KANA_ROMAJI[c]?.endsWith('i')){
+      const root=KANA_ROMAJI[c].slice(0,-1);
+      roman=root+(['sh','ch','j'].includes(root)?'':'y')+({'ゃ':'a','ゅ':'u','ょ':'o'}[next]);i++;
+    }else roman=KANA_ROMAJI[c]??(/[0-9]/u.test(c)?c:'');
+    if(!roman)return '';
+    if(double&&/^[bcdfghjklmnpqrstvwxyz]/u.test(roman))result+=roman[0];
+    result+=roman;double=false;
+  }
+  return result;
+}
+// Bounded optimal-string-alignment distance: replacements, dropped/extra
+// letters and adjacent transpositions all cost one.
+function editDistance(a,b,limit){
+  const x=[...a],y=[...b];if(Math.abs(x.length-y.length)>limit)return limit+1;
+  let older=null,previous=Array.from({length:y.length+1},(_,i)=>i);
+  for(let i=1;i<=x.length;i++){
+    const row=[i];
+    for(let j=1;j<=y.length;j++){
+      row[j]=Math.min(previous[j]+1,row[j-1]+1,previous[j-1]+(x[i-1]===y[j-1]?0:1));
+      if(i>1&&j>1&&x[i-1]===y[j-2]&&x[i-2]===y[j-1])row[j]=Math.min(row[j],older[j-2]+1);
+    }
+    older=previous;previous=row;
+  }
+  return previous[y.length];
+}
+function sameNumbers(a,b){return (a.match(/\d+/gu)||[]).join(',')===(b.match(/\d+/gu)||[]).join(',');}
+function closeTitle(a,b){
+  if(!a||!b)return false;if(a===b)return true;if(!sameNumbers(a,b))return false;
+  const x=forgivingKana(a),y=forgivingKana(b);if(!x||!y)return false;if(x===y)return true;
+  let romanLeft='',romanRight='';
+  if(/^[a-z0-9]+$/u.test(a)){romanLeft=a;romanRight=kanaRomaji(b);}
+  else if(/^[a-z0-9]+$/u.test(b)){romanLeft=kanaRomaji(a);romanRight=b;}
+  if(romanLeft&&romanRight&&romanLeft===romanRight)return true;
+  const min=Math.min([...x].length,[...y].length),max=Math.max([...x].length,[...y].length);
+  // Never fuzzy-match one- or two-character answers. Longer titles allow
+  // one typo for 3–5 characters, two for 6–9, up to four total.
+  if(min<3||max>240)return false;
+  const budget=Math.min(4,Math.max(1,Math.floor((min+2)/4)));
+  if(editDistance(x,y,budget)<=budget)return true;
+  // Mixed Latin/kana titles can be compared using ordinary romanization.
+  return !!(romanLeft&&romanRight&&editDistance(romanLeft,romanRight,budget)<=budget);
+}
+function spaceTitleKeys(value){
+  const words=baseTitle(value).split(/\s+/u);
+  const keys=[];
+  // For a title made of multiple Latin words, a remaining plain-space
+  // subtitle may be omitted too. Never strip a leading number/episode.
+  for(let i=2;i<words.length;i++){
+    const main=words.slice(0,i).join(' '),suffix=words.slice(i).join(' ');
+    if(/^[a-z0-9]/iu.test(main)&&/^[a-z\d\p{P}\p{S}\s]+$/iu.test(main)&&normalize(main).length>=6&&!sequelSuffix(suffix))keys.push(normalize(main));
+  }
+  return keys;
+}
+// A small set of common English titles whose Japanese readings cannot
+// be derived reliably from ordinary romaji.
+const TITLE_READINGS=[
+  ['Kanon','カノン'],['AIR','エアー'],['CLANNAD','クラナド'],
+  ['Fate/stay night','フェイトステイナイト'],
+  ['Summer Pockets','サマーポケッツ'],['euphoria','ユーフォリア'],
+  ['WHITE ALBUM','ホワイトアルバム'],['School Days','スクールデイズ'],
+].map(group=>group.map(normalize));
+function titleVariants(value){
+  const variants=[...new Set([key(value),mainTitleKey(value),...spaceTitleKeys(value),normalize(value)].filter(Boolean))];
+  for(const group of TITLE_READINGS){
+    if(group.some(title=>variants.some(v=>forgivingKana(v)===forgivingKana(title))))variants.push(...group);
+  }
+  return [...new Set(variants)];
 }
 function isCorrect(input,p){
-  const answer=key(input);
-  return !!answer&&(answer===key(p.title)||normalize(input)===normalize(p.title)||answer===mainTitleKey(p.title));
+  const answers=titleVariants(input),expected=titleVariants(p.title);
+  return answers.some(guess=>expected.some(title=>closeTitle(guess,title)));
 }
 function eligible(products,mode){return products.filter(p=>p&&Number.isSafeInteger(p.id)&&PERIODS[mode]?.includes(p.crawlIntervalDays)&&typeof p.imageUrl==='string'&&/^https?:\/\/[^/\s]+/i.test(p.imageUrl)&&key(p.title));}
 function uniquePool(products,mode,random=Math.random){
   const a=eligible(products,mode);for(let i=a.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}
-  const titles=new Set(),images=new Set();return a.filter(p=>{const k=key(p.title);if(titles.has(k)||images.has(p.imageUrl))return false;titles.add(k);images.add(p.imageUrl);return true;});
+  const titles=new Set(),images=new Set();return a.filter(p=>{const k=mainTitleKey(p.title)||key(p.title);if(titles.has(k)||images.has(p.imageUrl))return false;titles.add(k);images.add(p.imageUrl);return true;});
 }
 function hintFor(p){const b=String(p.manufacturer??'').trim();if(b&&!['不明','-','未登録'].includes(b))return 'ブランド：'+b;const y=String(p.releaseDate??'').match(/\d{4}/)?.[0];return y?'発売年：'+y+'年':'ヒント情報なし';}
 function mosaicSize(w,h){return {width:MOSAIC_WIDTH,height:Math.max(1,Math.round(h/w*MOSAIC_WIDTH))};}
